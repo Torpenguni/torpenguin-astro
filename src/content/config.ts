@@ -33,6 +33,20 @@ const post = defineCollection({
     faq: z
       .array(z.object({ q: z.string(), a: z.string() }))
       .default([]),
+    // Article brief (Semafor/Axios-style labeled sections). All optional.
+    whyItMatters: z.string().optional(), // "ทำไมเจ้าของร้านต้องรู้" — top of article
+    torTake: z.string().optional(), // "มุมของต่อเพนกวิน" — only Tor's own view
+    otherSide: z.string().optional(), // "อีกมุม" — the case against / a different view
+    actions: z.array(z.string()).default([]), // "ร้านคุณควรทำอะไรต่อ"
+    // Downloadable template/tool that goes with the article (Toast-style resource box).
+    resource: z
+      .object({
+        title: z.string(),
+        description: z.string().optional(),
+        url: z.string(),
+        label: z.string().optional(),
+      })
+      .optional(),
     // Conflict-of-interest note shown at the top of the article.
     disclosure: z.string().optional(),
     // Supplier Guide structure — only used by the supplier-guides category.

@@ -1,0 +1,65 @@
+---
+// Newsletter signup. The form only renders when a real email service is set up:
+//   PUBLIC_NEWSLETTER_ACTION  form action URL from the provider (Brevo, Mailchimp, …)
+//   PUBLIC_NEWSLETTER_FIELD   name of the email field (default "EMAIL")
+// Until then we show follow links instead of a form that silently drops emails.
+import { YOUTUBE_URL } from '../data/brand';
+
+interface Props { variant?: 'footer' | 'page' }
+const { variant = 'footer' } = Astro.props;
+
+const action = import.meta.env.PUBLIC_NEWSLETTER_ACTION as string | undefined;
+const field = (import.meta.env.PUBLIC_NEWSLETTER_FIELD as string | undefined) || 'EMAIL';
+---
+
+{action ? (
+  <form class={`nl-form nl-form--${variant}`} action={action} method="post" target="_blank">
+    <input type="email" name={field} class="nl-input" placeholder="อีเมลของคุณ" aria-label="อีเมล" required />
+    <button type="submit" class="nl-btn">รับข่าวสาร</button>
+  </form>
+) : (
+  <div class={`nl-follow nl-follow--${variant}`}>
+    <p class="nl-follow-note">ระหว่างนี้ ติดตามเรื่องใหม่ได้ทาง</p>
+    <div class="nl-follow-links">
+      <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" class="nl-btn">YouTube ↗</a>
+      <a href="https://www.facebook.com/torpenguin" target="_blank" rel="noopener noreferrer" class="nl-btn nl-btn--ghost">Facebook ↗</a>
+    </div>
+  </div>
+)}
+
+<style>
+  .nl-form { display: flex; gap: 8px; width: 100%; max-width: 440px; }
+  .nl-input {
+    flex: 1;
+    min-width: 0;
+    font: inherit;
+    font-size: 16px;
+    padding: 12px 16px;
+    border: 1px solid var(--hairline-strong);
+    border-radius: 999px;
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .nl-btn {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--on-accent);
+    background: var(--accent);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 999px;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .nl-btn:hover { background: var(--accent-deep); }
+  .nl-btn--ghost { background: transparent; color: var(--ink); border: 1px solid var(--hairline-strong); }
+  .nl-btn--ghost:hover { background: var(--paper-soft); }
+  .nl-follow-note { font-size: 14px; color: var(--ink-faint); margin-bottom: 8px; }
+  .nl-follow-links { display: flex; gap: 8px; flex-wrap: wrap; }
+  @media (max-width: 480px) {
+    .nl-form { flex-direction: column; }
+  }
+</style>

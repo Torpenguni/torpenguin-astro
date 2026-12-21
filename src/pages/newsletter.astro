@@ -1,0 +1,104 @@
+---
+// Newsletter landing page (Toast "On the Line"-style: say clearly what members get).
+// Indexed only once a real email service is configured (PUBLIC_NEWSLETTER_ACTION).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import { stats, STATS_AS_OF } from '../data/brand';
+
+const hasNewsletter = !!import.meta.env.PUBLIC_NEWSLETTER_ACTION;
+
+const crumbs = [
+  { name: 'หน้าแรก', href: '/' },
+  { name: 'รับข่าวทางอีเมล', href: '/newsletter' },
+];
+
+const perks = [
+  { icon: '01', t: 'สรุปเรื่องที่คนทำร้านต้องรู้', d: 'ข่าวและเทรนด์ที่กระทบร้านอาหาร พร้อมบอกว่าร้านของทุกคนควรทำอะไรต่อ' },
+  { icon: '02', t: 'ถอดเคสจากของจริง', d: 'ร้านไหนโต ร้านไหนไปไม่รอด เพราะอะไร เล่าจากตัวเลขและการตัดสินใจจริง' },
+  { icon: '03', t: 'เทมเพลตและเครื่องมือ', d: 'ไฟล์ที่เอาไปใช้กับร้านได้ทันที เช่น คิดต้นทุน วางงบ และวิเคราะห์เมนู' },
+  { icon: '04', t: 'คอร์สและอีเวนต์ในระบบ Penguin X', d: 'รู้ก่อนเรื่องงานสัมมนา อีเวนต์ และหลักสูตรสำหรับคนทำร้าน' },
+];
+---
+
+<BaseLayout
+  title="รับข่าวธุรกิจอาหารทางอีเมล | TorPenguin"
+  description="สรุปเรื่องที่คนทำร้านต้องรู้ ถอดเคสจากของจริง เทมเพลตและเครื่องมือสำหรับร้านอาหาร ส่งตรงถึงอีเมลจาก TorPenguin ไม่มีสแปม"
+  breadcrumbs={crumbs}
+  noindex={!hasNewsletter}
+>
+  <section class="page">
+    <div class="container">
+      <Breadcrumb items={crumbs} />
+      <div class="hero">
+        <div>
+          <div class="eyebrow">TorPenguin Newsletter</div>
+          <h1 class="page-h1">ทำร้านมันยาก<br />แต่ไม่ต้องคิดคนเดียว</h1>
+          <p class="lead">เรื่องที่คนทำร้านต้องรู้ เครื่องมือที่ใช้ได้จริง และบทเรียนจากร้านตัวจริง ส่งตรงถึงอีเมล ไม่มีสแปม ไม่มีขายของ</p>
+          <NewsletterForm variant="page" />
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">{stats[0].value}</div>
+          <div class="hero-stat-label">{stats[0].label}</div>
+          <div class="hero-stat-asof">ข้อมูล ณ {STATS_AS_OF}</div>
+        </div>
+      </div>
+
+      <h2 class="h2">สมาชิกได้อะไรบ้าง</h2>
+      <div class="perks">
+        {perks.map((p) => (
+          <div class="perk">
+            <div class="perk-num">{p.icon}</div>
+            <h3>{p.t}</h3>
+            <p>{p.d}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="bottom">
+        <h2>เริ่มรับเรื่องดีๆ ของธุรกิจอาหาร</h2>
+        <NewsletterForm variant="page" />
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page { padding: 28px 0 80px; }
+  .hero { display: grid; grid-template-columns: 1.6fr 1fr; gap: 48px; align-items: center; margin-top: 18px; }
+  .eyebrow { font-family: var(--font-sans); font-size: 13px; font-weight: 700; color: var(--ink-faint); margin-bottom: 10px; }
+  .page-h1 {
+    font-family: var(--font-sans);
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 800;
+    line-height: 1.25;
+    color: var(--ink);
+    margin: 0 0 16px;
+  }
+  .lead { font-size: 19px; line-height: 1.8; color: var(--ink-soft); max-width: 620px; margin-bottom: 26px; }
+  .hero-stat { background: var(--accent); border-radius: 16px; padding: 32px 28px; }
+  .hero-stat-value { font-family: var(--font-sans); font-size: clamp(36px, 5vw, 52px); font-weight: 800; color: var(--on-accent); line-height: 1.1; }
+  .hero-stat-label { font-size: 17px; font-weight: 600; color: var(--on-accent); margin-top: 8px; }
+  .hero-stat-asof { font-size: 13px; color: var(--accent-ink); margin-top: 12px; }
+
+  .h2 { font-family: var(--font-sans); font-size: clamp(24px, 3vw, 30px); font-weight: 800; color: var(--ink); margin: 72px 0 24px; }
+  .perks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .perk { padding: 22px 0 0; border-top: 2px solid var(--ink); }
+  .perk-num {
+    display: inline-block; font-family: var(--font-sans); font-size: 13px; font-weight: 800;
+    color: var(--on-accent); background: var(--accent); padding: 4px 10px; border-radius: 6px; margin-bottom: 12px;
+  }
+  .perk h3 { font-family: var(--font-sans); font-size: 19px; font-weight: 800; color: var(--ink); margin-bottom: 8px; line-height: 1.4; }
+  .perk p { font-size: 16px; line-height: 1.7; color: var(--ink-soft); }
+
+  .bottom { margin-top: 72px; padding: 36px; background: var(--accent-soft); border-radius: 16px; display: flex; gap: 28px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  .bottom h2 { font-family: var(--font-sans); font-size: 24px; font-weight: 800; color: var(--ink); }
+
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; gap: 28px; }
+    .perks { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 520px) {
+    .perks { grid-template-columns: 1fr; }
+  }
+</style>

@@ -1,0 +1,92 @@
+---
+// After the article body: Tor's own view, the other side, and what to do next.
+// Labeled, hairline-separated sections (Semafor-style) in Torpenguin colours.
+interface Props { torTake?: string; otherSide?: string; actions: string[] }
+const { torTake, otherSide, actions } = Astro.props;
+const show = !!torTake || !!otherSide || actions.length > 0;
+---
+
+{show && (
+  <div class="views">
+    {torTake && (
+      <section class="view view--tor">
+        <div class="view-head">
+          <img src="/penguin.png" width="28" height="28" alt="" aria-hidden="true" />
+          <h2 class="view-label">มุมของต่อเพนกวิน</h2>
+        </div>
+        <p class="view-text">{torTake}</p>
+      </section>
+    )}
+    {otherSide && (
+      <section class="view">
+        <div class="view-head">
+          <span class="view-mark" aria-hidden="true">↔</span>
+          <h2 class="view-label">อีกมุม</h2>
+        </div>
+        <p class="view-text">{otherSide}</p>
+      </section>
+    )}
+    {actions.length > 0 && (
+      <section class="view view--do">
+        <div class="view-head">
+          <span class="view-mark" aria-hidden="true">✓</span>
+          <h2 class="view-label">ร้านคุณควรทำอะไรต่อ</h2>
+        </div>
+        <ol class="view-actions">
+          {actions.map((a) => <li>{a}</li>)}
+        </ol>
+      </section>
+    )}
+  </div>
+)}
+
+<style>
+  .views { margin: 44px 0 8px; border-top: 2px solid var(--ink); }
+  .view { padding: 24px 0 26px; border-bottom: 1px solid var(--hairline); }
+  .view-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .view-head img { border-radius: 50%; }
+  .view-mark {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent); color: var(--on-accent);
+    font-weight: 800; font-size: 14px;
+  }
+  .view-label {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    color: var(--ink);
+    margin: 0;
+  }
+  .view-text { font-size: 18px; line-height: 1.85; color: var(--ink); }
+  .view--tor { background: var(--paper-soft); padding: 24px 22px 26px; border-radius: 12px; border-bottom: none; margin: 20px 0 4px; }
+  .view-actions { margin: 0; padding-left: 0; list-style: none; counter-reset: act; }
+  .view-actions li {
+    counter-increment: act;
+    position: relative;
+    padding: 12px 0 12px 44px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--ink);
+    border-bottom: 1px dashed var(--hairline);
+  }
+  .view-actions li:last-child { border-bottom: none; }
+  .view-actions li::before {
+    content: counter(act);
+    position: absolute;
+    left: 0;
+    top: 12px;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    background: var(--ink);
+    color: #fff;
+    font-family: var(--font-sans);
+    font-weight: 800;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+</style>

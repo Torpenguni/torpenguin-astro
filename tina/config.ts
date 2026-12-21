@@ -98,6 +98,36 @@ export default defineConfig({
           },
           {
             type: 'string',
+            name: 'whyItMatters',
+            label: 'ทำไมเจ้าของร้านต้องรู้ (1–2 ประโยค ขึ้นต้นบทความ)',
+            ui: { component: 'textarea' },
+          },
+          {
+            type: 'string',
+            name: 'torTake',
+            label: 'มุมของต่อเพนกวิน (ใส่เฉพาะความเห็นของต่อเองเท่านั้น)',
+            ui: { component: 'textarea' },
+          },
+          {
+            type: 'string',
+            name: 'otherSide',
+            label: 'อีกมุม (มุมที่เห็นต่าง / ข้อโต้แย้ง)',
+            ui: { component: 'textarea' },
+          },
+          { type: 'string', name: 'actions', label: 'ร้านคุณควรทำอะไรต่อ (ข้อละบรรทัด)', list: true },
+          {
+            type: 'object',
+            name: 'resource',
+            label: 'เทมเพลต/เครื่องมือให้ดาวน์โหลด',
+            fields: [
+              { type: 'string', name: 'title', label: 'ชื่อไฟล์/เครื่องมือ' },
+              { type: 'string', name: 'description', label: 'คำอธิบายสั้น', ui: { component: 'textarea' } },
+              { type: 'string', name: 'url', label: 'ลิงก์ดาวน์โหลด' },
+              { type: 'string', name: 'label', label: 'ข้อความบนปุ่ม (ค่าเริ่มต้น: ดาวน์โหลด)' },
+            ],
+          },
+          {
+            type: 'string',
             name: 'disclosure',
             label: 'แจ้งผลประโยชน์ทับซ้อน (ถ้ามี)',
             description: 'เช่น "Penguin X ขายบริการนี้ร่วมกับพาร์ทเนอร์" — แสดงด้านบนบทความ',
