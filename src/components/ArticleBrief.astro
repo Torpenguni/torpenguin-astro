@@ -1,0 +1,81 @@
+---
+// Top of an article: "why it matters" and the key points (Semafor/Axios-style).
+// Each part shows only when the post has it.
+interface Props { whyItMatters?: string; keyPoints: string[] }
+const { whyItMatters, keyPoints } = Astro.props;
+const show = !!whyItMatters || keyPoints.length > 0;
+---
+
+{show && (
+  <aside class="brief">
+    {whyItMatters && (
+      <section class="brief-sec">
+        <div class="brief-label">ทำไมเจ้าของร้านต้องรู้</div>
+        <p class="brief-why">{whyItMatters}</p>
+      </section>
+    )}
+    {keyPoints.length > 0 && (
+      <section class="brief-sec">
+        <div class="brief-label">สรุปสั้น</div>
+        <ul class="brief-points">
+          {keyPoints.map((k) => <li>{k}</li>)}
+        </ul>
+      </section>
+    )}
+  </aside>
+)}
+
+<style>
+  .brief {
+    margin: 8px 0 40px;
+    background: var(--accent-soft);
+    border-radius: 14px;
+    padding: 6px 28px;
+  }
+  .brief-sec { padding: 20px 0 22px; }
+  .brief-sec + .brief-sec { border-top: 1px solid var(--accent-deep); }
+  .brief-label {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: #fff;
+    background: var(--ink);
+    padding: 5px 12px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+  }
+  .brief-why {
+    font-family: var(--font-sans);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.6;
+    color: var(--ink);
+  }
+  .brief-points { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .brief-points li {
+    position: relative;
+    padding-left: 26px;
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+  .brief-points li::before {
+    content: '';
+    position: absolute;
+    left: 2px;
+    top: 0.55em;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent-ink);
+  }
+  @media (max-width: 600px) {
+    .brief { padding: 4px 20px; }
+    .brief-why { font-size: 18px; }
+    .brief-points li { font-size: 17px; }
+  }
+</style>

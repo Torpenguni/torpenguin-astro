@@ -3,6 +3,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import PostGrid from '../../components/PostGrid.astro';
 import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
+import ArticleCta from '../../components/ArticleCta.astro';
+import ContentDisclosure from '../../components/ContentDisclosure.astro';
+import SupplierGuide from '../../components/SupplierGuide.astro';
+import ArticleBrief from '../../components/ArticleBrief.astro';
+import ArticleViews from '../../components/ArticleViews.astro';
+import ResourceBox from '../../components/ResourceBox.astro';
+import { founder } from '../../data/brand';
 import { categoryBySlug } from '../../data/categories';
 import { howToTopicBySlug } from '../../data/howto';
 import {
@@ -10,6 +17,7 @@ import {
   getRelated,
   getAuthor,
   readingTime,
+  excerptOf,
   tagSlug,
   type PostEntry,
 } from '../../lib/content';
@@ -30,6 +38,7 @@ const author = getAuthor(d.author);
 const related = await getRelated(entry, 4);
 const { Content } = await entry.render();
 const rt = readingTime(entry);
+const excerpt = excerptOf(entry);
 
 // Nicer label for How-to sub-topic tags (cost → Cost); other tags shown as-is.
 const tagLabel = (t: string) => howToTopicBySlug(t)?.label ?? t;
@@ -45,14 +54,29 @@ const crumbs = [
   { name: d.title, href: `/${d.category}/${entry.slug}` },
 ];
 
+const guideLd = d.guide && d.guide.options.length > 0
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: d.title,
+      itemListElement: d.guide.options.map((o, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: o.name,
+        ...(o.url ? { url: o.url } : {}),
+      })),
+    }
+  : null;
+
 const YOUTUBE = 'https://www.youtube.com/torpenguin';
 const FACEBOOK = 'https://www.facebook.com/torpenguin';
 ---
 
 <BaseLayout
-  title={`${d.metaTitle ?? d.title} | TorPenguin`}
-  description={d.metaDescription ?? d.excerpt}
+  title={`${d.metaTitle ?? d.title} | Torpenguin`}
+  description={d.metaDescription ?? excerpt}
   type="article"
+  image={d.image}
   isNews={d.category === 'news'}
   publishedDate={published.toISOString()}
   modifiedDate={updated?.toISOString()}
@@ -65,13 +89,9 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
     <div class="container-narrow">
       <Breadcrumb items={crumbs} />
 
-      {d.isSponsored && (
-        <div class="sponsor-note">เนื้อหาร่วมกับ {d.sponsorName}</div>
-      )}
-
       <a href={`/${cat.slug}`} class="art-cat">{cat.label}</a>
       <h1 class="art-h1">{d.title}</h1>
-      <p class="art-excerpt">{d.excerpt}</p>
+      <p class="art-excerpt">{excerpt}</p>
 
       <div class="art-meta">
         <span>โดย {author.name}</span>
@@ -80,7 +100,10 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
         <span class="dot">·</span>
         <span>อ่าน {rt} นาที</span>
         {updated && <><span class="dot">·</span><span>อัปเดต {fmt(updated)}</span></>}
+        {d.guide?.lastReviewed && <><span class="dot">·</span><span>ตรวจข้อมูลล่าสุด {fmt(d.guide.lastReviewed)}</span></>}
       </div>
+
+      <ContentDisclosure data={d} />
 
       {d.tags.length > 0 && (
         <div class="art-tags">
@@ -98,18 +121,18 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
     </div>
 
     <div class="container-narrow">
-      {d.keyPoints.length > 0 && (
-        <aside class="keypoints">
-          <span class="keypoints-badge">KEY POINTS</span>
-          <ul class="keypoints-list">
-            {d.keyPoints.map((k) => <li>{k}</li>)}
-          </ul>
-        </aside>
-      )}
+      <ArticleBrief whyItMatters={d.whyItMatters} keyPoints={d.keyPoints} />
+
+      {d.resource && <ResourceBox resource={d.resource} />}
+
+      {/* Supplier Guides answer first: criteria, questions, options — then the discussion. */}
+      {d.guide && <SupplierGuide guide={d.guide} />}
 
       <div class="prose">
         <Content />
       </div>
+
+      <ArticleViews torTake={d.torTake} otherSide={d.otherSide} actions={d.actions} />
 
       {d.youtubeUrl && <YouTubeEmbed url={d.youtubeUrl} />}
 
@@ -138,9 +161,12 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
         </section>
       )}
 
+      {!d.isSponsored && <ArticleCta category={d.category} />}
+
       <section class="author-box">
         <a href={`/author/${author.slug}`} class="author-name">{author.name}</a>
         <p class="author-bio">{author.bio}</p>
+        <p class="author-lead">ทีมนำโดย <a href={`/author/${author.slug}`}>{founder.name}</a> · {founder.role}</p>
       </section>
 
       <section class="follow">
@@ -151,6 +177,8 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
         </div>
       </section>
     </div>
+
+    {guideLd && <script type="application/ld+json" set:html={JSON.stringify(guideLd)} />}
 
     {related.length > 0 && (
       <section class="related">
@@ -165,17 +193,6 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
 
 <style>
   .article { padding-top: 24px; }
-  .sponsor-note {
-    display: inline-block;
-    font-family: var(--font-mono);
-    font-size: 12px;
-    letter-spacing: 0.04em;
-    color: var(--ink-soft);
-    background: var(--accent-soft);
-    padding: 6px 12px;
-    border-radius: 6px;
-    margin: 14px 0 4px;
-  }
   .art-cat {
     display: inline-block;
     font-family: var(--font-sans);
@@ -289,6 +306,8 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   .source-box a:hover { color: var(--accent-ink); }
 
   .author-box { margin: 36px 0; padding-top: 24px; border-top: 1px solid var(--hairline); }
+  .author-lead { font-size: 14px; line-height: 1.6; color: var(--ink-faint); margin-top: 8px; }
+  .author-lead a { color: var(--ink-soft); font-weight: 600; }
   .author-name { font-family: var(--font-sans); font-weight: 700; font-size: 17px; color: var(--ink); text-decoration: none; border-bottom: none; }
   .author-name:hover { color: var(--accent-ink); }
   .author-bio { font-size: 15px; line-height: 1.8; color: var(--ink-soft); margin-top: 6px; }
@@ -314,53 +333,6 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   .related { margin-top: 56px; padding: 48px 0 16px; border-top: 1px solid var(--hairline); }
   .related-title { font-family: var(--font-sans); font-size: 24px; font-weight: 800; color: var(--ink); margin-bottom: 28px; }
 
-  /* KEY POINTS summary box */
-  .keypoints {
-    position: relative;
-    background: var(--accent-soft);
-    border: 1px solid var(--accent-deep);
-    border-radius: 14px;
-    padding: 34px 28px 26px;
-    margin: 8px 0 40px;
-  }
-  .keypoints-badge {
-    position: absolute;
-    top: -15px;
-    left: 22px;
-    display: inline-block;
-    background: var(--ink);
-    color: #fff;
-    font-family: var(--font-sans);
-    font-weight: 800;
-    font-size: 13px;
-    letter-spacing: 0.12em;
-    padding: 9px 16px;
-    border-radius: 8px;
-  }
-  .keypoints-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px; }
-  .keypoints-list li {
-    position: relative;
-    padding-left: 26px;
-    font-family: var(--font-sans);
-    font-size: 19px;
-    font-weight: 700;
-    line-height: 1.55;
-    color: var(--ink);
-  }
-  .keypoints-list li::before {
-    content: '';
-    position: absolute;
-    left: 2px;
-    top: 0.55em;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: var(--accent-ink);
-  }
-  @media (max-width: 600px) {
-    .keypoints { padding: 30px 20px 22px; }
-    .keypoints-list li { font-size: 17px; }
-  }
 
   /* Tag chips (filed under) — link to /tag archive pages for SEO + discovery */
   .art-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }

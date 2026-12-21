@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+
+const crumbs = [
+  { name: 'หน้าแรก', href: '/' },
+  { name: 'นโยบายเนื้อหา', href: '/editorial-policy' },
+];
+---
+
+<BaseLayout
+  title="นโยบายเนื้อหาและการสนับสนุน | Torpenguin"
+  description="Torpenguin แยกเนื้อหาของกองบรรณาธิการ เนื้อหาสนับสนุน และลิงก์ affiliate ออกจากกันยังไง ใครซื้ออะไรได้และซื้ออะไรไม่ได้ รวมถึงคู่มือเลือกซัพพลายเออร์"
+  breadcrumbs={crumbs}
+>
+  <section class="page">
+    <div class="container-narrow">
+      <Breadcrumb items={crumbs} />
+      <h1 class="page-h1">นโยบายเนื้อหาและการสนับสนุน</h1>
+      <p class="lead">คนทำร้านใช้ข้อมูลของเราตัดสินใจเรื่องเงินจริง เราเลยบอกให้ชัดว่าเนื้อหาไหนเราเขียนเอง เนื้อหาไหนมีแบรนด์สนับสนุน และแบรนด์ทำอะไรได้หรือไม่ได้บ้าง</p>
+
+      <div class="prose">
+        <h2>เนื้อหาของกองบรรณาธิการ</h2>
+        <p>บทความทั่วไปบนเว็บนี้ทีม Torpenguin เป็นคนเลือกเรื่อง เขียน และตรวจข้อเท็จจริงเอง เราอ้างอิงแหล่งที่มาทุกครั้งที่ทำได้ และถ้าเรื่องไหนเป็นการประเมิน เราจะบอกตรงๆว่าเป็นการประเมิน</p>
+
+        <h2>เนื้อหาสนับสนุน (Sponsored)</h2>
+        <ul>
+          <li>มีป้าย Sponsored ทั้งบนการ์ดบทความและด้านบนของบทความ พร้อมชื่อแบรนด์ที่สนับสนุน</li>
+          <li>แบรนด์ให้ข้อมูลสินค้าและตรวจความถูกต้องของข้อมูลสินค้าได้ แต่กองบรรณาธิการเป็นคนเขียน</li>
+          <li>เราไม่เขียนเกินจริง และไม่รับรองผลลัพธ์ที่ไม่มีหลักฐาน</li>
+        </ul>
+
+        <h2>คู่มือเลือกซัพพลายเออร์ (Supplier Guides)</h2>
+        <ul>
+          <li>เกณฑ์การเลือก คำถามที่ควรถาม และคำแนะนำ กองบรรณาธิการเป็นคนเขียน</li>
+          <li><strong>แบรนด์ซื้อตำแหน่ง ลำดับ หรือคำแนะนำในคู่มือไม่ได้</strong> และไม่มีสิทธิ์แก้เกณฑ์การเลือก</li>
+          <li>ทุกเจ้าที่มีความสัมพันธ์ทางธุรกิจกับ Penguin X มีป้ายกำกับในรายชื่อ ได้แก่ ผู้สนับสนุน, Affiliate และพาร์ทเนอร์ของ Penguin X</li>
+          <li>แต่ละคู่มือแสดงวันที่ตรวจข้อมูลล่าสุด เพราะราคาและเงื่อนไขของซัพพลายเออร์เปลี่ยนได้เสมอ</li>
+        </ul>
+
+        <h2>ลิงก์ Affiliate</h2>
+        <p>ลิงก์บางลิงก์อาจทำให้เราได้ค่าคอมมิชชันเมื่อมีการซื้อ ลิงก์เหล่านี้มีป้ายกำกับ และค่าคอมมิชชันไม่มีผลกับเกณฑ์หรือคำแนะนำของเรา</p>
+
+        <h2>ผลประโยชน์ทับซ้อน</h2>
+        <p>Torpenguin เป็นส่วนหนึ่งของ Penguin X ซึ่งมีธุรกิจอีเวนต์ หลักสูตร และบริการบางอย่างที่ทำร่วมกับพาร์ทเนอร์ ถ้าบทความไหนพูดถึงสินค้าหรือบริการที่ Penguin X มีส่วนได้เสีย เราจะแจ้งไว้ด้านบนของบทความนั้น</p>
+
+        <h2>เจอข้อมูลผิด บอกเราได้</h2>
+        <p>ส่งมาที่ <a href="mailto:editor@torpenguin.com">editor@torpenguin.com</a> เราแก้และบันทึกการแก้ไขไว้เสมอ ถ้าเป็นเรื่องร่วมงานหรือโฆษณา ดูรายละเอียดที่ <a href="/partner">ร่วมงานกับเรา</a></p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page { padding: 28px 0 72px; }
+  .page-h1 {
+    font-family: var(--font-sans);
+    font-size: clamp(30px, 5vw, 44px);
+    font-weight: 800;
+    line-height: 1.3;
+    color: var(--ink);
+    margin: 18px 0 16px;
+  }
+  .lead { font-size: 19px; line-height: 1.8; color: var(--ink-soft); margin-bottom: 28px; }
+  .prose { font-size: 18px; line-height: 1.9; color: var(--ink); max-width: 720px; }
+  .prose p { margin-bottom: 20px; }
+  .prose ul { margin: 0 0 20px; padding-left: 22px; }
+  .prose li { margin-bottom: 8px; }
+  .prose h2 { font-family: var(--font-sans); font-size: 24px; font-weight: 700; margin: 36px 0 12px; color: var(--ink); }
+  .prose a { color: var(--ink); font-weight: 600; }
+</style>

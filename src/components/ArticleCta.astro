@@ -1,0 +1,91 @@
+---
+// "What next" box at the end of an article, matched to the article's category:
+// practical categories point to the books, story categories to the YouTube channel.
+import { BOOK_SHOP_URL, YOUTUBE_URL } from '../data/brand';
+
+interface Props { category: string }
+const { category } = Astro.props;
+
+const ctas: Record<string, { eyebrow: string; title: string; body: string; label: string; href: string }> = {
+  feasibility: {
+    eyebrow: 'ก่อนลงเงินจริง',
+    title: 'อยากคิดตัวเลขร้านให้ครบตั้งแต่ในกระดาษ',
+    body: 'หนังสือ “เจ๊งในกระดาษ” พาคิดต้นทุน ยอดขาย และจุดคุ้มทุนก่อนเปิดร้าน ให้รู้ตั้งแต่ก่อนลงทุนว่าร้านนี้ไปรอดไหม',
+    label: 'ดูหนังสือที่ LINE SHOPPING',
+    href: BOOK_SHOP_URL,
+  },
+  'how-to': {
+    eyebrow: 'อ่านต่อแบบเป็นระบบ',
+    title: 'หนังสือธุรกิจร้านอาหารของต่อเพนกวิน',
+    body: 'รวมวิธีคิดเรื่องต้นทุน ระบบร้าน และการขาย จากหนังสือ 7 เล่ม ที่เขียนจากประสบการณ์ทำร้านจริง',
+    label: 'ดูหนังสือทั้งหมด',
+    href: BOOK_SHOP_URL,
+  },
+};
+
+ctas['supplier-guides'] = {
+  eyebrow: 'สำหรับซัพพลายเออร์',
+  title: 'อยากให้เจ้าของร้านรู้จักสินค้าของคุณ',
+  body: 'ทำคอนเทนต์ร่วมกับ Torpenguin แบบโปร่งใส มีป้ายกำกับชัด เข้าถึงเจ้าของร้านในจังหวะที่เขากำลังเลือกซัพพลายเออร์',
+  label: 'ดูรูปแบบการร่วมงาน',
+  href: '/partner',
+};
+
+const fallback = {
+  eyebrow: 'ดูต่อบน YouTube',
+  title: 'เรื่องแบบนี้ เราเล่าเป็นคลิปยาวทุกสัปดาห์',
+  body: 'ถอดเคส คุยกับเจ้าของร้านตัวจริง และวิเคราะห์ธุรกิจอาหารแบบเจาะลึก บนช่อง Torpenguin',
+  label: 'ไปที่ช่อง YouTube',
+  href: YOUTUBE_URL,
+};
+
+const cta = ctas[category] ?? fallback;
+---
+
+<aside class="art-cta">
+  <div class="art-cta-eyebrow">{cta.eyebrow}</div>
+  <div class="art-cta-title">{cta.title}</div>
+  <p class="art-cta-body">{cta.body}</p>
+  {cta.href.startsWith('http')
+    ? <a class="art-cta-btn" href={cta.href} target="_blank" rel="noopener noreferrer">{cta.label} ↗</a>
+    : <a class="art-cta-btn" href={cta.href}>{cta.label} →</a>}
+</aside>
+
+<style>
+  .art-cta {
+    margin: 48px 0 8px;
+    padding: 28px 28px 30px;
+    background: var(--accent-soft);
+    border-radius: 14px;
+  }
+  .art-cta-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 8px;
+  }
+  .art-cta-title {
+    font-family: var(--font-sans);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .art-cta-body { font-size: 16px; line-height: 1.75; color: var(--ink-soft); margin-bottom: 18px; }
+  .art-cta-btn {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+    background: var(--ink);
+    padding: 11px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    border-bottom: none;
+  }
+  .art-cta-btn:hover { background: #2a2a2a; }
+</style>

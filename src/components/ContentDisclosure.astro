@@ -1,0 +1,43 @@
+---
+// Disclosure shown at the top of an article: who paid for it (sponsored),
+// whether a Supplier Guide is editorial, and any conflict of interest.
+import type { PostEntry } from '../lib/content';
+
+interface Props { data: PostEntry['data'] }
+const { data: d } = Astro.props;
+
+const isGuide = d.category === 'supplier-guides';
+const commercial = (d.guide?.options ?? []).filter((o) => o.relationship !== 'none');
+const show = d.isSponsored || isGuide || !!d.disclosure;
+---
+
+{show && (
+  <aside class={`disc ${d.isSponsored ? 'disc--sponsored' : ''}`}>
+    {d.isSponsored ? (
+      <p><strong>เนื้อหาสนับสนุน{d.sponsorName ? ` โดย ${d.sponsorName}` : ''}</strong> เรื่องนี้ทำร่วมกับแบรนด์ที่จ่ายเงินสนับสนุน กองบรรณาธิการเป็นคนเขียนและตรวจข้อเท็จจริงเอง</p>
+    ) : isGuide ? (
+      <p><strong>คู่มือจากกองบรรณาธิการ</strong> เกณฑ์และคำแนะนำในหน้านี้เราเขียนเอง ไม่มีแบรนด์ไหนซื้อตำแหน่งหรือแก้เนื้อหาได้
+        {commercial.length > 0 && <> ในตัวเลือกด้านล่างมี {commercial.length} เจ้าที่มีความสัมพันธ์ทางธุรกิจกับ Penguin X ซึ่งเรากำกับป้ายไว้แล้ว</>}
+      </p>
+    ) : null}
+    {d.disclosure && <p><strong>แจ้งผลประโยชน์:</strong> {d.disclosure}</p>}
+    <a href="/editorial-policy">นโยบายเนื้อหาและการสนับสนุน →</a>
+  </aside>
+)}
+
+<style>
+  .disc {
+    margin: 20px 0 8px;
+    padding: 14px 16px;
+    background: var(--paper-soft);
+    border-left: 3px solid var(--ink);
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+  }
+  .disc--sponsored { background: var(--accent-soft); }
+  .disc p { margin-bottom: 6px; }
+  .disc strong { color: var(--ink); }
+  .disc a { font-weight: 600; color: var(--ink); font-size: 13px; }
+</style>

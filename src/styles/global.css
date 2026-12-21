@@ -1,4 +1,4 @@
-/* TorPenguin media — Thai F&B editorial design system */
+/* Torpenguin media — Thai F&B editorial design system */
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -24,32 +24,32 @@ body {
   /* Surfaces — Yellow Pop: white base with warm yellow-tinted surfaces (brand: ขาว + ดำ + เหลือง) */
   --paper: #FFFFFF;
   --paper-pure: #FFFFFF;
-  --paper-warm: #FFFBEA;
-  --paper-mute: #FFF7D1;
-  --paper-soft: #FFFBEA;
+  --paper-warm: #FDF8EC;
+  --paper-mute: #FCF4E3;
+  --paper-soft: #FDF8EC;
 
   --ink: #0A0A0A;
   --ink-soft: #2E2E33;
   --ink-faint: #6B6B72;
   --ink-mute: #9A9AA2;
 
-  --hairline: #F1E7B0;
-  --hairline-strong: #E3D078;
+  --hairline: #F8E5B8;
+  --hairline-strong: #F4D38A;
 
-  /* Brand yellow — Yellow Pop accent.
+  /* Brand yellow = the logo's yellow (#E9A714, sampled from penguin.png); tints and shades derived from it.
      --accent      bright yellow for FILLS / highlights / underlines
      --on-accent   dark text that sits ON a yellow fill (yellow + white = unreadable)
      --accent-ink  dark gold for accent used as TEXT on white (bright yellow text vanishes) */
-  --accent: #FFD400;
-  --accent-deep: #E6B800;
-  --accent-soft: #FFE680;
-  --accent-ink: #7A5E00;
-  --accent-heading: #D9920A;
+  --accent: #E9A714;
+  --accent-deep: #C68E11;
+  --accent-soft: #F6DCA1;
+  --accent-ink: #8C640C;
+  --accent-heading: #A3750E;
   --on-accent: #0A0A0A;
 
   --signal-positive: #16A34A;
   --signal-negative: #DC2626;
-  --signal-warning: #E6B800;
+  --signal-warning: #C68E11;
 
   /* Thai-first type. IBM Plex Sans Thai Looped for body + UI. */
   --font-sans: 'IBM Plex Sans Thai Looped', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
@@ -240,4 +240,17 @@ a:hover {
     background: white;
     color: black;
   }
+}
+
+/* Visually hidden but read by search engines and screen readers. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

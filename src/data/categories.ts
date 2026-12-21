@@ -1,4 +1,4 @@
-// TorPenguin media — the 6 fixed topic silos.
+// Torpenguin media — the 6 fixed topic silos.
 // Order is fixed and must not be reordered (matches primary nav).
 // `slug` drives URLs; `label` is the display label (English by default — flip
 // `label` here in one place to switch to Thai). `intent` + `description` are
@@ -55,6 +55,13 @@ export const categories: Category[] = [
     intent: 'ควรทำไหม ก่อนลงเงิน',
     description:
       'วิเคราะห์ความเป็นไปได้ก่อนตัดสินใจลงทุน เปิดร้านแบบนี้ใช้เงินเท่าไหร่ คืนทุนกี่ปี คุ้มไหม เรากางตัวเลขและความเสี่ยงให้ดูก่อนที่ทุกคนจะควักเงินจริง',
+  },
+  {
+    slug: 'supplier-guides',
+    label: 'Supplier Guides',
+    intent: 'เลือกซัพพลายเออร์ให้ถูกเจ้า',
+    description:
+      'คู่มือเลือกซัพพลายเออร์และบริการสำหรับร้านอาหาร ตั้งแต่วัตถุดิบ อุปกรณ์ครัว ไปจนถึงระบบ POS เรากางเกณฑ์ที่ต้องดู คำถามที่ต้องถามก่อนเซ็น และตัวเลือกในตลาด เพื่อให้ทุกคนเลือกเจ้าที่เหมาะกับร้านตัวเอง ไม่ใช่เจ้าที่โฆษณาเยอะที่สุด',
   },
 ];
 

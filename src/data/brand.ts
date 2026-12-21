@@ -1,0 +1,36 @@
+// One place for the facts and figures the site shows about Torpenguin and its
+// founder. Update numbers here (with the month they were checked) so every
+// page — About, Partner, author boxes, JSON-LD — stays consistent.
+
+export const STATS_AS_OF = 'ธันวาคม 2569';
+
+/** Total followers across all Torpenguin channels, written as Thai text. */
+export const FOLLOWERS_TEXT = '1.95 ล้านคน';
+
+export const stats = [
+  { value: '1.95 ล้าน+', label: 'ผู้ติดตาม Torpenguin รวมทุกช่องทาง' },
+  { value: '10,000+', label: 'คนทำร้านอาหารในคอมมูนิตี้ทั่วประเทศ' },
+  { value: '5,000+', label: 'ผู้ประกอบการที่ผ่านหลักสูตร Restaurant Business Academy' },
+  { value: '4,500', label: 'เจ้าของร้านที่มางาน Thailand Restaurant Conference 2025' },
+];
+
+export const founder = {
+  name: 'ต่อเพนกวิน (Torpenguin)',
+  role: 'Founder & CEO of PenguinX and Creator of Torpenguin',
+  credentials: [
+    'ประสบการณ์กว่า 13 ปีในงานออกแบบ การตลาด แบรนด์ และการบริหารร้านอาหาร',
+    'นายกสมาคมแฟรนไชส์และไลเซนส์ (ประเทศไทย)',
+    'ผู้อำนวยการหลักสูตร Restaurant MBA มหาวิทยาลัยหอการค้าไทย',
+    'ผู้เขียนหนังสือธุรกิจร้านอาหาร 7 เล่ม รวมถึง “เจ๊งในกระดาษ” (No.1 Best Seller, B2S Awards 2025 หนังสือการเงินที่สุดแห่งปี)',
+    'วิทยากรมากกว่า 1,000 เวที',
+  ],
+  sameAs: [
+    'https://www.youtube.com/@torpenguin',
+    'https://www.facebook.com/torpenguin',
+    'https://www.instagram.com/torpenguin.tor',
+  ],
+};
+
+export const BOOK_SHOP_URL = 'https://shop.line.me/@torpenguin';
+export const YOUTUBE_URL = 'https://www.youtube.com/@torpenguin';
+export const PARTNER_EMAIL = 'partner@torpenguin.com';

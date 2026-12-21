@@ -13,7 +13,8 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",
-    "astro": "^4.16.18"
+    "astro": "^4.16.18",
+    "rehype-raw": "^7.0.0"
   },
   "devDependencies": {
     "@tinacms/cli": "^2.3.1",

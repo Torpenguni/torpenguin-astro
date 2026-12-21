@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
+import { founder } from '../data/brand';
 
 interface Crumb {
   name: string;
@@ -41,7 +42,7 @@ const {
   image = '/og-default.png',
   publishedDate,
   modifiedDate,
-  author = 'TorPenguin',
+  author = 'Torpenguin',
   section,
   breadcrumbs = [],
   faq = [],
@@ -60,10 +61,16 @@ const SAME_AS = [
 
 const organization = {
   '@type': 'Organization',
-  name: 'TorPenguin',
+  name: 'Torpenguin',
   url: SITE,
   logo: new URL('/penguin.png', SITE).href,
   sameAs: SAME_AS,
+  founder: {
+    '@type': 'Person',
+    name: founder.name,
+    jobTitle: founder.role,
+    sameAs: founder.sameAs,
+  },
 };
 
 // JSON-LD: Organization + WebSite (with SearchAction) on every page.
@@ -72,12 +79,12 @@ const jsonLd: Record<string, unknown>[] = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'TorPenguin',
+    name: 'Torpenguin',
     url: SITE,
     inLanguage: 'th-TH',
     description:
       'สื่อธุรกิจอาหารและร้านอาหาร เจาะลึกเรื่องที่คนทำร้านต้องรู้',
-    publisher: { '@type': 'Organization', name: 'TorPenguin', url: SITE },
+    publisher: { '@type': 'Organization', name: 'Torpenguin', url: SITE },
     potentialAction: {
       '@type': 'SearchAction',
       target: {
@@ -93,13 +100,14 @@ if (type === 'article') {
   jsonLd.push({
     '@context': 'https://schema.org',
     '@type': isNews ? 'NewsArticle' : 'Article',
-    headline: title.replace(/ \| TorPenguin$/, ''),
+    headline: title.replace(/ \| Torpenguin$/, ''),
     description,
     url: canonical,
     mainEntityOfPage: canonical,
     image: imageUrl,
     inLanguage: 'th-TH',
-    author: { '@type': 'Person', name: author },
+    // Posts are written by the Torpenguin team (an organization), led by the founder.
+    author: { ...organization, name: author },
     publisher: organization,
     ...(publishedDate ? { datePublished: publishedDate } : {}),
     ...(modifiedDate ? { dateModified: modifiedDate } : {}),
@@ -151,7 +159,7 @@ if (faq.length > 0) {
   <meta property="og:description" content={description} />
   <meta property="og:type" content={type} />
   <meta property="og:url" content={canonical} />
-  <meta property="og:site_name" content="TorPenguin" />
+  <meta property="og:site_name" content="Torpenguin" />
   <meta property="og:image" content={imageUrl} />
   <meta property="og:locale" content="th_TH" />
   {type === 'article' && publishedDate && (

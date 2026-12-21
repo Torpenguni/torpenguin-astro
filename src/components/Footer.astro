@@ -1,5 +1,10 @@
 ---
-import { categories } from '../data/categories';
+import { getActiveCategories } from '../lib/content';
+import NewsletterForm from './NewsletterForm.astro';
+
+const hasNewsletter = !!import.meta.env.PUBLIC_NEWSLETTER_ACTION;
+
+const categories = await getActiveCategories();
 
 const currentYear = new Date().getFullYear();
 const YOUTUBE = 'https://www.youtube.com/@torpenguin';
@@ -9,7 +14,9 @@ const aboutLinks = [
   { label: 'เกี่ยวกับเรา', href: '/about' },
   { label: 'ร่วมงานกับเรา', href: '/partner' },
   { label: 'ติดต่อ', href: '/contact' },
+  { label: 'นโยบายเนื้อหา', href: '/editorial-policy' },
 ];
+if (import.meta.env.PUBLIC_NEWSLETTER_ACTION) aboutLinks.splice(aboutLinks.length - 1, 0, { label: 'รับข่าวทางอีเมล', href: '/newsletter' });
 const channelLinks = [
   { label: 'วิดีโอ', href: '/watch' },
   { label: 'YouTube', href: YOUTUBE, external: true },
@@ -23,13 +30,19 @@ const channelLinks = [
 
     <div class="tp-newsletter" id="subscribe">
       <div>
-        <h2 class="tp-news-head">ของดีเรื่องธุรกิจอาหาร ส่งตรงถึงเมลทุกคน</h2>
-        <p class="tp-news-sub">เราคัดเรื่องที่คนทำร้านต้องรู้มาให้อ่านก่อนใคร ไม่มีสแปม ไม่มีขายของ</p>
+        {hasNewsletter ? (
+          <>
+            <h2 class="tp-news-head">ของดีเรื่องธุรกิจอาหาร ส่งตรงถึงเมลทุกคน</h2>
+            <p class="tp-news-sub">เราคัดเรื่องที่คนทำร้านต้องรู้มาให้อ่านก่อนใคร ไม่มีสแปม ไม่มีขายของ <a href="/newsletter" class="tp-news-more">ดูว่าสมาชิกได้อะไร →</a></p>
+          </>
+        ) : (
+          <>
+            <h2 class="tp-news-head">ไม่พลาดเรื่องที่คนทำร้านต้องรู้</h2>
+            <p class="tp-news-sub">ถอดเคส คุยกับเจ้าของร้านตัวจริง และวิเคราะห์ธุรกิจอาหาร ลงใหม่บน YouTube และ Facebook ของ Torpenguin</p>
+          </>
+        )}
       </div>
-      <form class="tp-news-form" onsubmit="event.preventDefault()">
-        <input type="email" class="tp-news-input" placeholder="อีเมลของคุณ" aria-label="อีเมล" required />
-        <button type="submit" class="tp-news-btn">รับข่าวสาร</button>
-      </form>
+      <NewsletterForm variant="footer" />
     </div>
 
     <div class="tp-footer-main">
@@ -74,7 +87,7 @@ const channelLinks = [
     </div>
 
     <div class="tp-footer-bottom">
-      <div>© {currentYear} TorPenguin</div>
+      <div>© {currentYear} Torpenguin</div>
       <div class="tp-footer-mini">
         <a href="/privacy">ความเป็นส่วนตัว</a>
         <span class="sep">·</span>
@@ -111,33 +124,7 @@ const channelLinks = [
     margin-bottom: 10px;
   }
   .tp-news-sub { font-size: 16px; color: var(--ink-soft); }
-  .tp-news-form { display: flex; gap: 8px; }
-  .tp-news-input {
-    flex: 1;
-    font-family: var(--font-sans);
-    font-size: 16px;
-    padding: 13px 16px;
-    border: 1px solid var(--hairline-strong);
-    border-radius: 8px;
-    background: var(--paper);
-    color: var(--ink);
-    outline: none;
-  }
-  .tp-news-input:focus { border-color: var(--accent-ink); }
-  .tp-news-btn {
-    font-family: var(--font-sans);
-    font-size: 16px;
-    font-weight: 600;
-    padding: 13px 22px;
-    background: var(--accent);
-    color: var(--on-accent);
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: background 0.15s ease;
-  }
-  .tp-news-btn:hover { background: var(--accent-deep); }
+  .tp-news-more { color: var(--ink); font-weight: 700; white-space: nowrap; }
 
   .tp-footer-main {
     display: grid;
@@ -199,8 +186,6 @@ const channelLinks = [
   @media (max-width: 820px) {
     .tp-newsletter { grid-template-columns: 1fr; gap: 20px; padding: 40px 0; }
     .tp-footer-main { grid-template-columns: 1fr; gap: 36px; padding: 40px 0; }
-    .tp-news-form { flex-direction: column; }
-    .tp-news-btn { width: 100%; }
   }
   @media (max-width: 520px) {
     .tp-footer-cols { grid-template-columns: 1fr 1fr; }
