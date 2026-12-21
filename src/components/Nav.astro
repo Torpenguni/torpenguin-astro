@@ -28,8 +28,11 @@ const secondary = [
   <div class="container">
     <div class="masthead-inner">
       <a href="/" class="logo" aria-label="Torpenguin หน้าแรก">
-        <img src="/penguin.png" class="logo-mark" alt="" aria-hidden="true" width="40" height="40" />
-        <span class="logo-word">torpenguin</span>
+        <img src="/penguin.png" class="logo-mark" alt="" aria-hidden="true" width="48" height="48" />
+        <span class="logo-text">
+          <span class="logo-word">torpenguin</span>
+          <span class="logo-sub">Media for restaurant community</span>
+        </span>
       </a>
 
       <div class="masthead-right">
@@ -113,13 +116,26 @@ const secondary = [
     text-decoration: none;
     border-bottom: none;
   }
-  .logo-mark { width: 40px; height: 40px; border-radius: 50%; display: block; flex-shrink: 0; }
+  .logo-mark { width: 48px; height: 48px; border-radius: 50%; display: block; flex-shrink: 0; }
+  /* Wordmark + tagline stacked to the height of the round mark */
+  .logo-text { display: flex; flex-direction: column; justify-content: center; height: 48px; }
   .logo-word {
     font-family: var(--font-brand);
     font-weight: 800;
     font-size: 28px;
+    line-height: 30px;
     letter-spacing: -0.03em;
     color: var(--ink);
+  }
+  .logo-sub {
+    font-family: var(--font-brand);
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.01em;
+    color: var(--ink-faint);
+    margin-top: 1px;
+    white-space: nowrap;
   }
   .logo:hover .logo-word { color: var(--accent-ink); }
 
@@ -235,7 +251,10 @@ const secondary = [
   }
 
   @media (max-width: 820px) {
-    .logo-word { font-size: 22px; }
+    .logo-mark { width: 42px; height: 42px; }
+    .logo-text { height: 42px; }
+    .logo-word { font-size: 22px; line-height: 24px; }
+    .logo-sub { font-size: 10.5px; line-height: 14px; }
     .social { display: none; }
     .hamburger { display: flex; }
     .primary-nav { display: none; }
