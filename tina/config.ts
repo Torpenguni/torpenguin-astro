@@ -53,6 +53,7 @@ export default defineConfig({
               { value: 'interviews', label: 'Interviews' },
               { value: 'how-to', label: 'How-to' },
               { value: 'feasibility', label: 'Feasibility' },
+              { value: 'supplier-guides', label: 'Supplier Guides' },
             ],
           },
           {
@@ -93,6 +94,60 @@ export default defineConfig({
             fields: [
               { type: 'string', name: 'q', label: 'คำถาม' },
               { type: 'string', name: 'a', label: 'คำตอบ', ui: { component: 'textarea' } },
+            ],
+          },
+          {
+            type: 'string',
+            name: 'disclosure',
+            label: 'แจ้งผลประโยชน์ทับซ้อน (ถ้ามี)',
+            description: 'เช่น "Penguin X ขายบริการนี้ร่วมกับพาร์ทเนอร์" — แสดงด้านบนบทความ',
+            ui: { component: 'textarea' },
+          },
+          {
+            type: 'object',
+            name: 'guide',
+            label: 'Supplier Guide (เฉพาะหมวด Supplier Guides)',
+            fields: [
+              { type: 'string', name: 'productCategory', label: 'หมวดสินค้า/บริการ (เช่น POS, หมูสด, อุปกรณ์ครัว)' },
+              { type: 'datetime', name: 'lastReviewed', label: 'ตรวจข้อมูลล่าสุดเมื่อ' },
+              {
+                type: 'object',
+                name: 'criteria',
+                label: 'เกณฑ์การเลือก',
+                list: true,
+                ui: { itemProps: (i) => ({ label: i?.name || 'เกณฑ์' }) },
+                fields: [
+                  { type: 'string', name: 'name', label: 'เกณฑ์' },
+                  { type: 'string', name: 'why', label: 'ทำไมสำคัญ', ui: { component: 'textarea' } },
+                  { type: 'string', name: 'check', label: 'เช็กยังไง', ui: { component: 'textarea' } },
+                ],
+              },
+              { type: 'string', name: 'questions', label: 'คำถามที่ต้องถามซัพพลายเออร์', list: true },
+              {
+                type: 'object',
+                name: 'options',
+                label: 'ตัวเลือกในตลาด',
+                description: 'ห้ามเรียงตามการจ่ายเงิน — ใส่ความสัมพันธ์กับ Penguin X ให้ตรงความจริงทุกเจ้า',
+                list: true,
+                ui: { itemProps: (i) => ({ label: i?.name || 'ตัวเลือก' }) },
+                fields: [
+                  { type: 'string', name: 'name', label: 'ชื่อ' },
+                  { type: 'string', name: 'url', label: 'ลิงก์' },
+                  { type: 'string', name: 'bestFor', label: 'เหมาะกับร้านแบบไหน', ui: { component: 'textarea' } },
+                  { type: 'string', name: 'notes', label: 'ข้อสังเกต', ui: { component: 'textarea' } },
+                  {
+                    type: 'string',
+                    name: 'relationship',
+                    label: 'ความสัมพันธ์กับ Penguin X',
+                    options: [
+                      { value: 'none', label: 'ไม่มี' },
+                      { value: 'sponsored', label: 'ผู้สนับสนุน (จ่ายเงิน)' },
+                      { value: 'affiliate', label: 'Affiliate (ได้ค่าคอมมิชชัน)' },
+                      { value: 'penguinx', label: 'พาร์ทเนอร์ / Penguin X ขายร่วม' },
+                    ],
+                  },
+                ],
+              },
             ],
           },
           { type: 'boolean', name: 'draft', label: 'ฉบับร่าง (ซ่อนจากเว็บ)' },

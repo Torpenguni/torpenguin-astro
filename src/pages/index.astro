@@ -17,7 +17,7 @@ const news = (await getPostsByCategory('news')).slice(0, 4);
 // Home section blocks: one row per evergreen pillar that has content.
 const homeSections = (
   await Promise.all(
-    ['case-studies', 'trends', 'how-to', 'feasibility', 'interviews'].map(
+    ['case-studies', 'trends', 'how-to', 'feasibility', 'supplier-guides', 'interviews'].map(
       async (slug) => ({
         cat: categories.find((c) => c.slug === slug)!,
         posts: (await getPostsByCategory(slug)).slice(0, 3),

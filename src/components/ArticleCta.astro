@@ -23,6 +23,14 @@ const ctas: Record<string, { eyebrow: string; title: string; body: string; label
   },
 };
 
+ctas['supplier-guides'] = {
+  eyebrow: 'สำหรับซัพพลายเออร์',
+  title: 'อยากให้เจ้าของร้านรู้จักสินค้าของคุณ',
+  body: 'ทำคอนเทนต์ร่วมกับ TorPenguin แบบโปร่งใส มีป้ายกำกับชัด เข้าถึงเจ้าของร้านในจังหวะที่เขากำลังเลือกซัพพลายเออร์',
+  label: 'ดูรูปแบบการร่วมงาน',
+  href: '/partner',
+};
+
 const fallback = {
   eyebrow: 'ดูต่อบน YouTube',
   title: 'เรื่องแบบนี้ เราเล่าเป็นคลิปยาวทุกสัปดาห์',
@@ -38,7 +46,9 @@ const cta = ctas[category] ?? fallback;
   <div class="art-cta-eyebrow">{cta.eyebrow}</div>
   <div class="art-cta-title">{cta.title}</div>
   <p class="art-cta-body">{cta.body}</p>
-  <a class="art-cta-btn" href={cta.href} target="_blank" rel="noopener noreferrer">{cta.label} ↗</a>
+  {cta.href.startsWith('http')
+    ? <a class="art-cta-btn" href={cta.href} target="_blank" rel="noopener noreferrer">{cta.label} ↗</a>
+    : <a class="art-cta-btn" href={cta.href}>{cta.label} →</a>}
 </aside>
 
 <style>

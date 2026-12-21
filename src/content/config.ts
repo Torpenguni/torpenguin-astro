@@ -12,6 +12,7 @@ const post = defineCollection({
       'interviews',
       'how-to',
       'feasibility',
+      'supplier-guides',
     ]),
     tags: z.array(z.string()).default([]),
     excerpt: z.string().default(''),
@@ -32,6 +33,33 @@ const post = defineCollection({
     faq: z
       .array(z.object({ q: z.string(), a: z.string() }))
       .default([]),
+    // Conflict-of-interest note shown at the top of the article.
+    disclosure: z.string().optional(),
+    // Supplier Guide structure — only used by the supplier-guides category.
+    guide: z
+      .object({
+        productCategory: z.string(),
+        lastReviewed: z.coerce.date().optional(),
+        criteria: z
+          .array(z.object({ name: z.string(), why: z.string(), check: z.string() }))
+          .default([]),
+        questions: z.array(z.string()).default([]),
+        options: z
+          .array(
+            z.object({
+              name: z.string(),
+              url: z.string().optional(),
+              bestFor: z.string(),
+              notes: z.string().optional(),
+              // How Penguin X is connected to this option. Shown as a badge.
+              relationship: z
+                .enum(['none', 'sponsored', 'affiliate', 'penguinx'])
+                .default('none'),
+            }),
+          )
+          .default([]),
+      })
+      .optional(),
     draft: z.boolean().default(false),
   }),
 });

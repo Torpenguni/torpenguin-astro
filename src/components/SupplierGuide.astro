@@ -1,0 +1,132 @@
+---
+// Structured part of a Supplier Guide: selection criteria, questions to ask
+// before signing, and the options on the market with an honest label for any
+// commercial relationship Penguin X has with each one.
+import type { PostEntry } from '../lib/content';
+
+type Guide = NonNullable<PostEntry['data']['guide']>;
+interface Props { guide: Guide }
+const { guide } = Astro.props;
+
+const relLabel: Record<string, string> = {
+  sponsored: 'ผู้สนับสนุน',
+  affiliate: 'Affiliate',
+  penguinx: 'พาร์ทเนอร์ Penguin X',
+};
+---
+
+<div class="guide">
+  {guide.criteria.length > 0 && (
+    <section class="g-block">
+      <h2 class="g-h2">เกณฑ์ที่ต้องดูก่อนเลือก{guide.productCategory ? ` ${guide.productCategory}` : ''}</h2>
+      <div class="g-table" role="table" aria-label="เกณฑ์การเลือก">
+        <div class="g-row g-head" role="row">
+          <div role="columnheader">เกณฑ์</div>
+          <div role="columnheader">ทำไมสำคัญ</div>
+          <div role="columnheader">เช็กยังไง</div>
+        </div>
+        {guide.criteria.map((c) => (
+          <div class="g-row" role="row">
+            <div class="g-name" role="cell">{c.name}</div>
+            <div role="cell">{c.why}</div>
+            <div role="cell">{c.check}</div>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {guide.questions.length > 0 && (
+    <section class="g-block">
+      <h2 class="g-h2">คำถามที่ควรถามซัพพลายเออร์ก่อนเซ็น</h2>
+      <ol class="g-questions">
+        {guide.questions.map((q) => <li>{q}</li>)}
+      </ol>
+    </section>
+  )}
+
+  {guide.options.length > 0 && (
+    <section class="g-block">
+      <h2 class="g-h2">ตัวเลือกในตลาด</h2>
+      <p class="g-note">
+        ลำดับไม่ได้เรียงตามการจ่ายเงิน และผู้สนับสนุนไม่มีสิทธิ์แก้เกณฑ์หรือคำแนะนำในหน้านี้
+        เจ้าที่มีความสัมพันธ์ทางธุรกิจกับ Penguin X จะมีป้ายกำกับไว้ทุกเจ้า
+        <a href="/editorial-policy">อ่านนโยบาย</a>
+      </p>
+      <div class="g-options">
+        {guide.options.map((o) => (
+          <article class="g-opt">
+            <div class="g-opt-head">
+              <h3 class="g-opt-name">
+                {o.url ? <a href={o.url} target="_blank" rel={o.relationship === 'none' ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}>{o.name} ↗</a> : o.name}
+              </h3>
+              {o.relationship !== 'none' && <span class={`g-badge g-badge--${o.relationship}`}>{relLabel[o.relationship]}</span>}
+            </div>
+            <p class="g-best"><strong>เหมาะกับ:</strong> {o.bestFor}</p>
+            {o.notes && <p class="g-notes">{o.notes}</p>}
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+</div>
+
+<style>
+  .guide { margin-top: 40px; }
+  .g-block { margin: 44px 0; }
+  .g-h2 {
+    font-family: var(--font-sans);
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.3;
+    color: var(--accent-heading);
+    margin-bottom: 18px;
+  }
+  .g-table { border-top: 2px solid var(--ink); }
+  .g-row {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr 1.4fr;
+    gap: 18px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--hairline);
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+  }
+  .g-head {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    padding: 10px 0;
+  }
+  .g-name { font-weight: 700; color: var(--ink); }
+  .g-questions { padding-left: 22px; font-size: 17px; line-height: 1.85; color: var(--ink); }
+  .g-questions li { margin-bottom: 8px; }
+  .g-note { font-size: 14px; line-height: 1.7; color: var(--ink-faint); margin-bottom: 18px; }
+  .g-note a { color: var(--ink-soft); font-weight: 600; }
+  .g-options { display: grid; gap: 14px; }
+  .g-opt { padding: 18px 20px; border: 1px solid var(--hairline-strong); border-radius: 12px; }
+  .g-opt-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+  .g-opt-name { font-family: var(--font-sans); font-size: 18px; font-weight: 700; color: var(--ink); }
+  .g-opt-name a { color: inherit; }
+  .g-badge {
+    flex-shrink: 0;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    padding: 4px 8px;
+    border-radius: 4px;
+    background: var(--ink);
+    color: #fff;
+  }
+  .g-badge--affiliate { background: var(--paper-mute); color: var(--ink); border: 1px solid var(--hairline-strong); }
+  .g-badge--penguinx { background: var(--accent); color: var(--on-accent); }
+  .g-best, .g-notes { font-size: 16px; line-height: 1.7; color: var(--ink-soft); }
+  .g-best strong { color: var(--ink); }
+
+  @media (max-width: 720px) {
+    .g-head { display: none; }
+    .g-row { grid-template-columns: 1fr; gap: 4px; }
+  }
+</style>

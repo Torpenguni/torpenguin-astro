@@ -4,6 +4,8 @@ import Breadcrumb from '../../components/Breadcrumb.astro';
 import PostGrid from '../../components/PostGrid.astro';
 import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
 import ArticleCta from '../../components/ArticleCta.astro';
+import ContentDisclosure from '../../components/ContentDisclosure.astro';
+import SupplierGuide from '../../components/SupplierGuide.astro';
 import { founder } from '../../data/brand';
 import { categoryBySlug } from '../../data/categories';
 import { howToTopicBySlug } from '../../data/howto';
@@ -49,6 +51,20 @@ const crumbs = [
   { name: d.title, href: `/${d.category}/${entry.slug}` },
 ];
 
+const guideLd = d.guide && d.guide.options.length > 0
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: d.title,
+      itemListElement: d.guide.options.map((o, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: o.name,
+        ...(o.url ? { url: o.url } : {}),
+      })),
+    }
+  : null;
+
 const YOUTUBE = 'https://www.youtube.com/torpenguin';
 const FACEBOOK = 'https://www.facebook.com/torpenguin';
 ---
@@ -70,10 +86,6 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
     <div class="container-narrow">
       <Breadcrumb items={crumbs} />
 
-      {d.isSponsored && (
-        <div class="sponsor-note">เนื้อหาร่วมกับ {d.sponsorName}</div>
-      )}
-
       <a href={`/${cat.slug}`} class="art-cat">{cat.label}</a>
       <h1 class="art-h1">{d.title}</h1>
       <p class="art-excerpt">{excerpt}</p>
@@ -85,7 +97,10 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
         <span class="dot">·</span>
         <span>อ่าน {rt} นาที</span>
         {updated && <><span class="dot">·</span><span>อัปเดต {fmt(updated)}</span></>}
+        {d.guide?.lastReviewed && <><span class="dot">·</span><span>ตรวจข้อมูลล่าสุด {fmt(d.guide.lastReviewed)}</span></>}
       </div>
+
+      <ContentDisclosure data={d} />
 
       {d.tags.length > 0 && (
         <div class="art-tags">
@@ -111,6 +126,9 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
           </ul>
         </aside>
       )}
+
+      {/* Supplier Guides answer first: criteria, questions, options — then the discussion. */}
+      {d.guide && <SupplierGuide guide={d.guide} />}
 
       <div class="prose">
         <Content />
@@ -160,6 +178,8 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
       </section>
     </div>
 
+    {guideLd && <script type="application/ld+json" set:html={JSON.stringify(guideLd)} />}
+
     {related.length > 0 && (
       <section class="related">
         <div class="container">
@@ -173,17 +193,6 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
 
 <style>
   .article { padding-top: 24px; }
-  .sponsor-note {
-    display: inline-block;
-    font-family: var(--font-mono);
-    font-size: 12px;
-    letter-spacing: 0.04em;
-    color: var(--ink-soft);
-    background: var(--accent-soft);
-    padding: 6px 12px;
-    border-radius: 6px;
-    margin: 14px 0 4px;
-  }
   .art-cat {
     display: inline-block;
     font-family: var(--font-sans);
