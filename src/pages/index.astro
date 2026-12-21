@@ -20,6 +20,9 @@ const howTo = (await take('how-to', 4)).filter((p) => p.slug !== feature.slug).s
 const feasibility = await take('feasibility', 3);
 const interviews = await take('interviews', 2);
 const guides = await take('supplier-guides', 2);
+const shownUp = new Set([feature.slug, ...latest.map((p) => p.slug)]);
+const news = (await getPostsByCategory('news')).filter((p) => !shownUp.has(p.slug)).slice(0, 6);
+const newsDate = (d: Date) => d.toLocaleDateString('th-TH', { day: 'numeric', month: 'short', year: '2-digit' });
 
 const videos = await getLongVideos();
 const href = (p: PostMeta) => `/${p.category}/${p.slug}`;
@@ -99,6 +102,34 @@ const ecosystem = [
       )}
     </aside>
   </section>
+
+  {/* NEWS — dated list: one lead item with "why it matters", then a running list */}
+  {news.length > 0 && (
+    <section class="container sec">
+      <div class="sec-head">
+        <h2>ข่าววงการร้านอาหาร <span>· เกิดอะไรขึ้น และร้านต้องปรับอะไร</span></h2>
+        <a href="/news">ข่าวทั้งหมด →</a>
+      </div>
+      <div class="news">
+        <a class="news-lead" href={href(news[0])}>
+          {news[0].image ? <img src={news[0].image} alt={news[0].title} loading="lazy" /> : <span class="img-fill"></span>}
+          <time class="news-date" datetime={news[0].publishedAt.toISOString()}>{newsDate(news[0].publishedAt)}</time>
+          <span class="news-lead-title">{news[0].title}</span>
+          <span class="news-lead-dek">{news[0].excerpt}</span>
+        </a>
+        <ol class="news-list">
+          {news.slice(1).map((p) => (
+            <li>
+              <a class="news-row" href={href(p)}>
+                <time class="news-date" datetime={p.publishedAt.toISOString()}>{newsDate(p.publishedAt)}</time>
+                <span class="news-title">{p.title}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )}
 
   {/* CASE STUDIES — image cards */}
   {caseStudies.length > 0 && (
@@ -289,6 +320,17 @@ const ecosystem = [
   .h-card { display: grid; grid-template-columns: 240px 1fr; gap: 18px; align-items: start; }
   .h-card img, .h-card .img-fill { width: 240px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
 
+  .news { display: grid; grid-template-columns: 5fr 7fr; gap: 32px; align-items: start; }
+  .news-lead { display: flex; flex-direction: column; gap: 8px; }
+  .news-lead img, .news-lead .img-fill { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; margin-bottom: 4px; }
+  .news-lead-title { font-family: var(--font-heading); font-size: 22px; font-weight: 700; line-height: 1.4; color: var(--ink); }
+  .news-lead-dek { font-size: 15px; line-height: 1.65; color: var(--ink-soft); }
+  .news-lead:hover .news-lead-title, .news-row:hover .news-title { color: var(--accent-ink); }
+  .news-date { font-size: 13px; font-weight: 700; color: var(--accent-ink); }
+  .news-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hairline-strong); }
+  .news-list li { border-bottom: 1px solid var(--hairline); }
+  .news-row { display: grid; grid-template-columns: 88px 1fr; gap: 16px; align-items: baseline; padding: 16px 0; }
+  .news-title { font-family: var(--font-heading); font-size: 17px; font-weight: 700; line-height: 1.45; color: var(--ink); }
   .px { display: grid; grid-template-columns: 4fr 8fr; gap: 40px; border-top: 2px solid var(--ink); padding-top: 28px; margin-bottom: 16px; }
   .px-kicker { font-size: 13px; font-weight: 800; color: var(--accent-ink); margin-bottom: 8px; }
   .px-h { font-size: 28px; font-weight: 700; line-height: 1.3; margin-bottom: 10px; }
@@ -317,6 +359,7 @@ const ecosystem = [
     .sg { grid-template-columns: 1fr 1fr; }
     .sg-intro { grid-column: 1 / -1; }
     .px { grid-template-columns: 1fr; gap: 24px; }
+    .news { grid-template-columns: 1fr; gap: 20px; }
   }
   @media (max-width: 760px) {
     .front { grid-template-columns: 1fr; }
@@ -333,6 +376,8 @@ const ecosystem = [
     .thumb-row { grid-template-columns: 120px 1fr; }
     .thumb-row img, .thumb-row .img-fill { width: 120px; }
     .px-grid { grid-template-columns: 1fr; }
+    .news-row { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
+    .news-title { font-size: 16px; }
     .px-h { font-size: 24px; }
   }
 </style>
