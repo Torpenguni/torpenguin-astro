@@ -3,6 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import PostGrid from '../../components/PostGrid.astro';
 import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
+import ArticleCta from '../../components/ArticleCta.astro';
+import { founder } from '../../data/brand';
 import { categoryBySlug } from '../../data/categories';
 import { howToTopicBySlug } from '../../data/howto';
 import {
@@ -10,6 +12,7 @@ import {
   getRelated,
   getAuthor,
   readingTime,
+  excerptOf,
   tagSlug,
   type PostEntry,
 } from '../../lib/content';
@@ -30,6 +33,7 @@ const author = getAuthor(d.author);
 const related = await getRelated(entry, 4);
 const { Content } = await entry.render();
 const rt = readingTime(entry);
+const excerpt = excerptOf(entry);
 
 // Nicer label for How-to sub-topic tags (cost → Cost); other tags shown as-is.
 const tagLabel = (t: string) => howToTopicBySlug(t)?.label ?? t;
@@ -51,8 +55,9 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
 
 <BaseLayout
   title={`${d.metaTitle ?? d.title} | TorPenguin`}
-  description={d.metaDescription ?? d.excerpt}
+  description={d.metaDescription ?? excerpt}
   type="article"
+  image={d.image}
   isNews={d.category === 'news'}
   publishedDate={published.toISOString()}
   modifiedDate={updated?.toISOString()}
@@ -71,7 +76,7 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
 
       <a href={`/${cat.slug}`} class="art-cat">{cat.label}</a>
       <h1 class="art-h1">{d.title}</h1>
-      <p class="art-excerpt">{d.excerpt}</p>
+      <p class="art-excerpt">{excerpt}</p>
 
       <div class="art-meta">
         <span>โดย {author.name}</span>
@@ -138,9 +143,12 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
         </section>
       )}
 
+      {!d.isSponsored && <ArticleCta category={d.category} />}
+
       <section class="author-box">
         <a href={`/author/${author.slug}`} class="author-name">{author.name}</a>
         <p class="author-bio">{author.bio}</p>
+        <p class="author-lead">ทีมนำโดย <a href={`/author/${author.slug}`}>{founder.name}</a> · {founder.role}</p>
       </section>
 
       <section class="follow">
@@ -289,6 +297,8 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   .source-box a:hover { color: var(--accent-ink); }
 
   .author-box { margin: 36px 0; padding-top: 24px; border-top: 1px solid var(--hairline); }
+  .author-lead { font-size: 14px; line-height: 1.6; color: var(--ink-faint); margin-top: 8px; }
+  .author-lead a { color: var(--ink-soft); font-weight: 600; }
   .author-name { font-family: var(--font-sans); font-weight: 700; font-size: 17px; color: var(--ink); text-decoration: none; border-bottom: none; }
   .author-name:hover { color: var(--accent-ink); }
   .author-bio { font-size: 15px; line-height: 1.8; color: var(--ink-soft); margin-top: 6px; }

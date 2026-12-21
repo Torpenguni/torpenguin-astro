@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../../components/Breadcrumb.astro';
 import PostGrid from '../../../components/PostGrid.astro';
 import { authors, getPostsByAuthor, type Author } from '../../../lib/content';
+import { founder } from '../../../data/brand';
 
 export function getStaticPaths() {
   return Object.values(authors).map((a) => ({
@@ -20,13 +21,18 @@ const crumbs = [
   { name: 'หน้าแรก', href: '/' },
   { name: author.name, href: `/author/${author.slug}` },
 ];
+// Author slugs are teams, not individuals, so describe them as organizations.
 const personLd = {
   '@context': 'https://schema.org',
-  '@type': 'Person',
+  '@type': 'Organization',
   name: author.name,
   description: author.bio,
   url: `${SITE}/author/${author.slug}`,
+  ...(author.slug === 'torpenguin'
+    ? { founder: { '@type': 'Person', name: founder.name, jobTitle: founder.role, sameAs: founder.sameAs } }
+    : {}),
 };
+const showFounder = author.slug === 'torpenguin';
 ---
 
 <BaseLayout
@@ -40,6 +46,15 @@ const personLd = {
       <div class="author-eyebrow">ผู้เขียน</div>
       <h1 class="author-title">{author.name}</h1>
       <p class="author-bio">{author.bio}</p>
+      {showFounder && (
+        <div class="founder">
+          <div class="founder-name">{founder.name}</div>
+          <div class="founder-role">{founder.role}</div>
+          <ul class="founder-list">
+            {founder.credentials.map((c) => <li>{c}</li>)}
+          </ul>
+        </div>
+      )}
     </div>
   </section>
 
@@ -65,5 +80,9 @@ const personLd = {
   .author-title { font-family: var(--font-sans); font-size: clamp(30px, 5vw, 44px); font-weight: 800; color: var(--ink); margin-bottom: 12px; }
   .author-bio { font-size: 18px; line-height: 1.7; color: var(--ink-soft); max-width: 680px; }
   .author-body { padding: 40px 0 64px; }
+  .founder { margin-top: 24px; padding: 22px 24px; background: var(--paper-soft); border-radius: 12px; max-width: 720px; }
+  .founder-name { font-family: var(--font-sans); font-size: 20px; font-weight: 700; color: var(--ink); }
+  .founder-role { font-size: 14px; color: var(--ink-faint); margin: 2px 0 12px; }
+  .founder-list { margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.8; color: var(--ink-soft); }
   .author-empty { font-size: 17px; color: var(--ink-soft); padding: 24px 0; }
 </style>

@@ -1,4 +1,5 @@
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
+import { categories, type Category } from '../data/categories';
 
 export type PostEntry = CollectionEntry<'post'>;
 
@@ -28,7 +29,7 @@ export const authors: Record<string, Author> = {
   torpenguin: {
     slug: 'torpenguin',
     name: 'ทีม TorPenguin',
-    bio: 'เราเล่าเรื่องธุรกิจอาหารแบบเจาะลึก จากคนที่ลงมือทำจริงและคุยกับเจ้าของร้านตัวจริงทั่วประเทศ',
+    bio: 'ทีมคอนเทนต์ของ Torpenguin นำโดยต่อเพนกวิน เราเล่าเรื่องธุรกิจอาหารแบบเจาะลึก จากคนที่ลงมือทำจริงและคุยกับเจ้าของร้านตัวจริงทั่วประเทศ',
   },
   desk: {
     slug: 'desk',
@@ -58,13 +59,63 @@ export function readingTime(entry: PostEntry): number {
   return Math.max(1, Math.round(chars / 400));
 }
 
+// Posts imported from WordPress carry an excerpt cut at 30 characters, often
+// mid-word ("5 ตัวเลขที่เจ้าของร้านต้องรู้ท"). When the stored excerpt is that short
+// stub, build a readable one from the article's opening paragraph instead.
+const EXCERPT_MAX = 160;
+
+function plainText(html: string): string {
+  return html
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\?{4,}/g, '')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#0?39;|&rsquo;|&lsquo;/g, "'")
+    .replace(/&[a-z#0-9]+;/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function trimToLength(text: string, max = EXCERPT_MAX): string {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  const lastSpace = cut.lastIndexOf(' ');
+  return `${(lastSpace > max * 0.6 ? cut.slice(0, lastSpace) : cut).trim()}…`;
+}
+
+export function excerptOf(entry: PostEntry): string {
+  const stored = (entry.data.excerpt ?? '').trim();
+  if (stored.length >= 60) return stored;
+  const body = entry.body ?? '';
+  // First paragraph with real text; fall back to the whole body.
+  const paragraphs = [...body.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)]
+    .map((m) => plainText(m[1]))
+    .filter((t) => t.length >= 40);
+  // Markdown posts (written in TinaCMS): first plain paragraph, markup stripped.
+  const mdParagraph = body
+    .split(/\n\s*\n/)
+    .map((block) =>
+      plainText(
+        block
+          .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+          .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+          .replace(/^[#>\-*\s]+/gm, '')
+          .replace(/[*_`]/g, ''),
+      ),
+    )
+    .find((t) => t.length >= 40);
+  const source = paragraphs[0] ?? mdParagraph ?? plainText(body);
+  return source ? trimToLength(source) : stored;
+}
+
 export function toMeta(entry: PostEntry): PostMeta {
   return {
     slug: entry.slug,
     title: entry.data.title,
     category: entry.data.category,
     tags: entry.data.tags,
-    excerpt: entry.data.excerpt,
+    excerpt: excerptOf(entry),
     author: entry.data.author,
     publishedAt: entry.data.publishedAt,
     updatedAt: entry.data.updatedAt,
@@ -86,6 +137,12 @@ export async function getAllEntries(): Promise<PostEntry[]> {
 
 export async function getAllPosts(): Promise<PostMeta[]> {
   return (await getAllEntries()).map(toMeta);
+}
+
+/** Categories that have at least one published post (empty ones are hidden from menus). */
+export async function getActiveCategories(): Promise<Category[]> {
+  const used = new Set((await getAllEntries()).map((e) => e.data.category));
+  return categories.filter((c) => used.has(c.slug));
 }
 
 export async function getPostsByCategory(slug: string): Promise<PostMeta[]> {

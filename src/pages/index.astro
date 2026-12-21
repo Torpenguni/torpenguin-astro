@@ -4,7 +4,7 @@ import PostCard from '../components/PostCard.astro';
 import PostGrid from '../components/PostGrid.astro';
 import VideoSection from '../components/VideoSection.astro';
 import { categories } from '../data/categories';
-import { getAllPosts, getPostsByCategory } from '../lib/content';
+import { getAllPosts, getPostsByCategory, getActiveCategories } from '../lib/content';
 import { getLongVideos, youtubeChannelUrl } from '../lib/youtube';
 
 const posts = await getAllPosts();
@@ -27,6 +27,7 @@ const homeSections = (
 ).filter((s) => s.posts.length > 0);
 
 const videos = await getLongVideos();
+const activeCategories = await getActiveCategories();
 ---
 
 <BaseLayout
@@ -36,6 +37,7 @@ const videos = await getLongVideos();
   {/* HERO */}
   <section class="hero">
     <div class="container">
+      <h1 class="sr-only">TorPenguin สื่อธุรกิจอาหารและร้านอาหาร สำหรับเจ้าของร้านและคนที่กำลังจะเปิดร้าน</h1>
       <div class="hero-grid">
         <div class="hero-feature">
           <PostCard post={feature} feature={true} />
@@ -69,7 +71,7 @@ const videos = await getLongVideos();
                 <span class="side-vid-thumb">
                   <img
                     src={videos[0].thumbnail}
-                    alt=""
+                    alt={videos[0].title}
                     loading="lazy"
                     width="320"
                     height="180"
@@ -90,7 +92,7 @@ const videos = await getLongVideos();
           <div class="side-block">
             <div class="side-title side-title--sub">หมวดหมู่</div>
             <div class="side-chips">
-              {categories.map((c) => (
+              {activeCategories.map((c) => (
                 <a class="side-chip" href={`/${c.slug}`}>{c.label}</a>
               ))}
             </div>

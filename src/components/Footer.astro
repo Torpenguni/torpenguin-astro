@@ -1,5 +1,7 @@
 ---
-import { categories } from '../data/categories';
+import { getActiveCategories } from '../lib/content';
+
+const categories = await getActiveCategories();
 
 const currentYear = new Date().getFullYear();
 const YOUTUBE = 'https://www.youtube.com/@torpenguin';

@@ -23,6 +23,7 @@ const crumbs = [
   title={`${category.label} | TorPenguin`}
   description={category.description}
   breadcrumbs={crumbs}
+  noindex={all.length === 0}
 >
   <CategoryListing category={category} posts={posts} currentPage={1} totalPages={totalPages} />
 </BaseLayout>

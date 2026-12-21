@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
+import { founder } from '../data/brand';
 
 interface Crumb {
   name: string;
@@ -64,6 +65,12 @@ const organization = {
   url: SITE,
   logo: new URL('/penguin.png', SITE).href,
   sameAs: SAME_AS,
+  founder: {
+    '@type': 'Person',
+    name: founder.name,
+    jobTitle: founder.role,
+    sameAs: founder.sameAs,
+  },
 };
 
 // JSON-LD: Organization + WebSite (with SearchAction) on every page.
@@ -99,7 +106,8 @@ if (type === 'article') {
     mainEntityOfPage: canonical,
     image: imageUrl,
     inLanguage: 'th-TH',
-    author: { '@type': 'Person', name: author },
+    // Posts are written by the TorPenguin team (an organization), led by the founder.
+    author: { ...organization, name: author },
     publisher: organization,
     ...(publishedDate ? { datePublished: publishedDate } : {}),
     ...(modifiedDate ? { dateModified: modifiedDate } : {}),
