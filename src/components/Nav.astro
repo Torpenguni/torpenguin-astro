@@ -17,6 +17,13 @@ const secondary = [
 ];
 ---
 
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>สื่อธุรกิจอาหารและร้านอาหาร<span class="topbar-more"> · ส่วนหนึ่งของ Penguin X</span></span>
+    <a href="/partner" class="topbar-link">ร่วมงานกับเรา</a>
+  </div>
+</div>
+
 <header class="masthead">
   <div class="container">
     <div class="masthead-inner">
@@ -26,6 +33,7 @@ const secondary = [
       </a>
 
       <div class="masthead-right">
+        <span class="masthead-tag">เจาะลึกเรื่องที่คนทำร้านต้องรู้ เล่าจากคนที่ลงมือทำจริง</span>
         <a href={YOUTUBE} class="social" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6Z"/></svg>
         </a>
@@ -47,10 +55,11 @@ const secondary = [
   <div class="container">
     <div class="primary-nav-inner">
       {categories.map((c) => (
-        <a href={`/${c.slug}`} class={`primary-nav-link ${isActive(`/${c.slug}`) ? 'active' : ''}`}>
+        <a href={`/${c.slug}`} class={`primary-nav-link ${c.slug === 'supplier-guides' ? 'primary-nav-link--mark' : ''} ${isActive(`/${c.slug}`) ? 'active' : ''}`}>
           {c.label}
         </a>
       ))}
+      <a href="/watch" class={`primary-nav-link ${isActive('/watch') ? 'active' : ''}`}>วิดีโอ</a>
       <a href="/about" class={`primary-nav-link ${isActive('/about') ? 'active' : ''}`}>About</a>
     </div>
   </div>
@@ -115,6 +124,13 @@ const secondary = [
   .logo:hover .logo-word { color: var(--accent-ink); }
 
   .masthead-right { display: flex; align-items: center; gap: 8px; }
+  .masthead-tag { font-size: 14px; color: var(--ink-faint); margin-right: 12px; }
+  .topbar { background: var(--ink); color: #fff; font-size: 13px; }
+  .topbar-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 7px; padding-bottom: 7px; }
+  .topbar-link { color: var(--accent); font-weight: 700; text-decoration: none; border-bottom: none; }
+  .topbar-link:hover { color: #fff; }
+  @media (max-width: 1000px) { .masthead-tag { display: none; } }
+  @media (max-width: 560px) { .topbar-more { display: none; } }
   .social, .search-btn {
     display: inline-flex;
     align-items: center;
@@ -182,6 +198,8 @@ const secondary = [
     background: var(--accent);
   }
   .primary-nav-link.active:first-child::after { left: 0; }
+  .primary-nav-link--mark { background: var(--accent); color: var(--on-accent); border-radius: 4px; margin: 0 10px; padding-left: 10px !important; padding-right: 10px !important; }
+  .primary-nav-link--mark:hover { background: var(--accent-deep); color: var(--on-accent); }
 
   /* Drawer */
   .drawer {

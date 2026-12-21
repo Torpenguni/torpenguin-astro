@@ -1,305 +1,301 @@
 ---
+// Homepage — editorial layout ("แบบ A"): a 3-column front (latest / lead story /
+// Tor's take + latest clip), then one section per pillar, each with its own
+// form (cards, numbered list, list + thumbnail, horizontal cards) instead of
+// the same card grid repeated.
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PostCard from '../components/PostCard.astro';
-import PostGrid from '../components/PostGrid.astro';
-import VideoSection from '../components/VideoSection.astro';
-import { categories } from '../data/categories';
-import { getAllPosts, getPostsByCategory, getActiveCategories } from '../lib/content';
+import { categoryBySlug } from '../data/categories';
+import { getAllEntries, getAllPosts, getPostsByCategory, tagSlug, type PostMeta } from '../lib/content';
 import { getLongVideos, youtubeChannelUrl } from '../lib/youtube';
 
 const posts = await getAllPosts();
 const feature = posts[0];
-// Two secondary cards sit under the lead on the left; the sidebar list picks up after them.
-const secondary = posts.slice(1, 3);
-const sideList = posts.slice(3, 7);
-const news = (await getPostsByCategory('news')).slice(0, 4);
+const featureEntry = (await getAllEntries()).find((e) => e.slug === feature.slug)!;
+const fd = featureEntry.data;
+const latest = posts.slice(1, 6);
 
-// Home section blocks: one row per evergreen pillar that has content.
-const homeSections = (
-  await Promise.all(
-    ['case-studies', 'trends', 'how-to', 'feasibility', 'supplier-guides', 'interviews'].map(
-      async (slug) => ({
-        cat: categories.find((c) => c.slug === slug)!,
-        posts: (await getPostsByCategory(slug)).slice(0, 3),
-      }),
-    ),
-  )
-).filter((s) => s.posts.length > 0);
+const take = async (slug: string, n: number) => (await getPostsByCategory(slug)).slice(0, n);
+const caseStudies = await take('case-studies', 3);
+const howTo = (await take('how-to', 4)).filter((p) => p.slug !== feature.slug).slice(0, 3);
+const feasibility = await take('feasibility', 3);
+const interviews = await take('interviews', 2);
+const guides = await take('supplier-guides', 2);
 
 const videos = await getLongVideos();
-const activeCategories = await getActiveCategories();
+const href = (p: PostMeta) => `/${p.category}/${p.slug}`;
+const catLabel = (slug: string) => categoryBySlug(slug)?.label ?? slug;
+
+const ecosystem = [
+  { t: 'Thailand Restaurant Conference', d: 'สัมมนาคนทำร้านระดับประเทศ' },
+  { t: 'Cafcon', d: 'งานธุรกิจคาเฟ่', href: 'https://cafcon.co' },
+  { t: 'Restech', d: 'เทคโนโลยีร้านอาหาร' },
+  { t: 'Restaurant Business Academy', d: 'หลักสูตรสำหรับเจ้าของร้าน' },
+];
 ---
 
 <BaseLayout
   title="Torpenguin | สื่อธุรกิจอาหารและร้านอาหาร"
   description="เจาะลึกธุรกิจอาหารและร้านอาหาร ข่าว ถอดบทเรียน เทรนด์ วิธีเปิดร้าน และวิเคราะห์ความคุ้มก่อนลงทุน จากคนที่ลงมือทำจริง"
 >
-  {/* HERO */}
-  <section class="hero">
-    <div class="container">
-      <h1 class="sr-only">Torpenguin สื่อธุรกิจอาหารและร้านอาหาร สำหรับเจ้าของร้านและคนที่กำลังจะเปิดร้าน</h1>
-      <div class="hero-grid">
-        <div class="hero-feature">
-          <PostCard post={feature} feature={true} />
-          {secondary.length > 0 && (
-            <div class="hero-secondary">
-              {secondary.map((p) => (
-                <PostCard post={p} />
-              ))}
-            </div>
-          )}
-        </div>
-        <aside class="hero-side">
-          <div class="side-title">อ่านล่าสุด</div>
-          <ul class="side-list">
-            {sideList.map((p) => (
-              <li>
-                <a href={`/${p.category}/${p.slug}`}>{p.title}</a>
-              </li>
-            ))}
-          </ul>
+  <h1 class="sr-only">Torpenguin สื่อธุรกิจอาหารและร้านอาหาร สำหรับเจ้าของร้านและคนที่กำลังจะเปิดร้าน</h1>
 
-          {videos.length > 0 && (
-            <div class="side-block">
-              <div class="side-title side-title--sub">คลิปล่าสุด</div>
-              <a
-                class="side-vid"
-                href={videos[0].url}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span class="side-vid-thumb">
-                  <img
-                    src={videos[0].thumbnail}
-                    alt={videos[0].title}
-                    loading="lazy"
-                    width="320"
-                    height="180"
-                  />
-                  <span class="side-vid-play" aria-hidden="true">▶</span>
-                </span>
-                <span class="side-vid-title">{videos[0].title}</span>
-              </a>
-              <a
-                class="side-more"
-                href={youtubeChannelUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >ดูช่อง YouTube →</a>
-            </div>
-          )}
-
-          <div class="side-block">
-            <div class="side-title side-title--sub">หมวดหมู่</div>
-            <div class="side-chips">
-              {activeCategories.map((c) => (
-                <a class="side-chip" href={`/${c.slug}`}>{c.label}</a>
-              ))}
-            </div>
-          </div>
-        </aside>
-      </div>
+  {/* FRONT */}
+  <section class="container front">
+    <div class="front-latest">
+      <div class="label">ล่าสุด</div>
+      {latest.map((p) => (
+        <a class="latest-item" href={href(p)}>
+          <span class="kicker">{catLabel(p.category)}</span>
+          <span class="latest-title">{p.title}</span>
+        </a>
+      ))}
     </div>
+
+    <article class="front-lead">
+      <a class="kicker" href={`/${feature.category}`}>{catLabel(feature.category)} · เรื่องเด่น</a>
+      <h2 class="lead-title"><a href={href(feature)}>{feature.title}</a></h2>
+      <a href={href(feature)} tabindex="-1" aria-hidden="true">
+        {feature.image
+          ? <img class="lead-img" src={feature.image} alt={feature.title} />
+          : <span class="lead-img lead-img--fill"></span>}
+      </a>
+      <div class="lead-brief">
+        <div class="lead-why">
+          <span class="tag-fill">ทำไมเจ้าของร้านต้องรู้</span>
+          <p>{fd.whyItMatters ?? feature.excerpt}</p>
+        </div>
+        {feature.tags.length > 0 && (
+          <div class="lead-tags">
+            {feature.tags.slice(0, 5).map((t) => <a class="chip" href={`/tag/${tagSlug(t)}`}>{t}</a>)}
+          </div>
+        )}
+      </div>
+    </article>
+
+    <aside class="front-side">
+      {fd.torTake && (
+        <div class="take">
+          <div class="take-head"><img src="/penguin.png" width="32" height="32" alt="" aria-hidden="true" /><span>มุมของต่อเพนกวิน</span></div>
+          <p>{fd.torTake}</p>
+          <a class="more" href={href(feature)}>อ่านต่อ →</a>
+        </div>
+      )}
+      {videos.length > 0 && (
+        <div>
+          <div class="label">คลิปล่าสุด</div>
+          <a class="clip" href={videos[0].url} target="_blank" rel="noopener noreferrer">
+            <span class="clip-thumb">
+              <img src={videos[0].thumbnail} alt={videos[0].title} loading="lazy" width="320" height="180" />
+              <span class="clip-play" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M0 0L14 8L0 16Z" fill="currentColor"/></svg></span>
+            </span>
+            <span class="clip-title">{videos[0].title}</span>
+          </a>
+          <a class="more" href={youtubeChannelUrl} target="_blank" rel="noopener noreferrer">ดูช่อง YouTube ↗</a>
+        </div>
+      )}
+    </aside>
   </section>
 
-  {/* NEWS STRIP */}
-  {news.length > 0 && (
-    <section class="block">
-      <div class="container">
-        <div class="block-head">
-          <h2 class="block-title">News</h2>
-          <a href="/news" class="block-more">ดูทั้งหมด →</a>
-        </div>
-        <PostGrid posts={news} cols={4} />
+  {/* CASE STUDIES — image cards */}
+  {caseStudies.length > 0 && (
+    <section class="container sec">
+      <div class="sec-head">
+        <h2>Case Studies <span>· ถอดบทเรียนจากของจริง</span></h2>
+        <a href="/case-studies">ดูทั้งหมด →</a>
+      </div>
+      <div class="cards-3">
+        {caseStudies.map((p) => (
+          <a class="cs-card" href={href(p)}>
+            {p.image ? <img src={p.image} alt={p.title} loading="lazy" /> : <span class="img-fill"></span>}
+            <span class="card-title">{p.title}</span>
+            <span class="meta">อ่าน {p.readingTime} นาที</span>
+          </a>
+        ))}
       </div>
     </section>
   )}
 
-  {/* PER-CATEGORY BLOCKS — video section sits right under Case Studies */}
-  {homeSections.map((s) => (
-    <>
-      <section class="block">
-        <div class="container">
-          <div class="block-head">
-            <div>
-              <h2 class="block-title">{s.cat.label}</h2>
-              <p class="block-intent">{s.cat.intent}</p>
-            </div>
-            <a href={`/${s.cat.slug}`} class="block-more">ดูทั้งหมด →</a>
-          </div>
-          <PostGrid posts={s.posts} cols={3} />
+  {/* SUPPLIER GUIDES — dark band (only once a guide is published) */}
+  {guides.length > 0 && (
+    <section class="container sec">
+      <div class="sg">
+        <div class="sg-intro">
+          <div class="sg-kicker">SUPPLIER GUIDES</div>
+          <h2>เลือกซัพพลายเออร์ให้ถูกเจ้า</h2>
+          <p>เกณฑ์ที่ต้องดู คำถามที่ต้องถามก่อนเซ็น และตัวเลือกในตลาด แบรนด์ซื้ออันดับไม่ได้</p>
         </div>
-      </section>
-      {s.cat.slug === 'case-studies' && <VideoSection videos={videos} limit={4} />}
-    </>
-  ))}
+        {guides.map((p) => (
+          <a class="sg-card" href={href(p)}><span class="card-title">{p.title}</span></a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {/* HOW-TO (numbered list) + FEASIBILITY (thumb + list) */}
+  {(howTo.length > 0 || feasibility.length > 0) && (
+    <section class="container sec two-col">
+      {howTo.length > 0 && (
+        <div>
+          <div class="sec-head">
+            <h2>How-to <span>· ทำยังไง ลงมือได้จริง</span></h2>
+            <a href="/how-to">ดูทั้งหมด →</a>
+          </div>
+          <ol class="numbered">
+            {howTo.map((p, i) => (
+              <li><span class="num">{String(i + 1).padStart(2, '0')}</span><a href={href(p)}>{p.title}</a></li>
+            ))}
+          </ol>
+        </div>
+      )}
+      {feasibility.length > 0 && (
+        <div>
+          <div class="sec-head">
+            <h2>Feasibility <span>· ควรทำไหม ก่อนลงเงิน</span></h2>
+            <a href="/feasibility">ดูทั้งหมด →</a>
+          </div>
+          <a class="thumb-row" href={href(feasibility[0])}>
+            {feasibility[0].image ? <img src={feasibility[0].image} alt="" loading="lazy" /> : <span class="img-fill"></span>}
+            <span class="card-title">{feasibility[0].title}</span>
+          </a>
+          {feasibility.slice(1).map((p) => (
+            <a class="text-row" href={href(p)}>{p.title}</a>
+          ))}
+        </div>
+      )}
+    </section>
+  )}
+
+  {/* INTERVIEWS — horizontal cards */}
+  {interviews.length > 0 && (
+    <section class="container sec">
+      <div class="sec-head">
+        <h2>Interviews <span>· คุยกับคนตัวจริง</span></h2>
+        <a href="/interviews">ดูทั้งหมด →</a>
+      </div>
+      <div class="cards-2">
+        {interviews.map((p) => (
+          <a class="h-card" href={href(p)}>
+            {p.image ? <img src={p.image} alt="" loading="lazy" /> : <span class="img-fill"></span>}
+            <span class="card-title">{p.title}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {/* PENGUIN X ECOSYSTEM */}
+  <section class="container sec">
+    <div class="label">ระบบ PENGUIN X</div>
+    <div class="eco">
+      {ecosystem.map((e) =>
+        e.href ? (
+          <a class="eco-cell" href={e.href} target="_blank" rel="noopener noreferrer"><strong>{e.t} ↗</strong><span>{e.d}</span></a>
+        ) : (
+          <div class="eco-cell"><strong>{e.t}</strong><span>{e.d}</span></div>
+        ),
+      )}
+      <a class="eco-cell eco-cell--cta" href="/partner"><strong>ลงโฆษณากับเรา</strong><span>เข้าถึงเจ้าของร้านตัวจริง →</span></a>
+    </div>
+  </section>
 </BaseLayout>
 
 <style>
-  .hero { padding: 40px 0 24px; }
-  .hero-grid {
-    display: grid;
-    grid-template-columns: 1.7fr 1fr;
-    gap: 48px;
-    align-items: start;
-  }
-  .hero-secondary {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 28px;
-    margin-top: 28px;
-    padding-top: 28px;
-    border-top: 1px solid var(--hairline);
-  }
+  a { text-decoration: none; border-bottom: none; color: inherit; }
+  .label { font-family: var(--font-sans); font-size: 13px; font-weight: 800; letter-spacing: 0.04em; color: var(--ink); margin-bottom: 12px; }
+  .kicker { display: block; font-size: 12px; font-weight: 700; color: var(--accent-ink); text-transform: uppercase; letter-spacing: 0.03em; }
+  .more { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 700; color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); }
+  .card-title { font-family: var(--font-sans); font-size: 18px; font-weight: 700; line-height: 1.45; color: var(--ink); }
+  .meta { font-size: 13px; color: var(--ink-faint); }
+  .img-fill { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--paper-mute); border-radius: 6px; }
 
-  .hero-side { position: sticky; top: 24px; }
-  .side-title {
-    font-family: var(--font-sans);
-    font-size: 14px;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-    color: var(--ink);
-    border-bottom: 2px solid var(--ink);
-    padding-bottom: 10px;
-    margin-bottom: 6px;
-  }
-  .side-title--sub { margin-top: 28px; }
-  .side-list { list-style: none; margin: 0; padding: 0; }
-  .side-list li { border-bottom: 1px solid var(--hairline); padding: 16px 0; }
-  .side-list li:last-child { border-bottom: none; }
-  .side-list a {
-    font-family: var(--font-sans);
-    font-size: 16px;
-    font-weight: 600;
-    line-height: 1.5;
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: none;
-    transition: color 0.15s ease;
-  }
-  .side-list a:hover { color: var(--accent-ink); }
+  /* FRONT */
+  .front { display: grid; grid-template-columns: 3fr 6fr 3fr; gap: 32px; padding-top: 28px; padding-bottom: 8px; align-items: start; }
+  .front-latest { border-right: 1px solid var(--hairline); padding-right: 24px; min-width: 0; }
+  .latest-item { display: block; padding: 12px 0; border-top: 1px solid var(--hairline); }
+  .latest-title { display: block; font-family: var(--font-sans); font-size: 16px; font-weight: 700; line-height: 1.45; color: var(--ink); margin-top: 2px; }
+  .latest-item:hover .latest-title { color: var(--accent-ink); }
+  .front-lead { min-width: 0; }
+  .lead-title { font-family: var(--font-sans); font-size: 40px; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 8px 0 14px; }
+  .lead-title a:hover { color: var(--accent-ink); }
+  .lead-img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+  .lead-img--fill { background: var(--paper-mute); }
+  .lead-brief { margin-top: 18px; border-top: 2px solid var(--ink); }
+  .lead-why { padding: 14px 0; border-bottom: 1px solid var(--hairline); }
+  .lead-why p { margin: 8px 0 0; font-size: 17px; line-height: 1.7; color: var(--ink); }
+  .tag-fill { display: inline-block; font-size: 13px; font-weight: 800; background: var(--accent); color: var(--on-accent); padding: 2px 8px; border-radius: 4px; }
+  .lead-tags { padding: 14px 0; display: flex; gap: 10px; flex-wrap: wrap; }
+  .chip { font-size: 14px; font-weight: 700; border: 1px solid var(--hairline-strong); padding: 4px 10px; border-radius: 999px; color: var(--ink); }
+  .chip:hover { background: var(--paper-soft); }
+  .front-side { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+  .take { background: var(--paper-soft); border-radius: 10px; padding: 18px; }
+  .take-head { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 800; margin-bottom: 10px; }
+  .take p { font-size: 16px; line-height: 1.7; color: var(--ink-soft); }
+  .clip { display: block; }
+  .clip-thumb { position: relative; display: block; }
+  .clip-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+  .clip-play { position: absolute; left: 12px; bottom: 12px; width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: flex; align-items: center; justify-content: center; }
+  .clip-title { display: block; margin-top: 8px; font-size: 15px; font-weight: 700; line-height: 1.45; color: var(--ink); }
 
-  /* Latest video */
-  .side-vid {
-    display: block;
-    text-decoration: none;
-    border-bottom: none;
-    margin-top: 14px;
-  }
-  .side-vid-thumb {
-    position: relative;
-    display: block;
-    aspect-ratio: 16 / 9;
-    overflow: hidden;
-    border-radius: 8px;
-    background: var(--paper-mute);
-  }
-  .side-vid-thumb img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.25s ease;
-  }
-  .side-vid:hover .side-vid-thumb img { transform: scale(1.04); }
-  .side-vid-play {
-    position: absolute;
-    inset: 0;
-    margin: auto;
-    width: 44px;
-    height: 44px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--accent);
-    color: var(--on-accent);
-    border-radius: 50%;
-    font-size: 15px;
-    padding-left: 3px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
-  }
-  .side-vid-title {
-    display: block;
-    font-family: var(--font-sans);
-    font-size: 15px;
-    font-weight: 600;
-    line-height: 1.4;
-    color: var(--ink);
-    margin-top: 10px;
-    transition: color 0.15s ease;
-  }
-  .side-vid:hover .side-vid-title { color: var(--accent-ink); }
-  .side-more {
-    display: inline-block;
-    font-family: var(--font-sans);
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--ink-soft);
-    text-decoration: none;
-    border-bottom: none;
-    margin-top: 10px;
-  }
-  .side-more:hover { color: var(--accent-ink); }
+  /* SECTIONS */
+  .sec { margin-top: 56px; }
+  .sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 2px solid var(--ink); padding-top: 12px; margin-bottom: 18px; }
+  .sec-head h2 { font-size: 24px; line-height: 1.3; }
+  .sec-head h2 span { font-size: 15px; color: var(--ink-faint); font-weight: 500; }
+  .sec-head a { font-size: 14px; font-weight: 700; white-space: nowrap; color: var(--ink); }
+  .sec-head a:hover { color: var(--accent-ink); }
+  .cards-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+  .cs-card { display: flex; flex-direction: column; gap: 8px; }
+  .cs-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; margin-bottom: 2px; }
+  .cs-card:hover .card-title, .h-card:hover .card-title, .thumb-row:hover .card-title, .sg-card:hover .card-title { color: var(--accent-ink); }
 
-  /* Category chips */
-  .side-chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 14px;
-  }
-  .side-chip {
-    font-family: var(--font-sans);
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--ink);
-    background: var(--paper-mute);
-    border: 1px solid var(--hairline);
-    border-radius: 999px;
-    padding: 7px 14px;
-    text-decoration: none;
-    transition: background 0.15s ease, border-color 0.15s ease;
-  }
-  .side-chip:hover {
-    background: var(--accent);
-    border-color: var(--accent-ink);
-    color: var(--on-accent);
-  }
+  .sg { background: var(--ink); color: #fff; border-radius: 14px; padding: 32px; display: grid; grid-template-columns: 4fr 4fr 4fr; gap: 28px; align-items: stretch; }
+  .sg-kicker { font-size: 13px; font-weight: 800; color: var(--accent); }
+  .sg h2 { color: #fff; font-size: 28px; line-height: 1.3; margin: 8px 0 10px; }
+  .sg p { font-size: 15px; line-height: 1.7; color: #D6D6DB; }
+  .sg-card { background: #fff; border-radius: 10px; padding: 20px; display: flex; align-items: flex-start; }
 
-  .block { padding: 40px 0; border-top: 1px solid var(--hairline); }
-  .block-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 16px;
-    margin-bottom: 28px;
-  }
-  .block-title {
-    font-family: var(--font-sans);
-    font-size: clamp(24px, 3vw, 32px);
-    font-weight: 800;
-    letter-spacing: -0.01em;
-    color: var(--ink);
-    line-height: 1.1;
-  }
-  .block-intent { font-size: 14px; color: var(--ink-faint); margin-top: 4px; }
-  .block-more {
-    font-family: var(--font-sans);
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--ink-soft);
-    text-decoration: none;
-    border-bottom: none;
-    white-space: nowrap;
-  }
-  .block-more:hover { color: var(--accent-ink); }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .numbered { list-style: none; margin: 0; padding: 0; }
+  .numbered li { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--hairline); }
+  .numbered .num { font-family: var(--font-brand); font-weight: 800; font-size: 22px; color: var(--accent-ink); line-height: 1.2; }
+  .numbered a { font-family: var(--font-sans); font-size: 17px; font-weight: 700; line-height: 1.5; color: var(--ink); }
+  .numbered a:hover { color: var(--accent-ink); }
+  .thumb-row { display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: start; margin-bottom: 10px; }
+  .thumb-row img, .thumb-row .img-fill { width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+  .text-row { display: block; padding: 14px 0; border-bottom: 1px solid var(--hairline); font-family: var(--font-sans); font-size: 17px; font-weight: 700; line-height: 1.5; color: var(--ink); }
+  .text-row:hover { color: var(--accent-ink); }
 
-  @media (max-width: 900px) {
-    .hero-grid { grid-template-columns: 1fr; gap: 32px; }
-    .hero-side { position: static; }
+  .cards-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .h-card { display: grid; grid-template-columns: 240px 1fr; gap: 18px; align-items: start; }
+  .h-card img, .h-card .img-fill { width: 240px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+
+  .eco { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border: 1px solid var(--hairline-strong); border-radius: 10px; overflow: hidden; margin-bottom: 16px; }
+  .eco-cell { display: flex; flex-direction: column; gap: 4px; padding: 18px; border-right: 1px solid var(--hairline-strong); }
+  .eco-cell strong { font-family: var(--font-sans); font-size: 16px; font-weight: 800; color: var(--ink); }
+  .eco-cell span { font-size: 13px; color: var(--ink-faint); }
+  .eco-cell--cta { background: var(--accent); border-right: none; }
+  .eco-cell--cta span { color: var(--on-accent); }
+  .eco-cell--cta:hover { background: var(--accent-deep); }
+
+  @media (max-width: 1024px) {
+    .front { grid-template-columns: 1fr 2fr; }
+    .front-side { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+    .sg { grid-template-columns: 1fr 1fr; }
+    .sg-intro { grid-column: 1 / -1; }
+    .eco { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
-  @media (max-width: 520px) {
-    .hero-secondary { grid-template-columns: 1fr; gap: 24px; }
+  @media (max-width: 760px) {
+    .front { grid-template-columns: 1fr; }
+    .front-latest { order: 2; border-right: none; padding-right: 0; }
+    .front-side { grid-template-columns: 1fr; order: 3; }
+    .lead-title { font-size: 30px; }
+    .sec-head h2 span { display: none; }
+    .cards-3, .cards-2, .two-col, .sg { grid-template-columns: 1fr; }
+    .h-card { grid-template-columns: 140px 1fr; }
+    .h-card img, .h-card .img-fill { width: 140px; }
+    .thumb-row { grid-template-columns: 120px 1fr; }
+    .thumb-row img, .thumb-row .img-fill { width: 120px; }
+    .eco { grid-template-columns: 1fr 1fr; }
+    .eco-cell { border-bottom: 1px solid var(--hairline-strong); }
   }
 </style>
