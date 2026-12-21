@@ -1,6 +1,6 @@
 ---
 // Homepage — editorial layout ("แบบ A"): a 3-column front (latest / lead story /
-// Tor's take + latest clip), then one section per pillar, each with its own
+// Tor's take + latest clips), then one section per pillar, each with its own
 // form (cards, numbered list, list + thumbnail, horizontal cards) instead of
 // the same card grid repeated.
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -81,15 +81,19 @@ const ecosystem = [
         </div>
       )}
       {videos.length > 0 && (
-        <div>
+        <div class="clips">
           <div class="label">คลิปล่าสุด</div>
-          <a class="clip" href={videos[0].url} target="_blank" rel="noopener noreferrer">
-            <span class="clip-thumb">
-              <img src={videos[0].thumbnail} alt={videos[0].title} loading="lazy" width="320" height="180" />
-              <span class="clip-play" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M0 0L14 8L0 16Z" fill="currentColor"/></svg></span>
-            </span>
-            <span class="clip-title">{videos[0].title}</span>
-          </a>
+          <div class="clip-list">
+            {videos.slice(0, 4).map((v, i) => (
+              <a class={`clip ${i === 0 ? 'clip--lead' : 'clip--row'}`} href={v.url} target="_blank" rel="noopener noreferrer">
+                <span class="clip-thumb">
+                  <img src={v.thumbnail} alt={v.title} loading="lazy" width="320" height="180" />
+                  <span class="clip-play" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M0 0L14 8L0 16Z" fill="currentColor"/></svg></span>
+                </span>
+                <span class="clip-title">{v.title}</span>
+              </a>
+            ))}
+          </div>
           <a class="more" href={youtubeChannelUrl} target="_blank" rel="noopener noreferrer">ดูช่อง YouTube ↗</a>
         </div>
       )}
@@ -204,7 +208,7 @@ const ecosystem = [
   .label { font-family: var(--font-sans); font-size: 13px; font-weight: 800; letter-spacing: 0.04em; color: var(--ink); margin-bottom: 12px; }
   .kicker { display: block; font-size: 12px; font-weight: 700; color: var(--accent-ink); text-transform: uppercase; letter-spacing: 0.03em; }
   .more { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 700; color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); }
-  .card-title { font-family: var(--font-sans); font-size: 18px; font-weight: 700; line-height: 1.45; color: var(--ink); }
+  .card-title { font-family: var(--font-heading); font-size: 18px; font-weight: 700; line-height: 1.45; color: var(--ink); }
   .meta { font-size: 13px; color: var(--ink-faint); }
   .img-fill { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--paper-mute); border-radius: 6px; }
 
@@ -212,10 +216,10 @@ const ecosystem = [
   .front { display: grid; grid-template-columns: 3fr 6fr 3fr; gap: 32px; padding-top: 28px; padding-bottom: 8px; align-items: start; }
   .front-latest { border-right: 1px solid var(--hairline); padding-right: 24px; min-width: 0; }
   .latest-item { display: block; padding: 12px 0; border-top: 1px solid var(--hairline); }
-  .latest-title { display: block; font-family: var(--font-sans); font-size: 16px; font-weight: 700; line-height: 1.45; color: var(--ink); margin-top: 2px; }
+  .latest-title { display: block; font-family: var(--font-heading); font-size: 16px; font-weight: 700; line-height: 1.45; color: var(--ink); margin-top: 2px; }
   .latest-item:hover .latest-title { color: var(--accent-ink); }
   .front-lead { min-width: 0; }
-  .lead-title { font-family: var(--font-sans); font-size: 40px; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 8px 0 14px; }
+  .lead-title { font-family: var(--font-heading); font-size: 40px; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 8px 0 14px; }
   .lead-title a:hover { color: var(--accent-ink); }
   .lead-img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
   .lead-img--fill { background: var(--paper-mute); }
@@ -235,6 +239,12 @@ const ecosystem = [
   .clip-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
   .clip-play { position: absolute; left: 12px; bottom: 12px; width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: flex; align-items: center; justify-content: center; }
   .clip-title { display: block; margin-top: 8px; font-size: 15px; font-weight: 700; line-height: 1.45; color: var(--ink); }
+  .clip-list { display: flex; flex-direction: column; gap: 14px; }
+  .clip--row { display: grid; grid-template-columns: 112px 1fr; gap: 10px; align-items: start; padding-top: 14px; border-top: 1px solid var(--hairline); }
+  .clip--row .clip-thumb img { border-radius: 4px; }
+  .clip--row .clip-play { left: 6px; bottom: 6px; width: 24px; height: 24px; }
+  .clip--row .clip-play svg { width: 8px; height: 10px; }
+  .clip--row .clip-title { margin-top: 0; font-size: 13.5px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
   /* SECTIONS */
   .sec { margin-top: 56px; }
@@ -279,7 +289,12 @@ const ecosystem = [
 
   @media (max-width: 1024px) {
     .front { grid-template-columns: 1fr 2fr; }
-    .front-side { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+    .front-side { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr; }
+    .clip-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .clip--row { display: block; padding-top: 0; border-top: none; }
+    .clip--row .clip-thumb img { border-radius: 6px; }
+    .clip--row .clip-title { margin-top: 8px; font-size: 14px; }
+    .clip--row .clip-play { left: 10px; bottom: 10px; width: 32px; height: 32px; }
     .sg { grid-template-columns: 1fr 1fr; }
     .sg-intro { grid-column: 1 / -1; }
     .eco { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -288,6 +303,9 @@ const ecosystem = [
     .front { grid-template-columns: 1fr; }
     .front-latest { order: 2; border-right: none; padding-right: 0; }
     .front-side { grid-template-columns: 1fr; order: 3; }
+    .clip-list { display: flex; flex-direction: column; gap: 14px; }
+    .clip--row { display: grid; grid-template-columns: 112px 1fr; gap: 10px; padding-top: 14px; border-top: 1px solid var(--hairline); }
+    .clip--row .clip-title { margin-top: 0; }
     .lead-title { font-size: 30px; }
     .sec-head h2 span { display: none; }
     .cards-3, .cards-2, .two-col, .sg { grid-template-columns: 1fr; }

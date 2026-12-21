@@ -74,7 +74,7 @@ const index = (await getAllPosts()).map((p) => ({
 
 <style>
   .search { padding: 32px 0 80px; }
-  .search-h1 { font-family: var(--font-sans); font-size: clamp(30px, 5vw, 44px); font-weight: 800; color: var(--ink); margin-bottom: 20px; }
+  .search-h1 { font-family: var(--font-heading); font-size: clamp(30px, 5vw, 44px); font-weight: 800; color: var(--ink); margin-bottom: 20px; }
   .search-input {
     width: 100%;
     font-family: var(--font-sans);
@@ -92,7 +92,7 @@ const index = (await getAllPosts()).map((p) => ({
   .search-results :global(.search-item) { padding: 20px 0; border-bottom: 1px solid var(--hairline); }
   .search-results :global(.search-item a) { display: flex; flex-direction: column; gap: 4px; text-decoration: none; border-bottom: none; }
   .search-results :global(.search-cat) { font-family: var(--font-sans); font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--accent-ink); }
-  .search-results :global(.search-title) { font-family: var(--font-sans); font-size: 19px; font-weight: 700; color: var(--ink); }
+  .search-results :global(.search-title) { font-family: var(--font-heading); font-size: 19px; font-weight: 700; color: var(--ink); }
   .search-results :global(.search-item a:hover) .search-title { color: var(--accent-ink); }
   .search-results :global(.search-excerpt) { font-size: 15px; line-height: 1.6; color: var(--ink-soft); margin-top: 4px; }
 </style>
