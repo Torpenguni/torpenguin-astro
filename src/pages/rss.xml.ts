@@ -25,7 +25,7 @@ export const GET: APIRoute = async () => {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>TorPenguin</title>
+    <title>Torpenguin</title>
     <link>${SITE}</link>
     <description>สื่อธุรกิจอาหารและร้านอาหาร เจาะลึกเรื่องที่คนทำร้านต้องรู้</description>
     <language>th</language>

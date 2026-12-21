@@ -1,4 +1,4 @@
-// TorPenguin media — the 6 fixed topic silos.
+// Torpenguin media — the 6 fixed topic silos.
 // Order is fixed and must not be reordered (matches primary nav).
 // `slug` drives URLs; `label` is the display label (English by default — flip
 // `label` here in one place to switch to Thai). `intent` + `description` are

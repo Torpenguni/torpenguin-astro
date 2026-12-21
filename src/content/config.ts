@@ -1,6 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 
-// TorPenguin posts. Editable via TinaCMS (/admin) — schema mirrors tina/config.ts.
+// Torpenguin posts. Editable via TinaCMS (/admin) — schema mirrors tina/config.ts.
 const post = defineCollection({
   type: 'content',
   schema: z.object({

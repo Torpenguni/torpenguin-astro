@@ -70,7 +70,7 @@ const packages = [
 ];
 
 const ecosystem = [
-  { t: 'เว็บไซต์ TorPenguin', d: 'บทความเจาะลึกที่ค้นเจอได้บน Google และ AI search' },
+  { t: 'เว็บไซต์ Torpenguin', d: 'บทความเจาะลึกที่ค้นเจอได้บน Google และ AI search' },
   { t: 'YouTube และ Facebook', d: 'ช่อง Torpenguin ที่เจ้าของร้านติดตามประจำ' },
   { t: 'คอมมูนิตี้', d: 'คนทำร้านอาหารทั่วประเทศ' },
   { t: 'Restaurant Business Academy', d: 'หลักสูตรสำหรับผู้ประกอบการร้านอาหาร' },
@@ -84,13 +84,13 @@ const brief = [
   'ช่วงงบประมาณและช่วงเวลาที่อยากเริ่ม',
 ];
 
-const subject = 'สนใจร่วมงานกับ TorPenguin';
+const subject = 'สนใจร่วมงานกับ Torpenguin';
 const body = `${brief.map((b, i) => `${i + 1}. ${b}:\n`).join('\n')}\nชื่อผู้ติดต่อ / เบอร์โทร:\n`;
 const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 ---
 
 <BaseLayout
-  title="ลงโฆษณาและทำแคมเปญกับ TorPenguin | เข้าถึงเจ้าของร้านอาหาร"
+  title="ลงโฆษณาและทำแคมเปญกับ Torpenguin | เข้าถึงเจ้าของร้านอาหาร"
   description="Sponsored Content คลิป และแคมเปญสำหรับแบรนด์และซัพพลายเออร์ที่อยากเข้าถึงเจ้าของร้านอาหาร คาเฟ่ และคนที่กำลังจะเปิดร้าน ผ่านเว็บ YouTube Facebook คอมมูนิตี้ และอีเวนต์ของ Penguin X"
   breadcrumbs={crumbs}
 >
@@ -99,7 +99,7 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent(subject)}&b
       <Breadcrumb items={crumbs} />
       <div class="eyebrow">สำหรับแบรนด์และซัพพลายเออร์</div>
       <h1 class="page-h1">เข้าถึงเจ้าของร้านอาหารตัวจริง ในที่ที่เขามาหาความรู้</h1>
-      <p class="lead">เจ้าของร้านมาที่ TorPenguin เพื่อหาคำตอบเรื่องต้นทุน ระบบร้าน และการเปิดร้าน แบรนด์ของทุกคนจึงได้เล่าเรื่องในจังหวะที่เขากำลังตัดสินใจจริง</p>
+      <p class="lead">เจ้าของร้านมาที่ Torpenguin เพื่อหาคำตอบเรื่องต้นทุน ระบบร้าน และการเปิดร้าน แบรนด์ของทุกคนจึงได้เล่าเรื่องในจังหวะที่เขากำลังตัดสินใจจริง</p>
       <a class="pbtn" href={mailto}>ส่งรายละเอียดแบรนด์</a>
 
       {/* STATS */}
@@ -176,7 +176,7 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent(subject)}&b
 
       {/* ECOSYSTEM */}
       <h2 class="h2">ทุกช่องทางในระบบ Penguin X</h2>
-      <p class="sub">TorPenguin เป็นส่วนหนึ่งของ Penguin X แบรนด์ของทุกคนจึงต่อยอดจากบทความไปถึงคลิป คอมมูนิตี้ และอีเวนต์ได้ในที่เดียว</p>
+      <p class="sub">Torpenguin เป็นส่วนหนึ่งของ Penguin X แบรนด์ของทุกคนจึงต่อยอดจากบทความไปถึงคลิป คอมมูนิตี้ และอีเวนต์ได้ในที่เดียว</p>
       <div class="grid grid-5">
         {ecosystem.map((e) => (
           <div class="eco">

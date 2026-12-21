@@ -1,4 +1,4 @@
-// One place for the facts and figures the site shows about TorPenguin and its
+// One place for the facts and figures the site shows about Torpenguin and its
 // founder. Update numbers here (with the month they were checked) so every
 // page — About, Partner, author boxes, JSON-LD — stays consistent.
 

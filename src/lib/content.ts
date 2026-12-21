@@ -28,13 +28,13 @@ export interface Author {
 export const authors: Record<string, Author> = {
   torpenguin: {
     slug: 'torpenguin',
-    name: 'ทีม TorPenguin',
+    name: 'ทีม Torpenguin',
     bio: 'ทีมคอนเทนต์ของ Torpenguin นำโดยต่อเพนกวิน เราเล่าเรื่องธุรกิจอาหารแบบเจาะลึก จากคนที่ลงมือทำจริงและคุยกับเจ้าของร้านตัวจริงทั่วประเทศ',
   },
   desk: {
     slug: 'desk',
     name: 'กองบรรณาธิการ',
-    bio: 'โต๊ะข่าวธุรกิจอาหารของ TorPenguin คัดและตรวจสอบเรื่องที่ส่งผลกับคนทำร้านจริง',
+    bio: 'โต๊ะข่าวธุรกิจอาหารของ Torpenguin คัดและตรวจสอบเรื่องที่ส่งผลกับคนทำร้านจริง',
   },
 };
 
