@@ -265,7 +265,10 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
     margin: 38px 0 14px;
   }
   .prose :global(ul), .prose :global(ol) { margin: 0 0 24px 24px; }
-  .prose :global(li) { margin-bottom: 8px; }
+  .prose :global(li) { margin-bottom: 0; }
+  .prose :global(li > p) { margin: 0; }
+  .prose :global(li > p + p) { margin-top: 8px; }
+  .prose :global(li > ul), .prose :global(li > ol) { margin: 0 0 0 24px; }
   .prose :global(blockquote) {
     border-left: 3px solid var(--accent);
     padding: 4px 0 4px 20px;

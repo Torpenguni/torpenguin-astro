@@ -43,6 +43,51 @@ function walk(node, fn, parent = null) {
   }
 }
 
+// Headings in one numbered series ("หมวดที่ 1", "หมวดที่ 2" …) should sit at one
+// level; imported posts often mix h5 and h6 inside the same series.
+const SERIES = /^(หมวดที่|ข้อที่|วิธีที่|เทคนิคที่|ขั้นตอนที่|step|ข้อ\s*\d|\d+[.)](?=\s))/i;
+function seriesKey(text) {
+  const m = SERIES.exec(text.trim());
+  if (!m) return null;
+  return /^\d/.test(m[1]) ? 'num' : m[1].toLowerCase().replace(/\s*\d.*$/, '');
+}
+
+// Removes empty paragraphs (WordPress spacers), a heading that only repeats the
+// article title, and evens out heading levels within a numbered series.
+// Dice similarity on character pairs: 1 = same text, 0 = nothing shared.
+function similar(a, b) {
+  const pairs = (t) => { const m = new Map(); for (let i = 0; i < t.length - 1; i++) { const p = t.slice(i, i + 2); m.set(p, (m.get(p) ?? 0) + 1); } return m; };
+  const A = pairs(a), B = pairs(b);
+  let both = 0;
+  for (const [p, n] of A) both += Math.min(n, B.get(p) ?? 0);
+  return (2 * both) / Math.max(1, a.length - 1 + b.length - 1);
+}
+
+function tidy(tree, title) {
+  const titleKey = title ? norm(title) : '';
+  walk(tree, (node, parent) => {
+    if (!parent || node.type !== 'element' || node.tagName !== 'p') return;
+    if (textOf(node).trim() === '' && !hasMedia(node)) parent.children.splice(parent.children.indexOf(node), 1);
+  });
+  const firstEl = tree.children.find((n) => n.type === 'element');
+  if (firstEl && HEADING.test(firstEl.tagName) && titleKey) {
+    const k = norm(textOf(firstEl));
+    if (k.length >= 6 && (titleKey.includes(k.slice(0, 20)) || k.includes(titleKey.slice(0, 20)) || similar(k, titleKey) >= 0.7)) {
+      tree.children.splice(tree.children.indexOf(firstEl), 1);
+    }
+  }
+  const firstLevel = new Map();
+  walk(tree, (node) => {
+    if (node.type !== 'element') return;
+    const m = HEADING.exec(node.tagName);
+    if (!m) return;
+    const key = seriesKey(textOf(node));
+    if (!key) return;
+    if (!firstLevel.has(key)) firstLevel.set(key, m[1]);
+    else node.tagName = `h${firstLevel.get(key)}`;
+  });
+}
+
 const BOLD = new Set(['strong', 'b']);
 const WRAP = new Set(['em', 'i', 'span', 'u']);
 
@@ -117,6 +162,8 @@ export default function rehypeNormalizeHeadings() {
         }
       }
     });
+
+    tidy(tree, title);
 
     const levels = new Set();
 
