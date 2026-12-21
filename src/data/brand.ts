@@ -34,3 +34,13 @@ export const founder = {
 export const BOOK_SHOP_URL = 'https://shop.line.me/@torpenguin';
 export const YOUTUBE_URL = 'https://www.youtube.com/@torpenguin';
 export const PARTNER_EMAIL = 'partner@torpenguin.com';
+
+// Newsletter signups are stored in the Supabase project "torpenguin"
+// (table public.newsletter_subscribers). The publishable key can only INSERT
+// into that table (row-level security); it cannot read the list.
+// Export the list from the Supabase dashboard, or move it to a mail provider later.
+export const NEWSLETTER = {
+  endpoint: 'https://pqxbieixljqfqjhycmxw.supabase.co/rest/v1/newsletter_subscribers',
+  publishableKey: 'sb_publishable_FNgnFtx4wM09JB7z6XGDHg_hTsosZPt',
+};
+export const HAS_NEWSLETTER = true;

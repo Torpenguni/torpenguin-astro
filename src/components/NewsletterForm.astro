@@ -1,21 +1,23 @@
 ---
-// Newsletter signup. The form only renders when a real email service is set up:
-//   PUBLIC_NEWSLETTER_ACTION  form action URL from the provider (Brevo, Mailchimp, …)
-//   PUBLIC_NEWSLETTER_FIELD   name of the email field (default "EMAIL")
-// Until then we show follow links instead of a form that silently drops emails.
-import { YOUTUBE_URL } from '../data/brand';
+// Newsletter signup. Emails go straight into the Supabase table
+// public.newsletter_subscribers (insert-only key, see data/brand.ts).
+// A duplicate email counts as success, so people never see an error for
+// signing up twice. A hidden "website" field catches simple bots.
+import { YOUTUBE_URL, NEWSLETTER, HAS_NEWSLETTER } from '../data/brand';
 
 interface Props { variant?: 'footer' | 'page' }
 const { variant = 'footer' } = Astro.props;
-
-const action = import.meta.env.PUBLIC_NEWSLETTER_ACTION as string | undefined;
-const field = (import.meta.env.PUBLIC_NEWSLETTER_FIELD as string | undefined) || 'EMAIL';
 ---
 
-{action ? (
-  <form class={`nl-form nl-form--${variant}`} action={action} method="post" target="_blank">
-    <input type="email" name={field} class="nl-input" placeholder="อีเมลของคุณ" aria-label="อีเมล" required />
-    <button type="submit" class="nl-btn">รับข่าวสาร</button>
+{HAS_NEWSLETTER ? (
+  <form class={`nl-form nl-form--${variant}`} data-nl data-endpoint={NEWSLETTER.endpoint} data-key={NEWSLETTER.publishableKey} data-source={variant} novalidate>
+    <div class="nl-row">
+      <input type="email" name="email" class="nl-input" placeholder="อีเมลของคุณ" aria-label="อีเมล" autocomplete="email" required />
+      <input type="text" name="website" class="nl-hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <button type="submit" class="nl-btn">รับข่าวสาร</button>
+    </div>
+    <p class="nl-msg" role="status" aria-live="polite"></p>
+    <p class="nl-fine">ยกเลิกได้ทุกเมื่อ อ่าน<a href="/privacy">นโยบายความเป็นส่วนตัว</a></p>
   </form>
 ) : (
   <div class={`nl-follow nl-follow--${variant}`}>
@@ -27,8 +29,52 @@ const field = (import.meta.env.PUBLIC_NEWSLETTER_FIELD as string | undefined) ||
   </div>
 )}
 
+<script>
+  const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+  document.querySelectorAll<HTMLFormElement>('form[data-nl]').forEach((form) => {
+    const msg = form.querySelector<HTMLElement>('.nl-msg')!;
+    const btn = form.querySelector<HTMLButtonElement>('button')!;
+    const input = form.querySelector<HTMLInputElement>('input[name="email"]')!;
+    const say = (text: string, ok: boolean) => { msg.textContent = text; msg.dataset.state = ok ? 'ok' : 'err'; };
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const email = input.value.trim();
+      if ((form.querySelector('input[name="website"]') as HTMLInputElement).value) return;
+      if (!EMAIL_RE.test(email)) { say('อีเมลไม่ถูกต้อง ลองเช็กอีกครั้ง', false); input.focus(); return; }
+      btn.disabled = true; btn.textContent = 'กำลังส่ง…';
+      try {
+        const res = await fetch(form.dataset.endpoint!, {
+          method: 'POST',
+          headers: { apikey: form.dataset.key!, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+          body: JSON.stringify({ email, source: `${form.dataset.source}:${location.pathname}`.slice(0, 100) }),
+        });
+        if (res.ok || res.status === 409) {
+          say('สมัครเรียบร้อย ขอบคุณที่ติดตาม', true);
+          form.querySelector('.nl-row')?.setAttribute('hidden', '');
+        } else {
+          say('ส่งไม่สำเร็จ ลองใหม่อีกครั้ง', false);
+        }
+      } catch {
+        say('เชื่อมต่อไม่ได้ ลองใหม่อีกครั้ง', false);
+      } finally {
+        btn.disabled = false; btn.textContent = 'รับข่าวสาร';
+      }
+    });
+  });
+</script>
+
 <style>
-  .nl-form { display: flex; gap: 8px; width: 100%; max-width: 440px; }
+  .nl-form { width: 100%; max-width: 440px; }
+  .nl-row { display: flex; gap: 8px; }
+  .nl-row[hidden] { display: none; }
+  .nl-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .nl-msg { font-size: 14px; font-weight: 700; margin-top: 8px; min-height: 0; }
+  .nl-msg:empty { display: none; }
+  .nl-msg[data-state="ok"] { color: var(--signal-positive); }
+  .nl-msg[data-state="err"] { color: var(--signal-negative); }
+  .nl-fine { font-size: 12px; color: var(--ink-faint); margin-top: 8px; }
+  .nl-fine a { color: inherit; border-bottom: 0.5px solid currentColor; }
+  .nl-btn:disabled { opacity: 0.6; cursor: wait; }
   .nl-input {
     flex: 1;
     min-width: 0;
@@ -60,6 +106,6 @@ const field = (import.meta.env.PUBLIC_NEWSLETTER_FIELD as string | undefined) ||
   .nl-follow-note { font-size: 14px; color: var(--ink-faint); margin-bottom: 8px; }
   .nl-follow-links { display: flex; gap: 8px; flex-wrap: wrap; }
   @media (max-width: 480px) {
-    .nl-form { flex-direction: column; }
+    .nl-row { flex-direction: column; }
   }
 </style>

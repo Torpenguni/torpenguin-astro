@@ -1,8 +1,9 @@
 ---
+import { HAS_NEWSLETTER } from '../data/brand';
 import { getActiveCategories } from '../lib/content';
 import NewsletterForm from './NewsletterForm.astro';
 
-const hasNewsletter = !!import.meta.env.PUBLIC_NEWSLETTER_ACTION;
+const hasNewsletter = HAS_NEWSLETTER;
 
 const categories = await getActiveCategories();
 
@@ -16,7 +17,7 @@ const aboutLinks = [
   { label: 'ติดต่อ', href: '/contact' },
   { label: 'นโยบายเนื้อหา', href: '/editorial-policy' },
 ];
-if (import.meta.env.PUBLIC_NEWSLETTER_ACTION) aboutLinks.splice(aboutLinks.length - 1, 0, { label: 'รับข่าวทางอีเมล', href: '/newsletter' });
+if (HAS_NEWSLETTER) aboutLinks.splice(aboutLinks.length - 1, 0, { label: 'รับข่าวทางอีเมล', href: '/newsletter' });
 const channelLinks = [
   { label: 'วิดีโอ', href: '/watch' },
   { label: 'YouTube', href: YOUTUBE, external: true },
