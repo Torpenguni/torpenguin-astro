@@ -50,11 +50,5 @@ image: "/imported/img-c535f94840956a7e.webp"
 </div>
 <div>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><br />
-<a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a></p>
-<p><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a></p>
-<p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a></p>
-<p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 </div>
 <p><!-- notionvc: ddf43b27-0037-4ce3-89cb-decc9ab54db6 --></p>

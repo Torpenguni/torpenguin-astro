@@ -21,11 +21,6 @@ image: "/imported/img-bd4f944b21125cb2.jpg"
 <h3>QSC ร้านอาหาร สำคัญมาก</h3>
 <p>คงจะเห็นแล้วว่าความสำคัญของการทำระบบประเมิน QSC ร้านอาหารสำคัญมาก เพื่อให้ร้านมีมาตรฐานและสร้างความมั่นใจให้กับลูกค้าด้วย และต้องหมั่นตรวจเช็กประเมินคุณภาพและมาตรฐานนี้อยู่เสมอ แล้วร้านของคุณจะรอด</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/%e0%b8%81%e0%b8%8e%e0%b8%ab%e0%b8%a1%e0%b8%b2%e0%b8%a2-pdpa-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">กฎหมาย PDPA ร้านอาหาร ที่ผู้ประกอบการต้องรู้</a><br />
 <a href="https://torpenguin.com/%e0%b8%99%e0%b8%b1%e0%b8%9a%e0%b8%aa%e0%b8%95%e0%b9%8a%e0%b8%ad%e0%b8%81%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">เคล็ดลับ นับสต๊อกร้านอาหาร และจัดการวัตถุดิบ ทำเป็นเห็นกำไร</a><br />

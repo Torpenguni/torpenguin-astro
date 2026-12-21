@@ -114,11 +114,6 @@ image: "/imported/img-e92a173a93c2452c.jpg"
 <p><b>เมื่อเข้าใจเรื่อง ภาษีร้านอาหาร แล้ว มาเตรียมตัวให้พร้อมตั้งแต่วันนี้ ด้วยการจัดเก็บเอกสารการเงินให้เป็นระบบ และทำบัญชีรายรับรายจ่ายอย่างสม่ำเสมอ เมื่อถึงเวลา ก็จะสามารถยื่นภาษีได้แบบไร้กังวล</b></p>
 
 
-<p><span><b>📌 </b></span><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span></p>
-<p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
-<p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
-<p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
-<p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 
 <p><span><b>📌 </b></span><b>อ่านต่อบทความอื่น</b><b> </b><b>ๆ</b><b> </b><b>ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/%e0%b8%82%e0%b8%b2%e0%b8%a2%e0%b8%94%e0%b8%b5%e0%b8%88%e0%b8%99%e0%b9%80%e0%b8%88%e0%b9%8a%e0%b8%87/" target="_blank" rel="noopener">6 ข้อควรระวัง ถ้าไม่อยาก ขายดีจนเจ๊ง</a></p>

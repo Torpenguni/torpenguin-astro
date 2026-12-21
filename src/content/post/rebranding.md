@@ -66,12 +66,6 @@ image: "/imported/img-68eab166d0d4788b.jpg"
 </div>
 <div>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><br />
-<a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a></p>
-<p><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a></p>
-<p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a></p>
-<p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>📌 </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b><b><br />
 </b></p>

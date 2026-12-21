@@ -36,11 +36,6 @@ image: "/imported/img-2fe89de4031ff8a7.jpg"
 <p><strong>โดยงานนี้จะมีค่าเข้างาน 600 บาท (รวมค่าอาหารและน้ำดื่มแล้ว)</strong></p>
 <p>(งาน‘ลงแขกกินข้าวร้านเพื่อน’ เริ่ม 17.30 &#8211; 21.00 น.)</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></p>
 <h3><a title="ลงแขก Talk&amp;Tour @กาญจนบุรี 8 ก.ค. 67 นี้" href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talktour-%e0%b8%81%e0%b8%b2%e0%b8%8d%e0%b8%88%e0%b8%99%e0%b8%9a%e0%b8%b8%e0%b8%a3%e0%b8%b5/" rel="bookmark">ลงแขก Talk&amp;Tour @กาญจนบุรี 8 ก.ค. 67 นี้</a></h3>

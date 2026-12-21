@@ -32,11 +32,6 @@ image: "/imported/img-5bc71245f5e2afb7.png"
 
 <p><a href="https://www.jeenthainews.com/china-news/136974_20250312?fbclid=IwY2xjawJAmptleHRuA2FlbQIxMAABHcKEjZ3AFuJjRZGMb8RxmrNWfRKqSlPns8tcIbwTHtyGKxc2YV-__HHHWQ_aem_VYlwoo3jPdrxQN4EOyf7YQ" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? ข่าวอื่น ๆ ที่น่าสนใจ</strong></b></p>
 <ul>

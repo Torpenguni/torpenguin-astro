@@ -1,5 +1,10 @@
 ---
-import { categories } from '../data/categories';
+import { categories as allCategories } from '../data/categories';
+import { getAllPosts } from '../lib/content';
+
+// Don't send people (or crawlers) to a pillar that has nothing in it yet.
+const used = new Set((await getAllPosts()).map((p) => p.category));
+const categories = allCategories.filter((c) => used.has(c.slug));
 
 const currentPath = Astro.url.pathname;
 const isActive = (href: string) =>
@@ -18,7 +23,7 @@ const secondary = [
 <header class="masthead">
   <div class="container">
     <div class="masthead-inner">
-      <a href="/" class="logo" aria-label="TorPenguin หน้าแรก">
+      <a href="/" class="logo" aria-label="Torpenguin หน้าแรก">
         <img src="/penguin.png" class="logo-mark" alt="" aria-hidden="true" width="40" height="40" />
         <span class="logo-word">torpenguin</span>
       </a>
@@ -49,7 +54,7 @@ const secondary = [
           {c.label}
         </a>
       ))}
-      <a href="/about" class={`primary-nav-link ${isActive('/about') ? 'active' : ''}`}>About</a>
+      <a href="/about" class={`primary-nav-link ${isActive('/about') ? 'active' : ''}`}>เกี่ยวกับเรา</a>
     </div>
   </div>
 </nav>

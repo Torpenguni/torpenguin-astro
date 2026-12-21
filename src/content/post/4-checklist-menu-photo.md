@@ -48,9 +48,4 @@ image: "/imported/img-db2e2e5a1ee7c045.png"
 
 <p>หวังว่า Checklist ถ่ายภาพเมนูให้น่าสั่ง ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับเจ้าของร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ 😊🐧</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><!-- notionvc: a24555f0-2ed5-4c70-89e7-decc7156463f --></p>

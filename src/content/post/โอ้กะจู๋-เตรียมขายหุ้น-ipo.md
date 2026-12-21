@@ -24,11 +24,6 @@ image: "/imported/img-acca11c029aac9cf.jpg"
 
 <p>ปัจจุบัน OKJ มีทุนจดทะเบียน 304.5 ล้านบาท แบ่งเป็นหุ้นสามัญจำนวน 609.0 ล้านหุ้น มูลค่าหุ้นที่ตราไว้ (พาร์) หุ้นละ 0.5 บาท โดยมีทุนที่ออกและเรียกชำระแล้วจำนวน 225.0 ล้านบาท เป็นหุ้นสามัญจำนวน 450.0 ล้านหุ้น</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>???? อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ</strong></p>
 <ul>

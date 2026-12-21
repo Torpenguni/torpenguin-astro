@@ -56,11 +56,6 @@ Map : <a href="https://maps.app.goo.gl/qD5xJ85sWU7jMKpF6" target="_blank" rel="n
 
 </div>
 <div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></p>
 <ul>

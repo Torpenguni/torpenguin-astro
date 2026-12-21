@@ -66,11 +66,6 @@ image: "/imported/img-409b7e9029dec1fd.jpg"
 &#8211; สาขาอุบล ฯ 262 ถ. ชยางกูร ตำบล ในเมือง อำเภอเมืองอุบลราชธานี อุบลราชธานี<br />
 <a href="https://maps.app.goo.gl/Bja1iV5A9U7Pp55Q6" target="_blank" rel="noopener">(แผนที่)</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/cafe-cococano/">Cafe Cococano ร้านกาแฟคิดต่าง โดดเด่นและมีจุดยืน จนลูกค้ากลับมาซื้อซ้ำ</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b9%80%e0%b8%95%e0%b9%89%e0%b8%b2%e0%b8%ab%e0%b8%b9%e0%b9%89%e0%b8%9b%e0%b8%b9%e0%b8%9b%e0%b8%a5%e0%b8%b2/" target="_blank" rel="noopener">น้ำเต้าหู้ปูปลา ร้านน้ำเต้าหู้แนวใหม่ ส่งมอบความสุขในความทรงจำแบบครบเครื่อง</a></p>

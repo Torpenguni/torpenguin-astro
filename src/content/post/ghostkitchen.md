@@ -29,12 +29,6 @@ image: "/imported/img-27433aaddc3caf22.jpg"
 <p><b>6. เข้าร่วมแอปพลิเคชันฟู้ดเดลิเวอรี่:</b><span> ทุกวันนี้มีแอปพลิเคชันมากมายให้เข้าร่วมได้ ก่อนจะตัดสินใจเลือกเข้าร่วมแอปฯ ไหน ต้องไม่ลืมศึกษาข้อมูลและเงื่อนไขให้ละเอียดรอบคอบ</span></p>
 <p><b>หากใครฝันอยากจะเปิดร้านอาหาร แต่ไม่มีทุนเพียงพอสำหรับเช่าที่ เพื่อเปิดหน้าร้าน เชื่อว่า Ghost Kitchen น่าจะเป็นอีกตัวเลือกหนึ่ง ที่น่าสนใจไม่น้อยเลย</b></p>
 <p><a href="https://www.freepik.com/free-photo/professional-stainless-steel-kitchen-design-photo-was-made-restouraunt_26369938.htm#query=restaurant%20kitchen&amp;position=1&amp;from_view=search&amp;track=ais" target="_blank" rel="noopener">Image by fxquadro</a> on Freepik</p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
-</b></span></p>
-<p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
-<p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
-<p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
-<p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 <p><strong>???????? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/self-service/" target="_blank" rel="noopener">บริการแบบ Self-Service ดีหรือไม่ มีประเด็นไหนที่ต้องระวัง</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%9a%e0%b8%b8%e0%b8%9f%e0%b9%80%e0%b8%9f%e0%b9%88%e0%b8%95%e0%b9%8c/" target="_blank" rel="noopener">เคล็ดลับ เปิดร้านบุฟเฟ่ต์ อย่างไรให้ได้กำไร ไม่มีเจ๊ง</a></p>

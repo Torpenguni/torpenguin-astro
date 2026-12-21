@@ -41,11 +41,6 @@ image: "/imported/img-4c348153f733ea5f.jpg"
 
 <p>หวังว่าบทความเกี่ยวกับ เทรนด์ TikTok ครึ่งปี 2024 ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่าน เปิดอินไซต์กินช้อปเที่ยวในไทย ปี 2024 จบแล้ว อ่านอะไรต่อดี?<br />
 </b></p>

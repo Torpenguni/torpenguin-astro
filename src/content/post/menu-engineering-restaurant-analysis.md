@@ -139,11 +139,6 @@ image: "/imported/img-1c3e2be14f9961d3.webp"
 
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><!-- notionvc: b0b9898d-7410-4f72-a34b-a56fc2523515 --></p>
 <p><!-- notionvc: 277096b3-9108-425c-891d-394699c5b81f --></p>
 <p><!-- notionvc: a6c65f36-c342-4f38-afce-cd0dceeff47f --></p>

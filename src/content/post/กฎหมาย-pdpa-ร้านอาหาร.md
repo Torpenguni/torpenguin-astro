@@ -29,11 +29,6 @@ image: "/imported/img-7e72c46c4c3fad44.jpg"
 การรับออเดอร์อาหารออนไลน์ หรือแชตซื้อขายเป็นธุรกรรมที่ทำได้เช่นเดิม ไม่ต้องมีเอกสารยินยอม เนื่องจากการสนทนาจะเกิดขึ้นได้ก็ต่อเมื่อลูกค้าเริ่มทักไปหาร้านค้า ซึ่งเป็นการแสดงถึงความต้องการของลูกค้าก่อนเป็นที่เรียบร้อย</p>
 <p>อย่างไรก็ตาม กฎหมาย PDPA เป็นเรื่องละเอียดอ่อน และยังมีรายละเอียดอีกมากมาย ผู้ประกอบการร้านอาหารควรที่จะศึกษาอย่างละเอียดเพิ่มเติม เพื่อไม่ให้เกิดปัญหาชวนปวดหัวได้ในภายหลัง</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/%e0%b8%99%e0%b8%b1%e0%b8%9a%e0%b8%aa%e0%b8%95%e0%b9%8a%e0%b8%ad%e0%b8%81%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">เคล็ดลับ นับสต๊อกร้านอาหาร และจัดการวัตถุดิบ ทำเป็นเห็นกำไร</a><br />
 <a href="https://torpenguin.com/food-waste/" target="_blank" rel="noopener">สร้างเมนูใหม่กำไรเข้าร้าน ด้วยไอเดีย จัดการ Food Waste สไตล์ตะวันตก</a><strong><br />

@@ -47,13 +47,7 @@ image: "/imported/img-e67d0fdffe4093d3.jpg"
 <p>การลดต้นทุนที่ถูกต้องไม่ใช่การตัดทุกอย่างที่ขวางหน้า แต่คือการ &#8220;บริหารจัดการ&#8221; ให้เกิดประสิทธิภาพสูงสุด หันมาอุดรอยรั่ว จัดการระบบหลังบ้านให้ดี และรักษามาตรฐานของร้านเอาไว้ แบบนี้ถึงจะเป็นการลดต้นทุนที่ยั่งยืน และช่วยให้ร้านของคุณเติบโตต่อไปได้อย่างมั่นคงค่ะ</p>
 
 
-<p>หวังว่าบทความนี้จะเป็นประโยชน์ให้กับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 </div>

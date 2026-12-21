@@ -45,7 +45,6 @@ image: "/imported/img-a3849eb2b52735a2.jpg"
 <p>สิ่งที่เราได้เห็นจากการคุยกับคุณคิวคือ &#8216;ความไม่ยอมแพ้&#8217; ทักษะสำคัญของการเป็นผู้ประกอบการที่ต้องมีเลย เราไม่เห็นความผิดหวังผ่านมุมมองของคุณคิวเลย เมื่อเจออุปสรรคก็แค่หาหนทางใหม่ แล้วคุณคิวทำงานด้วยความจริงใจ เน้นความแตกต่าง มีความสร้างสรรค์ในการทำงาน เราเลยได้เห็นความสำเร็จของร้าน ที่นี่ Basil กะเพราป่า อย่างชัดเจนเช่นทุกวันนี้</p>
 <p><a href="https://fb.watch/hR4pV0gAxO/" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <ul>
 <li><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a></li>
 <li><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a></li>

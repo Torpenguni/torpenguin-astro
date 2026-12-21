@@ -15,12 +15,6 @@ image: "/imported/img-e1ca9ac688c74d66.jpg"
 <p>โดยการซื้อในครั้งนี้ทางไมเนอร์ต้องการที่จะผลักดันทำให้ แบรนด์ “ Sizzler เกิดการเติบโตที่มากขึ้นกว่าเดิม และสามารถขยายสาขาไปทั่วโลก</p>
 <p><a href="https://www.facebook.com/SizzlerThai" target="_blank" rel="noopener">Source</a><br />
 <a href="https://weblink.set.or.th/dat/news/202306/0128NWS270620230825390186T.pdf?fbclid=IwAR2sAom_VOFrbgv4PkxLuaiXdSwclZOmLUzXMinGZDdqNES1jkzefeyJkBg" target="_blank" rel="noopener">Source</a></p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
-</b></span></p>
-<p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
-<p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
-<p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
-<p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 <p>ข่าวสารอื่น ๆ ที่น่าสนใจ</p>
 <p><a href="https://torpenguin.com/ลาแล้ว-สีฟ้า-สยามสแควร์/">สีฟ้า ปิดสาขาสยามสแควร์ ให้บริการถึง 11 ก.ค.นี้</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%99%e0%b8%b4%e0%b8%a3%e0%b8%b2%e0%b8%a8-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b9%84%e0%b8%97%e0%b8%a2-%e0%b8%ae%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b8%81/">จากไทยสู่ฮ่องกง เชฟต้น Le Du เตรียมเปิด ’นิราศ’ ร้านอาหารไทยในต่างประเทศครั้งแรก</a></p>

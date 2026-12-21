@@ -17,12 +17,6 @@ image: "/imported/img-e24ee094ae3487d1.jpg"
 <p>เครดิตภาพ : <a href="https://www.facebook.com/warapornsalapao.th?__cft__%5B0%5D=AZVmV31HeZ-vnze58PWNqH47UnGAlYKyOUYMh5uda4acSsdlUwvPHoW1HReaHfhirAzf57JP1Oirh3_yrFHoZb_5tWOWntU-XyPAqodQis8HHxg26YAdevoeTHvMWf3Gtz4Zu5KypTViN0lOUvEbfyiGWIMQ-gA5d_cO_L_eRxcBGFKgNac3ESQ6PC2NO3vkQ68&amp;__tn__=-UC%2CP-R" target="_blank" rel="noopener">วราภรณ์ ซาลาเปา</a><br />
 <a href="https://www.thairath.co.th/money/economics/thailand_econ/2705414" target="_blank" rel="noopener">Source</a></p>
 
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
-</b></span></p>
-<p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
-<p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
-<p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
-<p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 <p><strong><span><b>???? </b></span>ข่าวสารอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/minor-ซื้อ-sizzler/">Minor เข้าซื้อ Sizzler ทุ่ม 546 ล. พร้อมดันสู่ตลาดโลก</a></p>
 <p><a href="https://torpenguin.com/ลาแล้ว-สีฟ้า-สยามสแควร์/">สีฟ้า ปิดสาขาสยามสแควร์ ให้บริการถึง 11 ก.ค.นี้</a></p>

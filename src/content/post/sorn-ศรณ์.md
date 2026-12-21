@@ -65,11 +65,6 @@ image: "/imported/img-6f89e1f334b1ddb6.png"
 
 <p><a href="https://guide.michelin.com/th/th/article/michelin-guide-ceremony/michelin-guide-thailand-2025?fbclid=IwZXh0bgNhZW0CMTAAAR0FfZp8AMHop3xEwNHOdUv1Ewjve0e34rT2U7QVLX6GXGeVOOkSJ7SCDKk_aem_5hWX7fzfwp7aFkOKiKvEwg" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

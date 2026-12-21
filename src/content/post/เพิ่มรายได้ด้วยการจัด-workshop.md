@@ -45,11 +45,6 @@ image: "/imported/img-a89f2aaf3cbb1825.jpg"
 &#8211; เวิร์กชอปปักผ้า</p>
 <p>เหล่านี้ก็คือทั้งหมดเกี่ยวกับ เพิ่มรายได้ด้วยการจัด Workshop ที่นำมาฝากกันในวันนี้ใด ๆ ก็ตาม กิจกรรมเวิร์กชอปมีค่าใช้จ่าย ดังนั้นอย่าลืมคำนวณตัวเลขดี ๆ นะครับ หวังว่าทั้งหมดนี้จะเป็นประโยชน์กับเพื่อน ๆ นะครับ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </b></p>
 <p><a href="https://torpenguin.com/lonely-marketing/">Lonely Marketing การตลาดที่เน้นกลุ่มคนขี้เหงา ที่จะเป็นกำลังซื้อหลักในอนาคต</a><br />

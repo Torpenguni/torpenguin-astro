@@ -22,11 +22,6 @@ image: "/imported/img-c552f8675fc420c0.jpg"
 <p>สาเหตุหลัก ๆ คือ เราไม่มีความเข้าในอาหารจานนั้น ๆ ดีพอ ไม่รู้ว่าอะไรคือจุดเด่น อะไรคือจุดขาย ทำให้เราไม่รู้ว่าองค์ประกอบไหนในจานที่เราควรให้ความสำคัญเป็นอันดับแรกนั่นเอง ยกตัวอย่างเช่น ร้านเราขายไอศกรีมเจลาโต ที่มีความนุ่มเนียนและเข้มข้น แต่ถ่ายรูปโฟกัสท็อปปิ้งซึ่งใส่โรยหน้าเป็นออฟชั่นให้ลูกค้าแทน ทำให้ลูกค้าที่เห็นภาพ ไม่ได้โฟกัสในจุดเด่นที่เราต้องการขาย แต่กลับไปโฟกัสในส่วนที่เราพรีเซนต์ด้วยภาพถ่าย นั่นเอง</p>
 <p>วันนี้เราแนวคิดในการ ถ่ายภาพอาหาร เพื่อเพิ่ม Value ให้กับ<a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">เมนูอาหาร</a>ในร้านของเรา ด้วยวิธีการง่าย ๆ มาฝากให้ลองไปปรับใช้กันดูค่ะ</p>
 <p>สิ่งที่ต้องระมัดระวังในการจัดการอาหาร ก็คือ ทุกอย่างที่นำมาตกแต่งลงบนจานควรเป็นวัตถุดิบที่กินได้และไม่เป็นอันตรายต่อผู้บริโภค นอกจากนี้ การเลือก ผัก ผลไม้ หรือซอสต่าง ๆ ที่นำมาตกแต่งลงบนจานอาหาร จะต้อง ช่วยชูรสชาติของอาหารจานหลักให้อร่อยยิ่งขึ้นอีกด้วย</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
 <ul>
 <li><a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร</a></li>

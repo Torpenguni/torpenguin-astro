@@ -29,12 +29,6 @@ image: "/imported/img-738725e807eea5b9.jpg"
 <a href="https://play.google.com/store/apps/details?id=com.instagram.barcelona&amp;pli=1&amp;fbclid=IwAR1hzw_kL-ncqwSSasfrRZjyL4UHzhW99bLl74FvBDqoTO99WqQBsw-Rg-c" target="_blank" rel="noopener">Androiod</a></p>
 <p>#Torpenguin #ต่อเพนกวิน</p>
 
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
-</b></span></p>
-<p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
-<p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
-<p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
-<p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 <p><strong><span><b>???? </b></span>ข่าวสารอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/meta-launch-threads/">‘ Threads ‘ ของใหม่ (ที่ไม่ใหม่) จาก Meta เตรียมเปิดตัว 6 ก.ค. นี้</a><br />
 <a href="https://torpenguin.com/ซาลาเปาวราภรณ์-boi/">ซาลาเปาวราภรณ์ ทุ่ม 571 ลบ. ยื่นขอ BOI เป็นครั้งแรก</a><br />

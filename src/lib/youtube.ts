@@ -1,4 +1,4 @@
-// Build-time fetch of the TorPenguin YouTube channel feed, with Shorts removed.
+// Build-time fetch of the Torpenguin YouTube channel feed, with Shorts removed.
 // Source: the channel RSS feed (no API key). Shorts are detected by the
 // /shorts/{id} redirect behaviour: a Short returns 200, a long video 3xx.
 // Result is memoised so multiple pages in one build share a single fetch, and

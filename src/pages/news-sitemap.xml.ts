@@ -22,7 +22,7 @@ export const GET: APIRoute = async () => {
     <loc>${SITE}/${p.category}/${p.slug}</loc>
     <news:news>
       <news:publication>
-        <news:name>TorPenguin</news:name>
+        <news:name>Torpenguin</news:name>
         <news:language>th</news:language>
       </news:publication>
       <news:publication_date>${p.publishedAt.toISOString()}</news:publication_date>

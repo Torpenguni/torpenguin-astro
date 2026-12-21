@@ -50,13 +50,7 @@ image: "/imported/img-619f6019d4757eb6.webp"
 <p>บทเรียนสำคัญสำหรับเจ้าของร้านอาหารคือ การมียอดขายสูงไม่ได้การันตีความมั่นคงของธุรกิจเสมอไป อย่าหลงระเริงกับตัวเลขยอดโอนที่เข้าบัญชีในทุกวัน เพราะนั่นไม่ใช่เงินของคุณทั้งหมด สิ่งที่สำคัญที่สุดคือการหันกลับมาตรวจสอบรอยรั่วหลังบ้านให้ไว เพื่อให้ยอดขายที่เหนื่อยทำมานั้นกลายเป็นกำไรในบัญชีอย่างแท้จริงค่ะ</p>
 
 
-<p>หวังว่าบทความนี้จะเป็นประโยชน์ให้กับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 </div>

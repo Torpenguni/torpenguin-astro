@@ -43,11 +43,6 @@ updatedAt: 2025-06-18T12:01:46
 
 <p><span>เพราะสุดท้ายแล้วการเขียนแผนธุรกิจก็คือการตกตะกอนทางความคิด ที่สรุปย่อออกมาให้กระชับที่สุดเพื่อให้ทุกคนในทีมมองเห็นเป้าหมายของร้านชัดเจนที่สุด และมองไปในทางเดียวกัน เพื่อให้กลายเป็นจุดเริ่มต้นของการทำธุรกิจ</span><span>ในที่สุดนั่นเอง</span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>????</strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

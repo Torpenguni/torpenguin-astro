@@ -21,11 +21,6 @@ image: "/imported/img-18d3b92e9e3b7b4e.png"
 
 <figure aria-describedby="caption-attachment-9285"><img loading="lazy" decoding="async" src="/imported/img-243d31867178b0ba.jpg" alt="Shake Shack x เชฟแพม" width="640" height="427" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-243d31867178b0ba.jpg 1024w, https://torpenguin.com/wp-content/uploads/2025/05/496152939_698004869849004_8283122383547165712_n-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2025/05/496152939_698004869849004_8283122383547165712_n-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2025/05/496152939_698004869849004_8283122383547165712_n-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2025/05/496152939_698004869849004_8283122383547165712_n-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2025/05/496152939_698004869849004_8283122383547165712_n-681x454.jpg 681w, https://torpenguin.com/wp-content/uploads/2025/05/496152939_698004869849004_8283122383547165712_n.jpg 1440w" sizes="(max-width: 640px) 100vw, 640px" /><figcaption>รูปจาก Shake Shack Thailand</figcaption></figure>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? ข่าวอื่น ๆ ที่น่าสนใจ</strong></b></p>
 <ul>

@@ -60,12 +60,6 @@ image: "/imported/img-404e0d06681d2236.png"
 <p>ฝากติดตาม Cook วงใน และ Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
 
 
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
-</b></span></p>
-<p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a><br />
-</span><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a><br />
-</span><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 
 <p><strong>???????? อ่านบทความ Cookวงใน อะไรต่อดี?</strong></p>
 <ul>

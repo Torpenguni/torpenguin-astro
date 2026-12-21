@@ -35,11 +35,6 @@ image: "/imported/img-f72824313b0d88ce.jpg"
 </ul>
 <p>นี่ก็เป็น 5 ขั้นตอนง่าย ๆ ในการล้างทำความสะอาดเครื่องดูควัน ซึ่งสามารถใช้ได้กับเครื่องดูดควันทุกประเภท ทั้งเครื่องดูดควันขนาดใหญ่ในร้านอาหารรวมถึงเครื่องดูควันขนาดเล็กในบ้าน และควรหมั่นทำความสะอาดบ่อย ๆ เพื่อป้องกันคราบสกปรกฝังแน่นทำให้ล้างทำความสะอาดยาก อีกทั้งการทำความสะอาดบ่อย ๆ ยังช่วยยืดอายุการใช้งานของเครื่องดูดควันให้ใช้ได้นานยิ่งขึ้นอีกด้วย</p>
 <div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
 <ul>
 <li><a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร</a></li>

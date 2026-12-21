@@ -103,11 +103,6 @@ image: "/imported/img-69a66e0b8385f96e.webp"
 
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์กับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><!-- notionvc: 44a4f360-c10a-482f-bd6d-e147b38eb8fc --></p>
 <p><!-- notionvc: 7fd48715-4134-41f7-9cbb-4b3f4fe9cb73 --></p>
 <p><!-- notionvc: afc7afef-4ded-4382-8835-920379ddf8eb --></p>

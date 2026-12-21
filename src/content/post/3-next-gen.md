@@ -37,9 +37,4 @@ image: "/imported/img-5bad4ff64cbc5b16.png"
 
 <p>หวังว่า <a href="https://torpenguin.com/category/casestudy/">Case Study</a> ของทายาทรุ่นที่สอง ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่กำลังจะรับช่วงต่อธุรกิจจากที่บ้านทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊🐧</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><!-- notionvc: 0715d02f-e3d4-4489-9a1b-b17c34a37187 --></p>

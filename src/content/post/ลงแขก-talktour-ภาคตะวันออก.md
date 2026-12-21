@@ -77,11 +77,6 @@ Map : <a href="https://maps.app.goo.gl/nxbYVJU66g1weZJC8" target="_blank" rel="n
 <div>
 
 <div></div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></p>
 <h2><a href="https://torpenguin.com/%e0%b8%9a%e0%b8%b4%e0%b8%9a-%e0%b8%81%e0%b8%b9%e0%b8%a3%e0%b9%8c%e0%b8%a1%e0%b8%ad%e0%b8%87%e0%b8%94%e0%b9%8c-2025/">ประกาศแล้ว! ร้านที่ได้คว้า ‘บิบ กูร์มองด์’ ใน ‘มิชลิน ไกด์’ ประเทศไทย ประจำปี 2025</a></h2>

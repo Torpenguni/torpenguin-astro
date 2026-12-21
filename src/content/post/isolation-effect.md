@@ -21,14 +21,8 @@ image: "/imported/img-3182d07a82bb9a6b.jpg"
 
 <p>ซึ่งร้านอาหารอย่างเราก็สามารถนำหลักการนี้มาใช้ได้ในหลายๆ แง่มุมของการทำร้านเลย อย่างเช่น การทำเมนู อยากให้เมนูไหนขายออกบ่อยๆ ลองปรับให้รูปเมนูนั้นโดดเด่นขึ้นกว่าเมนูอื่นๆ มีหลายวิธีเลยเช่น ง่ายสุดคือขยายให้ใหญ่กว่ารูปอื่น หรือจะลองใส่กรอบเมนู Recommended เมนูแนะนำ เป็นต้น</p>
 
-<p>หวังว่าบทความนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

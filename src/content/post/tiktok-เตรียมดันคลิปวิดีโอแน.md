@@ -19,11 +19,6 @@ image: "/imported/img-e8dd8696365e2012.png"
 <p><a href="https://www.socialmediatoday.com/.../tiktok-is.../705914/" target="_blank" rel="noopener">Source</a></p>
 <p>#Torpenguin #ต่อเพนกวิน #เทรนด์tiktok #tiktok</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong></p>

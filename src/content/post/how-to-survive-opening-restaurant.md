@@ -39,13 +39,7 @@ image: "/imported/img-7e02ca6475671392.jpg"
 <p>กระแสเงินสดคือหัวใจสำคัญที่สุดของการทำธุรกิจ เก็บเงินไว้เป็นสายป่านต่อลมหายใจให้ร้านดีกว่าค่ะ ก่อนจะควักเงินลงทุนจ่ายค่าอะไรก็ตาม ลองทบทวนและถามตัวเองว่า <b>&#8220;สิ่งนี้มันช่วยให้เราขายของได้จริงไหม?&#8221;</b></p>
 <p>ถ้าคำตอบคือ &#8220;ไม่&#8221; หรือ &#8220;ยังไม่ชัวร์&#8221; ให้เบรกตัวเองไว้ก่อนเลยค่ะ</p>
 <p>เพราะสุดท้ายแล้ว เกมของธุรกิจ คนชนะไม่ใช่คนที่จ่ายหนักที่สุดตอนเริ่มต้น แต่คือคนที่ยืนระยะได้นานที่สุดจนกว่าร้านจะติดตลาดต่างหาก</p>
-<p>หวังว่าบทความนี้จะเป็นประโยชน์ให้กับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 </div>

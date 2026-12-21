@@ -36,11 +36,6 @@ Map : <a href="https://maps.app.goo.gl/gUPApfYhS7scx3hF8?g_st=ic" target="_blank
 ผู้ที่ได้รับคัดเลือกเข้าร่วมงานจะมีทีมงานติดต่อไปทางเบอร์โทรศัพท์และอีเมลที่ท่านได้ลงทะเบียนไว้</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</p>
-<p></strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>???? อ่านข่าวสารอื่น ๆ ที่น่าสนใจต่อ</strong></p>
 <p><a href="https://torpenguin.com/thailand-restaurant-conference-2024-3/">เปิดขายบัตรแล้ว! “Thailand Restaurant Conference 2024 : เล็กฟัดใหญ่”</a><br />

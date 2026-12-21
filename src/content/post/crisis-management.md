@@ -57,11 +57,6 @@ image: "/imported/img-1d2a428f07775d43.png"
 <div></div>
 <div></div>
 <div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <p><a href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b8%84%e0%b8%a3%e0%b8%b1%e0%b8%a7%e0%b8%81%e0%b8%a5%e0%b8%b2%e0%b8%87/">ทำครัวกลาง ดียังไง ระบบครัวที่คนอยากขยายสาขา หรือ ขายแฟรนไชส์ต้องรู้</a></p>

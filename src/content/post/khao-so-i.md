@@ -36,11 +36,6 @@ updatedAt: 2026-02-26T15:17:12
 </span><b><br />
 “ความซื่อสัตย์สำคัญมาก นอกจากลูกค้าแล้ว ต้องซื่อสัตย์กับตัวเองด้วยว่าในความตั้งใจที่เราใส่ไป ต้องรู้ว่ามันเพียงพอแล้วจริงๆ นะ กับราคาที่เราจะใส่ ในโลกนี้ไม่มีของถูกหรือแพงครับ มีแค่ของสมราคากับไม่สมราคา และผมเชื่อว่าอาหารของผม เซอร์วิสของผม เป็นของที่สมราคา”</b><span> เจ้าของร้านข้าวซอยที่กลายเป็นจุดเช็กอินสุดฮิตในเชียงใหม่ในตอนนี้ฝากทิ้งท้าย</span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
 <ul>

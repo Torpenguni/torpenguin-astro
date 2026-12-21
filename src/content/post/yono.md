@@ -39,14 +39,8 @@ image: "/imported/img-cfff6696c8c8a31e.png"
 <p>เทรนด์นี้คือกระแสใหม่ที่เน้นการเลือกสิ่งที่คุ้มค่าและมีคุณภาพมากกว่าการเลือกสิ่งที่หรูหราหรือฟุ่มเฟือย และนั่นส่งผลต่อธุรกิจร้านอาหารของเราอย่างแน่นอน หากเรามองหาวิธีในการตอบสนองความต้องการของลูกค้าที่ต้องการความคุ้มค่า ก็จะสามารถดึงดูดลูกค้ารุ่นใหม่ที่มองหาอาหารอร่อยในราคาที่สมเหตุสมผล<!-- notionvc: 99fd18ea-3ede-4fee-b0eb-5ed238364203 --></p>
 <p>การปรับตัวให้เข้ากับเทรนด์นี้ไม่ยาก เพียงแค่เรามีการวางแผนเมนู คำนึงถึงประสบการณ์ของลูกค้า และหาวิธีที่จะทำให้ร้านอาหารของเรา “คุ้มค่า” และ “น่าไป” สำหรับลูกค้า ไม่ว่าจะด้วยราคา หรือบริการที่ดี<!-- notionvc: f117e4d0-318a-44c6-9614-eae50bcbb762 --></p>
 
-<p>หวังว่าบทความนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

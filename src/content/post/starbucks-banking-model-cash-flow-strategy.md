@@ -59,13 +59,7 @@ image: "/imported/img-dc2f08e1e8056885.webp"
 <p>ประเด็นสำคัญคือการเข้าใจว่า <b>‘Cash Flow is King’</b> ธุรกิจร้านอาหารที่ยั่งยืนไม่ได้วัดกันที่รสชาติเพียงอย่างเดียว แต่วัดกันที่ใคร<a href="https://torpenguin.com/%e0%b8%81%e0%b8%b3%e0%b9%84%e0%b8%a3%e0%b9%80%e0%b8%a2%e0%b8%ad%e0%b8%b0-%e0%b8%81%e0%b9%87%e0%b9%80%e0%b8%88%e0%b9%8a%e0%b8%87%e0%b9%84%e0%b8%94%e0%b9%89/">บริหารกระแสเงินสด</a>ได้เก่งกว่ากัน การดึงเงินมาไว้ในมือให้เร็วที่สุด หรือการให้ลูกค้า ‘จ่ายก่อน’ คือการสร้างแต้มต่อทางการเงินที่ทรงพลังที่สุดค่ะ</p>
 
 
-<p>หวังว่าบทความนี้จะเป็นประโยชน์ให้กับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 </div>

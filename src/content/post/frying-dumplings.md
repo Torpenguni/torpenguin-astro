@@ -24,11 +24,6 @@ image: "/imported/img-ece800925f7cad70.jpg"
 <p><strong># เทคนิคทอดแป้งเกี๊ยว</strong><br />
 การเลือกใช้น้ำมันในการทอดมีส่วนสำคัญที่ทำให้เกี๊ยวทอดมี<a href="https://torpenguin.com/fried-garlic-cooking/" target="_blank" rel="noopener">ความกรอบ</a> โดยเลือกใช้น้ำมันที่มีจุดเกิดควันสูงอย่างน้ำมันปาล์ม น้ำมันรำข้าว และต้องรอให้น้ำมันร้อนจากนั้นจึงลดไฟลงปานกลาง ก่อนใส่เกี๊ยวลงทอด ก็จะทำให้คงความกรอบได้นานยิ่งขึ้นนั่นเอง</p>
 <p>ดังนั้นเวลาที่เราเลือกซื้อแผ่นเกี๊ยว ควรเลือกซื้อให้ถูกประเภท ถ้าจะทอดเก็บไว้ปริมาณมาก ๆ ต้องรอให้เกี๊ยวทอดเย็นสนิทก่อนเก็บในกล่องที่มีฝาปิดสนิท และใส่ซองกันชื้นลงในกล่องก็จะทำให้สามารถเก็บได้นานยิ่งขึ้นอีกด้วย</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
 <ul>
 <li><a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร</a></li>

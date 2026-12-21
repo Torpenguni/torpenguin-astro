@@ -64,11 +64,6 @@ image: "/imported/img-057cb1000ac22e86.jpg"
 
 <p>อย่างที่บอกว่า วัตถุดิบ คือส่วนที่มีเปอร์เซ็นต์ต้นทุนสูงที่สุดของร้านอาหาร และมีโอกาสเกิดความผิดพลาดจากช่องโหว่ที่เจ้าของร้านอาจมองข้ามไปได้ง่ายมาก เพราะฉะนั้น เจ้าของร้านควรให้ความสำคัญในเรื่องระบบการจัดการวัตถุดิบอย่างรอบคอบ เพื่อที่จะได้ไม่ต้องแบกภาระต้นทุนที่สูงขึ้น จนส่งผลเสีบร้ายแรงกับร้านของคุณ</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><strong>📌 อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/%e0%b8%81%e0%b8%8e%e0%b8%ab%e0%b8%a1%e0%b8%b2%e0%b8%a2-pdpa-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">กฎหมาย PDPA ร้านอาหาร ที่ผู้ประกอบการต้องรู้</a><br />
 <a href="https://torpenguin.com/%e0%b8%99%e0%b8%b1%e0%b8%9a%e0%b8%aa%e0%b8%95%e0%b9%8a%e0%b8%ad%e0%b8%81%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">เคล็ดลับ นับสต๊อกร้านอาหาร และจัดการวัตถุดิบ ทำเป็นเห็นกำไร</a><br />

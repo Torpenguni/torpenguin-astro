@@ -38,11 +38,6 @@ image: "/imported/img-33aa6bd65fb596bc.jpg"
 <p>แป้งชนิดนี้ เมื่อเวลาเราต้องการทำให้ขึ้นฟู เราจะต้องใช้ยีสต์ หรือแป้งเชื้อ (ไม่สามารถใช้ผงฟู หรือ เบคกิ้งโซดาได้) จึงเหมาะสำหรับการทำขนมปัง พิซซ่า เดนนิสเพสตรี้ ปาท่องโก๋</p>
 <p><strong>Tips :</strong> ปริมาณโปรตีนในแป้ง หรือที่เรียกว่ากลูเต็น (Gluten) จะเป็นสิ่งที่ช่วยให้ขนมของเรามีความเหนียวและนุ่ม เช่น เราต้องการทำขนมปังซึ่งมีทั้งความนุ่มและความเหนียวสูง เราก็จะใช้แป้งที่มีปริมาณกลูเต็นมาก ๆ ค่ะ</p>
 <p>การเลือกแป้งสาลีให้ถูกต้องตามประเภทของขนมคือหัวใจสำคัญ เพราะแป้งแต่ละชนิดมีปริมาณโปรตีนไม่เท่ากัน ส่งผลต่อเนื้อสัมผัสและโครงสร้างขนมโดยตรง ลองสังเกตฉลากแป้งก่อนเลือกซื้อด้วยนะคะ</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
 <ul>
 <li><a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร</a></li>

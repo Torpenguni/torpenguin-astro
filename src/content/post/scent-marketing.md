@@ -18,11 +18,6 @@ image: "/imported/img-bb4af4ee8c9e9cbb.jpg"
 <p>ดังนั้น ‘กลิ่น’ จึงเป็นกลยุทธ์ที่สำคัญมากในการสร้างความประทับใจกับลูกค้า และการสร้างประสบการณ์ที่ทำให้ลูกค้าจำร้านของเราได้</p>
 <p>อีกหนึ่งตัวอย่างเรื่องความสำคัญของกลิ่น เป็นเหตุการณ์ที่เราไปใช้บริการในร้านอาหารแห่งหนึ่งซึ่งมีดีไซน์ร้านดีมาก ตั้งอยู่ในทำเลที่ดี มีการทำ CI และอาหารหน้าตาน่าทาน แต่กลิ่นภายในร้านเป็นกลิ่นท่อระบายน้ำ ทำให้ประสบการณ์การใช้บริการในวันนั้นติดลบทันที เพราะการได้กลิ่นเชื่อมโยงกับสมองส่วนความรู้สึกโดยตรง และกลิ่นท่อระบายน้ำ ก็เป็นกลิ่นที่ทำให้คนส่วนมากรู้สึกติดลบ</p>
 <p>ฉะนั้นอย่าลืมให้ความสำคัญกับกลิ่นในร้านด้วยนะครับ อย่าให้ทุกอย่างที่เราเตรียมมา ต้องมาเสียเพราะกลิ่น หวังว่าจะเป็นประโยชน์กับทุกคนนะครับ</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b><b><br />
 </b><a href="https://torpenguin.com/%e0%b9%80%e0%b8%84%e0%b8%a5%e0%b9%87%e0%b8%94%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%97%e0%b8%b3%e0%b9%81%e0%b8%9a%e0%b8%a3%e0%b8%99%e0%b8%94%e0%b9%8c/">เคล็ดลับการทำแบรนด์ ด้วยการเล่นกับอารมณ์ลูกค้า</a><br />
 <a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b5%e0%b9%81%e0%b8%ab%e0%b9%88%e0%b8%87%e0%b8%9b%e0%b8%b5-2024/">สีแห่งปี 2024 จาก Pantone ‘สี Peach Fuzz’ ผู้ประกอบการใช้ประโยชน์อะไรได้บ้าง</a><br />

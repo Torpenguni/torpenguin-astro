@@ -40,13 +40,7 @@ image: "/imported/img-dc7cd10825a7a34a.jpg"
 <p>‘ระบบที่ดี’ ไม่ใช่สิ่งที่สร้างเสร็จภายในวันเดียว มันอาจใช้เวลาเป็นปีในการบ่มเพาะและปรับปรุง แต่การเริ่มต้นทำระบบตั้งแต่วันนี้ คือการวางรากฐานที่แข็งแกร่งที่สุด เพื่อให้ร้านของคุณไม่ได้เป็นแค่ร้านอาหารที่อร่อย แต่เป็น ‘ธุรกิจที่ยั่งยืน’ อย่างแท้จริงค่ะ</p>
 
 
-<p>หวังว่าบทความนี้จะเป็นประโยชน์ให้กับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 </div>

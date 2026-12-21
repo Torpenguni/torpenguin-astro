@@ -57,11 +57,6 @@ image: "/imported/img-9791ca7fb1bdeb9c.png"
 <p>ยิ่งเราสามารถนำ Data ของร้านอาหาร ออกมาได้เยอะเท่าไหร่ ก็จะยิ่งช่วยเพิ่มโอกาสให้กับธุรกิจของคุณได้ดีมากยิ่งขึ้นเท่านั้น อย่าปล่อยวัตถุดิบดี ๆ ให้มันเสียไปอย่างเปล่าประโยชน์<!-- notionvc: d507762c-ddaf-43cc-8447-b5a66ab526b0 --></p>
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

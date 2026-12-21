@@ -15,11 +15,6 @@ image: "/imported/img-39bf9d781518a1b6.jpg"
 <p>โดย ‘ชิ้นโบแดง’ พร้อมยกระดับหมูกระทะให้พรีเมียม ด้วยการย่างบนเตาถ่าน มาพร้อมกระทะสีทองแดง อุปกรณ์ท่อดูดควัน เซ็ตเมนูหมูกระทะและน้ำจิ้ม ที่เสิร์ฟในรูปแบบ a la carte พร้อมเปิดสาขาแรกแล้วที่ชั้น 6 เอ็มควอเทียร์ ใครอยากไปลองหมูกระทะร้านใหม่จาก iberry Group อย่าพลาดกันนะครับ</p>
 <p><a href="https://www.brandbuffet.in.th/2023/05/chinbodang-thai-charcoal-bbq-will-open-on-12-june-2023/" target="_blank" rel="nofollow noopener noreferrer ugc">Source</a></p>
 <p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/%e0%b8%81%e0%b8%8e%e0%b8%ab%e0%b8%a1%e0%b8%b2%e0%b8%a2-pdpa-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">กฎหมาย PDPA ร้านอาหาร ที่ผู้ประกอบการต้องรู้</a><br />
 <a href="https://torpenguin.com/%e0%b8%99%e0%b8%b1%e0%b8%9a%e0%b8%aa%e0%b8%95%e0%b9%8a%e0%b8%ad%e0%b8%81%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">เคล็ดลับ นับสต๊อกร้านอาหาร และจัดการวัตถุดิบ ทำเป็นเห็นกำไร</a><br />

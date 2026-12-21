@@ -34,10 +34,6 @@ McDonald&#8217;s จะมีตารางทำความสะอาดป
 <p>ต้องบอกว่า <strong>QSC</strong> ทั้ง 3 สิ่งนี้ทำให้เกิด V Value หรือ คุณค่า คุณค่าทั้งกับตัวเอง กับร้าน กับลูกค้า ถ้าตอบสนองความต้องการของลูกค้าได้เกินกว่าที่ลูกค้าคาดหวัง ไม่ว่าจะเป็นเรื่องของคุณภาพ ความสะอาด การบริการ เราก็จะอยู่ในใจของลูกค้า นั่นคือ Value ที่เราจะได้รับนั่นเอง</p>
 <p>พูดได้เต็มปากเลยว่าร้านอาหารทุกร้านจำเป็นต้องมี วิธีบริหารคน ที่ดีซึ่งหนึ่งในนั้นก็คือการ Training ไม่อย่างนั้น คุณจะโตได้ยังไงถ้าคุณวัดผลอะไรต่อมิอะไรไม่ได้เลย คุณจะขยายสาขาได้ยังไงโดยไม่มีแนวทางให้พนักงานทำงาน ใช่มั้ยครับ ระบบ Training พนักงาน สำคัญมากกว่าที่เราคิด เป็นจุดเริ่มต้นของทุก ๆ อย่าง ไม่ว่าจะเป็นเรื่องของระบบระเบียบ ไปจนถึงเรื่องของสโคปงาน การปกครอง และแนวทางที่จะรักษาพนักงานให้อยู่กับเราได้นาน ๆ นั่นเอง</p>
 <p>ขอบคุณภาพ : wikimedia commons</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong><br />
-<a href="https://www.facebook.com/TORPENGUIN" target="_blank" rel="noopener">Facebook : Torpenguin &#8211; ผู้ชายขายบริการ</a><br />
-<a href="https://torpenguin.com/" target="_blank" rel="noopener">Website : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/" target="_blank" rel="noopener">Instargram : torpenguin</a></p>
 <p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/sushiro/" target="_blank" rel="noopener">คิดแบบ Sushiro ร้านซูชิสายพานที่ใช้ทุกอย่างในร้านเก็บข้อมูลลูกค้า ยันทำคอนเทนต์</a><br />
 <a href="https://torpenguin.com/luckys-hungry/" target="_blank" rel="noopener">Lucky’s Hungry ข้าวผัดอเมริกันบนเดลิเวอรี ที่ไม่ได้ใช้แค่ “โชค” เป็นส่วนประกอบ</a><br />

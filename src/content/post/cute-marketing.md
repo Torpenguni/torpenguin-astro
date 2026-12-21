@@ -32,11 +32,6 @@ image: "/imported/img-1b8119ac1399ca5b.png"
 
 <p><a href="https://medium.com/@sofianna/the-science-behind-cute-in-marketing-3b7b2babe5d5" target="_blank" rel="noopener">Source1</a> <a href="https://blog.vmgstudios.com/the-power-of-cute-in-marketing?fbclid=IwAR3syPrCHxqneNTfnhOFW5fWjUiclrhwV5eFDEmDYzenaApK2Mb8ptqdE78" target="_blank" rel="noopener">Source2</a> <a href="https://www.marketthink.co/14831" target="_blank" rel="noopener">Source3</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

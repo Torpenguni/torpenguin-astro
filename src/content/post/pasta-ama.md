@@ -45,11 +45,6 @@ image: "/imported/img-0d21434b9a502177.jpg"
 
 <p>จากการได้พูดคุยกับคุณจีแล้ว ผมว่าเราได้ไอเดียในการทำ Cloud Kitchen เพิ่มมากขึ้น และได้เห็นการบริหารร้านอาหารที่น่าสนใจจากคุณจีเยอะเลยทีเดียวนะครับ ซึ่งหวังว่าทุกคนจะลองนำไปปรับใช้กับธุรกิจของตัวเองกันนะครับ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/%e0%b9%81%e0%b8%a1%e0%b9%88%e0%b9%80%e0%b8%9e%e0%b9%87%e0%b8%8d%e0%b8%8b%e0%b8%b5%e0%b8%9f%e0%b8%b9%e0%b9%8a%e0%b8%94-maepenseafood/">แม่เพ็ญซีฟู๊ด จากเงินแค่ 2 พัน สู่ร้านซีฟูดเจ้าดังในเชียงใหม่ ที่ใคร ๆ ก็รู้จัก</a></p>
 <p><a href="https://torpenguin.com/office-of-fish/">Office of Fish โอมากะเสะในเชียงใหม่ กับแนวคิดทะลายกรอบรสชาติด้วยปลา Dry aged</a></p>

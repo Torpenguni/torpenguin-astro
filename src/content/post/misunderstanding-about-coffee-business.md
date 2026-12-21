@@ -61,8 +61,3 @@ image: "/imported/img-45c89737b3d6dde2.webp"
 <p>อย่ากลัวและสูญเสียความมั่นใจที่จะโปรโมทร้านของให้เป็นที่รู้จัก แม้เราอาจจะไม่เคยทำธุรกิจมาก่อน แต่ขอให้ทุกคนมีทัศนคติที่ดีอยู่เสมอ และมองให้เป็นเรื่องท้าทายมากกว่าปัญหาที่ได้พบเจอ</p>
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>

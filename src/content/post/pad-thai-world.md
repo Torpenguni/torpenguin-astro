@@ -54,11 +54,6 @@ image: "/imported/img-bd31eafaa7d51e7f.png"
 
 <p>แม้ในตอนนี้คงยังไม่สามารถสรุปได้ว่า Pad Thai World นั้นประสบความสำเร็จอย่างที่พี่ธามม์ตั้งใจไว้ แต่อย่างน้อยก็เป็นข้อพิสูจน์ได้อย่างนึงแล้วว่าร้านอาหารไทยสามารถทำระบบเพื่อขยายสาขาได้จริง หวังว่าเรื่องราวของพี่ธามม์จะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะคะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

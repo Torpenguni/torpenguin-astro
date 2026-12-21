@@ -47,11 +47,6 @@ image: "/imported/img-a88c63512be1247b.jpg"
 <p><span>หรือหากไม่มีรายการ TV Championship ปัจจุบันนี้เราจะเห็น Nakatanidou มักจะเป็นไวรัลอยู่บน TikTok แทน โดยเฉพาะการโชว์ทุบแป้งสุดว้าวซึ่งเป็นส่วนสำคัญที่ทำให้คนหยุดดูวิดีโอของ Creator ที่เดินทางมาถ่ายร้านและเป็นส่วนสำคัญที่ทำให้คนอยากเดินทางไปดูโชว์ด้วยตัวเอง</span></p>
 <p><span>ท้ายที่สุดไม่ว่าขั้นตอนการทำหรือกลยุทธ์จะว้าวแค่ไหน แต่ถ้าสินค้ายังไม่ได้ลูกค้าจะมาหาเราเพียงครั้งเดียว ฉะนั้น Product ยังสำคัญที่สุดเสมอนะครับ</span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><span><strong>???? </strong>อ้างอิง </span></p>
 <p><a href="https://jal.japantravel.com/nara/mochi-pounding-at-nakatanidou/20313" target="_blank" rel="noopener"><span>https://jal.japantravel.com/nara/mochi-pounding-at-nakatanidou/20313</span></a><br />
 <a href="https://youtu.be/bX0A0-fA1U0?si=ZZNucvA49buJvkBK" target="_blank" rel="noopener"><span>https://youtu.be/bX0A0-fA1U0?si=ZZNucvA49buJvkBK</span><span><br />

@@ -48,8 +48,3 @@ image: "/imported/img-b1e0eb062c4a5e67.webp"
 <p>
 <p>หวังว่า<a href="https://torpenguin.com/category/interview/">บทสัมภาษณ์</a> และเรื่องราวของ <strong>Guss </strong>ที่นำมาฝากกันในวันนี้ จะมอบแรงบันดาลใจให้กับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>

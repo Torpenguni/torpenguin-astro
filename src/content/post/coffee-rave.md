@@ -68,8 +68,3 @@ image: "/imported/img-9bb6172b18e53fe4.webp"
 <p><br />นี่คือโอกาสของผู้ประกอบการร้านอาหารและคาเฟ่ ที่จะเปลี่ยนร้านให้เป็น <strong>พื้นที่ประสบการณ์</strong> และผูกลูกค้าไว้กับแบรนด์ในระยะยาวค่ะ</p>
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊🐧</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener noreferrer">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener noreferrer">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener noreferrer">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener noreferrer">Youtube : Torpenguin</a></p>

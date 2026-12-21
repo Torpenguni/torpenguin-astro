@@ -33,11 +33,6 @@ image: "/imported/img-51a35eab04019208.jpg"
 <li>ครีมเทียมข้นจืดทำมาจากไขมันปาล์ม และครีมเทียม ซึ่งถ้าเทียบคุณค่าทาง<a href="https://torpenguin.com/food-photography-tips/" target="_blank" rel="noopener">อาหาร</a> นมข้นจืดจะมีประโยชน์มากกว่าครีมเทียมข้นจืดอย่างแน่นอน ดังนั้นก่อนเลือกซื้อและทำสูตรในร้านอาหาร ให้อ่านฉลากสินค้าให้ดี ว่าแท้จริงแล้วนมที่เราใช้ คือนมข้นจืด หรือครีมเทียมข้นจืดกันแน่</li>
 </ul>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
 <ul>
 <li><a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร</a></li>

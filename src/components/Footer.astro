@@ -1,5 +1,9 @@
 ---
-import { categories } from '../data/categories';
+import { categories as allCategories } from '../data/categories';
+import { getAllPosts } from '../lib/content';
+
+const used = new Set((await getAllPosts()).map((p) => p.category));
+const categories = allCategories.filter((c) => used.has(c.slug));
 
 const currentYear = new Date().getFullYear();
 const YOUTUBE = 'https://www.youtube.com/@torpenguin';
@@ -74,7 +78,7 @@ const channelLinks = [
     </div>
 
     <div class="tp-footer-bottom">
-      <div>© {currentYear} TorPenguin</div>
+      <div>© {currentYear} Torpenguin</div>
       <div class="tp-footer-mini">
         <a href="/privacy">ความเป็นส่วนตัว</a>
         <span class="sep">·</span>

@@ -94,9 +94,4 @@ image: "/imported/img-8e7c8eabcf025011.webp"
 
 <p>ทั้งหมดนี้คือ 7 องค์ประกอบช่วยสร้าง Brand Love Framework สร้างรักแท้ให้เกิดขึ้นจริงกับแบรนด์ ด้วย “PEETI PURPOSEFUL BUSINESS MODEL” จาก PEETI PR รับรองได้ว่าถ้าเจ้าของแบรนด์นำ Model นี้ไปใช้นอกจากจะเพิ่มคุณค่าให้กับแบรนด์ตัวเองแล้ว ยังจะทำให้มีลูกค้ารักแบรนด์เรามากขึ้นอย่างแน่นอน เพราะอย่าลืมว่าในยุคนี้ แค่อร่อยอย่างเดียวอาจไม่เพียงพอแล้วสำหรับธุรกิจร้านอาหาร</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><!-- notionvc: 4efa4ac1-8164-40a0-ab71-7dd9a7d971e5 --></p>

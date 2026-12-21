@@ -58,11 +58,6 @@ image: "/imported/img-2258ec7ab940dce0.png"
 <p>การวางแผน ลงมือทำ และไม่ปล่อยโอกาสไป ถือเป็นการเปิดประตูสู่ความสำเร็จ อีกทั้งยังนำพาความก้าวหน้ามาสู่แบรนด์ได้ หวังว่าเรื่องราวของ Shinkanzen จะเป็นแรงบันดาลใจให้กับทุกคนนะคะ ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะคะ</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

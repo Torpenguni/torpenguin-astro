@@ -16,12 +16,6 @@ image: "/imported/img-36b0e4c85423e23d.jpg"
 <p>&#8220;หากเปรียบเทียบ ว่า Fran’s คือลูกชายชาวฝรั่ง Oh my Godmother ก็คือลูกสาว ลูกครึ่งเกาหลี อิตาเลี่ยน ฝรั่งเศส ที่ปลาอยากแนะนำให้ทุกคนได้รู้จัก และตกหลุมรักไปกับปลาค่ะ&#8221;</p>
 <p>อาณาจักร iberry Group มีแบรนด์ชื่อดังและเป็นเอกลักษณ์อยู่มากมาย ที่เรารู้จักกันเป็นอย่างดี ไม่ว่าจะเป็น กับข้าว&#8217; กับปลา, รส&#8217;นิยม , เบิร์นบุษบา, โรงสีโภชนา, ร้านฟ้าปลาทาน, เจริญแกง, รวมมิตร clound kitchen, iBERRISTA, Ăn Cơm Ăn Cá อันเกิม-อันก๋า, FRAN’S และที่เป็นที่ฮือฮาตั้งแต่ยังไม่เปิดร้าน อย่าง ร้านหมูกระทะ Chin Bo Dang</p>
 <p><a href="https://www.facebook.com/photo/?fbid=10160883871049650&amp;set=a.398098514649" target="_blank" rel="noopener">Source </a></p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
-</b></span></p>
-<p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
-<p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
-<p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
-<p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 <p><strong>???????? อ่านข่าวและบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong></p>
 <p><a href="https://torpenguin.com/ตี๋น้อยเอ็กซ์เพรส-ชาบู/">‘ตี๋น้อยเอ็กซ์เพรส’ บุฟเฟต์พรีเมี่ยมแบรนด์ใหม่จาก ‘สุกี้ตี๋น้อย’ เปิดบริการวันที่ 1 พ.ย. 66 นี้</a></p>

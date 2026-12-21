@@ -20,9 +20,12 @@ const crumbs = [
   { name: 'หน้าแรก', href: '/' },
   { name: author.name, href: `/author/${author.slug}` },
 ];
+// These bylines are teams, so they're described as an Organization (part of
+// Torpenguin), not as an invented person.
 const personLd = {
   '@context': 'https://schema.org',
-  '@type': 'Person',
+  '@type': 'Organization',
+  parentOrganization: { '@id': `${SITE}/#org` },
   name: author.name,
   description: author.bio,
   url: `${SITE}/author/${author.slug}`,
@@ -30,7 +33,7 @@ const personLd = {
 ---
 
 <BaseLayout
-  title={`${author.name} | TorPenguin`}
+  title={`${author.name} | Torpenguin`}
   description={author.bio}
   breadcrumbs={crumbs}
 >

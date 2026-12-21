@@ -18,7 +18,7 @@ const dateLabel = new Date(post.publishedAt).toLocaleDateString('th-TH', {
 <article class={`card ${feature ? 'card-feature' : ''}`}>
   <a href={href} class="card-cover" aria-hidden="true" tabindex="-1">
     {post.image
-      ? <img class="card-cover-img" src={post.image} alt="" loading="lazy" />
+      ? <img class="card-cover-img" src={post.image} alt={post.title} loading={feature ? "eager" : "lazy"} decoding="async" />
       : <span class="card-cover-fill"></span>}
     {post.isSponsored && <span class="card-sponsor">Sponsored</span>}
   </a>

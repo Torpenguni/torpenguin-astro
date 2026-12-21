@@ -29,11 +29,6 @@ image: "/imported/img-5d9a78493f104f45.png"
 
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>📌 บทความที่อยากให้อ่านต่อ</strong></p>
 <p><a title="ความสำเร็จในธุรกิจ ไม่ได้อยู่ที่ใครคิดก่อน แต่อยู่ที่ใครทำก่อน ใครเป็นคนที่ 1" href="https://torpenguin.com/%e0%b8%84%e0%b8%a7%e0%b8%b2%e0%b8%a1%e0%b8%aa%e0%b8%b3%e0%b9%80%e0%b8%a3%e0%b9%87%e0%b8%88%e0%b9%83%e0%b8%99%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88/" target="_self">ความสำเร็จในธุรกิจ ไม่ได้อยู่ที่ใครคิดก่อน แต่อยู่ที่ใครทำก่อน ใครเป็นคนที่ 1</a></p>

@@ -17,11 +17,6 @@ image: "/imported/img-db49007507c1123f.jpg"
 <p>???? เกาะกระแสเพลงฮิตกันหน่อย อาจจะใช้เพลงที่กำลังดังและนิยมบนติ๊กต็อกประกอบคลิป เพื่อเพิ่มโอกาสที่วิดีโอของร้านจะไปอยู่ในหน้าแนะนำ ตอนที่เพลงนั้นกำลังได้รับความนิยมนั่นเอง หรือเทรนด์ที่กำลังฮิตในติ๊กต็อกมาต่อยอดให้เข้ากับร้านอาหารได้ เช่น กระแส Y2K, ชาเลนจ์ยอดนิยมต่าง ๆ ก็ลองมาครีเอทให้เชื่อมโยงกับร้านของเรา</p>
 <p>???? Hashtag # ต้องมา และแนะนำว่าควรใส่ในทุกคลิป เพื่อให้คนที่ตามแฮชแท็กเหล่านั้น แม้แต่คนที่ไม่ได้ติดตาม account ของร้านก็สามารถเห็นคลิปร้านของคุณได้ และค้นหาคอนเทนต์ของร้านได้ง่าย รวมถึงต้องรู้ว่าควรใส่แฮชแท็กอะไรที่คนนิยม และต้องเกี่ยวข้องกับ<a href="https://torpenguin.com/%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8%e0%b8%94%e0%b8%b4%e0%b8%9a%e0%b8%aa%e0%b8%b9%e0%b8%87/" target="_blank" rel="noopener">ธุรกิจอาหาร</a> หรือเรื่องการกินด้วย เช่น #ร้านดังย่านอารีย์ #ร้านอร่อยบอกต่อ #คาเฟ่ในสวน ฯลฯ แต่ขอเตือนว่าไม่ควรใส่แฮชเท็กที่ไม่เกี่ยวข้องกับเนื้อหานะ</p>
 <p><span>เครดิตภาพ cover web : restaurantpropertysellers</span></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%87%e0%b9%84%e0%b8%a7%e0%b8%a3%e0%b8%b1%e0%b8%a5%e0%b8%84%e0%b8%ad%e0%b8%99%e0%b9%80%e0%b8%97%e0%b8%99%e0%b8%95%e0%b9%8c/" target="_blank" rel="noopener">แชร์ 5 ไอเดีย สร้างไวรัลคอนเทนต์ แจ้งเกิดร้านบนโซเชียลฯ</a><strong><br />
 </strong><a href="https://torpenguin.com/%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8%e0%b8%94%e0%b8%b4%e0%b8%9a%e0%b8%aa%e0%b8%b9%e0%b8%87/" target="_blank" rel="noopener">ต้นทุนวัตถุดิบสูง ปัญหาใหญ่เจ้าของร้านอาหาร หาทางออกอย่างไร ให้ลูกค้าไม่หนี</a><br />

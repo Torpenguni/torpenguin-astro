@@ -39,10 +39,5 @@ image: "/imported/img-f19ec779801fee8b.png"
 
 <p>หวังว่า เทคนิคการทำเดลิเวอรี่ ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการและใครก็ตามที่กำลังวางแผนจะทำเดลิเวอรี่ทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><!-- notionvc: 56e57533-b191-4f5d-8765-1e5ddb8647a9 --></p>

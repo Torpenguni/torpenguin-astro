@@ -34,11 +34,6 @@ Map : https://maps.app.goo.gl/eeNMvYghgGySWZVf6</p>
 
 <p><img loading="lazy" decoding="async" src="/imported/img-7f5dd372dbcb4cf1.jpg" alt="ลงแขก Talk 12" width="960" height="960" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-7f5dd372dbcb4cf1.jpg 960w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-681x681.jpg 681w" sizes="(max-width: 960px) 100vw, 960px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? ข่าวอื่น ๆ ที่น่าสนใจ</strong></b></p>
 <ul>

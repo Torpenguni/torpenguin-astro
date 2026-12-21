@@ -48,19 +48,10 @@ image: "/imported/img-f6f8baa38ae85e76.png"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 </div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong><br />
-<a href="https://www.facebook.com/TORPENGUIN" target="_blank" rel="noopener">Facebook : Torpenguin – ผู้ชายขายบริการ</a><br />
-<a href="https://torpenguin.com/" target="_blank" rel="noopener">Website : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/" target="_blank" rel="noopener">Instargram : torpenguin</a></p>
 
 <p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <ul>

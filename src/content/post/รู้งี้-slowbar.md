@@ -43,11 +43,6 @@ image: "/imported/img-62e90d8f19b4800f.jpg"
 
 <p>ทั้งหมดทั้งมวลนี้คุณก็สามารถหยิบเอาไปปรับใช้ให้เข้ากับบริบทร้านของตัวเองได้นะครับ ออนไลน์ไม่ใช่เรื่องไกลตัวอีกแล้วครับ หลายคนอาจเคยมองข้ามแพลตฟอร์มนี้ไป รู้อะไรไม่เท่ารู้งี้ อย่าให้ตัวเองต้องรู้สึกเสียดายที่ยังไม่เคยทำ TikTok ลองเลยครับ เราอาจจะเจอทางใหม่ ๆ ที่ช่วยเพิ่มยอดขาย เพิ่มรายได้ให้เราโดยไม่คาดคิด</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="พี่เขียวข้าวเหนียวห่อ ร้านบน TikTok ข้าวเหนียวหมูไร้หน้าร้าน ที่มีวันนี้ได้เพราะคอนเทนต์ออนไลน์" href="https://torpenguin.com/%e0%b8%9e%e0%b8%b5%e0%b9%88%e0%b9%80%e0%b8%82%e0%b8%b5%e0%b8%a2%e0%b8%a7%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%a7%e0%b9%80%e0%b8%ab%e0%b8%99%e0%b8%b5%e0%b8%a2%e0%b8%a7%e0%b8%ab%e0%b9%88%e0%b8%ad-%e0%b8%a3/" rel="bookmark">พี่เขียวข้าวเหนียวห่อ ร้านบน TikTok ข้าวเหนียวหมูไร้หน้าร้าน ที่มีวันนี้ได้เพราะคอนเทนต์ออนไลน์</a></p>

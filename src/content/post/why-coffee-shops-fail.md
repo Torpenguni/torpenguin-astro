@@ -51,11 +51,6 @@ image: "/imported/img-773f9ab6243def9d.png"
 <p><b>สาเหตุที่ทำให้ร้านเจ๊งเยอะ มีอยู่ด้วยกันหลายสาเหตุ หากคุณกำลังเปิดร้านกาแฟอยู่ ลองเช็กตัวเองดูว่า มีข้อไหนที่กำลังผิดพลาด หรือหากคุณกำลังวางแผนจะเปิดร้านกาแฟ ก็สามารถนำข้อผิดพลาดเหล่านี้มาใช้ในการวางแผนธุรกิจได้</b></p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 
 <p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b><b><br />

@@ -47,11 +47,6 @@ image: "/imported/img-82cea612113dd827.png"
 <p><!-- notionvc: 06f4eeb0-2f9e-4a12-bf58-0fc17e92047f --></p>
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>📌 บทความที่อยากให้อ่านต่อ</strong></p>
 <p><a title="ธุรกิจไม่โต เจ้าของร้านเก่งแค่ไหนก็พลาดได้ กับดัก Founder’s Trap ที่ฉุดไม่ให้เราโตไปมากกว่าที่เป็นอยู่" href="https://torpenguin.com/%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%84%e0%b8%a1%e0%b9%88%e0%b9%82%e0%b8%95/" target="_self">ธุรกิจไม่โต เจ้าของร้านเก่งแค่ไหนก็พลาดได้ กับดัก Founder’s Trap ที่ฉุดไม่ให้เราโตไปมากกว่าที่เป็นอยู่</a></p>

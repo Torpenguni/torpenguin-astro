@@ -43,11 +43,6 @@ image: "/imported/img-a22cd1433670e010.jpg"
 <p><span>สำหรับ Clean Food On Earth ในอนาคต ที่นี่อาจไม่ต้องการการเติบโตแบบก้าวกระโดด แต่ขอเป็นร้านที่เติบโตแบบค่อยเป็นค่อยไปทีละก้าวเล็ก ๆ ในแบบของ Clean Food On Earth ที่คำว่า ‘Clean’ มีความหมายว่าอร่อยจนกินเกลี้ยงจาน </span></p>
 <p><img loading="lazy" decoding="async" src="/imported/img-27402d9728a11979.jpg" alt="Clean Food On Earth" width="1920" height="1280" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-27402d9728a11979.jpg 1620w, https://torpenguin.com/wp-content/uploads/2024/05/Gimme-The-farm-12-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/05/Gimme-The-farm-12-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/05/Gimme-The-farm-12-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/05/Gimme-The-farm-12-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/05/Gimme-The-farm-12-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/05/Gimme-The-farm-12-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/05/Gimme-The-farm-12-681x454.jpg 681w" sizes="(max-width: 1920px) 100vw, 1920px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/mother-roaster/">Mother Roaster ร้านกาแฟของป้าพิม มนุษย์วัยเกษียณที่ไม่เคยหยุดฝัน และมีอีก 167 ล้านสิ่งที่อยากทำ </a></p>

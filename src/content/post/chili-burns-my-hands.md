@@ -27,11 +27,6 @@ image: "/imported/img-35b0191d10f3c074.jpg"
 <li>ล้างด้วยนม เคยได้ยินไหมว่าการดื่มนมสามารถช่วยให้หายเผ็ดได้ เพราะในนมนั้นมีสารที่ช่วยล้างแคปไซซินและกำจัดทิ้งไป ซึ่งการล้างมือด้วยนมนั้นก็ช่วยให้อาการแสบร้อนหายไปได้ด้วยหลักการเดียวกัน แค่เทออกมาใส่ชามเล็กน้อย ให้พอจุ่มมือลงไปได้และค่อย ๆ นำมาลูบให้ทั่ว เมื่อล้างด้วยนมไปได้สักพักก็จะช่วยให้อาการแสบร้อนจากการหั่นหรือสัมผัสพริกบรรเทาลงได้</li>
 </ul>
 <p>นี่เป็นวิธีง่าย ๆ ที่ช่วยลดการระคายเคืองและการแสบร้อนจากพริกด้วยของใกล้ตัวในครัว สำหรับใครที่มีเทคนิคดี ๆเพื่อช่วยลดอาการแสบร้อนจากพริก อย่าลืมเอามาแชร์กันค่ะ</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
 <ul>
 <li><a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร</a></li>

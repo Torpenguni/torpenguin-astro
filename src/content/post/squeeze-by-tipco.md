@@ -28,12 +28,6 @@ image: "/imported/img-ff0b9114429f4c43.jpg"
 <div><a href="https://www.facebook.com/photo/?fbid=674998954741089&amp;set=a.516263420614644" target="_blank" rel="noopener">Source</a></div>
 <div></div>
 <div>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
-</b></span></p>
-<p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
-<p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
-<p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
-<p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 <p><strong>???????? อ่านข่าวและบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%84%e0%b9%82%e0%b8%99%e0%b9%82%e0%b8%a5%e0%b8%a2%e0%b8%b5-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">เทคโนโลยี ไม่ไกลตัวอีกต่อไป Torpenguin เตรียมจัด Restech 2023 งานอีเวนต์และสัมมนาด้านเทคโนโลยี สำหรับธุรกิจร้านอาหาร</a></p>
 <p><a href="https://torpenguin.com/ควิกเทอเรส-เปิดสาขาเพิ่/">‘ควิกเทอเรส’ ไปได้สวย ‘ไวไว’ เร่งขยายเพิ่มสู่หัวเมืองใหญ่ภายในปีหน้า</a></p>

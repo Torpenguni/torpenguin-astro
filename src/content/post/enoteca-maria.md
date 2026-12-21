@@ -30,11 +30,6 @@ image: "/imported/img-0cca7436bc57d543.jpg"
 
 <p><a href="https://people.com/food/enoteca-maria-new-york-city-nonnas-of-the-world/" target="_blank" rel="noopener">Source1</a>  <a href="https://abc7ny.com/enoteca-maria-neighborhood-eats-staten-island-nonna/14489961/" target="_blank" rel="noopener">Source2</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ<br />
 </b></p>

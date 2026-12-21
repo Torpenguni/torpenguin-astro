@@ -62,10 +62,5 @@ image: "/imported/img-a3919be35fb884d8.webp"
 
 <p>หวังว่าเรื่องราวของพี่ธามม์และร้าน SENN จะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguinในทุก ๆ ช่องทางด้วยนะคะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <h4><!-- notionvc: cec32e7b-cb45-422e-8f31-0af6f020e179 --></h4>
 <h2><!-- notionvc: 54b32730-f658-470c-b4de-f0b3649abbd7 --></h2>

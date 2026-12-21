@@ -79,11 +79,6 @@ CEO – <strong>QGEN Consultant</strong></li>
 <p>สามารถเข้าไปดูรายละเอียดงานและรายชื่อ Speaker ได้ที่ทางเว็บไซต์ <a href="http://www.thailandrestaurantconference.com" target="_blank" rel="noopener">www.thailandrestaurantconference.com</a></p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>???? อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ</strong></p>
 <p><a title="SME ภาคใต้ มาตรวจสุขภาพธุรกิจ Cost Structure Management กัน" href="https://torpenguin.com/sme-%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b9%83%e0%b8%95%e0%b9%89-%e0%b8%95%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b8%aa%e0%b8%b8%e0%b8%82%e0%b8%a0%e0%b8%b2%e0%b8%9e%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4/" rel="bookmark">SME ภาคใต้ มาตรวจสุขภาพธุรกิจ Cost Structure Management กัน</a><br />

@@ -61,11 +61,6 @@ TikTok เปิดให้ขาย Affiliate Voucher โรงแรมแล
 
 <p>สามารถติดต่อ Torpenguin ได้ที่ Email : torpenguin.channel@gmail.com<!-- notionvc: ea9dca71-8cd7-4459-bde1-6799b0753352 --></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? ข่าวอื่น ๆ ที่น่าสนใจ</strong></b></p>
 <ul>

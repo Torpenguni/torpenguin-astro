@@ -38,9 +38,4 @@ image: "/imported/img-c8d2ba5694f44343.webp"
 
 <p>หวังว่า<a href="https://torpenguin.com/category/interview/">บทสัมภาษณ์</a> และเรื่องราวของแบรนด์สีฟ้า  จะมอบแรงบันดาลใจให้กับเหล่าทายาทที่กำลังจะถึงเวลารับช่วงต่อ และคนที่กำลังปั้นธุรกิจของครอบครัวนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><!-- notionvc: 6c01cc69-58e2-419d-ae0a-330304bc84c6 --></p>

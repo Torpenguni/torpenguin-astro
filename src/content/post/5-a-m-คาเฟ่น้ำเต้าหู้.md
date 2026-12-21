@@ -58,11 +58,6 @@ image: "/imported/img-280775a912b70d65.jpg"
 <p><span>ในทางธุรกิจ การพัฒนาไม่หยุดนิ่งนับเป็นส่วนสำคัญที่ทำให้ธุรกิจของเราเติบโตอย่างต่อเนื่อง และเราเห็นสิ่งนี้จากร้าน 5 a.m.<br />
 <img loading="lazy" decoding="async" src="/imported/img-dbe3ad117cb9bf28.jpg" alt="5 a.m." width="1920" height="1280" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-dbe3ad117cb9bf28.jpg 1620w, https://torpenguin.com/wp-content/uploads/2024/06/5-a.m-11-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/5-a.m-11-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/5-a.m-11-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/5-a.m-11-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/5-a.m-11-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/5-a.m-11-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/5-a.m-11-681x454.jpg 681w" sizes="(max-width: 1920px) 100vw, 1920px" /></span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="Office of Fish โอมากะเสะในเชียงใหม่ กับแนวคิดทะลายกรอบรสชาติด้วยปลา Dry aged" href="https://torpenguin.com/office-of-fish/" rel="bookmark">Office of Fish โอมากะเสะในเชียงใหม่ กับแนวคิดทะลายกรอบรสชาติด้วยปลา Dry aged</a></p>
 <p><a title="ประชาคาเฟ่ เปลี่ยนโรงพิมพ์ 70 ปี เป็นคาเฟ่สร้างคอมมูนิตี้ ยกระดับชุมชนเก่าตลาดพลู" href="https://torpenguin.com/pracha-%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%8a%e0%b8%b2/" rel="bookmark">ประชาคาเฟ่ เปลี่ยนโรงพิมพ์ 70 ปี เป็นคาเฟ่สร้างคอมมูนิตี้ ยกระดับชุมชนเก่าตลาดพลู</a></p>

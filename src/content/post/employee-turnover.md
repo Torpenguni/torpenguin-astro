@@ -81,11 +81,6 @@ image: "/imported/img-a5e85486ed9ce55d.png"
 
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>📌 บทความที่อยากให้อ่านต่อ</strong></p>
 <p><a title="เทรนพนักงานร้านอาหาร ด้วย 4 ฟอร์มสำคัญ ที่เจ้าของร้านควรรู้ และใช้ให้เป็น" href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%a3%e0%b8%99%e0%b8%9e%e0%b8%99%e0%b8%b1%e0%b8%81%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_self">เทรนพนักงานร้านอาหาร ด้วย 4 ฟอร์มสำคัญ ที่เจ้าของร้านควรรู้ และใช้ให้เป็น</a></p>

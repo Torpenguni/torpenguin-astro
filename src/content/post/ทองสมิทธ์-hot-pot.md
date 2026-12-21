@@ -40,12 +40,6 @@ image: "/imported/img-8613bb868e9b2898.jpg"
 <div>#Torpenguin #ต่อเพนกวิน</div>
 <div></div>
 <div>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
-</b></span></p>
-<p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
-<p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
-<p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
-<p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 <p><strong>???????? อ่านข่าวและบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%84%e0%b9%82%e0%b8%99%e0%b9%82%e0%b8%a5%e0%b8%a2%e0%b8%b5-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">เทคโนโลยี ไม่ไกลตัวอีกต่อไป Torpenguin เตรียมจัด Restech 2023 งานอีเวนต์และสัมมนาด้านเทคโนโลยี สำหรับธุรกิจร้านอาหาร</a></p>
 <p><a href="https://torpenguin.com/squeeze-by-tipco/">Squeeze by Tipco ปิดกิจการ หลังเปิดมานานกว่า 20 ปี</a></p>

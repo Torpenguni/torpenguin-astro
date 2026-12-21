@@ -18,11 +18,6 @@ image: "/imported/img-4980451ebe9e180d.jpg"
 <p>เครดิตภาพ : Kraft Heinz<br />
 Source : <a href="https://www.cnbc.com/2023/05/17/kraft-heinz-remix-customizable-sauce-dispenser.html" target="_blank" rel="noopener">ที่มา</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/%e0%b8%81%e0%b8%8e%e0%b8%ab%e0%b8%a1%e0%b8%b2%e0%b8%a2-pdpa-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">กฎหมาย PDPA ร้านอาหาร ที่ผู้ประกอบการต้องรู้</a><br />
 <a href="https://torpenguin.com/%e0%b8%99%e0%b8%b1%e0%b8%9a%e0%b8%aa%e0%b8%95%e0%b9%8a%e0%b8%ad%e0%b8%81%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">เคล็ดลับ นับสต๊อกร้านอาหาร และจัดการวัตถุดิบ ทำเป็นเห็นกำไร</a><br />

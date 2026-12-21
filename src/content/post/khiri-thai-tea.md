@@ -81,11 +81,6 @@ image: "/imported/img-5f2d30b284aaeede.jpg"
 <div>#Torpenguin #KhirThaiTea</div>
 <div>.</div>
 <div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="ร้าน Henryfry ความกรุบกรอบพิถีพิถัน ที่ต้องรอนานหน่อยนะ" href="https://torpenguin.com/henryfry-interview/" rel="bookmark">ร้าน Henryfry ความกรุบกรอบพิถีพิถัน ที่ต้องรอนานหน่อยนะ</a><br />
 <a title="เนื้อแคมป์ไฟ ร้านอาหารที่เกิดจาก Passion ของเด็กอายุ 11 ขวบ" href="https://torpenguin.com/%e0%b9%80%e0%b8%99%e0%b8%b7%e0%b9%89%e0%b8%ad%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b8%9b%e0%b9%8c%e0%b9%84%e0%b8%9f/" rel="bookmark">เนื้อแคมป์ไฟ ร้านอาหารที่เกิดจาก Passion ของเด็กอายุ 11 ขวบ</a><br />

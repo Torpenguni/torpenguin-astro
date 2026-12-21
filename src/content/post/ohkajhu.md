@@ -51,11 +51,6 @@ image: "/imported/img-94cb95a5284c0be8.png"
 <p>โอ้กะจู๋ <a href="https://torpenguin.com/category/casestudy/">บทเรียนธุรกิจ</a> ที่อาจเป็นจุดเริ่มต้นที่ดีให้คุณย้อนกลับมามองว่า “วันนี้&#8230;คุณกำลังปลูกอะไรไว้ในแบรนด์ของคุณบ้าง?”<!-- notionvc: 72d744e4-0b20-4ade-b9c0-27b9d398d30a --><!-- notionvc: 3978339f-53e9-49f8-83d7-d9761de71637 --></p>
 <p>หวังว่าเรื่องราวที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊🐧</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><!-- notionvc: 913b2fea-70f7-4b4b-ab4b-211e7dcbabd5 --></p>
 <p><!-- notionvc: 20cb35fb-2ec1-47c5-a477-07fa8da61747 --></p>
 <p><!-- notionvc: 39f9997d-3bda-4012-9b47-65aa912e256c --></p>

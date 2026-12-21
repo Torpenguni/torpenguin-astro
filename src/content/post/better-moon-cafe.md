@@ -57,11 +57,6 @@ image: "/imported/img-87be3e7ee57bbe2f.jpg"
 <p>การประยุกต์ eco-friendly ในทุก ๆ มิติของร้านโดยไม่ยัดเยียดลูกค้าและไม่กดดันตัวเองจนเกินไป นี่คือสิ่งที่เราเห็นได้จากร้าน Better Moon อาจจะมองเป็นเรื่องยากที่จะเปลี่ยนแปลงพฤติกรรมของทั้งลูกค้าและตัวเราเอง</p>
 <p>แต่ผมเชื่อว่าหากเราศึกษา ทำความเข้าใจ และสื่อสารออกไปได้แล้ว นอกจากลูกค้าจะยอมเปลี่ยนพฤติกรรมแล้ว ยังช่วยให้เค้าตระหนักของความสำคัญของวิกฤตนี้ด้วยเช่นกัน</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="กู่หลงเปา ซาลาเปาสูตร 100 ปี กับการปรับโมเดลธุรกิจให้ร่วมสมัย ที่มีลูกค้าเป็นหัวใจสำคัญ" href="https://torpenguin.com/%e0%b8%81%e0%b8%b9%e0%b9%88%e0%b8%ab%e0%b8%a5%e0%b8%87%e0%b9%80%e0%b8%9b%e0%b8%b2/" rel="bookmark">กู่หลงเปา ซาลาเปาสูตร 100 ปี กับการปรับโมเดลธุรกิจให้ร่วมสมัย ที่มีลูกค้าเป็นหัวใจสำคัญ</a><br />

@@ -68,11 +68,6 @@ image: "/imported/img-37f6ee09c5bf42a5.jpg"
 <p><span>“ถ้าข้อใดข้อหนึ่งไม่ผ่านไม่ได้เลย  เราต้องทำให้ผ่าน” &#8211; คุณดีน   </span></p>
 <figure aria-describedby="caption-attachment-7742"><img loading="lazy" decoding="async" src="/imported/img-e3307c3f02e20733.jpg" alt="มิตรไมตรี dining café " width="1920" height="1280" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-e3307c3f02e20733.jpg 1620w, https://torpenguin.com/wp-content/uploads/2024/06/mirtmitree-13-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/mirtmitree-13-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/mirtmitree-13-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/mirtmitree-13-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/mirtmitree-13-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/mirtmitree-13-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/mirtmitree-13-681x454.jpg 681w" sizes="(max-width: 1920px) 100vw, 1920px" /><figcaption>Credit Pic : มิตรไมตรี dining café</figcaption></figure>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/juitee-bangkok/">จุ้ยตี๋ เล่าเสน่ห์ ‘ภูเก็ต’ ผ่านเมนูขนมหวานดั้งเดิมที่เหมือนยกภูเก็ต มาอยู่กรุงเทพ ฯ</a></p>

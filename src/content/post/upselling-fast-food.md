@@ -75,11 +75,6 @@ image: "/imported/img-1a31aeb46d92aeed.jpg"
 <p>และทั้งหมดนี้ก็คือ เทคนิคเพิ่มยอดขาย แบบร้าน Fast Food และเชนร้านอาหารใหญ่ ๆ ค่ะ สามารถลองเอาไปเป็นแนวทางปรับใช้กับร้านของตัวเองได้นะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ 😄</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 
 

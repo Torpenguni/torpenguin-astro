@@ -33,11 +33,6 @@ image: "/imported/img-5613d80f0db209db.jpg"
 <div><strong>***หากชำระเงินเรียบร้อยแล้ว ขออนุญาตสงวนสิทธิการคืนเงิน หรือเปลี่ยนแปลงทุกกรณี กรุณาตรวจสอบข้อมูลอย่างถี่ถ้วน ก่อนทำการชำระเงิน</strong></div>
 
 <p><img loading="lazy" decoding="async" src="/imported/img-6ab4309db497e1fd.jpg" alt="ลงแขก Talk Ontour 2025 อุบลราชธานี" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-6ab4309db497e1fd.jpg 1024w, https://torpenguin.com/wp-content/uploads/2025/04/489837957_1219578099527822_3394191399057283656_n-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2025/04/489837957_1219578099527822_3394191399057283656_n-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2025/04/489837957_1219578099527822_3394191399057283656_n-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2025/04/489837957_1219578099527822_3394191399057283656_n-1536x1536.jpg 1536w, https://torpenguin.com/wp-content/uploads/2025/04/489837957_1219578099527822_3394191399057283656_n-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2025/04/489837957_1219578099527822_3394191399057283656_n-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2025/04/489837957_1219578099527822_3394191399057283656_n-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2025/04/489837957_1219578099527822_3394191399057283656_n.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></p>
 <ul>

@@ -67,12 +67,6 @@ image: "/imported/img-4d77a20200b68fbf.png"
 <p>ในยุคเศรษฐกิจท้าทาย สิ่งที่จะทำให้ร้านอาหารและธุรกิจ SME ยืนหยัดได้ ไม่ใช่การ “ทำทุกอย่าง” แต่คือการเลือกสิ่งเดียวที่ถนัดที่สุด และทุ่มทรัพยากรทั้งหมดเพื่อทำให้ดีกว่าคนอื่นในตลาด</p>
 <p>นี่คือหัวใจของ <strong>กลยุทธ์เม่น (Hedgehog Strategy)</strong> ที่จะเปลี่ยนธุรกิจจาก <em>Good</em> ไปสู่ <em>Great</em> ได้อย่างแท้จริง</p>
 <p>
-<p>หวังว่าบทความนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 🤗</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><!-- notionvc: c51a674e-d157-452f-99f7-e36bf7956cc6 --></p>

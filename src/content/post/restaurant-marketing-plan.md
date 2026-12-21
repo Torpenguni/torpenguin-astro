@@ -39,16 +39,10 @@ image: "/imported/img-456a8b3a335e97c7.jpg"
 <p>แต่อย่างไรก็ตาม ไม่ว่าคุณจะเปิดร้านอาหารแบบไหน หรือทำการตลาดด้วยวิธีใด จำเป็นอย่างมากที่เจ้าของร้านจะต้องศึกษา และคอยอัปเดตการตลาดอย่างสม่ำเสมอและรอบคอบ เพื่อลดความเสี่ยง โอกาสผิดพลาด และนำพาธุรกิจให้เติบโตไปอย่างมั่นคงและยั่งยืน</p>
 
 
-<p>หวังว่าบทความนี้จะเป็นประโยชน์ให้กับผู้ประการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 🤗🐧</p>
 <div>
 
 </div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 
 

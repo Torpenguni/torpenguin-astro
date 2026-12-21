@@ -65,11 +65,6 @@ image: "/imported/img-1e8139f6bfe5204a.jpg"
 </div>
 <div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></b></p>
 <p><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talk-9/">ลงแขก Talk 9 กลับมาแล้ว วันที่ 15 ม.ค. นี้ มาอัพเดทการตลาดออนไลน์ร้านอาหาร 2025 กัน</a></p>

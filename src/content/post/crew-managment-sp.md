@@ -90,9 +90,4 @@ image: "/imported/img-cb96319e5f11a5ac.png"
 
 <p>นี่คือบทเรียนใหญ่สำหรับทุกเจ้าของร้านอาหาร ที่อยากสร้างทีมให้แข็งแรงและยั่งยืนค่ะ หวังว่าบทความเรื่อง <a href="https://torpenguin.com/category/article/staffmanagement/">พนักงาน</a> ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
 
-<p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><!-- notionvc: 9c1fab9f-86a2-4937-8006-770216c68430 --></p>

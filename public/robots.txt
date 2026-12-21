@@ -1,5 +1,4 @@
 # torpenguin.com — open to all crawlers, including AI.
-# We *want* this content surfaced in search and AI answers.
 
 User-agent: *
 Allow: /
@@ -36,3 +35,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://torpenguin.com/sitemap-index.xml
+Sitemap: https://torpenguin.com/news-sitemap.xml

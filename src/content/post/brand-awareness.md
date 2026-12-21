@@ -32,11 +32,6 @@ updatedAt: 2025-06-18T12:01:46
 <p><span> เพราะเมื่อไรก็ตามที่แบรนด์ของเราถูกรู้จักกันในวงกว้างจากการปูพื้นฐานมาอย่างแข็งแกร่ง ไม่ว่าจะเป็นการทำ การตลาด การบริหาร ระบบจัดการ จะทำได้คุณจะประสบความสำเร็จอย่างที่ตั้งใจแน่นอน</span></p>
 <p><span>แต่เหนืออื่นใดร้านอาหารของคุณก็ต้องมีคุณภาพมากพอที่จะมัดใจลูกค้าให้เป็นลูกค้าประจำจึงจะเป็นผลดีที่สุดต่อธุรกิจนะครับ</span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>????</strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

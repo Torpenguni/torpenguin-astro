@@ -59,11 +59,6 @@ image: "/imported/img-d09ea13f4366a4d7.jpg"
 </span></p>
 <p><img loading="lazy" decoding="async" src="/imported/img-637fcee142c5a6ee.jpg" alt="แม่คำนวณ" width="1920" height="1280" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-637fcee142c5a6ee.jpg 1620w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-681x454.jpg 681w" sizes="(max-width: 1920px) 100vw, 1920px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="5 a.m. คาเฟ่น้ำเต้าหู้แบบ Specialty กับแนวคิดธุรกิจที่อยากเติบโตไปพร้อมกับย่านปากคลองตลาด" href="https://torpenguin.com/5-a-m-%e0%b8%84%e0%b8%b2%e0%b9%80%e0%b8%9f%e0%b9%88%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b9%80%e0%b8%95%e0%b9%89%e0%b8%b2%e0%b8%ab%e0%b8%b9%e0%b9%89/" rel="bookmark">5 a.m. คาเฟ่น้ำเต้าหู้แบบ Specialty กับแนวคิดธุรกิจที่อยากเติบโตไปพร้อมกับย่านปากคลองตลาด</a></p>

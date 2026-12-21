@@ -31,6 +31,8 @@ interface Props {
   faq?: { q: string; a: string }[];
   /** Set true to keep this page out of search indexes. */
   noindex?: boolean;
+  /** Byline is a real individual (default: team/organization byline). */
+  authorIsPerson?: boolean;
 }
 
 const {
@@ -41,51 +43,83 @@ const {
   image = '/og-default.png',
   publishedDate,
   modifiedDate,
-  author = 'TorPenguin',
+  author = 'Torpenguin',
   section,
   breadcrumbs = [],
   faq = [],
   noindex = false,
+  authorIsPerson = false,
 } = Astro.props;
 
 const SITE = 'https://torpenguin.com';
-const canonical = new URL(Astro.url.pathname, Astro.site ?? SITE).href;
+// serve.json runs with trailingSlash:false, so "/about/" 301s to "/about".
+// The canonical must be the final URL, never one that redirects.
+const path = Astro.url.pathname.replace(/\/index\.html$/, '').replace(/(.)\/$/, '$1');
+const canonical = new URL(path, Astro.site ?? SITE).href;
 const imageUrl = new URL(image, Astro.site ?? SITE).href;
 
-// Social channels are the main audience — surface them as sameAs everywhere.
 const SAME_AS = [
   'https://www.youtube.com/@torpenguin',
   'https://www.facebook.com/torpenguin',
+  'https://www.instagram.com/torpenguin.tor',
 ];
 
-const organization = {
-  '@type': 'Organization',
-  name: 'TorPenguin',
-  url: SITE,
-  logo: new URL('/penguin.png', SITE).href,
+// The person behind the brand. Search engines and AI answers lean hard on
+// "who is saying this and why should I trust them" — so name him, once,
+// with facts that can be checked elsewhere.
+const founder = {
+  '@type': 'Person',
+  '@id': `${SITE}/about#tor`,
+  name: 'ต่อเพนกวิน',
+  alternateName: 'Torpenguin',
+  url: `${SITE}/about`,
+  jobTitle: 'Founder & CEO of PenguinX and Creator of Torpenguin',
+  worksFor: { '@type': 'Organization', name: 'Penguin X Co., Ltd.', url: 'https://penguinx.co' },
+  knowsAbout: [
+    'ธุรกิจร้านอาหาร',
+    'การเปิดร้านอาหาร',
+    'แฟรนไชส์',
+    'การตลาดร้านอาหาร',
+    'Feasibility study ร้านอาหาร',
+  ],
   sameAs: SAME_AS,
 };
 
-// JSON-LD: Organization + WebSite (with SearchAction) on every page.
+const organization = {
+  '@type': 'Organization',
+  '@id': `${SITE}/#org`,
+  name: 'Torpenguin',
+  url: SITE,
+  logo: new URL('/penguin.png', SITE).href,
+  founder: { '@id': founder['@id'] },
+  sameAs: SAME_AS,
+};
+
+// JSON-LD: one @graph so Organization, founder and WebSite link by @id.
 const jsonLd: Record<string, unknown>[] = [
-  { '@context': 'https://schema.org', ...organization },
   {
     '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: 'TorPenguin',
-    url: SITE,
-    inLanguage: 'th-TH',
-    description:
-      'สื่อธุรกิจอาหารและร้านอาหาร เจาะลึกเรื่องที่คนทำร้านต้องรู้',
-    publisher: { '@type': 'Organization', name: 'TorPenguin', url: SITE },
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: `${SITE}/search?q={search_term_string}`,
+    '@graph': [
+      organization,
+      founder,
+      {
+        '@type': 'WebSite',
+        '@id': `${SITE}/#website`,
+        name: 'Torpenguin',
+        url: SITE,
+        inLanguage: 'th-TH',
+        description: 'สื่อธุรกิจอาหารและร้านอาหาร เจาะลึกเรื่องที่คนทำร้านต้องรู้',
+        publisher: { '@id': organization['@id'] },
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: {
+            '@type': 'EntryPoint',
+            urlTemplate: `${SITE}/search?q={search_term_string}`,
+          },
+          'query-input': 'required name=search_term_string',
+        },
       },
-      'query-input': 'required name=search_term_string',
-    },
+    ],
   },
 ];
 
@@ -93,16 +127,19 @@ if (type === 'article') {
   jsonLd.push({
     '@context': 'https://schema.org',
     '@type': isNews ? 'NewsArticle' : 'Article',
-    headline: title.replace(/ \| TorPenguin$/, ''),
+    headline: title.replace(/ \| Torpenguin$/, ''),
     description,
     url: canonical,
     mainEntityOfPage: canonical,
     image: imageUrl,
     inLanguage: 'th-TH',
-    author: { '@type': 'Person', name: author },
-    publisher: organization,
+    // Team bylines are an Organization, not a made-up Person.
+    author: authorIsPerson
+      ? { '@type': 'Person', name: author }
+      : { '@type': 'Organization', name: author, url: SITE, parentOrganization: { '@id': organization['@id'] } },
+    publisher: { '@id': organization['@id'] },
     ...(publishedDate ? { datePublished: publishedDate } : {}),
-    ...(modifiedDate ? { dateModified: modifiedDate } : {}),
+    ...(publishedDate ? { dateModified: modifiedDate ?? publishedDate } : {}),
     ...(section ? { articleSection: section } : {}),
   });
 }
@@ -144,6 +181,7 @@ if (faq.length > 0) {
     ? <meta name="robots" content="noindex, nofollow" />
     : <meta name="robots" content="index, follow, max-image-preview:large" />}
   <link rel="canonical" href={canonical} />
+  <link rel="alternate" type="application/rss+xml" title="Torpenguin" href="/rss.xml" />
   <meta name="theme-color" content="#ffffff" />
 
   {/* Open Graph */}
@@ -151,7 +189,7 @@ if (faq.length > 0) {
   <meta property="og:description" content={description} />
   <meta property="og:type" content={type} />
   <meta property="og:url" content={canonical} />
-  <meta property="og:site_name" content="TorPenguin" />
+  <meta property="og:site_name" content="Torpenguin" />
   <meta property="og:image" content={imageUrl} />
   <meta property="og:locale" content="th_TH" />
   {type === 'article' && publishedDate && (
@@ -182,8 +220,11 @@ if (faq.length > 0) {
   ))}
 </head>
 <body>
+  <a class="skip-link" href="#main">ข้ามไปที่เนื้อหา</a>
   <Nav />
-  <slot />
+  <main id="main">
+    <slot />
+  </main>
   <Footer />
 </body>
 </html>

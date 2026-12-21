@@ -34,13 +34,7 @@ image: "/imported/img-9697168ca720f8a1.png"
 
 <p>และทั้งหมดนี้ก็คือแนวคิดเทคนิคการสร้างแบรนด์ของ Karun Thai Tea สำหรับเพื่อน ๆ ที่อยากนำเทคนิคที่ได้ไปทำตาม เราอาจเริ่มจากการตั้งโจทย์ความต้องการแบบคุณรัส แล้วค่อย ๆ เรียบเรียงออกมาว่าอะไรบ้างที่จะทำให้แบรนด์เราไปอยู่จุดนั้นได้<!-- notionvc: 0c910667-a951-45af-aa4a-9848a58e2f01 --></p>
 
-<p>หวังว่าบทความนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

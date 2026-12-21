@@ -40,11 +40,6 @@ image: "/imported/img-b08afdfc9b0b4a1c.jpg"
 <p>???? ฟรี! ไม่มีค่าใช้จ่าย ลงทะเบียนล่วงหน้าได้เลยที่ <a href="https://form.jotform.com/KoelnmesseSG/thaifexhorecacademy2025registration⁣" target="_blank" rel="noopener">https://form.jotform.com/KoelnmesseSG/thaifexhorecacademy2025registration⁣</a></p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></b></p>
 <ul>

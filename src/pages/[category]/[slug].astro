@@ -11,6 +11,8 @@ import {
   getAuthor,
   readingTime,
   tagSlug,
+  describe,
+  isWeakExcerpt,
   type PostEntry,
 } from '../../lib/content';
 
@@ -30,6 +32,10 @@ const author = getAuthor(d.author);
 const related = await getRelated(entry, 4);
 const { Content } = await entry.render();
 const rt = readingTime(entry);
+const description = describe(entry);
+// Imported excerpts are often the first few words of the title; showing that
+// under the H1 reads like a template glitch, so only show a real standfirst.
+const standfirst = !isWeakExcerpt(d.excerpt, d.title) ? d.excerpt : null;
 
 // Nicer label for How-to sub-topic tags (cost → Cost); other tags shown as-is.
 const tagLabel = (t: string) => howToTopicBySlug(t)?.label ?? t;
@@ -50,9 +56,10 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
 ---
 
 <BaseLayout
-  title={`${d.metaTitle ?? d.title} | TorPenguin`}
-  description={d.metaDescription ?? d.excerpt}
+  title={`${d.metaTitle ?? d.title} | Torpenguin`}
+  description={description}
   type="article"
+  image={d.image}
   isNews={d.category === 'news'}
   publishedDate={published.toISOString()}
   modifiedDate={updated?.toISOString()}
@@ -71,21 +78,21 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
 
       <a href={`/${cat.slug}`} class="art-cat">{cat.label}</a>
       <h1 class="art-h1">{d.title}</h1>
-      <p class="art-excerpt">{d.excerpt}</p>
+      {standfirst && <p class="art-excerpt">{standfirst}</p>}
 
       <div class="art-meta">
         <span>โดย {author.name}</span>
         <span class="dot">·</span>
-        <span>{fmt(published)}</span>
+        <time datetime={published.toISOString()}>{fmt(published)}</time>
         <span class="dot">·</span>
         <span>อ่าน {rt} นาที</span>
-        {updated && <><span class="dot">·</span><span>อัปเดต {fmt(updated)}</span></>}
+        {updated && <><span class="dot">·</span><span>อัปเดต <time datetime={updated.toISOString()}>{fmt(updated)}</time></span></>}
       </div>
 
       {d.tags.length > 0 && (
         <div class="art-tags">
           {d.tags.map((t) => (
-            <a href={`/tag/${tagSlug(t)}`} class="art-tag">{tagLabel(t)}</a>
+            <a href={`/tag/${tagSlug(t)}`} class="art-tag" rel="tag">{tagLabel(t)}</a>
           ))}
         </div>
       )}

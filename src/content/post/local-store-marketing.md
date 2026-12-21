@@ -22,11 +22,6 @@ image: "/imported/img-b49bd4c59c7069f9.jpg"
 
 <p>เมื่อได้ทั้งกลุ่มเป้าหมาย และกลยุทธ์แล้ว ถัดมาเป็นการเลือกวิธีและช่องทางการสื่อสารโดยเราสามามารถทำได้ทั้งแบบออนไลน์และออฟไลน์ แต่โดยมากแล้วกลยุทธ์นี้มักถูกใช้แบบออฟไลน์ ไม่ว่าจะเป็นแปะป้ายตามจุดต่าง ๆ ที่คาดว่าลูกค้าจะไปอยู่ การทำข้อความโฆษณาในร้านเพื่อเปลี่ยนใจลูกค้าให้เกิดการตัดสินใจซื้อภายในร้าน เหล่านี้เป็นต้น</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </b></p>
 <p><a href="https://torpenguin.com/scent-marketing/">Scent Marketing กลยุทธ์ใช้ ‘กลิ่น’ ที่ช่วยกระตุ้นยอดขายได้</a><br />

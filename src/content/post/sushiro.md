@@ -39,10 +39,6 @@ ICONSIAM<br />
 Robinson Lifestyle Ratchaphruek<br />
 Central Pinklao</p>
 <p>ขอบคุณภาพ sanook / <a href="https://www.facebook.com/SushiroThailand/photos_by" target="_blank" rel="noopener">เพจSushiro Thailand</a></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin – ผู้ชายขายบริการ</a><br />
-<a href="https://torpenguin.com/" target="_blank" rel="noopener">Website : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a></p>
 <p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong><br />
 <a href="https://torpenguin.com/luckys-hungry/" target="_blank" rel="noopener">Lucky’s Hungry ข้าวผัดอเมริกันบนเดลิเวอรี ที่ไม่ได้ใช้แค่ “โชค” เป็นส่วนประกอบ</a><br />
 <a href="https://torpenguin.com/%e0%b8%a5%e0%b8%94%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">เช็กเลย! คุณกำลัง ลดต้นทุนร้านอาหาร แบบผิด ๆ อยู่หรือเปล่า?</a><br />

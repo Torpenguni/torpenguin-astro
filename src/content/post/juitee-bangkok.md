@@ -51,12 +51,6 @@ image: "/imported/img-c74ef99c77d964cf.jpg"
 <p><span>พร้อมกันนี้ จุ้ยตี๋ก็กำลังจะขยับเวลาขนมหวานมาเป็นตอนกลางคืนให้มากขึ้น เพราะเล็งเห็นว่าย่านเจริญกรุงเป็นย่านที่แม้จะมืดแล้ว ย่านแห่งนี้ก็ยังไม่หลับไหล รวมถึงผู้คนในย่านยังสัญจรผ่านไปมาอย่างครึกครื้น </span></p>
 <p><img loading="lazy" decoding="async" src="/imported/img-e0ee6df1d9f2d70a.jpg" alt="จุ้ยตี๋, Juitee" width="1920" height="1280" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-e0ee6df1d9f2d70a.jpg 1620w, https://torpenguin.com/wp-content/uploads/2024/06/Juitee-12-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/Juitee-12-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/Juitee-12-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/Juitee-12-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/Juitee-12-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/Juitee-12-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/Juitee-12-681x454.jpg 681w" sizes="(max-width: 1920px) 100vw, 1920px" /></p>
 
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
-</b></span></p>
-<p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a><br />
-</span><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a><br />
-</span><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 
 <p><strong>???????? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/mother-roaster/">Mother Roaster ร้านกาแฟของป้าพิม มนุษย์วัยเกษียณที่ไม่เคยหยุดฝัน และมีอีก 167 ล้านสิ่งที่อยากทำ </a></p>

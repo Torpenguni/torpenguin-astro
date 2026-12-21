@@ -30,11 +30,6 @@ image: "/imported/img-0c654bc4419786df.jpg"
 <li><strong>ราดซอสบนอาหาร</strong> เทคนิคนี้เราสามารถเลือกใช้อุปกรณ์ได้ตามความเหมาะสม แต่ข้อควรระวังนั่นก็คือซอสที่นำมาราดจะต้องเป็นซอสที่ต้องกินคู่กับเมนูนั้น ๆ และเมื่อราดแล้วไม่ทำให้อาหารในจานเละ และช่วยให้รสชาติของอาหารจานนั้นอร่อยยิ่งขึ้น</li>
 </ul>
 <p>เราสามารถนำ<a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">เทคนิค</a>ต่าง ๆ ไปปรับใช้ให้เหมาะสมกับอาหารในร้าน ได้ทั้ง<a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b9%e0%b8%95%e0%b8%a3%e0%b8%8b%e0%b8%ad%e0%b8%aa%e0%b8%84%e0%b8%b2%e0%b8%a3%e0%b8%b2%e0%b9%80%e0%b8%a1%e0%b8%a5/" target="_blank" rel="noopener">ของหวาน</a>และของคาว ซึ่งในการเลือกซอสเพื่อนำมาตกแต่ง เราจะต้องมีความเข้าใจธรรมชาติของเมนูอาหารแต่ละชนิด ว่าสามารถนำมารับประทานคู่กันกับซอสอะไร แล้วจะช่วยเสริมรสชาติให้อร่อยยิ่งขึ้น และอีกสิ่งที่ลืมไม่ได้ นั่นคือความข้นหนืดของซอสจะต้องพอเหมาะ ไม่เหลวเกินไป เพราะจะทำให้ซอสไม่คงรูปทำให้ลายเส้นไม่คมชัด และไม่ข้นเกินไปจนไม่สามารถบีบออกเป็นเส้นได้นั่นเอง</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
 <ul>
 <li><a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร</a></li>

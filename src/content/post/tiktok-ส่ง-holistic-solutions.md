@@ -71,11 +71,6 @@ image: "/imported/img-ecd6506011a40b9c.jpg"
 <li><i><span>[7]</span></i><i><span> อ้างอิงข้อมูลจาก Promthong Internal Data, Thailand, as of Aug 2024 </span></i></li>
 </ul>
 <p><span> </span></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><strong>???? อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ</strong></p>
 <ul>

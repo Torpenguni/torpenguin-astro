@@ -98,11 +98,6 @@ image: "/imported/img-6e6223623d3fdf34.png"
 <p>#Torpenguin #ต่อเพนกวิน #Omakahed #โอมากาเห็ด<!-- notionvc: d958b786-bbd9-4fa0-b7b2-fb987ec97531 --></p>
 <p><a href="https://youtu.be/ZBiE3_9CWgI?si=Zf_u-78un6FrxKZl" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>

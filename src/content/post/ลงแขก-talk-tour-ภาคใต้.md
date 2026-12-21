@@ -63,11 +63,6 @@ Map : https://maps.app.goo.gl/amgsskGXTRzTgRrz6?g_st=il</p>
 <p>โดยงานนี้จะมีค่าเข้างาน 600 บาท (รวมค่าอาหารและน้ำดื่มแล้ว)<br />
 (งาน‘ลงแขกกินข้าวร้านเพื่อน’ เริ่ม 17.30 &#8211; 21.00 น.)</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 
 <p><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></p>

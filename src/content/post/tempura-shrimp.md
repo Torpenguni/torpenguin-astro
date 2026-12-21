@@ -36,11 +36,6 @@ image: "/imported/img-b0efa1169dbc2143.jpg"
 <p>ดังนั้นระยะเวลาในการทอดจึงเป็นสิ่งสำคัญ ในการทอดแต่ละครั้งควรจับเวลาเพื่อหาค่าเฉลี่ยของเมนูทอดต่าง ๆ เพื่อให้เกิดมาตรฐานและความสม่ำเสมอ ในทุก ๆ ครั้งที่ทอด แล้วจดเป็น SOP ของ Recipe นั้น ๆ</p>
 <p>และยิ่งถ้ากุ้งมีความชื้นมากเท่าไหร่ ระยะเวลาที่จะคงความกรอบหลังทอดยิ่งสั้น เพราะอาหารทอดแล้วจะคายความชื้นออกมา เมื่อแป้งได้รับความชื้นก็จะนิ่มลง หรือแม้กระทั่งรีบบรรจุอาหารทอดใส่ถุงในขณะร้อน ก็จะทำให้เกิดไอน้ำหยดลงมาที่ตัวแป้ง ความกรอบจึงลดลงด้วยเช่นกัน</p>
 <p>อ่านมาถึงตรงนี้แล้ว ใครที่กำลังทำร้านอาหารอยู่ แล้วมีเมนู กุ้งเทมปุระ หรือกำลังคิดจะเพิ่มเมนูนี้เข้าไป ก็ลองนำเทคนิคนี้ที่เรามาแชร์ นำไปใช้ดู หรือใครมีเทคนิคอื่น ๆ ก็มาบอกต่อกันได้นะ</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
 <ul>
 <li><a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร</a></li>

@@ -68,11 +68,6 @@ image: "/imported/img-0f487217782e498d.jpg"
 <p><span>“แต่กว่าจะได้ขนาดนี้ก็ผ่านอะไรมาเยอะ มาไกลเกินฝันเยอะมาก”</span></p>
 <figure aria-describedby="caption-attachment-7705"><img loading="lazy" decoding="async" src="/imported/img-a5ea3908eedf1807.jpg" alt="โต๊ะแดง บ้านอาจ้อ" width="640" height="427" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-a5ea3908eedf1807.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/Toh-daeng-12-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/Toh-daeng-12-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/Toh-daeng-12-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/Toh-daeng-12-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/Toh-daeng-12-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/Toh-daeng-12-681x454.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/06/Toh-daeng-12.jpg 1620w" sizes="(max-width: 640px) 100vw, 640px" /><figcaption>Credit image : Toh Daeng &#8211; Baan Ar Jor</figcaption></figure>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/juitee-bangkok/">จุ้ยตี๋ เล่าเสน่ห์ ‘ภูเก็ต’ ผ่านเมนูขนมหวานดั้งเดิมที่เหมือนยกภูเก็ต มาอยู่กรุงเทพ ฯ</a></p>

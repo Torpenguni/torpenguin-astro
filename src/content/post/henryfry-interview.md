@@ -33,11 +33,6 @@ image: "/imported/img-84a9e4c77891b03e.png"
 <p>“เมื่อก่อนผมไม่เคยคิดจะโตเลย อยากทำอยู่แค่ตรงนี้แหละพอใจแล้ว” คุณนุ้ยกล่าวเมื่อเราถามถึงก้าวต่อ ๆ ไปของ Henryfry เพราะที่ทำอยู่ในทุกวันนี้มันก็เหมือนทำสิ่งที่ตั้งใจไว้สำเร็จแล้วนั้นก็คือ ‘การได้กลับบ้าน’ แต่ความคิดก็เริ่มเปลี่ยนไปพอเริ่มมีน้อง ๆ ในทีม เราต้องมีช่องทางให้พวกเขาได้ไปต่อ ให้พวกเขาได้เติบโตไปมากกว่านี้ ไม่ใช่ว่าอยู่กับเราแล้วไม่มีอนาคต เราเลยจะต้องโต ที่คิดไว้ก็อาจจะเป็นการขยายสาขา หรือการแตกไลน์ไปในเวย์อื่น ๆ ก็ต้องรอดูกันต่อไปในอนาคต</p>
 <p>ก่อนมาทำมักมีคนบอกอยู่เสมอว่าอย่าเข้ามาเลยวงการนี้ แรก ๆ มันก็น่ากลัวจริงแหละ แต่พอได้เริ่มทำเอาจริง ๆ มันสนุกนะ มันสนุกในทุกวันที่ได้ทำร้าน ได้เจอลูกค้า</p>
 <p>“คนอื่นอาจจะห้ามแต่ผมไม่ห้ามคุณนะ ถ้าชอบสิ่งนี้จริง ๆ อยากเข้าก็เข้ามาเลย”</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
 <p>::: ถอดความสำเร็จจากร้านอาหาร :::</p>
 <p><a href="https://torpenguin.com/%e0%b8%9c%e0%b8%b1%e0%b8%94%e0%b9%84%e0%b8%97%e0%b8%a2%e0%b8%ab%e0%b8%a1%e0%b8%b5%e0%b9%88%e0%b8%81%e0%b8%a3%e0%b8%ad%e0%b8%9a/" target="_blank" rel="noopener">ถอดความสำเร็จ ผัดไทยหมี่กรอบ เจ้าแรกของไทย ร้านแม่ทุมผัดไทยเข่ง</a></p>

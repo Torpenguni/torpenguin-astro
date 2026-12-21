@@ -42,11 +42,6 @@ image: "/imported/img-57e601604535d38b.jpg"
 <p><a href="https://eggdrop.co.kr/en/about/why.php" target="_blank" rel="noopener">Source1</a></p>
 <p><a href="https://eggdrop.co.kr/en/about/history.php?fbclid=IwZXh0bgNhZW0CMTAAAR3cFhGraCulu7SAWKfMcUyWhASIQN2Sl2R4SITj6sCURcRjSXATjvaK35Y_aem_AcQRicrKkK7D6smgGREzi0RyX-gEjRj4z7jA7U4Y39iqe2ZnFQD7kq3-gKSo5Utfqk63Y1rNR_qWopAYE0Upv78d" target="_blank" rel="noopener">Source2</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 
 <p><b><strong>???? </strong>อ่าน EGG DROP แบรนด์แซนวิชไข่เกาหลี ที่ผลักดันตัวเองจนเป็น Soft Power อ่านอะไรต่อดี?<br />

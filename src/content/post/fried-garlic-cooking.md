@@ -39,11 +39,6 @@ image: "/imported/img-75c33f5205dad8e8.jpg"
 <li>เก็บหอมเจียวและกระเทียมเจียวในตู้แช่เย็น แทนการวางไว้ที่อุณหภูมิห้อง จะช่วยให้คงความกรอบได้นานถึง 1 เดือน</li>
 </ul>
 <p>เสียเวลาในการเตรียมเพิ่มขึ้นสักนิด เพื่อทำหอมเจียว และกระเทียมเจียวใช้เอง แทนการซื้อสำเร็จ นอกจากจะทำให้เมนูอาหารในร้านของเราอร่อยขึ้นแล้ว ยังช่วยควบคุม คุณภาพของวัตถุดิบให้ได้มาตรฐานความอร่อยอย่างสม่ำเสมอในทุก ๆ ครั้งด้วยค่ะ</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 <p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
 <ul>
 <li><a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร</a></li>

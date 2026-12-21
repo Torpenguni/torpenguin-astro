@@ -39,11 +39,6 @@ image: "/imported/img-b6791919b771ae8f.png"
 <p><a href="https://addicted2success.com/entrepreneur-profile/leadership-and-life-on-mars-elon-musk-offers-3-important-lessons-for-entrepreneurs/?fbclid=IwY2xjawJTFMVleHRuA2FlbQIxMAABHViMzuEsRRNFck5xJNc2vo5fTyyUX72_2XOcgGsEWLZQoldwuf89DpjMuw_aem_3i_VL5vSt_3sjkyZN2FfsQ" target="_blank" rel="noopener">Source</a></p>
 <div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
-</strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>????</strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 </div>

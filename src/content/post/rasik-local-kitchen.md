@@ -54,11 +54,6 @@ image: "/imported/img-8ceb54f43bf8c695.jpg"
 <figure aria-describedby="caption-attachment-7660"><img loading="lazy" decoding="async" src="/imported/img-ff67b4394f2c6564.jpg" alt="รสิก โลคอลคิทเช่น" width="640" height="427" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-ff67b4394f2c6564.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/Rasik-12-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/Rasik-12-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/Rasik-12-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/Rasik-12-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/Rasik-12-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/Rasik-12-681x454.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/06/Rasik-12.jpg 1620w" sizes="(max-width: 640px) 100vw, 640px" /><figcaption>Credit image : Rasik Local Kitchen</figcaption></figure>
 
 <p><span> </span></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
-<p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
-<a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
-<a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
-<a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 <p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b8%e0%b8%94%e0%b8%a4%e0%b8%97%e0%b8%98%e0%b8%b4%e0%b9%8c%e0%b8%99%e0%b9%88%e0%b8%b2%e0%b8%99/">สุดฤทธิ์น่าน ร้านกาแฟที่ตั้งใจผลักดันกาแฟมณีพฤกษ์จากน่าน ให้เป็นที่รู้จักทั่วโลก</a></p>
