@@ -1,6 +1,7 @@
 ---
 import Breadcrumb from './Breadcrumb.astro';
 import PostGrid from './PostGrid.astro';
+import PostList from './PostList.astro';
 import Pagination from './Pagination.astro';
 import { howToTopics } from '../data/howto';
 import { howToCount, type PostMeta } from '../lib/content';
@@ -19,6 +20,11 @@ const subNav =
   category.slug === 'how-to' && currentPage === 1
     ? await Promise.all(howToTopics.map(async (t) => ({ ...t, count: await howToCount(t.slug) })))
     : [];
+
+// Page 1: the newest 6 as cards, the rest as a compact list. Later pages: list only.
+const CARDS = 6;
+const cards = currentPage === 1 ? posts.slice(0, CARDS) : [];
+const rest = currentPage === 1 ? posts.slice(CARDS) : posts;
 
 const crumbs = [
   { name: 'หน้าแรก', href: '/' },
@@ -53,7 +59,10 @@ const crumbs = [
     {posts.length === 0 ? (
       <p class="pillar-empty">หมวดนี้กำลังจะมีเรื่องเร็วๆนี้ ระหว่างนี้ตามอ่านหมวดอื่นของพวกเราไปก่อนได้</p>
     ) : (
-      <PostGrid posts={posts} cols={3} />
+      <>
+        {cards.length > 0 && <PostGrid posts={cards} cols={3} />}
+        {rest.length > 0 && <div class={cards.length ? 'pillar-list' : ''}><PostList posts={rest} /></div>}
+      </>
     )}
     <Pagination base={`/${category.slug}`} current={currentPage} total={totalPages} />
   </div>
@@ -81,6 +90,7 @@ const crumbs = [
   .pillar-desc { font-size: 18px; line-height: 1.8; color: var(--ink-soft); max-width: 720px; }
   .pillar-body { padding: 40px 0 64px; }
   .pillar-page-note { font-family: var(--font-mono); font-size: 12px; color: var(--ink-faint); margin-bottom: 20px; }
+  .pillar-list { margin-top: 48px; }
   .pillar-empty { font-size: 17px; color: var(--ink-soft); padding: 24px 0; }
 
   .subnav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
