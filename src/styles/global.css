@@ -54,13 +54,15 @@ body {
   /* Thai-first type. IBM Plex Sans Thai Looped for body + UI. */
   --font-sans: 'IBM Plex Sans Thai Looped', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-serif: 'IBM Plex Sans Thai Looped', 'Plus Jakarta Sans', system-ui, sans-serif;
+  /* Headings: IBM Plex Sans Thai (no loops) — same family, cleaner at large sizes */
+  --font-heading: 'IBM Plex Sans Thai', 'IBM Plex Sans Thai Looped', 'Plus Jakarta Sans', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
   /* Latin wordmark / logo */
   --font-brand: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-sans);
+  font-family: var(--font-heading);
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.1;
@@ -183,7 +185,7 @@ a:hover {
 }
 
 .card-h {
-  font-family: var(--font-sans);
+  font-family: var(--font-heading);
   font-size: 20px;
   font-weight: 700;
   line-height: 1.2;
