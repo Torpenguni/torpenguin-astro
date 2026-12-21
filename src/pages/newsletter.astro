@@ -1,12 +1,13 @@
 ---
+import { HAS_NEWSLETTER } from '../data/brand';
 // Newsletter landing page (Toast "On the Line"-style: say clearly what members get).
-// Indexed only once a real email service is configured (PUBLIC_NEWSLETTER_ACTION).
+// Indexed only while the newsletter is switched on (HAS_NEWSLETTER in data/brand.ts).
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
 import { stats, STATS_AS_OF } from '../data/brand';
 
-const hasNewsletter = !!import.meta.env.PUBLIC_NEWSLETTER_ACTION;
+const hasNewsletter = HAS_NEWSLETTER;
 
 const crumbs = [
   { name: 'หน้าแรก', href: '/' },

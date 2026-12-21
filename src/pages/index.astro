@@ -26,10 +26,10 @@ const href = (p: PostMeta) => `/${p.category}/${p.slug}`;
 const catLabel = (slug: string) => categoryBySlug(slug)?.label ?? slug;
 
 const ecosystem = [
-  { t: 'Thailand Restaurant Conference', d: 'สัมมนาคนทำร้านระดับประเทศ' },
-  { t: 'Cafcon', d: 'งานธุรกิจคาเฟ่', href: 'https://cafcon.co' },
-  { t: 'Restech', d: 'เทคโนโลยีร้านอาหาร' },
-  { t: 'Restaurant Business Academy', d: 'หลักสูตรสำหรับเจ้าของร้าน' },
+  { type: 'งานสัมมนา', t: 'Thailand Restaurant Conference', d: 'งานสัมมนาประจำปีของคนทำร้านอาหาร', href: 'https://www.penguinx.co/events/trc.html' },
+  { type: 'งานแสดงสินค้า', t: 'Restech', d: 'งานเทคโนโลยีและระบบสำหรับร้านอาหาร', href: 'https://www.penguinx.co/events/restech.html' },
+  { type: 'งานแสดงสินค้า', t: 'Cafcon', d: 'งานธุรกิจคาเฟ่ ตั้งแต่เปิดร้านจนขยายสาขา', href: 'https://cafcon.co' },
+  { type: 'หลักสูตร', t: 'Restaurant Business Academy', d: 'หลักสูตรบริหารร้านสำหรับเจ้าของร้าน', href: 'https://restaurantbusinessacademy.co' },
 ];
 ---
 
@@ -187,18 +187,28 @@ const ecosystem = [
     </section>
   )}
 
-  {/* PENGUIN X ECOSYSTEM */}
+  {/* PENGUIN X — the rest of the group, then the partner CTA */}
   <section class="container sec">
-    <div class="label">ระบบ PENGUIN X</div>
-    <div class="eco">
-      {ecosystem.map((e) =>
-        e.href ? (
-          <a class="eco-cell" href={e.href} target="_blank" rel="noopener noreferrer"><strong>{e.t} ↗</strong><span>{e.d}</span></a>
-        ) : (
-          <div class="eco-cell"><strong>{e.t}</strong><span>{e.d}</span></div>
-        ),
-      )}
-      <a class="eco-cell eco-cell--cta" href="/partner"><strong>ลงโฆษณากับเรา</strong><span>เข้าถึงเจ้าของร้านตัวจริง →</span></a>
+    <div class="px">
+      <div class="px-intro">
+        <div class="px-kicker">ในเครือ Penguin X</div>
+        <h2 class="px-h">นอกจากอ่าน ยังมาเจอกันได้</h2>
+        <p>ทีมเดียวกับที่ทำ Torpenguin จัดงานสัมมนา งานแสดงสินค้า และหลักสูตรสำหรับคนทำร้านอาหาร</p>
+        <a class="px-cta" href="/partner">
+          <span class="px-cta-k">สำหรับแบรนด์และซัพพลายเออร์</span>
+          <span class="px-cta-t">ลงโฆษณา ออกบูธ หรือทำคอนเทนต์กับเรา →</span>
+        </a>
+      </div>
+      <div class="px-grid">
+        {ecosystem.map((e) => (
+          <a class="px-card" href={e.href} target="_blank" rel="noopener noreferrer">
+            <span class="px-type">{e.type}</span>
+            <span class="px-name">{e.t}</span>
+            <span class="px-desc">{e.d}</span>
+            <span class="px-go" aria-hidden="true">↗</span>
+          </a>
+        ))}
+      </div>
     </div>
   </section>
 </BaseLayout>
@@ -279,13 +289,22 @@ const ecosystem = [
   .h-card { display: grid; grid-template-columns: 240px 1fr; gap: 18px; align-items: start; }
   .h-card img, .h-card .img-fill { width: 240px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
 
-  .eco { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border: 1px solid var(--hairline-strong); border-radius: 10px; overflow: hidden; margin-bottom: 16px; }
-  .eco-cell { display: flex; flex-direction: column; gap: 4px; padding: 18px; border-right: 1px solid var(--hairline-strong); }
-  .eco-cell strong { font-family: var(--font-sans); font-size: 16px; font-weight: 800; color: var(--ink); }
-  .eco-cell span { font-size: 13px; color: var(--ink-faint); }
-  .eco-cell--cta { background: var(--accent); border-right: none; }
-  .eco-cell--cta span { color: var(--on-accent); }
-  .eco-cell--cta:hover { background: var(--accent-deep); }
+  .px { display: grid; grid-template-columns: 4fr 8fr; gap: 40px; border-top: 2px solid var(--ink); padding-top: 28px; margin-bottom: 16px; }
+  .px-kicker { font-size: 13px; font-weight: 800; color: var(--accent-ink); margin-bottom: 8px; }
+  .px-h { font-size: 28px; font-weight: 700; line-height: 1.3; margin-bottom: 10px; }
+  .px-intro p { font-size: 15px; color: var(--ink-soft); line-height: 1.65; margin-bottom: 20px; }
+  .px-cta { display: block; background: var(--ink); color: #fff; border-radius: 10px; padding: 16px 18px; transition: background 0.15s ease; }
+  .px-cta:hover { background: #222; color: #fff; }
+  .px-cta-k { display: block; font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+  .px-cta-t { display: block; font-size: 16px; font-weight: 700; line-height: 1.45; }
+  .px-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .px-card { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px 44px 18px 18px; background: var(--paper-soft); border: 1px solid var(--hairline); border-radius: 10px; transition: border-color 0.15s ease, background 0.15s ease; }
+  .px-card:hover { border-color: var(--accent); background: var(--paper-mute); color: inherit; }
+  .px-type { font-size: 12px; font-weight: 700; color: var(--accent-ink); }
+  .px-name { font-family: var(--font-heading); font-size: 18px; font-weight: 700; color: var(--ink); line-height: 1.3; }
+  .px-desc { font-size: 14px; color: var(--ink-soft); line-height: 1.5; }
+  .px-go { position: absolute; top: 16px; right: 16px; font-size: 16px; color: var(--ink-faint); }
+  .px-card:hover .px-go { color: var(--accent-ink); }
 
   @media (max-width: 1024px) {
     .front { grid-template-columns: 1fr 2fr; }
@@ -297,7 +316,7 @@ const ecosystem = [
     .clip--row .clip-play { left: 10px; bottom: 10px; width: 32px; height: 32px; }
     .sg { grid-template-columns: 1fr 1fr; }
     .sg-intro { grid-column: 1 / -1; }
-    .eco { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .px { grid-template-columns: 1fr; gap: 24px; }
   }
   @media (max-width: 760px) {
     .front { grid-template-columns: 1fr; }
@@ -313,7 +332,7 @@ const ecosystem = [
     .h-card img, .h-card .img-fill { width: 140px; }
     .thumb-row { grid-template-columns: 120px 1fr; }
     .thumb-row img, .thumb-row .img-fill { width: 120px; }
-    .eco { grid-template-columns: 1fr 1fr; }
-    .eco-cell { border-bottom: 1px solid var(--hairline-strong); }
+    .px-grid { grid-template-columns: 1fr; }
+    .px-h { font-size: 24px; }
   }
 </style>

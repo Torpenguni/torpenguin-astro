@@ -4,6 +4,10 @@
 // Result is memoised so multiple pages in one build share a single fetch, and
 // every network path degrades to [] so a flaky build never fails.
 
+// Snapshot kept fresh by .github/workflows/update-videos.yml; used when the
+// live feed can't be reached at build time.
+import snapshot from '../data/videos.json';
+
 const CHANNEL_ID = 'UCIKlfqLMGweE09ypj58pyYQ'; // youtube.com/torpenguin
 const CHANNEL_URL = 'https://www.youtube.com/torpenguin';
 
@@ -75,9 +79,17 @@ async function fetchLongVideos(): Promise<Video[]> {
   }
 }
 
+function fromSnapshot(): Video[] {
+  return (snapshot as { id: string; title: string; published: string }[]).map((v) => ({
+    ...v,
+    thumbnail: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
+    url: `https://www.youtube.com/watch?v=${v.id}`,
+  }));
+}
+
 let cache: Promise<Video[]> | null = null;
 
-/** Long-form videos from the channel (Shorts removed). Memoised per build. */
+/** Long-form videos from the channel (Shorts removed), newest first. Memoised per build. */
 export function getLongVideos(): Promise<Video[]> {
-  return (cache ??= fetchLongVideos());
+  return (cache ??= fetchLongVideos().then((live) => (live.length > 0 ? live : fromSnapshot())));
 }

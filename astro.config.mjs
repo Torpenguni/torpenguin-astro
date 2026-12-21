@@ -43,7 +43,6 @@ export default defineConfig({
         const path = new URL(page).pathname;
         if (emptyCategories.some((c) => path === `/${c}/`)) return false;
         // Newsletter page is noindex until an email service is configured.
-        if (path === '/newsletter/' && !process.env.PUBLIC_NEWSLETTER_ACTION) return false;
         return true;
       },
     }),
