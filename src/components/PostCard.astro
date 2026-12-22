@@ -24,7 +24,7 @@ const dateLabel = new Date(post.publishedAt).toLocaleDateString('th-TH', {
     {post.isSponsored && <span class="card-sponsor">Sponsored</span>}
   </a>
   <div class="card-body">
-    <a href={`/${post.category}`} class="card-cat">{cat?.label ?? post.category}</a>
+    <a href={`/${post.category}`} class="card-cat">{cat?.menuLabel ?? post.category}</a>
     <h3 class="card-title"><a href={href}><ShortTitle text={post.title} max={80} /></a></h3>
     {feature && <p class="card-excerpt">{post.excerpt}</p>}
     <div class="card-meta">
