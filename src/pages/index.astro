@@ -1,6 +1,6 @@
 ---
-// Homepage — editorial layout ("แบบ A"): a 3-column front (latest / lead story /
-// Tor's take + latest clips), then one section per pillar, each with its own
+// Homepage — editorial layout ("แบบ A"): lead story beside Tor's take + latest
+// clips, a row of latest stories with photos, then one section per pillar, each with its own
 // form (cards, numbered list, list + thumbnail, horizontal cards) instead of
 // the same card grid repeated.
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -14,7 +14,7 @@ const posts = await getEditorialPosts();
 const feature = posts.find((p) => p.image) ?? posts[0];
 const featureEntry = (await getAllEntries()).find((e) => e.slug === feature.slug)!;
 const fd = featureEntry.data;
-const latest = posts.filter((p) => p.slug !== feature.slug).slice(0, 5);
+const latest = posts.filter((p) => p.image && p.slug !== feature.slug).slice(0, 4);
 
 const take = async (slug: string, n: number) => (await getPostsByCategory(slug)).slice(0, n);
 // These rows are built around a photo, so posts still waiting for their picture are skipped.
@@ -56,16 +56,6 @@ const ecosystem = [
 
   {/* FRONT */}
   <section class="container front">
-    <div class="front-latest">
-      <div class="label">ล่าสุด</div>
-      {latest.map((p) => (
-        <a class="latest-item" href={href(p)}>
-          <span class="kicker">{catLabel(p.category)}</span>
-          <span class="latest-title"><ShortTitle text={p.title} max={58} /></span>
-        </a>
-      ))}
-    </div>
-
     <article class="front-lead">
       <a class="kicker" href={`/${feature.category}`}>{catLabel(feature.category)} · เรื่องเด่น</a>
       <h2 class="lead-title"><a href={href(feature)}><ShortTitle text={feature.title} max={90} /></a></h2>
@@ -113,6 +103,21 @@ const ecosystem = [
         </div>
       )}
     </aside>
+
+    <div class="front-latest">
+      <div class="label">ล่าสุด</div>
+      <div class="latest-row">
+        {latest.map((p) => (
+          <a class="latest-item" href={href(p)}>
+            <img src={p.image} alt="" loading="lazy" />
+            <span>
+              <span class="kicker">{catLabel(p.category)}</span>
+              <span class="latest-title"><ShortTitle text={p.title} max={58} /></span>
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
   </section>
 
   {/* NEWS — dated list: one lead item with "why it matters", then a running list */}
@@ -256,9 +261,11 @@ const ecosystem = [
   .img-fill { display: block; width: 100%; aspect-ratio: 16 / 9; background: url('/penguin.png') center / auto 42% no-repeat, var(--paper-mute); border-radius: 6px; }
 
   /* FRONT */
-  .front { display: grid; grid-template-columns: 3fr 6fr 3fr; gap: 32px; padding-top: 28px; padding-bottom: 0; align-items: start; }
-  .front-latest { border-right: 1px solid var(--hairline); padding-right: 24px; min-width: 0; }
-  .latest-item { display: block; padding: 12px 0; border-top: 1px solid var(--hairline); }
+  .front { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: 28px 36px; padding-top: 28px; padding-bottom: 0; align-items: start; }
+  .front-latest { grid-column: 1 / -1; border-top: 2px solid var(--ink); padding-top: 14px; min-width: 0; }
+  .latest-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+  .latest-item { display: block; }
+  .latest-item img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; margin-bottom: 8px; }
   .latest-title { display: block; font-family: var(--font-heading); font-size: 16px; font-weight: 700; line-height: 1.45; color: var(--ink); margin-top: 2px; }
   .latest-item:hover .latest-title { color: var(--accent-ink); }
   .front-lead { min-width: 0; }
@@ -356,8 +363,9 @@ const ecosystem = [
   .px-go { position: absolute; top: 16px; right: 16px; font-size: 16px; color: #fff; }
 
   @media (max-width: 1024px) {
-    .front { grid-template-columns: 1fr 2fr; }
-    .front-side { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr; }
+    .front { grid-template-columns: minmax(0, 1fr); }
+    .front-latest { order: 2; }
+    .front-side { order: 3; display: grid; grid-template-columns: 1fr; }
     .clip-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
     .clip--row { display: block; padding-top: 0; border-top: none; }
     .clip--row .clip-thumb img { border-radius: 6px; }
@@ -369,9 +377,9 @@ const ecosystem = [
     .news { grid-template-columns: 1fr; gap: 20px; }
   }
   @media (max-width: 760px) {
-    .front { grid-template-columns: 1fr; }
-    .front-latest { order: 2; border-right: none; padding-right: 0; }
-    .front-side { grid-template-columns: 1fr; order: 3; }
+    .latest-row { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    .latest-item { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 12px; align-items: start; }
+    .latest-item img { margin-bottom: 0; }
     .clip-list { display: flex; flex-direction: column; gap: 14px; }
     .clip--row { display: grid; grid-template-columns: 112px 1fr; gap: 10px; padding-top: 14px; border-top: 1px solid var(--hairline); }
     .clip--row .clip-title { margin-top: 0; }
