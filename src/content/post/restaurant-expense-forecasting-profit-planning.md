@@ -1,6 +1,6 @@
 ---
 title: "คาดการณ์รายจ่ายให้เป็น ก็เห็นกำไรตั้งแต่ยังไม่เริ่ม"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "คาดการณ์รายจ่ายให้เป็น ก็เห็นก"
 author: torpenguin

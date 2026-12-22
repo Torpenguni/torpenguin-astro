@@ -1,6 +1,6 @@
 ---
 title: "Terrine “เทอร์รีน” เทคนิคการถนอมอาหารแบบดั้งเดิม เพิ่ม Value ในเมนูอาหารด้วยวิธีการทำอาหารสไตล์ฝรั่งเศส"
-category: how-to
+category: operations
 tags: ["recipes", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "Terrine “เทอร์รีน” เทคนิคการถน"
 author: torpenguin

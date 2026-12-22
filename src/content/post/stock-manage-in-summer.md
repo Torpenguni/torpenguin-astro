@@ -1,6 +1,6 @@
 ---
 title: "การเก็บวัตถุดิบร้านอาหารในอากาศร้อน วิธีถนอมอาหารให้สดใหม่ ลดการเน่าเสีย"
-category: how-to
+category: operations
 tags: ["recipes", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "การเก็บวัตถุดิบร้านอาหารในอากา"
 author: torpenguin

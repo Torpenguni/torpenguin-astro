@@ -1,6 +1,6 @@
 ---
 title: "เปิดร้านยังไงไม่ให้ Over Budget"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร", "Torpenguin", "คุมงบ", "คุมต้นทุนร้านอาหาร", "ต่อเพนกวิน", "เปิดร้านยังไงไม่ให้ Over Budget"]
 excerpt: "เปิดร้านยังไงไม่ให้ Over Budge []"
 author: torpenguin

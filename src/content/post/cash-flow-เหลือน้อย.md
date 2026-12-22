@@ -1,6 +1,6 @@
 ---
 title: "Cash Flow เหลือน้อย แบบไม่รู้สาเหตุ ให้ไปหาจาก 5 จุดนี้ ยังไงก็ได้คำตอบ"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี", "Cash Flow", "Torpenguin", "การเงินร้านอาหาร", "ต่อเพนกวิน", "ปัญหาการเงินร้านอาหาร"]
 excerpt: "Cash Flow เหลือน้อย แบบไม่รู้ส"
 author: torpenguin

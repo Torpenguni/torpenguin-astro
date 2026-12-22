@@ -14,15 +14,15 @@ const OUT_POSTS = 'src/content/post';
 const OUT_IMG = 'public/imported';
 const LIST = process.argv[2] || '/tmp/missing.txt';
 
-const CATS = ['news', 'case-studies', 'trends', 'interviews', 'how-to', 'feasibility', 'mindset', 'events'];
+const CATS = ['start-business', 'operations', 'cost-profit', 'marketing', 'mindset', 'case-studies', 'news', 'events'];
 const CAT_TO_SILO = {
   news: 'news', events: 'news',
-  interview: 'interviews', mindset: 'mindset',
+  interview: 'case-studies', mindset: 'mindset',
   casestudy: 'case-studies',
-  restaurant: 'feasibility',
-  management: 'how-to', staffmanagement: 'how-to', foodmanagement: 'how-to',
-  marketing: 'how-to', restaurantmarketing: 'how-to', accounting: 'how-to',
-  findcustomer: 'how-to', restauranttechnology: 'how-to',
+  restaurant: 'start-business',
+  management: 'operations', staffmanagement: 'operations', foodmanagement: 'operations',
+  marketing: 'marketing', restaurantmarketing: 'marketing', accounting: 'cost-profit',
+  findcustomer: 'marketing', restauranttechnology: 'operations',
 };
 const PRIORITY = [
   'interview', 'casestudy', 'news', 'events', 'restaurant',
@@ -95,7 +95,7 @@ for (const slug of slugs) {
     if (!p) { failed.push([slug, 'not-found']); continue; }
 
     const catSlugs = (p.categories || []).map((id) => catById.get(id)?.slug).filter(Boolean);
-    const silo = CAT_TO_SILO[PRIORITY.find((s) => catSlugs.includes(s))] || 'how-to';
+    const silo = CAT_TO_SILO[PRIORITY.find((s) => catSlugs.includes(s))] || 'operations';
     if (!CATS.includes(silo)) { failed.push([slug, 'bad-silo']); continue; }
 
     const subTags = catSlugs.map((s) => SUBTOPIC[s]).filter(Boolean);

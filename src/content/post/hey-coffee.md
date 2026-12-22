@@ -1,7 +1,8 @@
 ---
 title: |-
   Hey! Coffee จากโปรกอล์ฟสู่โปรคอฟ(ฟี) จุดเปลี่ยนชีวิตคือ “กาแฟ”
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: |-
   Hey Coffee จากโปรกอล์ฟสู่โปรคอ

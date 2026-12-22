@@ -1,6 +1,6 @@
 ---
 title: "บริการแบบ Self-Service ดีหรือไม่ มีประเด็นไหนที่ต้องระวัง"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "Self-Service", "Torpenguin", "ต่อเพนกวิน", "บริการตัวเอง"]
 excerpt: "หากคุณกำลังจะเปิดร้านอาหาร และ []"
 author: torpenguin

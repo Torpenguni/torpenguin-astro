@@ -1,6 +1,6 @@
 ---
 title: "5 ไอเดียลดต้นทุนร้านอาหารแบบแปลก ๆ ที่ทำเป็นเล่นไป มันได้ผลนะ"
-category: how-to
+category: cost-profit
 tags: ["systems", "cost", "การจัดการ", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "5 ไอเดียลดต้นทุนร้านอาหารแบบแป"
 author: torpenguin

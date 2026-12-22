@@ -1,6 +1,6 @@
 ---
 title: "Cleaning Checklist ระบบความสะอาดที่ไม่ใช่แค่เรื่องเช็ด ๆ ถู ๆ ที่ร้านอาหารต้องมี"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "Cleaning Checklist ระบบความสะอ"
 author: torpenguin

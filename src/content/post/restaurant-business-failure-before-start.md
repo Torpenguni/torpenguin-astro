@@ -1,6 +1,6 @@
 ---
 title: "พร้อมที่จะเจ๊งมั้ย? คำถามที่ต้องถามตัวเองก่อนเริ่มทำธุรกิจร้านอาหาร"
-category: feasibility
+category: start-business
 tags: ["แนวคิด", "ร้านอาหารเจ๊ง"]
 excerpt: "ถ้า เปิดร้านอาหารแล้วเจ๊ง คุณพ"
 author: torpenguin

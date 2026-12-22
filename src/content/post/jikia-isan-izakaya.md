@@ -1,6 +1,7 @@
 ---
 title: "จี่เกีย ถอดวิธีคิดร้านอาหารอีสานสันดานญี่ปุ่น ที่ลงทุนน้อยแต่คอนเซ็ปต์ชัด"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "จี่เกีย ถอดวิธีคิดของร้านอาหาร"
 author: torpenguin

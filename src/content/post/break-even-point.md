@@ -1,6 +1,6 @@
 ---
 title: "จุดคุ้มทุน สำหรับร้านอาหาร แจกสูตรวิเคราะห์ รู้ไว้ ไม่มีขาดทุน"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร", "Torpenguin", "จุดคุ้มทุน"]
 excerpt: "จุดคุ้มทุน สำหรับร้านอาหาร แจก"
 author: torpenguin

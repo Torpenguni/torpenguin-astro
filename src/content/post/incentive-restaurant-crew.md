@@ -1,6 +1,6 @@
 ---
 title: "สร้าง ระบบ Incentive พนักงานร้านอาหาร เพิ่มยอดขายยั่งยืน"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน"]
 excerpt: "สร้าง ระบบ Incentive พนักงานร้"
 author: torpenguin

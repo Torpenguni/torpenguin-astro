@@ -1,6 +1,6 @@
 ---
 title: "Food Rotation Labels อุปกรณ์ที่ครัวโรงแรมและร้านอาหารเชนใหญ่ ๆ มักใช้ในการช่วยการบริหารจัดการวัตถุดิบ"
-category: how-to
+category: operations
 tags: ["cost", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "Food Rotation Labels อุปกรณ์ที"
 author: torpenguin

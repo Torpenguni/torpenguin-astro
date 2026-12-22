@@ -1,6 +1,6 @@
 ---
 title: "Soft Opening คืออะไร ทำไมร้านอาหารใหม่ต้องมีช่วงนี้ก่อนเปิดจริง"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร", "Soft Opening ร้านอาหาร", "ขั้นตอน Soft Opening", "ทดลองระบบร้านอาหาร", "วิธีทำ Soft Opening", "เปิดร้านใหม่ต้องรู้อะไร"]
 excerpt: "Soft Opening คืออะไร ทำไมร้านอ"
 author: torpenguin

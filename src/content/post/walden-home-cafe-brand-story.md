@@ -1,6 +1,7 @@
 ---
 title: "Walden Home Café คาเฟ่ที่ไม่ต้องมีสาขา แต่เลือกออกแบบ “ประสบการณ์” ผ่านบรรยากาศที่พาสู่ความสำเร็จ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "Walden Home Café คาเฟ่ที่ไม่ต้"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "บ้านอาจ้อ ร้าน MICHELIN ที่ไม่ได้มีดีแค่อาหาร แต่ดีต่อชุมชน"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Food Waste", "Torpenguin", "บ้านอาจ้อ", "ภูเก็ต", "มิชลิน", "ร้านมิชลิน", "ร้านอาหารภูเก็ต", "สัจจ หงษ์หยก"]
 excerpt: "ร้านอาหารส่วนใหญ่มักจะสนใจและพ"
 author: torpenguin

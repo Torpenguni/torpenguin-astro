@@ -1,6 +1,6 @@
 ---
 title: "Fine Dining: 2 โมเดลการทำธุรกิจร้านอาหารหรู และความเสี่ยงที่เจ้าของต้องรับมือ"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "Fine Dining 2 โมเดลการทำธุรกิจ"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ระบบที่แย่ จะทำร้ายคนเก่งในองค์กร ปัญหาที่เจ้าของมองข้าม"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน"]
 excerpt: "ระบบที่แย่ จะทำร้ายคนเก่งในองค"
 author: torpenguin

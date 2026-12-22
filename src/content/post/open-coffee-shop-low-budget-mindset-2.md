@@ -1,6 +1,6 @@
 ---
 title: "มีงบน้อยแต่อยากเปิดร้านกาแฟให้รอด สิ่งที่ต้องมีไม่ใช่แค่เครื่องแพง ๆ แต่คือวิธีคิด"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "มีงบน้อยแต่อยากเปิดร้านกาแฟให้"
 author: torpenguin

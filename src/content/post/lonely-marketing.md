@@ -1,6 +1,6 @@
 ---
 title: "Lonely Marketing การตลาดที่เน้นกลุ่มคนขี้เหงา ที่จะเป็นกำลังซื้อหลักในอนาคต"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การตลาดร้านอาหาร", "Lonely Marketing", "Marketing"]
 excerpt: "Lonely Marketing การตลาดคนขี้เ"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "สวัสดิการพนักงานร้านอาหาร นอกจากเงินเดือน ควรมีอะไรบ้าง?"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน"]
 excerpt: "สวัสดิการพนักงานร้านอาหาร นอกจ"
 author: torpenguin

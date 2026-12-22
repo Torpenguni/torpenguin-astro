@@ -1,7 +1,8 @@
 ---
 title: |-
   Lucky’s Hungry ข้าวผัดอเมริกันบนเดลิเวอรี ที่ไม่ได้ใช้แค่ “โชค” เป็นส่วนประกอบ
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: |-
   มองย้อนกลับไปช่วงโควิดถือได้ว่

@@ -1,6 +1,6 @@
 ---
 title: "FIFO vs FEFO ทั้ง 2 อย่างนี้ต่างกันยังไง? เลือกใช้งานยังไง?"
-category: how-to
+category: operations
 tags: ["cost", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "FIFO FEFO ทั้ง 2 อย่างนี้ต่างก"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "รู้งี้ Slowbar กับการทำ TikTok ยังไงให้คนตามไปกิน แม้ทำเลเข้าถึงยาก"
-category: interviews
+category: case-studies
+format: interview
 tags: ["marketing", "การตลาดร้านอาหาร", "บทสัมภาษณ์", "TikTok", "ปั้นร้านอาหารบน TikTok", "ปั้นร้านอาหารให้ดังบน TikTok", "รู้งี้ Slowbar"]
 excerpt: "‘ รู้งี้ Slowbar ‘"
 author: torpenguin

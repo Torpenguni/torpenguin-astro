@@ -1,7 +1,8 @@
 ---
 title: |-
   ร้าน Sukhumvit Street Coffee ลาเต้อาร์ตข้างถนน
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: |-
   ธุรกิจร้านอาหารประเภทเครื่องดื

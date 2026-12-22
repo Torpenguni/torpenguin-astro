@@ -1,6 +1,6 @@
 ---
 title: "อยากขายดีต้องทั้ง ‘ผลัก' ทั้ง ‘ดึง' รู้จัก Push & Pull Marketing พื้นฐานการตลาดเพื่อสร้างยอดขายที่เราควรรู้"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "business", "Marketing", "PullMarketing", "PushMarketing", "restaurant", "Torpenguin", "ความรู้ร้านอาหาร", "ต่อเพนกวิน", "ทำธุรกิจ", "ธุรกิจ", "ร้านอาหาร", "ลูกค้า", "อยากทำธุรกิจ", "เทคนิคร้านอาหาร", "เปิดร้านอาหาร", "เริ่มทำธุรกิจ"]
 excerpt: "Push & Pull Marketing พื้น"
 author: torpenguin

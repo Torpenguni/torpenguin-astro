@@ -1,6 +1,7 @@
 ---
 title: "‘Clean Food On Earth’ เปลี่ยนบ้านท้ายซอยมาเป็นร้านอาหาร และขอเป็นร้านที่เติบโตช้า ๆ แต่ยั่งยืน"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "CleanFoodOnEarth", "เปิดร้านในบ้าน"]
 excerpt: "‘Clean Food On Earth’ เปลี่ยน"
 author: torpenguin

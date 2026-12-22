@@ -1,6 +1,7 @@
 ---
 title: "Office of Fish โอมากะเสะในเชียงใหม่ กับแนวคิดทะลายกรอบรสชาติด้วยปลา Dry aged"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Office of Fish", "ร้านอาหารญี่ปุ่น", "อยากเปิดร้านอาหาร", "เชียงใหม่", "เปิดร้านอาหาร", "โอมากะเสะ"]
 excerpt: "Office of Fish โอมากะเสะใจกลาง"
 author: torpenguin

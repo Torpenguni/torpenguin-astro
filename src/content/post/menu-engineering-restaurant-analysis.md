@@ -1,6 +1,6 @@
 ---
 title: "เมนูที่ขายดีในร้าน อาจไม่ใช่เมนูที่ควรขายเสมอไป วิเคราะห์ด้วยหลัก Menu Engineering"
-category: how-to
+category: cost-profit
 tags: ["systems", "การจัดการ"]
 excerpt: "เมนูที่ขายดีในร้าน อาจไม่ใช่เม"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "เทรนด์ TikTok ครึ่งปี 2024 นี้ ธุรกิจคว้าโอกาสจากแพลตฟอร์มนี้ยังไงได้บ้าง?"
-category: trends
+category: news
+format: trend
 tags: ["marketing", "การตลาด", "การตลาดร้านอาหาร", "เทรนด์ TikTok ครึ่งปี 2024"]
 excerpt: "เทรนด์ TikTok ครึ่งปี 2024 นี้"
 author: torpenguin

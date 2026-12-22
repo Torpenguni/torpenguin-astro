@@ -1,6 +1,6 @@
 ---
 title: "ถ่ายภาพเมนูให้น่าสั่ง Checklist 4 ข้อสำหรับคนเป็นเจ้าของร้านที่อยากถ่ายเองไม่จ้างช่างภาพ"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "ถ่ายภาพเมนูให้น่าสั่ง Checklis"
 author: torpenguin

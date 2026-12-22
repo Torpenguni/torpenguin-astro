@@ -1,6 +1,6 @@
 ---
 title: "Brown Butter ทำยังไง เนยละลายสีน้ำตาล เคล็ดลับกลิ่นหอมที่มีมิติในขนมหวานสไตล์ฝรั่งเศส"
-category: how-to
+category: operations
 tags: ["recipes", "การบริหารจัดการวัตถุดิบ", "BrownButter", "cookวงใน", "Torpenguin", "ขนมหวานฝรั่งเศส", "คาเฟ่", "ทำร้านคาเฟ่", "สูตรขนม", "สูตรอาหาร", "เชพหมี"]
 excerpt: "Brown Butter ทำยังไง เนยละลายส"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "วางหน้าที่ให้ลูกน้องแล้ว เจ้าของร้านก็อย่าลืมกำหนดหน้าที่ของตัวเองด้วย"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "แนวคิด"]
 excerpt: "วางหน้าที่ให้ลูกน้องแล้ว อย่าล"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ทำธุรกิจเขาดูกันที่บรรทัดสุดท้าย ทำไมต้องโฟกัสกำไรมากกว่ายอดขาย"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี", "แนวคิด"]
 excerpt: "ทำธุรกิจเขาดูกันที่บรรทัดสุดท้"
 author: torpenguin

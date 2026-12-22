@@ -1,6 +1,6 @@
 ---
 title: "ทำไมต้องทำ Value Content ทั้ง ๆ ที่เราทำเพจเพื่อขายของ?"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การตลาดร้านอาหาร", "Torpenguin", "value content", "คอนเทนต์ร้านอาหาร", "ต่อเพนกวิน", "ทำคอนเทนต์"]
 excerpt: "ทำไมต้องทำ Value Content ทั้งๆ"
 author: torpenguin

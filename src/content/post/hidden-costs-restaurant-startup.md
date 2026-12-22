@@ -1,6 +1,6 @@
 ---
 title: "ค่าใช้จ่ายแฝง เปิดร้านอาหาร เงินที่ไม่อยู่ในใบเสนอราคา แต่เจ้าของร้านต้องจ่ายจริง"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร"]
 excerpt: "ค่าใช้จ่ายแฝง เปิดร้านอาหาร เง"
 author: torpenguin

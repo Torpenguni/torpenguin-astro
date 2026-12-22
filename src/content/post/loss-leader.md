@@ -1,6 +1,6 @@
 ---
 title: "Loss Leader Strategy ‘ยอมเสียเพื่อให้ได้มากกว่าเดิม’ กลยุทธ์ราคาที่ทุนจีนมักใช้เมื่อเข้ามาตีตลาด"
-category: how-to
+category: cost-profit
 tags: ["marketing", "การตลาด", "Loss Leader Strategy", "Marketing", "Torpenguin", "การตั้งราคา", "ต่อเพนกวิน", "ทุนจีน"]
 excerpt: "Loss Leader Strategy ‘ยอมเสียเ"
 author: torpenguin

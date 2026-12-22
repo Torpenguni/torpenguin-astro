@@ -1,6 +1,6 @@
 ---
 title: "สั่งของมาตุนไว้ก่อน ช่วยลดต้นทุนได้จริงมั้ย?"
-category: how-to
+category: cost-profit
 tags: ["cost", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "สั่งของมาตุนไว้ก่อน ช่วยลดต้นท"
 author: torpenguin

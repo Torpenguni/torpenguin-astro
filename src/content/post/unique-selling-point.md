@@ -1,6 +1,6 @@
 ---
 title: "Unique Selling Point ของเราเวิร์คแค่ไหนกัน? เช็กง่าย ๆ ด้วย 3 วิธีนี้"
-category: how-to
+category: marketing
 tags: ["marketing", "เปิดร้านอาหาร"]
 excerpt: "Unique Selling Point ของเราเวิ"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ย้อนประวัติศาสตร์ พาไปดูจุดเริ่มต้น Food Delivery จากยุคโรมันสู่เดลิเวอรี่ยุคดิจิทัล"
-category: how-to
+category: marketing
 tags: []
 excerpt: "ย้อนประวัติศาสตร์ Food Deliver"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "ผูกไทจิบวิสกี้ คลาสซี่แบบเจมส์บอนด์ กับตั้ม อานนท์  Whisky Sommelier อายุน้อยที่สุดในเอเชีย"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "ผูกไทจิบวิสกี้ คลาสซี่แบบเจมส์"
 author: torpenguin

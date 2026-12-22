@@ -1,6 +1,6 @@
 ---
 title: "จะเริ่มยังไง? ถ้าไม่เด่นไม่ดัง แต่อยากทำธุรกิจทำยังไงให้ไปรอด"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "จะเริ่มยังไง? ถ้าไม่เด่นไม่ดัง"
 author: torpenguin

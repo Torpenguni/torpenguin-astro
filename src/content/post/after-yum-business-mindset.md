@@ -1,6 +1,7 @@
 ---
 title: "10 วิธีคิดจากพี่แต๋ง After Yum ที่เจ้าของร้านอาหารควรรู้"
-category: interviews
+category: case-studies
+format: interview
 tags: ["แนวคิด"]
 excerpt: "10 วิธีคิดจากพี่แต๋ง After Yum"
 author: torpenguin

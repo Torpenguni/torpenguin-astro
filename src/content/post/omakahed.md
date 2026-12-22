@@ -1,6 +1,7 @@
 ---
 title: "จากไส้เดือน สู่ เห็ด เรื่องราวของชายผู้เกิดมาจากหนอน สู่ คนบ้าเห็ด และโอมากาเสะในแบบ ‘โอมากาเห็ด’"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Omakahed", "PeopleStory", "Torpenguin", "ต่อเพนกวิน", "ทำร้านอาหาร", "ธุรกิจร้านอาหาร", "ร้านอาหาร", "เจ้าของร้านอาหาร", "เปิดร้านอาหาร", "โอมากาเห็ด"]
 excerpt: "Omakahed Mashroom Table จากไส้"
 author: torpenguin

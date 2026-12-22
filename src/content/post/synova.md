@@ -1,6 +1,7 @@
 ---
 title: "SYNOVA ตัวละครลับเบื้องหลังความสำเร็จของร้านขนมชื่อดังระดับโลก ที่เกิดจากคนเรียนจบหมอที่หลงใหลในขนม"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "cafe", "SYNLAB", "SYNOVA", "Torpenguin", "ขนม", "ขนมหวาน", "คาเฟ่", "ต่อเพนกวิน", "ธุรกิจคาเฟ่", "ร้านขนม"]
 excerpt: "SYNOVA ตัวละครลับเบื้องหลังควา []"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "5 เคล็ดลับการเป็นหัวหน้าที่ดี สร้างทีมร้านอาหารให้เติบโตอย่างยั่งยืน"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน"]
 excerpt: "5 เคล็ดลับการเป็นหัวหน้าที่ดี"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "Toxic Customer 6 ประเภท ที่เจ้าของร้านเจอบ่อย ต้องรับมือยังไง"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "Toxic Customer", "จัดการร้านอาหาร", "ประเภทลูกค้า", "วิธีรับมือลูกค้า"]
 excerpt: "การทำร้านอาหาร ก็คืองานบริการอ"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ร้านต้องปรับตัวยังไง ถ้าอยากเพิ่มรายได้ สร้างยอดขายด้วยบริการ Pick-up"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Pick-up", "บริการ Pick-up", "รับอาหารที่ร้าน", "ร้านอาหาร บริการ Pick-up", "สร้างยอดขาย"]
 excerpt: "หลายปีที่ผ่านมาร้านอาหารต่าง ๆ"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "วิธีจัดการ Front of House (หน้าร้านอาหาร) ที่เจ้าของร้านอาหารควรรู้"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "Torpenguin", "การจัดการร้านอาหาร", "หน้าร้านอาหาร"]
 excerpt: "ส่วนหน้าร้าน หรือ Front of Hou []"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "เรือนเพชรสุกี้ กับการยกเครื่องแบรนด์เก่าอายุ 57 ปี ด้วยเทคโนโลยี"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "เรือนเพชรสุกี้ กับการยกเครื่อง"
 author: torpenguin

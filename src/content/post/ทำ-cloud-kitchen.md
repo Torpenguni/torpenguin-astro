@@ -1,6 +1,6 @@
 ---
 title: "ทำ Cloud Kitchen ต้องรู้อะไรบ้าง?"
-category: feasibility
+category: start-business
 tags: ["systems", "การจัดการ", "เปิดร้านอาหาร", "Cloud Kitchen", "Torpenguin", "ต่อเพนกวิน", "ทำ Cloud Kitchen", "ทำร้านไม่มีหน้าร้าน", "อยากเปิดร้านอาหาร", "เดลิเวอรี", "เริ่มทำร้านอาหาร"]
 excerpt: "ทำ Cloud Kitchen ต้องรู้อะไรบ้"
 author: torpenguin

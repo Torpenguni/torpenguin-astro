@@ -1,6 +1,6 @@
 ---
 title: "Standard Recipes กับ SOP 2 อย่างนี้มันต่างกันยังไง?"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "Standard Recipes กับ SOP 2 อย่"
 author: torpenguin

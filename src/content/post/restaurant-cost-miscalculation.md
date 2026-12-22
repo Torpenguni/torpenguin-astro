@@ -1,6 +1,6 @@
 ---
 title: "สิ่งที่เจ้าของร้านอาหารส่วนใหญ่มักคำนวณผิด ต้นทุนร้านอาหารที่ทำให้กำไรหาย"
-category: how-to
+category: cost-profit
 tags: ["systems", "cost", "การจัดการ", "การเงินการบัญชี"]
 excerpt: "สิ่งที่เจ้าของร้านอาหารส่วนใหญ"
 author: torpenguin

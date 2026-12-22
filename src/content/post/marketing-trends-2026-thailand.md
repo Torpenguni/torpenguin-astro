@@ -1,6 +1,7 @@
 ---
 title: "Marketing Trends 2026 ผลสำรวจจากนักการตลาด 126 คนในงาน Thailand Marketing Day 2025"
-category: trends
+category: news
+format: trend
 tags: ["marketing", "การตลาด", "AI การตลาด", "Thailand Marketing Day 2025", "งบการตลาด 2026", "ดร.สมชาติ", "ดร.เอกก์", "พฤติกรรมผู้บริโภค 2026", "สมาคมการตลาดแห่งประเทศไทย", "เทรนด์การตลาด 2026", "เทรนด์ผู้บริโภค"]
 excerpt: "Marketing Trends 2026 ผลสำรวจจ"
 author: torpenguin

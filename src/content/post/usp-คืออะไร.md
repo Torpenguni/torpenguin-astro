@@ -1,6 +1,6 @@
 ---
 title: "USP คืออะไร ทำไมถึงสำคัญกับร้านอาหาร?"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "เปิดร้านอาหาร"]
 excerpt: "USP คืออะไร ทำไมถึงสำคัญกับร้า"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ถ้าตัดเรื่องรสชาติออกไป ร้านคุณเหลืออะไร? วิธีวัดประสบการณ์ร้านอาหารให้ลูกค้ากลับมาอีก"
-category: how-to
+category: marketing
 tags: ["marketing", "แนวคิด"]
 excerpt: "ทำไมร้านอร่อยถึงขายไม่ดี? คำถา"
 author: torpenguin

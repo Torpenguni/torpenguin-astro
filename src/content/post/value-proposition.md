@@ -1,6 +1,6 @@
 ---
 title: "ร้านจะอยู่นานได้ ต้องมี Value Proposition"
-category: how-to
+category: marketing
 tags: ["marketing", "เปิดร้านอาหาร", "Torpenguin", "Value Proposition", "ต่อเพนกวิน", "ทำร้านอาหาร"]
 excerpt: "ร้านจะอยู่นานได้ ต้องมี Value"
 author: torpenguin

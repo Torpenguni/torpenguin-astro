@@ -1,6 +1,6 @@
 ---
 title: "5 วิธีลดต้นทุนร้านอาหารแบบผิดๆ ที่ไม่ได้ช่วยให้ร้านประหยัดขึ้น"
-category: how-to
+category: cost-profit
 tags: ["systems", "การจัดการ"]
 excerpt: "5 วิธีลดต้นทุนร้านอาหารที่ไม่ไ"
 author: torpenguin

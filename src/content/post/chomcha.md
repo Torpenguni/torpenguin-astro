@@ -1,6 +1,7 @@
 ---
 title: "Chomcha ร้านชาโอมากาเสะที่ตั้งใจให้ลูกค้ารู้สึก ‘เหมือนมาบ้านเพื่อนมากกว่ามาร้านชา’"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Chomcha", "PeopleStory", "Torpenguin", "คาเฟ่", "ต่อเพนกวิน", "ร้านชา"]
 excerpt: "Chomcha ร้านชาโอมากาเสะที่ตั้ง"
 author: torpenguin

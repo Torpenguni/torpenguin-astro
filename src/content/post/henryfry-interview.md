@@ -1,6 +1,7 @@
 ---
 title: "ร้าน Henryfry ความกรุบกรอบพิถีพิถัน ที่ต้องรอนานหน่อยนะ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Henryfry", "Torpenguin", "เจ้าของร้านอาหาร", "ไก่ทอด"]
 excerpt: "ร้าน Henryfry คราฟต์ไก่ทอดสูตร"
 author: torpenguin

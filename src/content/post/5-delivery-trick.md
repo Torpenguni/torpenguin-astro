@@ -1,6 +1,6 @@
 ---
 title: "ทำ Delivery ขายยังไงไม่ให้เจ๊ง 5 ข้อควรระวังสำหรับมือใหม่ที่อยากเริ่มขายเดลิเวอรี่ให้รอด"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "ทำ Delivery ขายยังไงไม่ให้เจ๊ง"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "The Yard Hostel โฮสเทลที่เปลี่ยนทำเลตาย ให้กลายเป็นโฮสเทลที่จองเต็มทุกซีซัน และเป็น “บ้านญาติ” ของคนทั้งโลก"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "The Yard Hostel", "Torpenguin", "ต่อเพนกวิน"]
 excerpt: "The Yard Hostel โฮสเทลที่เปลี่"
 author: torpenguin

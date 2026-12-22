@@ -1,6 +1,6 @@
 ---
 title: "Guerilla Marketing การตลาดกองโจร กลยุทธ์เรียกลูกค้าด้วยงบที่น้อย แต่จู่โจมอย่างต่อเนื่อง"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาดร้านอาหาร", "GuerillaMarketing", "Torpenguin", "การตลาด", "ต่อเพนกวิน"]
 excerpt: "Guerilla Marketing การตลาดกองโ"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "Tenant Handbook คู่มือผู้เช่า 1 ในคู่มือที่คนทำร้านห้ามมองข้าม"
-category: feasibility
+category: start-business
 tags: ["systems", "การจัดการ", "เปิดร้านอาหาร"]
 excerpt: "Tenant Handbook คู่มือผู้เช่า"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "Portion Spoons อุปกรณ์สำคัญที่ร้านอาหารยุคใหม่ต้องมี"
-category: how-to
+category: operations
 tags: ["systems", "cost", "การจัดการ", "การบริหารจัดการวัตถุดิบ", "Portion Control", "Portion Spoons", "Serving Spoons", "SOP", "Torpenguin", "ช้อนตวง", "ต่อเพนกวิน", "วางระบบ"]
 excerpt: "Portion Spoons อุปกรณ์สำคัญที่ []"
 author: torpenguin

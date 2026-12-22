@@ -1,6 +1,6 @@
 ---
 title: "จะทำคอนเทนต์ต้องวางแผน 6 ขั้นตอนทำ Content Planning ใช้ได้กับทุกแพลตฟอร์ม"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "business", "ContentPlanning", "Marketing", "restaurant", "Torpenguin", "ความรู้ร้านอาหาร", "คอนเทนต์", "ต่อเพนกวิน", "ทำคอนเทนต์", "ทำธุรกิจ", "ธุรกิจ", "ร้านอาหาร", "อยากทำธุรกิจ", "เทคนิคร้านอาหาร", "เปิดร้านอาหาร", "เริ่มทำธุรกิจ"]
 excerpt: "ทำ Content Planning เปิด 6 ขั้"
 author: torpenguin

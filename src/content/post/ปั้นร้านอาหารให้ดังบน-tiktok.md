@@ -1,6 +1,6 @@
 ---
 title: "How to ปั้นร้านอาหารให้ดังบน TikTok ต้องทำอย่างไร"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "TikTok", "การตลาดร้านอาหาร", "ปั้นร้านอาหารบน TikTok", "ปั้นร้านอาหารให้ดังบน TikTok", "ร้านดัง TikTok", "เปิดร้านอาหาร"]
 excerpt: "ปฏิเสธไม่ได้เลยว่าโซเชียลมีเดี []"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "Mother Roaster ร้านกาแฟของป้าพิม มนุษย์วัยเกษียณที่ไม่เคยหยุดฝัน และมีอีก 167 ล้านสิ่งที่อยากทำ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Mother Roaster", "Slow bar", "Specialty Coffee", "Speed bar", "ร้านกาแฟของคนวัยเกษียณ"]
 excerpt: "Mother Roaster ร้านกาแฟของป้าพ"
 author: torpenguin

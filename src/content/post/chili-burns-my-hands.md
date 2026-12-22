@@ -1,6 +1,6 @@
 ---
 title: "วิธีแก้อาการแสบมือจากพริก ลดอาการแสบร้อน ด้วยวัตถุดิบง่าย ๆ"
-category: how-to
+category: operations
 tags: ["recipes", "systems", "การจัดการ", "การบริหารจัดการวัตถุดิบ", "cook วงใน", "Torpenguin", "แก้อาการแสบมือจากพริก", "แสบมือจากพริก"]
 excerpt: "สำหรับคนที่ทำอาหารเชื่อได้ว่าป"
 author: torpenguin

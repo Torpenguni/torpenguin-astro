@@ -1,6 +1,6 @@
 ---
 title: "5 KPI ร้านอาหาร ที่เจ้าของร้านต้องเช็กทุกเช้า: ตรวจสุขภาพร้านก่อนเริ่มวันใหม่"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "5 KPI ร้านอาหาร ที่เจ้าของร้าน"
 author: torpenguin

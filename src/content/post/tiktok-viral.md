@@ -1,6 +1,6 @@
 ---
 title: "ทำคอนเทนต์ให้ Viral  F.I.R.E. สูตรลับ 4 ข้อ ทำคอนเทนต์ให้คนหยุดดูบน TikTok"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การตลาดร้านอาหาร", "ทำคอนเทนต์ให้ Viral"]
 excerpt: "ทำคอนเทนต์ให้ Viral ด้วย F.I.R"
 author: torpenguin

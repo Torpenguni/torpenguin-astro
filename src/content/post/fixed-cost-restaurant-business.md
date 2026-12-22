@@ -1,6 +1,6 @@
 ---
 title: "Fixed Cost คืออะไร? รู้ทันรายจ่ายประจำ เรื่องสำคัญที่คนทำร้านห้ามมองข้าม"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "Fixed Cost : รู้ทันรายจ่ายประจ"
 author: torpenguin

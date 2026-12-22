@@ -1,6 +1,7 @@
 ---
 title: "Better Moon café คาเฟ่กรีน ๆ ที่เชื่อว่า ‘สิ่งแวดล้อม’ กับ ‘ธุรกิจร้านอาหาร’ สามารถเดินไปด้วยกันได้"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Better Moon café"]
 excerpt: "Better Moon café คาเฟ่กรีน ๆ ท"
 author: torpenguin

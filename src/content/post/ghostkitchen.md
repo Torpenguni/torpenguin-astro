@@ -1,6 +1,6 @@
 ---
 title: "เปิดร้าน Ghost Kitchen ขายอาหารแบบไม่มีหน้าร้าน ต้องทำอย่างไร"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร", "Ghost Kitchen", "Torpenguin", "ต่อเพนกวิน", "ทำร้านอาหาร", "ทำร้านอาหารแบบไม่มีหน้าร้าน", "ไม่มีหน้าร้าน"]
 excerpt: "ยุคนี้ไม่จำเป็นต้องมีหน้าร้าน"
 author: torpenguin

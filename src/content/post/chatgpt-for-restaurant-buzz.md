@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT สำหรับร้านอาหาร ปั้นยังไงให้สื่อสารได้ตรงใจลูกค้า"
-category: how-to
+category: marketing
 tags: ["marketing", "systems", "การตลาด", "เทคโนโลยีร้านอาหาร"]
 excerpt: "ChatGPT สำหรับร้านอาหาร ปั้น C"
 author: torpenguin

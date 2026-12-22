@@ -18,15 +18,20 @@ const latest = posts.filter((p) => p.slug !== feature.slug).slice(0, 5);
 
 const take = async (slug: string, n: number) => (await getPostsByCategory(slug)).slice(0, n);
 // These rows are built around a photo, so posts still waiting for their picture are skipped.
-const takeWithImage = async (slug: string, n: number) =>
-  (await getPostsByCategory(slug)).filter((p) => p.image && p.slug !== feature.slug).slice(0, n);
-const howTo = await takeWithImage('how-to', 3);
-const feasibility = await takeWithImage('feasibility', 3);
-const caseStudies = await takeWithImage('case-studies', 3);
-const interviews = await takeWithImage('interviews', 2);
+const takeWithImage = async (slug: string, n: number, keep: (p: PostMeta) => boolean = () => true) =>
+  (await getPostsByCategory(slug)).filter((p) => p.image && p.slug !== feature.slug && keep(p)).slice(0, n);
+// The four practical topics, in menu order, two per row.
+const topicRows = await Promise.all(
+  ['start-business', 'operations', 'cost-profit', 'marketing'].map(async (slug) => ({
+    cat: categoryBySlug(slug)!,
+    posts: await takeWithImage(slug, 3),
+  })),
+);
+const caseStudies = await takeWithImage('case-studies', 3, (p) => p.format !== 'interview');
+const interviews = await takeWithImage('case-studies', 2, (p) => p.format === 'interview');
 const guides = await take('supplier-guides', 2);
 const shownUp = new Set([feature.slug, ...latest.map((p) => p.slug)]);
-const newsPool = (await getPostsByCategory('news')).filter((p) => !shownUp.has(p.slug)).slice(0, 6);
+const newsPool = (await getPostsByCategory('news')).filter((p) => p.format !== 'trend' && !shownUp.has(p.slug)).slice(0, 6);
 const newsLead = newsPool.find((p) => p.image) ?? newsPool[0];
 const news = newsLead ? [newsLead, ...newsPool.filter((p) => p !== newsLead)] : [];
 const newsDate = (d: Date) => d.toLocaleDateString('th-TH', { day: 'numeric', month: 'short', year: '2-digit' });
@@ -142,7 +147,7 @@ const ecosystem = [
   {caseStudies.length > 0 && (
     <section class="container sec">
       <div class="sec-head">
-        <h2>Case Studies <span>· ถอดบทเรียนจากของจริง</span></h2>
+        <h2>เคสธุรกิจ <span>· ถอดบทเรียนจากของจริง</span></h2>
         <a href="/case-studies">ดูทั้งหมด →</a>
       </div>
       <div class="cards-3">
@@ -173,54 +178,34 @@ const ecosystem = [
     </section>
   )}
 
-  {/* HOW-TO (numbered list) + FEASIBILITY (thumb + list) */}
-  {(howTo.length > 0 || feasibility.length > 0) && (
-    <section class="container sec two-col">
-      {howTo.length > 0 && (
-        <div>
-          <div class="sec-head">
-            <h2>How-to <span>· ทำยังไง ลงมือได้จริง</span></h2>
-            <a href="/how-to">ดูทั้งหมด →</a>
-          </div>
-          <ol class="thumb-list">
-            {howTo.map((p, i) => (
-              <li>
-                <a class="thumb-row" href={href(p)}>
-                  <span class="thumb"><img src={p.image} alt="" loading="lazy" /><span class="num">{String(i + 1).padStart(2, '0')}</span></span>
-                  <span class="card-title"><ShortTitle text={p.title} max={80} /></span>
-                </a>
-              </li>
-            ))}
-          </ol>
+  {/* PRACTICAL TOPICS — thumb lists, two per row */}
+  <section class="container sec two-col">
+    {topicRows.filter((r) => r.posts.length > 0).map(({ cat, posts: rows }) => (
+      <div>
+        <div class="sec-head">
+          <h2>{cat.label} <span>· {cat.intent}</span></h2>
+          <a href={`/${cat.slug}`}>ดูทั้งหมด →</a>
         </div>
-      )}
-      {feasibility.length > 0 && (
-        <div>
-          <div class="sec-head">
-            <h2>Feasibility <span>· ควรทำไหม ก่อนลงเงิน</span></h2>
-            <a href="/feasibility">ดูทั้งหมด →</a>
-          </div>
-          <ul class="thumb-list">
-            {feasibility.map((p) => (
-              <li>
-                <a class="thumb-row" href={href(p)}>
-                  <span class="thumb"><img src={p.image} alt="" loading="lazy" /></span>
-                  <span class="card-title"><ShortTitle text={p.title} max={80} /></span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-    </section>
-  )}
+        <ul class="thumb-list">
+          {rows.map((p) => (
+            <li>
+              <a class="thumb-row" href={href(p)}>
+                <span class="thumb"><img src={p.image} alt="" loading="lazy" /></span>
+                <span class="card-title"><ShortTitle text={p.title} max={80} /></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </section>
 
   {/* INTERVIEWS — horizontal cards */}
   {interviews.length > 0 && (
     <section class="container sec">
       <div class="sec-head">
-        <h2>Interviews <span>· คุยกับคนตัวจริง</span></h2>
-        <a href="/interviews">ดูทั้งหมด →</a>
+        <h2>บทสัมภาษณ์ <span>· คุยกับคนตัวจริง</span></h2>
+        <a href="/case-studies">ดูทั้งหมด →</a>
       </div>
       <div class="cards-2">
         {interviews.map((p) => (

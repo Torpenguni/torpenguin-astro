@@ -1,6 +1,6 @@
 ---
 title: "Scent Marketing กลยุทธ์ใช้ ‘กลิ่น' ที่ช่วยกระตุ้นยอดขายได้"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การตลาดร้านอาหาร", "Marketing", "Scent Marketing", "Torpenguin", "ต่อเพนกวิน"]
 excerpt: "Scent Marketing กลยุทธ์ใช้ &#8"
 author: torpenguin

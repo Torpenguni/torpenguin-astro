@@ -1,6 +1,6 @@
 ---
 title: "วิธีทำหอมเจียว กระเทียมเจียว ให้สีสวย กรอบนาน เก็บได้ยาวเป็นเดือน"
-category: how-to
+category: operations
 tags: ["recipes", "การบริหารจัดการวัตถุดิบ", "cookวงใน", "สูตรอาหาร"]
 excerpt: "ซื้อหอมเจียว และกระเทียมเจียวส []"
 author: torpenguin

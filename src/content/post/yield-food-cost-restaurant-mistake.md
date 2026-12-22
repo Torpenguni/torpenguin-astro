@@ -1,6 +1,6 @@
 ---
 title: "ซื้อมาถูก ไม่ได้แปลว่าต้นทุนถูก: กับดัก Yield ต้นทุนร้านอาหารที่เจ้าของร้านตกม้าตายมากที่สุด"
-category: how-to
+category: cost-profit
 tags: ["cost", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "กับดัก Yield ต้นทุนร้านอาหารที"
 author: torpenguin

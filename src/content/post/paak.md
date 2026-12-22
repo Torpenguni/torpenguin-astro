@@ -1,6 +1,7 @@
 ---
 title: "PAAK แบรนด์ Juice Bar ที่อยากตะโกนบอกทุกคนว่า ‘น้ำผัก' ก็สนุกได้"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "PAAK", "คาเฟ่", "น้ำผัก", "ผัก"]
 excerpt: "PAAK แบรนด์ Juice Bar ที่อยากต"
 author: torpenguin

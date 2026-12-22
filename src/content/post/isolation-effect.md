@@ -1,6 +1,6 @@
 ---
 title: "อยากให้ลูกค้าเห็น ต้องหาแสงให้เป็นและทำตัวให้เด่นเข้าไว้ ด้วยหลักการ Isolation Effect"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Isolation Effect", "Marketing", "Torpenguin", "จิตวิทยา", "ต่อเพนกวิน"]
 excerpt: "Isolation Effect หลักการว่าด้ว"
 author: torpenguin

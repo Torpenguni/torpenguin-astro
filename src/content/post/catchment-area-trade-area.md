@@ -1,6 +1,6 @@
 ---
 title: "Catchment Area และ Trade Area 2 สิ่งที่ต้องดูก่อนตัดสินใจเช่าทำเลทำร้านอาหาร"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "Catchment Area และ Trade Area"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "Business Model Canvas ร้านอาหาร ถอดรหัสแผนธุรกิจที่เจ้าของร้านต้องเข้าใจ"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "Business Model Canvas ร้านอาหา"
 author: torpenguin

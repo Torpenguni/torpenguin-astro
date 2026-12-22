@@ -1,6 +1,7 @@
 ---
 title: "รสิก : สนับสนุนวัตถุดิบจากท้องถิ่นทั่วไทย เสิร์ฟเมนูไทยทวิสต์ และเชื่อว่าการรักษามาตรฐานคือหัวใจสำคัญของร้านอาหาร"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Rasik", "RasikLocalKitchen", "บิบ กูร์มองด์", "มิชลินไกด์", "รสิก", "รสิกโลคอลคิทเช่น", "เชียงใหม่"]
 excerpt: "รสิก โลคอลคิทเช่น (Rasik Local"
 author: torpenguin

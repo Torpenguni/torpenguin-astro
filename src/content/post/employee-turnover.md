@@ -1,6 +1,6 @@
 ---
 title: "Employee Turnover 1 ปัญหาเงียบที่ทำร้านอาหารเจ๊งแบบไม่รู้ตัว"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน", "Employee Turnover", "เทคนิคเทรนพนักงาน"]
 excerpt: "Employee Turnover 1 ปัญหาเงียบ"
 author: torpenguin

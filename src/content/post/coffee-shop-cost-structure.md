@@ -1,6 +1,6 @@
 ---
 title: "โครงสร้างต้นทุนร้านกาแฟ คืออะไร? เข้าใจต้นทุนจริงก่อนคิดว่าร้านกำไรดี"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "โครงสร้างต้นทุนร้านกาแฟ: เรื่อ"
 author: torpenguin

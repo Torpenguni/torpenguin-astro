@@ -1,6 +1,7 @@
 ---
 title: "35 Dry Aged Beef ร้านเนื้อดรายเอจจาก Passion กับแนวคิดธุรกิจเล็กพริกขี้หนู"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "35DryAgedBeef", "beef", "DryAgedBeef", "PeopleStory", "steak", "Torpenguin", "ต่อเพนกวิน", "สเต๊ก", "สเต๊กเนื้อ"]
 excerpt: "35 Dry Aged Beef ร้านเนื้อดราย"
 author: torpenguin

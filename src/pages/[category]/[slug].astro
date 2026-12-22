@@ -42,8 +42,8 @@ const { Content } = await entry.render();
 const rt = readingTime(entry);
 const excerpt = excerptOf(entry);
 
-// Nicer label for How-to sub-topic tags (cost → Cost); other tags shown as-is.
-const tagLabel = (t: string) => howToTopicBySlug(t)?.label ?? t;
+// Thai label for sub-topic tags (cost → ต้นทุน); other tags shown as-is.
+const tagLabel = (t: string) => howToTopicBySlug(t)?.th ?? t;
 
 const published = d.publishedAt;
 const updated = d.updatedAt ?? null;
@@ -83,7 +83,7 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
   description={d.metaDescription ?? excerpt}
   type="article"
   image={d.image}
-  isNews={d.category === 'news'}
+  isNews={d.category === 'news' && d.format !== 'trend'}
   publishedDate={published.toISOString()}
   modifiedDate={updated?.toISOString()}
   author={author.name}

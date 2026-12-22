@@ -1,6 +1,6 @@
 ---
 title: "Brand vs Business ทำคาเฟ่ควรคิดเหมือนธุรกิจหรือแบรนด์?"
-category: feasibility
+category: start-business
 tags: ["systems", "การจัดการ", "เปิดร้านอาหาร", "แนวคิด"]
 excerpt: "ทำคาเฟ่ควรคิดเหมือน ‘ธุรกิจ’ ห"
 author: torpenguin

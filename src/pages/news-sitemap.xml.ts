@@ -13,7 +13,7 @@ const esc = (s: string) =>
 export const GET: APIRoute = async () => {
   const now = Date.now();
   const fresh = (await getPostsByCategory('news')).filter(
-    (p) => now - p.publishedAt.getTime() < TWO_DAYS,
+    (p) => p.format !== 'trend' && now - p.publishedAt.getTime() < TWO_DAYS,
   );
 
   const urls = fresh

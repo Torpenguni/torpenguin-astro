@@ -1,6 +1,7 @@
 ---
 title: "PASTA AMA ร้านพาสต้า Cloud Kitchen ที่สร้างรายได้มากกว่า 1 ทางจากครัวเดียว"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Cloud Kitchen", "pasta", "PastaAma", "PeopleStory", "Torpenguin", "ต่อเพนกวิน", "พาสต้า", "พาสต้าอาม่า"]
 excerpt: "PASTA AMA ร้านพาสต้า Cloud Kit"
 author: torpenguin

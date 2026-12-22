@@ -1,6 +1,7 @@
 ---
 title: "Shinkanzen Sushi ซูชิรายได้พันล้านของคนฝันอยากทำธุรกิจ ที่เริ่มจากร้านเล็ก ๆ ในรั้วมหาลัย"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "shinkanzen sushi", "Torpenguin", "ซูชิ", "ต่อเพนกวิน", "ร้านซูชิ", "ร้านอาหารญี่ปุ่น"]
 excerpt: "Shinkanzen Sushi ซูชิรายได้พัน"
 author: torpenguin

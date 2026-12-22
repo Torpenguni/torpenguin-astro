@@ -1,6 +1,6 @@
 ---
 title: "5 เช็คลิสต์ การจัดการร้าน ที่ช่วยให้ร้านอาหารของเราดีขึ้น"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "Torpenguin", "การจัดการร้าน", "ต่อเพนกวิน", "ร้านอาหาร", "ลดต้นทุน"]
 excerpt: "5 เช็คลิสต์ การจัดการร้าน ที่ช"
 author: torpenguin

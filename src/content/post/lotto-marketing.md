@@ -1,6 +1,6 @@
 ---
 title: "Lotto Marketing กลยุทธ์การตลาดจูงใจลูกค้านักเสี่ยงดวง"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การตลาดร้านอาหาร", "Lotto Marketing", "เทคนิคเพิ่มยอดขาย"]
 excerpt: "Lotto Marketing กลยุทธ์การตลาด"
 author: torpenguin

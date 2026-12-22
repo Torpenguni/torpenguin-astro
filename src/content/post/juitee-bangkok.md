@@ -1,6 +1,7 @@
 ---
 title: "จุ้ยตี๋ เล่าเสน่ห์ ‘ภูเก็ต’ ผ่านเมนูขนมหวานดั้งเดิมที่เหมือนยกภูเก็ต มาอยู่กรุงเทพ ฯ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Juitee", "JuiteeBangkok", "Phuket", "กรุงเทพ ฯ", "จุ้ยตี๋", "ภูเก็ต", "เจริญกรุง"]
 excerpt: "ถ้าอยากรู้ว่าภูเก็ตมีรสชาติแบบ"
 author: torpenguin

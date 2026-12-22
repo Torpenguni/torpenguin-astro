@@ -1,6 +1,7 @@
 ---
 title: "Khiri Thai Tea ร้านชาไทย ที่ตั้งใจส่งมอบเอกลักษณ์ของชาท้องถิ่นในไทย"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Khiri Thai Tea", "Torpenguin", "คาเฟ่", "คุณแพร - มิญชยา บูรณะเศรษฐกุล", "ชาไทย", "ต่อเพนกวิน", "เจ้าของธุรกิจ", "เปิดร้านอาหาร"]
 excerpt: "Khiri Thai Tea ร้านชาไทย ที่ตั"
 author: torpenguin

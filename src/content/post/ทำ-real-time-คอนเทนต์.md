@@ -1,6 +1,6 @@
 ---
 title: "ทำ Real Time คอนเทนต์ ยังไงให้ได้ผล สรุป 15 บทเรียนที่เจ้าของธุรกิจควรรู้"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Real Time Content", "Torpenguin", "ต่อเพนกวิน", "ทำ Real Time คอนเทนต์", "ทำคอนเทนต์"]
 excerpt: "ทำ Real Time คอนเทนต์ ยังไงให้"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "10 ข้อผิดพลาด ที่ทำให้ ร้านอาหารเจ๊ง รู้แล้วรีบแก้เลย"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "Torpenguin", "ร้านอาหารเจ๊ง"]
 excerpt: "เจ้าของร้านอาหารส่วนใหญ่มักจะไ"
 author: torpenguin

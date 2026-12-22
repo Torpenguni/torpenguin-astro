@@ -1,6 +1,7 @@
 ---
 title: "Phed Phed อาณาจักรความแซ่บ ร้านอาหารอีสานที่ยืนหยัดในความเป็นตัวเอง อาศัยปากต่อปากจนเปิด 6 สาขาได้ใน 6 ปี"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Phed Phed", "Torpenguin", "ขยายสาขา", "ต่อเพนกวิน", "ร้านอาหารอีสาน", "เปิดร้านอาหาร", "เผ็ดเผ็ด"]
 excerpt: "Phed Phed อาณาจักรความแซ่บ ร้า []"
 author: torpenguin

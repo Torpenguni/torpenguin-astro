@@ -1,7 +1,7 @@
 ---
 title: |-
   สร้างรากฐานก่อนเริ่มทำธุรกิจ ร้านอาหาร ต้องให้ความสำคัญกับ Brand Awareness
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: |-
   Brand Awareness สิ่งที่ต้องสร้

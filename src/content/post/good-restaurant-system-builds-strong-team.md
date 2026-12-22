@@ -1,6 +1,6 @@
 ---
 title: "ระบบร้านอาหารที่ดี คือหัวใจของทีมเก่งในองค์กร"
-category: how-to
+category: operations
 tags: ["systems", "team", "การจัดการ", "การจัดการพนักงาน"]
 excerpt: "ระบบร้านอาหารที่ดี คือหัวใจของ"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "Coffeelism ร้านกาแฟไซส์จิ๋ว ที่เปลี่ยนทำเลร้างเป็นทำเลทองได้"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "Coffeelism ร้านกาแฟไซส์จิ๋ว ที"
 author: torpenguin

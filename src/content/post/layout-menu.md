@@ -1,6 +1,6 @@
 ---
 title: "Layout Menu วางยังไงให้ลูกค้าสั่ง 6 เทคนิคง่ายๆ"
-category: how-to
+category: marketing
 tags: ["systems", "การจัดการ"]
 excerpt: "Layout Menu วางยังไงให้ลูกค้าส"
 author: torpenguin

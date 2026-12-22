@@ -1,6 +1,7 @@
 ---
 title: "มิตรไมตรี จาก Food Truck สู่ร้าน ‘รับแขก’ คนสำคัญของจังหวัดปัตตานี"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "ปัตตานี", "มิตรไมตรี", "มิตรไมตรี Dining Café", "ร้านอาหาร"]
 excerpt: "ปัตตานี จังหวัดที่มีประวัติศาส"
 author: torpenguin

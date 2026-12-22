@@ -1,6 +1,6 @@
 ---
 title: "ลูกน้องเป็นคนแบบไหนในที่ทำงาน เข้าใจลูกน้องมากขึ้น ผ่าน DISC Model"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน", "DISC Model", "HR", "Torpenguin", "จิตวิทยา", "ต่อเพนกวิน", "พนักงานร้านอาหาร", "ลูกน้อง"]
 excerpt: "DISC Model ชวนเจ้าของร้านทำควา"
 author: torpenguin

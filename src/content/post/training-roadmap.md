@@ -1,6 +1,6 @@
 ---
 title: "Training Roadmap 5 ขั้น ที่ควรเริ่มสอนพนักงานตั้งแต่วันแรก"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน", "Training Roadmap", "เทรนพนักงาน"]
 excerpt: "Training Roadmap 5 ขั้น ที่ควร"
 author: torpenguin

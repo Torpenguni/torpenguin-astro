@@ -1,6 +1,6 @@
 ---
 title: "10 สิ่งที่ต้องทำ ถ้าอยาก เปิดร้านอาหารให้ประสบความสำเร็จ"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร", "Torpenguin"]
 excerpt: "ใครๆ ก็สามารถเปิดร้านอาหารได้"
 author: torpenguin

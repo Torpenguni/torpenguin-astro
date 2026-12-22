@@ -1,6 +1,6 @@
 ---
 title: "Sense of Purpose ทฤษฎีสร้างแรงจูงใจให้พนักงาน แม้ไฟในใจมอดก็ยังอยากทำงานให้สำเร็จ"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน", "Torpenguin", "ต่อเพนกวิน", "พนักงาน", "พนักงานร้านอาหาร", "สร้างแรงจูงใจ"]
 excerpt: "Sense of Purpose ทฤษฎีสร้างแรง"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "‘Hunt The Treasure' กลยุทธ์แบบการเล่นเกม ที่ช่วยให้ลูกค้าสนุกและอยู่กับแบรนด์นานยิ่งขึ้น"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Gamification", "Hunt The Treasure", "Marketing", "Torpenguin", "ต่อเพนกวิน", "เทคนิคร้านอาหาร"]
 excerpt: "‘Hunt The Treasure&#8217 []"
 author: torpenguin

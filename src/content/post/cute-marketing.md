@@ -1,6 +1,6 @@
 ---
 title: "‘ความน่ารัก’ มักทำให้เราหวั่นไหว รู้จัก Cute Marketing กลยุทธ์การตลาดที่จู่โจมหัวใจลูกค้าด้วย ‘ความน่ารัก’"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Cute Marketing", "Marketing", "Torpenguin", "การตลาดร้านอาหาร", "ต่อเพนกวิน", "เทคนิคการตลาด"]
 excerpt: "Cute Marketing กลยุทธ์การตลาดท []"
 author: torpenguin

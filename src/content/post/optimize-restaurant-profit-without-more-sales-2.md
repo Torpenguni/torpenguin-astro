@@ -1,6 +1,6 @@
 ---
 title: "5 เทคนิครีดกำไรแม้ยอดขายเท่าเดิม ที่ร้านใหญ่ใช้กัน เทคนิครีดกำไรสำหรับร้านอาหาร"
-category: how-to
+category: cost-profit
 tags: ["systems", "การจัดการ"]
 excerpt: "5 เทคนิครีดกำไรแม้ยอดขายเท่าเด"
 author: torpenguin
