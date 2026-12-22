@@ -19,6 +19,8 @@
 export interface Category {
   slug: string;
   label: string;
+  /** Short English name for the menu and footer. Page titles keep the Thai label for search. */
+  menuLabel: string;
   /** One-line search intent — shown small under the pillar H1. */
   intent: string;
   /** 2–3 sentence intro that embeds the category keywords (Voice: ทุกคน/พวกเรา). */
@@ -29,8 +31,17 @@ export interface Category {
 
 export const categories: Category[] = [
   {
+    slug: 'news',
+    label: 'ข่าวและเทรนด์',
+    menuLabel: 'News & Trends',
+    intent: 'เกิดอะไรขึ้น และตลาดกำลังไปทางไหน',
+    description:
+      'ข่าวธุรกิจอาหารและร้านอาหารที่ส่งผลกับคนทำร้านจริง พร้อมเทรนด์ที่เราสังเคราะห์จากหลายเหตุการณ์ ให้ทุกคนมองออกว่าตลาดกำลังเคลื่อนไปทางไหน',
+  },
+  {
     slug: 'start-business',
     label: 'เริ่มต้นธุรกิจ',
+    menuLabel: 'Start a Business',
     intent: 'จะเปิดร้าน ต้องรู้อะไรก่อน',
     description:
       'เรื่องที่ต้องคิดก่อนลงเงินเปิดร้านอาหาร ตั้งแต่เลือกทำเล วางงบลงทุน คำนวณจุดคุ้มทุน ออกแบบร้าน ไปจนถึงซื้อแฟรนไชส์และขยายสาขา อ่านให้ครบก่อนควักเงินจริง',
@@ -38,6 +49,7 @@ export const categories: Category[] = [
   {
     slug: 'operations',
     label: 'บริหารร้าน',
+    menuLabel: 'Operations',
     intent: 'คน ครัว ระบบ จัดการยังไงให้ร้านเดิน',
     description:
       'วิธีบริหารร้านอาหารให้เดินได้ทุกวัน ทั้งหาคนและสอนงาน วางระบบ SOP จัดการสต๊อกและวัตถุดิบ ไปจนถึงสูตรและเทคนิคในครัวที่เอาไปใช้กับร้านได้เลย',
@@ -45,6 +57,7 @@ export const categories: Category[] = [
   {
     slug: 'cost-profit',
     label: 'ต้นทุนและกำไร',
+    menuLabel: 'Cost & Profit',
     intent: 'ขายดีแล้วทำไมไม่เหลือ',
     description:
       'เรื่องเงินของร้านอาหารแบบเข้าใจง่าย ทั้งคุมต้นทุนวัตถุดิบ ตั้งราคาขาย ดูกระแสเงินสด ทำบัญชี และภาษี เพื่อให้ยอดขายที่ได้มาเหลือเป็นกำไรจริง',
@@ -52,6 +65,7 @@ export const categories: Category[] = [
   {
     slug: 'marketing',
     label: 'การตลาด',
+    menuLabel: 'Marketing',
     intent: 'ทำยังไงให้คนเข้าร้านและกลับมาอีก',
     description:
       'การตลาดร้านอาหารที่เอาไปใช้ได้จริง ตั้งแต่เข้าใจลูกค้า สร้างแบรนด์ ทำคอนเทนต์ จัดโปรโมชัน ขายเดลิเวอรี ไปจนถึงทำให้ลูกค้ากลับมาซ้ำ',
@@ -59,6 +73,7 @@ export const categories: Category[] = [
   {
     slug: 'mindset',
     label: 'แนวคิดเจ้าของร้าน',
+    menuLabel: 'Mindset',
     intent: 'วิธีคิดของคนทำร้าน',
     description:
       'วิธีคิดและมุมมองสำหรับเจ้าของร้านอาหาร ตั้งแต่การตัดสินใจ การเป็นผู้นำ ไปจนถึงการรับมือวันที่ร้านไม่เป็นอย่างที่คิด อ่านเพื่อทบทวนตัวเองก่อนกลับไปลงมือทำต่อ',
@@ -66,20 +81,15 @@ export const categories: Category[] = [
   {
     slug: 'case-studies',
     label: 'เคสและสัมภาษณ์',
+    menuLabel: 'Cases & Interviews',
     intent: 'คนอื่นเขาทำกันยังไง',
     description:
       'ถอดบทเรียนแบรนด์อาหารที่มีอยู่จริง และบทสัมภาษณ์เจ้าของร้านที่เล่าเส้นทางของตัวเอง ทั้งตอนที่โตและตอนที่พลาด เพื่อให้ทุกคนหยิบไปใช้กับร้านตัวเองได้',
   },
   {
-    slug: 'news',
-    label: 'ข่าวและเทรนด์',
-    intent: 'เกิดอะไรขึ้น และตลาดกำลังไปทางไหน',
-    description:
-      'ข่าวธุรกิจอาหารและร้านอาหารที่ส่งผลกับคนทำร้านจริง พร้อมเทรนด์ที่เราสังเคราะห์จากหลายเหตุการณ์ ให้ทุกคนมองออกว่าตลาดกำลังเคลื่อนไปทางไหน',
-  },
-  {
     slug: 'events',
     label: 'กิจกรรม',
+    menuLabel: 'Events',
     intent: 'งานและประกาศของ Torpenguin',
     description:
       'รวมงานสัมมนา ลงแขก Talk และประกาศความร่วมมือของ Torpenguin ที่ผ่านมา ดูย้อนหลังได้ว่าพวกเราเคยจัดอะไรและไปที่ไหนมาบ้าง',
@@ -88,6 +98,7 @@ export const categories: Category[] = [
   {
     slug: 'supplier-guides',
     label: 'Supplier Guides',
+    menuLabel: 'Supplier Guides',
     intent: 'เลือกซัพพลายเออร์ให้ถูกเจ้า',
     description:
       'คู่มือเลือกซัพพลายเออร์และบริการสำหรับร้านอาหาร ตั้งแต่วัตถุดิบ อุปกรณ์ครัว ไปจนถึงระบบ POS เรากางเกณฑ์ที่ต้องดู คำถามที่ต้องถามก่อนเซ็น และตัวเลือกในตลาด เพื่อให้ทุกคนเลือกเจ้าที่เหมาะกับร้านตัวเอง ไม่ใช่เจ้าที่โฆษณาเยอะที่สุด',
