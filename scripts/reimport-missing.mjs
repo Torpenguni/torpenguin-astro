@@ -14,10 +14,10 @@ const OUT_POSTS = 'src/content/post';
 const OUT_IMG = 'public/imported';
 const LIST = process.argv[2] || '/tmp/missing.txt';
 
-const CATS = ['news', 'case-studies', 'trends', 'interviews', 'how-to', 'feasibility'];
+const CATS = ['news', 'case-studies', 'trends', 'interviews', 'how-to', 'feasibility', 'mindset', 'events'];
 const CAT_TO_SILO = {
   news: 'news', events: 'news',
-  interview: 'interviews', mindset: 'interviews',
+  interview: 'interviews', mindset: 'mindset',
   casestudy: 'case-studies',
   restaurant: 'feasibility',
   management: 'how-to', staffmanagement: 'how-to', foodmanagement: 'how-to',

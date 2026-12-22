@@ -20,7 +20,7 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (TorPenguin importer)' };
 // WP category slug -> our silo. First match (by PRIORITY) wins as primary.
 const CAT_TO_SILO = {
   news: 'news', events: 'news',
-  interview: 'interviews', mindset: 'interviews',
+  interview: 'interviews', mindset: 'mindset',
   casestudy: 'case-studies',
   restaurant: 'feasibility',
   management: 'how-to', staffmanagement: 'how-to', foodmanagement: 'how-to',
