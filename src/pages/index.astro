@@ -54,13 +54,15 @@ const newsDate = (d: Date) => d.toLocaleDateString('th-TH', { day: 'numeric', mo
 
 const videos = await getLongVideos();
 
-// Events and courses under the clips, edited in the CMS (โปรโมตหน้าแรก). An item with a
+// Rotating poster under the clips: the first 3 live items, 15 seconds each. An item with a
+// finished `poster` image (3:2) shows it full-size; otherwise one is laid out from the text and photo.
+// An item with a
 // `showUntil` date is dropped by the first build after that day, and hidden in the browser until then.
-interface Promo { kind: string; title: string; image: string; url: string; detail?: string; showUntil?: string; active?: boolean }
+interface Promo { kind: string; title: string; image?: string; poster?: string; url: string; detail?: string; showUntil?: string; active?: boolean }
 const endOfDay = (d: string) => new Date(`${d.slice(0, 10)}T23:59:59+07:00`).getTime();
 const promos = (promo.items as Promo[])
   .filter((x) => x.active !== false && (!x.showUntil || endOfDay(x.showUntil) > Date.now()))
-  .slice(0, 2);
+  .slice(0, 3);
 const href = (p: PostMeta) => `/${p.category}/${p.slug}`;
 const catLabel = (slug: string) => categoryBySlug(slug)?.label ?? slug;
 
@@ -81,6 +83,7 @@ const ecosystem = [
   {/* FRONT */}
   <section class="container front">
     <article class="front-lead">
+      <div>
       <a class="kicker" href={`/${feature.category}`}>{catLabel(feature.category)} · เรื่องเด่น</a>
       <h2 class="lead-title"><a href={href(feature)}><ShortTitle text={feature.title} max={90} /></a></h2>
       <a href={href(feature)} tabindex="-1" aria-hidden="true">
@@ -88,6 +91,7 @@ const ecosystem = [
           ? <img class="lead-img" src={feature.image} alt={feature.title} />
           : <span class="lead-img lead-img--fill"></span>}
       </a>
+      </div>
       <div class="lead-brief">
         <div class="lead-why">
           <span class="tag-fill">ทำไมเจ้าของร้านต้องรู้</span>
@@ -102,6 +106,7 @@ const ecosystem = [
     </article>
 
     <aside class="front-side">
+      <div class="side-top">
       {fd.torTake && (
         <div class="take">
           <div class="take-head"><img src="/penguin.png" width="32" height="32" alt="" aria-hidden="true" /><span>มุมของต่อเพนกวิน</span></div>
@@ -126,25 +131,33 @@ const ecosystem = [
           <a class="more" href={youtubeChannelUrl} target="_blank" rel="noopener noreferrer">ดูช่อง YouTube ↗</a>
         </div>
       )}
+      </div>
       {promos.length > 0 && (
-        <div class="promo">
-          <div class="label">งานและหลักสูตร</div>
-          <div class="promo-list">
-            {promos.map((x) => {
+        <section class="promo" aria-label="งานและหลักสูตร">
+          <div class="promo-stage">
+            {promos.map((x, i) => {
               const ext = x.url.startsWith('http');
               return (
-                <a class="promo-item" href={x.url} target={ext ? '_blank' : undefined} rel={ext ? 'noopener noreferrer' : undefined} data-until={x.showUntil ? endOfDay(x.showUntil) : undefined}>
-                  <img src={x.image} alt="" loading="lazy" width="320" height="180" />
-                  <span>
-                    <span class="kicker">{x.kind}</span>
-                    <span class="promo-title">{x.title}</span>
-                    {x.detail && <span class="meta">{x.detail}</span>}
-                  </span>
+                <a class={`promo-item ${i === 0 ? 'is-on' : ''}`} href={x.url} target={ext ? '_blank' : undefined} rel={ext ? 'noopener noreferrer' : undefined} data-until={x.showUntil ? endOfDay(x.showUntil) : undefined}>
+                  {x.poster ? <img class="promo-full" src={x.poster} alt={`${x.title} ${x.detail ?? ''}`.trim()} /> : (
+                    <>
+                      <img class="promo-photo" src={x.image} alt="" />
+                      <span class="promo-text">
+                        <span class="promo-kind">{x.kind}</span>
+                        <span class="promo-title">{x.title}</span>
+                        {x.detail && <span class="promo-detail">{x.detail}</span>}
+                        <span class="promo-btn">ดูรายละเอียด</span>
+                      </span>
+                    </>
+                  )}
                 </a>
               );
             })}
           </div>
-        </div>
+          <div class="promo-dots" hidden>
+            {promos.map((x, i) => <button type="button" class={i === 0 ? 'is-on' : ''} aria-label={`แสดง ${x.title}`}></button>)}
+          </div>
+        </section>
       )}
     </aside>
 
@@ -295,11 +308,32 @@ const ecosystem = [
 </BaseLayout>
 
 <script>
-  document.querySelectorAll<HTMLElement>('.promo-item[data-until]').forEach((el) => {
-    if (Number(el.dataset.until) < Date.now()) el.hidden = true;
-  });
+  // Rotating poster: 15 s each, paused while hovered or focused and when the tab is hidden.
+  // Visitors who ask for reduced motion switch posters with the dots only.
+  const SECONDS = 15;
   document.querySelectorAll<HTMLElement>('.promo').forEach((box) => {
-    if (!box.querySelector('.promo-item:not([hidden])')) box.hidden = true;
+    const all = [...box.querySelectorAll<HTMLElement>('.promo-item')];
+    const dotsBox = box.querySelector<HTMLElement>('.promo-dots')!;
+    const allDots = [...dotsBox.querySelectorAll('button')];
+    const live = all.map((_, i) => i).filter((i) => !(Number(all[i].dataset.until || Infinity) < Date.now()));
+    all.forEach((el, i) => { if (!live.includes(i)) { el.hidden = true; allDots[i].hidden = true; allDots[i].style.display = 'none'; } });
+    if (live.length === 0) { box.hidden = true; return; }
+    let at = 0;
+    let elapsed = 0;
+    const show = (n: number) => {
+      at = n; elapsed = 0;
+      all.forEach((el, i) => el.classList.toggle('is-on', i === live[at]));
+      allDots.forEach((d, i) => { d.classList.toggle('is-on', i === live[at]); d.setAttribute('aria-pressed', String(i === live[at])); });
+    };
+    show(0);
+    if (live.length < 2) return;
+    dotsBox.hidden = false;
+    live.forEach((i, n) => allDots[i].addEventListener('click', () => show(n)));
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    setInterval(() => {
+      if (document.hidden || box.matches(':hover') || box.querySelector(':focus-visible')) return;
+      if (++elapsed >= SECONDS) show((at + 1) % live.length);
+    }, 1000);
   });
 </script>
 
@@ -313,34 +347,46 @@ const ecosystem = [
   .img-fill { display: block; width: 100%; aspect-ratio: 16 / 9; background: url('/penguin.png') center / auto 42% no-repeat, var(--paper-mute); border-radius: 6px; }
 
   /* FRONT */
-  .front { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: 28px 36px; padding-top: 28px; padding-bottom: 0; align-items: start; }
-  .front-latest { grid-column: 1 / -1; border-top: 2px solid var(--ink); padding-top: 14px; min-width: 0; }
+  .front { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: 18px 36px; padding-top: 28px; padding-bottom: 0; align-items: start; }
+  .front-latest { margin-top: 10px; grid-column: 1 / -1; border-top: 2px solid var(--ink); padding-top: 14px; min-width: 0; }
   .latest-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
   .latest-item { display: block; }
   .latest-item img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; margin-bottom: 8px; }
   .latest-title { display: block; font-family: var(--font-heading); font-size: 16px; font-weight: 700; line-height: 1.45; color: var(--ink); margin-top: 2px; }
   .latest-item:hover .latest-title { color: var(--accent-ink); }
-  .front-lead { min-width: 0; }
+  /* Lead and side column share two rows, so the rule under the photo and the rule above the poster line up. */
+  .front-lead, .front-side { min-width: 0; display: grid; grid-row: span 2; grid-template-rows: subgrid; grid-template-columns: minmax(0, 1fr); align-items: start; }
   .lead-title { font-family: var(--font-heading); font-size: 34px; line-height: 1.4; font-weight: 700; letter-spacing: -0.01em; margin: 8px 0 14px; }
   .lead-title a:hover { color: var(--accent-ink); }
   .lead-title :global(.read-more) { font-size: max(14px, 0.45em); }
   .lead-img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
   .lead-img--fill { background: var(--paper-mute); }
-  .lead-brief { margin-top: 18px; border-top: 2px solid var(--ink); }
+  .lead-brief { border-top: 2px solid var(--ink); }
   .lead-why { padding: 14px 0; border-bottom: 1px solid var(--hairline); }
   .lead-why p { margin: 8px 0 0; font-size: 17px; line-height: 1.7; color: var(--ink); }
   .tag-fill { display: inline-block; font-size: 13px; font-weight: 800; background: var(--accent); color: var(--on-accent); padding: 2px 8px; border-radius: 4px; }
   .lead-tags { padding: 14px 0; display: flex; gap: 10px; flex-wrap: wrap; }
   .chip { font-size: 14px; font-weight: 700; border: 1px solid var(--hairline-strong); padding: 4px 10px; border-radius: 999px; color: var(--ink); }
   .chip:hover { background: var(--paper-soft); }
-  .promo { border-top: 2px solid var(--ink); padding-top: 14px; }
-  .promo-list { display: grid; gap: 14px; }
-  .promo-item { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 10px; align-items: start; }
+  .promo { width: 100%; position: relative; border-top: 2px solid var(--ink); padding-top: 16px; }
+  .promo-stage { position: relative; aspect-ratio: 3 / 2; border-radius: 6px; overflow: hidden; background: var(--ink); }
+  .promo-item { position: absolute; inset: 0; display: block; color: #fff; opacity: 0; visibility: hidden; transition: opacity 0.5s ease, visibility 0.5s; }
+  .promo-item.is-on { opacity: 1; visibility: visible; }
   .promo-item[hidden] { display: none; }
-  .promo-item img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
-  .promo-title { display: block; font-family: var(--font-heading); font-size: 13.5px; font-weight: 700; line-height: 1.45; color: var(--ink); }
-  .promo-item:hover .promo-title { color: var(--accent-ink); }
-  .front-side { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+  .promo-item:hover { color: #fff; }
+  .promo-full, .promo-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .promo-text { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: flex-start; padding: 16px; background: linear-gradient(rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.5) 60%, rgba(0, 0, 0, 0.7)); }
+  .promo-kind { font-size: 12px; font-weight: 700; color: var(--accent); }
+  .promo-title { font-family: var(--font-heading); font-size: 24px; font-weight: 700; line-height: 1.25; margin: 2px 0 4px; }
+  .promo-detail { font-size: 14px; line-height: 1.5; color: #fff; }
+  .promo-btn { margin-top: auto; font-size: 13px; font-weight: 700; line-height: 1.4; background: var(--accent); color: var(--on-accent); padding: 6px 12px; border-radius: 4px; }
+  .promo-dots { position: absolute; right: 8px; bottom: 12px; display: flex; }
+  .promo-dots[hidden] { display: none; }
+  .promo-dots button { width: 24px; height: 20px; padding: 0; border: none; background: none; cursor: pointer; display: grid; place-items: center; }
+  .promo-dots button::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, 0.55); box-shadow: 0 0 2px rgba(0, 0, 0, 0.6); }
+  .promo-dots button.is-on::before { background: var(--accent); }
+  @media (prefers-reduced-motion: reduce) { .promo-item { transition: none; } }
+  .side-top { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
   .take { background: var(--paper-soft); border-radius: 10px; padding: 18px; }
   .take-head { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 800; margin-bottom: 10px; }
   .take p { font-size: 16px; line-height: 1.7; color: var(--ink-soft); }
@@ -423,7 +469,9 @@ const ecosystem = [
   @media (max-width: 1024px) {
     .front { grid-template-columns: minmax(0, 1fr); }
     .front-latest { order: 2; }
-    .front-side { order: 3; display: grid; grid-template-columns: 1fr; }
+    .promo { max-width: 480px; }
+    .front-lead, .front-side { grid-row: auto; grid-template-rows: auto; }
+    .front-side { row-gap: 24px; order: 3; display: grid; grid-template-columns: 1fr; }
     .clip-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
     .clip--row { display: block; padding-top: 0; border-top: none; }
     .clip--row .clip-thumb img { border-radius: 6px; }

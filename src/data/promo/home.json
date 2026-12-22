@@ -2,16 +2,26 @@
   "items": [
     {
       "kind": "งานอีเวนต์",
-      "title": "Cafcon งานธุรกิจคาเฟ่ ตั้งแต่เปิดร้านจนขยายสาขา",
+      "title": "Cafcon",
+      "detail": "งานธุรกิจคาเฟ่ ตั้งแต่เปิดร้านจนขยายสาขา",
       "image": "/ecosystem/cafcon.jpg",
       "url": "https://cafcon.co",
       "active": true
     },
     {
       "kind": "หลักสูตร",
-      "title": "Restaurant Business Academy หลักสูตรบริหารร้านสำหรับเจ้าของร้าน",
+      "title": "Restaurant Business Academy",
+      "detail": "หลักสูตรบริหารร้านสำหรับเจ้าของร้าน",
       "image": "/ecosystem/rba.jpg",
       "url": "https://restaurantbusinessacademy.co",
+      "active": true
+    },
+    {
+      "kind": "งานแสดงสินค้า",
+      "title": "Restech",
+      "detail": "งานเทคโนโลยีและระบบสำหรับร้านอาหาร",
+      "image": "/ecosystem/restech.jpg",
+      "url": "https://www.penguinx.co/events/restech.html",
       "active": true
     }
   ]
