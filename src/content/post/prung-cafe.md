@@ -28,23 +28,23 @@ image: "/imported/img-e940b8ac1850a184.png"
 <p>การปรุงคาแรคเตอร์ของตัวเองให้ชัดของร้าน PRUNG CAFE เลยทำให้ 98% ลูกค้าที่มาร้านเป็นลูกค้าในแบบที่อยากได้ และสร้าง Word Of Mouth ได้เอง โดยที่ลดความเหนื่อยในการทำ Marketing ที่ยุคนี้ก็ถือว่าเป็นเรื่องยากอยู่แล้ว<!-- notionvc: 83e77923-4c87-4517-b5db-281b35e584b4 --></p>
 
 <p>คุณโมเรียก #สิ่งที่ทำให้ปรุงตัวเองได้ชัดขนาดนี้ ของร้าน PRUNG Cafe ว่า <strong>‘5 Sense’</strong><!-- notionvc: dbb17c40-0b22-4ef1-ba15-95427141f563 --></p>
-<p><span aria-label="????️">????️</span> ‘รูป’ สไตล์และบรรยากาศการตกแต่งร้านที่ชัด<!-- notionvc: 008e06a2-ee46-4147-8624-aac7ba3953ac --></p>
-<p><span aria-label="????">????</span> ‘รส’ ที่มีเอกลักษณ์ และอร่อยชัด ๆ<!-- notionvc: c265e8a6-cae5-4bee-a408-25fbb825a95e --></p>
-<p><span aria-label="????????">????????</span>’กลิ่น‘ ที่ตั้งใจสร้างให้ แต่ละช่วงของร้านมีกลิ่นที่เด่นชัดต่างกัน<!-- notionvc: e376463a-137f-457e-995a-bc5c11137934 --></p>
-<p><span aria-label="????????">????????</span>‘เสียง‘ ที่มีเฉพาะร้าน อย่างร้านคุณโมก็เปิดเพลงร็อคอยู่บ่อย ๆ ซึ่งใครยัง<!-- notionvc: 8e2423e1-c599-4e65-9c4c-d1a726f0490f -->ตั้งคำถาม ก็จะขอตอบว่าถ้าขนมไทยร้านนี้ไม่ได้เสิร์ฟบนใบตองฉันใด การเปิดเพลงร็อคก็ฉันนั้น<!-- notionvc: 3def3902-cabb-4ade-abdf-0398c44f7afd --></p>
+<p><span aria-label="️">️</span> ‘รูป’ สไตล์และบรรยากาศการตกแต่งร้านที่ชัด<!-- notionvc: 008e06a2-ee46-4147-8624-aac7ba3953ac --></p>
+<p><span aria-label=""></span> ‘รส’ ที่มีเอกลักษณ์ และอร่อยชัด ๆ<!-- notionvc: c265e8a6-cae5-4bee-a408-25fbb825a95e --></p>
+<p><span aria-label=""></span>’กลิ่น‘ ที่ตั้งใจสร้างให้ แต่ละช่วงของร้านมีกลิ่นที่เด่นชัดต่างกัน<!-- notionvc: e376463a-137f-457e-995a-bc5c11137934 --></p>
+<p><span aria-label=""></span>‘เสียง‘ ที่มีเฉพาะร้าน อย่างร้านคุณโมก็เปิดเพลงร็อคอยู่บ่อย ๆ ซึ่งใครยัง<!-- notionvc: 8e2423e1-c599-4e65-9c4c-d1a726f0490f -->ตั้งคำถาม ก็จะขอตอบว่าถ้าขนมไทยร้านนี้ไม่ได้เสิร์ฟบนใบตองฉันใด การเปิดเพลงร็อคก็ฉันนั้น<!-- notionvc: 3def3902-cabb-4ade-abdf-0398c44f7afd --></p>
 <p>และสุดท้ายถ้าทุกอย่างที่กล่าวเราทำให้ชัดเจนได้ ลูกค้าที่มาก็จะได้ ‘สัมผัส’ ประสบการณ์ที่ชัดกลับเอง<!-- notionvc: 543d6f19-81a0-40fa-a542-2ddacc5e9e8d --></p>
 
 <p><strong>PRUNG CAFE</strong> เรียกได้ว่าเป็นอีกร้านหนึ่งที่สร้างความเปลี่ยนแปลงในวงการค็อกเทลได้เป็นอย่างดี ต่อจากนี้คุณโมเองก็อยากจะเห็นความเปลี่ยนแปลงที่เปิดโอาสให้ธุรกิจเหล่านี้มากขึ้น เพื่อสร้างมาตรฐานที่ดี และเติบโตแบบไม่ปิดกั้น<!-- notionvc: e6061b43-3213-4966-9343-cfda99d4623e --></p>
 
 <p>พบกับคุณโม ดร.สุวิชา สว่าง เจ้าของบาร์ PRUNG Cafe ได้ที่งาน <strong>DAMN EXPO 2025</strong></p>
 
-<p><span aria-label="✨">✨</span><span aria-label="????">????</span> <span aria-label="????">????</span> เทศกาลรวมคราฟต์เบียร์ สุราชุมชน ที่ต้องมาลองซักครั้ง!</p>
+<p><span aria-label="✨">✨</span><span aria-label=""></span> <span aria-label=""></span> เทศกาลรวมคราฟต์เบียร์ สุราชุมชน ที่ต้องมาลองซักครั้ง!</p>
 <p>งานนี้เข้าฟรี! ตลอด 2 วัน ตั้งแต่ห้างเปิดยันปิด ลงทะเบียนได้เลยที่ : <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
-<p><span aria-label="????">????</span> วันที่ 19 – 20 มีนาคม 2568<br />
+<p><span aria-label=""></span> วันที่ 19 – 20 มีนาคม 2568<br />
 <span aria-label="⏰">⏰</span> 11.00 น. – 23.00 น.<br />
-<span aria-label="????">????</span> MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
+<span aria-label=""></span> MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
 
-<p><span aria-label="????">????</span> มา Sip &amp; Spend จิบจ่ายใช้สอย คราฟต์เบียร์ไทย ไวน์ สุราชุมชน และไม่ได้มีแค่เครื่องดื่มเท่านั้น ยังมีสินค้าเพื่อนักดื่มและเจ้าของร้านอาหารกลางคืนอีกมากมายแบบ ครบ จบ ในงานเดียว</p>
+<p><span aria-label=""></span> มา Sip &amp; Spend จิบจ่ายใช้สอย คราฟต์เบียร์ไทย ไวน์ สุราชุมชน และไม่ได้มีแค่เครื่องดื่มเท่านั้น ยังมีสินค้าเพื่อนักดื่มและเจ้าของร้านอาหารกลางคืนอีกมากมายแบบ ครบ จบ ในงานเดียว</p>
 <ul>
 <li>ผู้ผลิต ผู้นำเข้า ตัวแทนจำหน่ายเครื่องดื่มแอลกอฮออล์ทั้งไทยและต่างประเทศ</li>
 <li>อุปกรณ์ตกแต่งร้าน อุปกรณ์บาร์เทนเดอร์ , Bartools</li>
@@ -56,7 +56,7 @@ image: "/imported/img-e940b8ac1850a184.png"
 </ul>
 
 <p>งานนี้ไม่ได้มีดีแค่มาดื่มมาดริ้ง พบกับ</p>
-<p><span aria-label="????">????</span> Insight ร้านอาหารกลางคืนที่คุณไม่เคยรู้มาก่อน ใน Stage Sessions กับ เจ้าของร้านดังและคนในวงการธุรกิจร้านอาหารกลางคืนกว่า 20 ชีวิต ตลอด 2 วัน อาทิเช่น</p>
+<p><span aria-label=""></span> Insight ร้านอาหารกลางคืนที่คุณไม่เคยรู้มาก่อน ใน Stage Sessions กับ เจ้าของร้านดังและคนในวงการธุรกิจร้านอาหารกลางคืนกว่า 20 ชีวิต ตลอด 2 วัน อาทิเช่น</p>
 <ul>
 <li>พี่ชิต – วิชิต ซ้ายเกล้า เจ้าของร้าน Chit Beer</li>
 <li>น้าเน็ก – เกตุเสพย์สวัสดิ์ ปาลกะวงศ์ ณ อยุธยา เจ้าของเพจ NANAKE 555 และ เจ้าของร้าน Sliding Doors</li>
@@ -88,23 +88,23 @@ image: "/imported/img-e940b8ac1850a184.png"
 <li><strong>LIVE BAND &amp; DJ Showcase</strong> แฮงเอาท์เคล้าดนตรีสด พื้นที่ดนตรีสด เปิดโอกาสให้นักดนตรีและ DJ มาแสดงสดในงาน เพื่อพบเจอเจ้าของร้านอาหารที่ต้องการหาวงดนตรีหรือ DJ ไปแสดงที่ร้าน</li>
 </ul>
 
-<p>ลงทะเบียนร่วมงาน “DAMN EXPO 2025” (ฟรี! ไม่มีค่าใช้จ่าย) <span aria-label="????">????</span> <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
+<p>ลงทะเบียนร่วมงาน “DAMN EXPO 2025” (ฟรี! ไม่มีค่าใช้จ่าย) <span aria-label=""></span> <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
 
-<p><span aria-label="????">????</span> วันที่ 19 – 20 มีนาคม 2568<br />
+<p><span aria-label=""></span> วันที่ 19 – 20 มีนาคม 2568<br />
 <span aria-label="⏰">⏰</span> 11.00 น. – 23.00 น.<br />
-<span aria-label="????">????</span> MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
+<span aria-label=""></span> MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
 
-<p>มาร่วมสร้าง Community และพลิกโฉมวงการ ‘แอลกอฮอล์ไทย’ ไปด้วยกัน ????</p>
+<p>มาร่วมสร้าง Community และพลิกโฉมวงการ ‘แอลกอฮอล์ไทย’ ไปด้วยกัน </p>
 
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a title="เรียนรู้การทำธุรกิจและวิธีคิดแบบ Chitbeer ทำยังไงให้ลูกค้าเต็มโต๊ะตั้งแต่เที่ยงวัน" href="https://torpenguin.com/chitbeer/" rel="bookmark">เรียนรู้การทำธุรกิจและวิธีคิดแบบ Chitbeer ทำยังไงให้ลูกค้าเต็มโต๊ะตั้งแต่เที่ยงวัน</a></li>
 <li><a href="https://torpenguin.com/%e0%b9%82%e0%b8%a3%e0%b8%87%e0%b8%9a%e0%b9%88%e0%b8%a1%e0%b9%80%e0%b8%97%e0%b8%9e%e0%b8%99%e0%b8%a1/">บ่มสาโทเคล้าวิธีคิดธุรกิจในแบบ ‘โรงบ่มเทพนม’ กับคุณอ๊อบ – ณัฐชัย อึ๊งศรีวงศ์ เจ้าของแบรนด์สาโท Devanom</a></li>

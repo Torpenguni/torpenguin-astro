@@ -54,12 +54,12 @@ image: "/imported/img-6af47b44fb568ef5.png"
 <p><span>ทางแก้ปัญหานี้คือ เจ้าของร้านควรประเมินการทำงานของพนักงานอย่างสม่ำเสมอ หากเห็นว่า มีการบริการที่บกพร่อง ควรรีบปรับปรุงให้ดียิ่งขึ้น โดยฝึกอบรมพนักงานทุกคนให้มีความตั้งใจในการบริการ เพื่อทำให้ลูกค้ารู้สึกประทับใจ และมองเห็นถึงความใส่ใจของร้านคุณให้ได้</span></p>
 <p><span>เคล็ดลับสำคัญคือ เจ้าของร้านเป็นคนที่มีบทบาทสำคัญในการส่งต่อทัศนคติการบริการที่ดีไปยังพนักงานทุกคน ถ้าอยากให้พนักงานปฏิบัติกับลูกค้าอย่างไร เจ้าของร้านก็ควรทำให้ดูเป็นตัวอย่าง</span></p>
 <p><b>หวังว่า 10 ข้อผิดพลาดที่ทำให้ร้านอาหารเจ๊ง ที่นำมาฝากข้างต้น จะเป็นประโยชน์ต่อเพื่อนผู้ประกอบการทุกคน และช่วยให้ร้านอาหารประสบความสำเร็จได้ในเร็ววัน</b></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%88%e0%b8%b1%e0%b8%94%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">6 เทคนิค การจัดการร้านอาหาร ให้ประสบความสำเร็จ</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%a7%e0%b8%b2%e0%b8%87%e0%b9%81%e0%b8%9c%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%95%e0%b8%a5%e0%b8%b2%e0%b8%94-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">วางแผนการตลาด ร้านอาหาร บริหารร้านในแต่ละช่วงยังไงให้ได้ผลลัพธ์ที่ดีที่สุด</a></p>
 <p><a href="https://torpenguin.com/cafe-cococano/">Cafe Cococano ร้านกาแฟคิดต่าง โดดเด่นและมีจุดยืน จนลูกค้ากลับมาซื้อซ้ำ</a></p>

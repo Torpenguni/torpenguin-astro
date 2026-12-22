@@ -38,14 +38,13 @@ image: "/imported/img-045e13a76c55f4d2.jpg"
 <p>ซึ่งผมมองว่า แค่เปลี่ยนแนวคิด ก็สามารถส่งเสริมได้ทั้งเจ้าของร้านเอง ลูกค้าที่มาทานอาหาร และชุมชนที่อยู่</p>
 <p><strong>ถือว่าร้านริมภิรมณ์ทำได้มากกว่าการเป็นร้านอาหารที่อร่อยอย่างแตกต่าง เพราะสามารถสร้างประโยชน์ให้กับคนอีกหลายกลุ่มได้อย่างกลมกลืนด้วยนั่นเอง</strong></p>
 <p><img loading="lazy" decoding="async" src="/imported/img-bd2da11e1d6cbb9e.jpg" alt="เมนูอาหาร ริมภิรมณ์" width="2560" height="1707" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-bd2da11e1d6cbb9e.jpg 1620w, https://torpenguin.com/wp-content/uploads/2023/05/RimmPhiRomm_20230406-03-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2023/05/RimmPhiRomm_20230406-03-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2023/05/RimmPhiRomm_20230406-03-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2023/05/RimmPhiRomm_20230406-03-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2023/05/RimmPhiRomm_20230406-03-2048x1366.jpg 2048w, https://torpenguin.com/wp-content/uploads/2023/05/RimmPhiRomm_20230406-03-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2023/05/RimmPhiRomm_20230406-03-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2023/05/RimmPhiRomm_20230406-03-681x454.jpg 681w" sizes="(max-width: 2560px) 100vw, 2560px" /></p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
 <p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
 <p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
 <p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
-<p><span> </span></p>
-<p><strong>???????? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%81%e0%b8%a5%e0%b8%b4%e0%b9%88%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%a2-%e0%b9%82%e0%b8%81%e0%b9%82%e0%b8%81%e0%b9%89-%e0%b8%88%e0%b8%b2%e0%b8%81%e0%b8%8a%e0%b8%b8%e0%b8%a1%e0%b8%8a%e0%b8%99/" target="_blank" rel="noopener">กลิ่นอาย ‘โกโก้’ จากชุมชน สู่คาเฟ่คราฟ์ช็อกโกแลต DARQ</a></p>
 <p><a href="https://torpenguin.com/saisai/" target="_blank" rel="noopener">ไสใส บอกเล่าเรื่องราววัตถุดิบท้องถิ่นในไทย ให้เป็นที่รู้จักผ่านน้ำแข็งไส</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%81%e0%b8%b0%e0%b9%80%e0%b8%9e%e0%b8%a3%e0%b8%b2%e0%b8%95%e0%b8%b2%e0%b9%81%e0%b8%9b%e0%b9%8a%e0%b8%b0-%e0%b8%81%e0%b8%b0%e0%b9%80%e0%b8%9e%e0%b8%a3%e0%b8%b2-specialty/" target="_blank" rel="noopener">กะเพราตาแป๊ะ “กะเพรา Specialty” สร้างคุณค่าให้เมนูสิ้นคิด</a></p>

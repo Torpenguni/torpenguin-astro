@@ -42,15 +42,15 @@ image: "/imported/img-caf670cdaf96aa78.jpg"
 
 <p>เทรนด์นี้สะท้อนให้เห็นถึงการเปลี่ยนแปลงพฤติกรรมของผู้บริโภคยุคใหม่ และยังคงน่าจับตามอง ตราบใดที่เศรษฐกิจโลกยังเป็นไปแบบนี้อยู่ เผลอ ๆ เทรนด์นี้อาจอยู่ยาวกว่าที่เราคิดแน่นอนค่ะ ซึ่งสิ่งเหล่านี้ผู้ประกอบการและแบรนด์ก็สามารถนำมาคิดต่อยอดเพื่อทำแคมเปญให้ถูกใจคนกลุ่มนี้ได้ต่อไป</p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ<br />
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ<br />
 </b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%a7%e0%b8%b1%e0%b8%99%e0%b8%9d%e0%b8%99%e0%b8%95%e0%b8%81%e0%b8%97%e0%b8%b3%e0%b9%84%e0%b8%a1%e0%b8%a2%e0%b8%ad%e0%b8%94%e0%b8%82%e0%b8%b2%e0%b8%a2%e0%b8%95%e0%b8%81%e0%b8%82%e0%b8%99%e0%b8%b2/">วันฝนตกทำไมยอดขายตกขนาดนี้ ? สภาพอากาศรอบตัวส่งผลกับยอดขายกว่าที่คุณคิด</a></li>

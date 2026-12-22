@@ -42,14 +42,14 @@ image: "/imported/img-57e601604535d38b.jpg"
 <p><a href="https://eggdrop.co.kr/en/about/why.php" target="_blank" rel="noopener">Source1</a></p>
 <p><a href="https://eggdrop.co.kr/en/about/history.php?fbclid=IwZXh0bgNhZW0CMTAAAR3cFhGraCulu7SAWKfMcUyWhASIQN2Sl2R4SITj6sCURcRjSXATjvaK35Y_aem_AcQRicrKkK7D6smgGREzi0RyX-gEjRj4z7jA7U4Y39iqe2ZnFQD7kq3-gKSo5Utfqk63Y1rNR_qWopAYE0Upv78d" target="_blank" rel="noopener">Source2</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 
-<p><b><strong>???? </strong>อ่าน EGG DROP แบรนด์แซนวิชไข่เกาหลี ที่ผลักดันตัวเองจนเป็น Soft Power อ่านอะไรต่อดี?<br />
+<p><b>อ่าน EGG DROP แบรนด์แซนวิชไข่เกาหลี ที่ผลักดันตัวเองจนเป็น Soft Power อ่านอะไรต่อดี?<br />
 </b></p>
 <p><a href="https://torpenguin.com/%e0%b8%9b%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b9%80%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%81%e0%b8%b1%e0%b8%9a%e0%b8%84%e0%b8%99/">ปรับธุรกิจให้เข้ากับคนพื้นที่ ด้วยกลยุทธ์ Localization Strategy ที่ร้านเชนใหญ่มักใช้</a><br />
 <a href="https://torpenguin.com/%e0%b8%9e%e0%b8%b5%e0%b9%88%e0%b9%80%e0%b8%82%e0%b8%b5%e0%b8%a2%e0%b8%a7%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%a7%e0%b9%80%e0%b8%ab%e0%b8%99%e0%b8%b5%e0%b8%a2%e0%b8%a7%e0%b8%ab%e0%b9%88%e0%b8%ad/">ถอดบทเรียน พี่เขียวข้าวเหนียวห่อ ทำคอนเทนต์ยังไงให้ปังบน TikTok</a><br />

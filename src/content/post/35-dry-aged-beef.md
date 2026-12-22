@@ -67,13 +67,13 @@ image: "/imported/img-eceeda62c14cb515.jpg"
 <p><a href="https://fb.watch/sdmU6p5PHk/" target="_blank" rel="noopener">Source</a></p>
 </div>
 <div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="‘เจดีย์’ คาเฟ่ที่ตั้งใจเป็น Healing Space กับการจัดสรรพื้นที่ทุกสัดส่วนให้สร้างรายได้" href="https://torpenguin.com/%e0%b9%80%e0%b8%88%e0%b8%94%e0%b8%b5%e0%b8%a2%e0%b9%8c-%e0%b8%84%e0%b8%b2%e0%b9%80%e0%b8%9f%e0%b9%88/" rel="bookmark">‘เจดีย์’ คาเฟ่ที่ตั้งใจเป็น Healing Space กับการจัดสรรพื้นที่ทุกสัดส่วนให้สร้างรายได้</a></p>
 <p><a title="รู้งี้ Slowbar กับการทำ TikTok ยังไงให้คนตามไปกิน แม้ทำเลเข้าถึงยาก" href="https://torpenguin.com/%e0%b8%a3%e0%b8%b9%e0%b9%89%e0%b8%87%e0%b8%b5%e0%b9%89-slowbar/" rel="bookmark">รู้งี้ Slowbar กับการทำ TikTok ยังไงให้คนตามไปกิน แม้ทำเลเข้าถึงยาก</a></p>
 <p><a title="ยักษ์กะโจน ร้านอาหารที่ชวนคนกินมาร่วมแก้ปัญหาสุขภาพ สังคม และสิ่งแวดล้อมไปพร้อม ๆ กัน" href="https://torpenguin.com/%e0%b8%a2%e0%b8%b1%e0%b8%81%e0%b8%a9%e0%b9%8c%e0%b8%81%e0%b8%b0%e0%b9%82%e0%b8%88%e0%b8%99-%e0%b8%9b%e0%b8%a3%e0%b8%b8%e0%b8%87%e0%b8%95%e0%b8%b2%e0%b8%a1%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8/" rel="bookmark">ยักษ์กะโจน ร้านอาหารที่ชวนคนกินมาร่วมแก้ปัญหาสุขภาพ สังคม และสิ่งแวดล้อมไปพร้อม ๆ กัน</a></p>

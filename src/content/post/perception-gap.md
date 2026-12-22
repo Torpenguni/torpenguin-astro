@@ -42,15 +42,15 @@ image: "/imported/img-277f8ffbcdad552d.png"
 <p>“ภายใน 3 วินาที ลูกค้าจะรู้ไหมว่าฉันขายอะไร และน่าสนใจตรงไหน?”</p>
 <p>ถ้ายังไม่แน่ใจ อาจถึงเวลาปรับวิธีเล่าใหม่ ก่อนจะไม่มีใครเข้าใจว่าคุณคือใคร</p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นไอเดียสำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นไอเดียสำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%95%e0%b8%a5%e0%b8%b2%e0%b8%94%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">ทำอย่างไรให้เจ้าของธุรกิจ คิดและทำแบบนักการตลาดได้ มาถอดบทเรียนจากแบรนด์ต่าง ๆ กัน</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%ab%e0%b8%b1%e0%b8%94%e0%b9%80%e0%b8%82%e0%b8%b5%e0%b8%a2%e0%b8%99%e0%b8%84%e0%b8%ad%e0%b8%99%e0%b9%80%e0%b8%97%e0%b8%99%e0%b8%95%e0%b9%8c/">เริ่มยังไงดี ถ้าอยากลุยออนไลน์เต็มตัว ลองใช้ 13 เทคนิคทำคอนเทนต์สำหรับคนทำธุรกิจ</a></li>

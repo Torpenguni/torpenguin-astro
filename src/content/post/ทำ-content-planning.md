@@ -32,16 +32,16 @@ image: "/imported/img-3c48cfcf446e5ac6.jpg"
 <p><em><strong><span>วาง Timeline การลงคอนเทนต์ในแต่ละวัน</span></strong></em></p>
 <p>จะทำ Content ให้ประสบความสำเร็จ ต้องทำอย่างสม่ำเสมอ ไม่ใช่สองสามวันลงทีนึง การวาง Timeline เป็นสิ่งที่จำเป็นอย่างมาก จะทำให้เรารู้ว่าแต่ละวันจะมี Content อะไรออกบ้าง และยังเป็นการช่วยวางแผนล่วงหน้าในการทำ Content เพื่อให้เรารักษาความสม่ำเสมอในการลงไว้ได้</p>
 
-<p>และนี่ก็คือทั้ง 6 ขั้นตอนในการ ทำ Content Planning ค่ะ หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>และนี่ก็คือทั้ง 6 ขั้นตอนในการ ทำ Content Planning ค่ะ หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b9%84%e0%b8%a1%e0%b8%95%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%97%e0%b8%b3-value-content/">ทำไมต้องทำ Value Content ทั้ง ๆ ที่เราทำเพจเพื่อขายของ?</a></li>
 <li><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%a3%e0%b8%99%e0%b8%94%e0%b9%8c-tiktok-%e0%b8%84%e0%b8%a3%e0%b8%b6%e0%b9%88%e0%b8%87%e0%b8%9b%e0%b8%b5-2024/">เทรนด์ TikTok ครึ่งปี 2024 นี้ ธุรกิจคว้าโอกาสจากแพลตฟอร์มนี้ยังไงได้บ้าง?</a></li>

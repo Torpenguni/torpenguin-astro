@@ -50,19 +50,19 @@ image: "/imported/img-91e25574da283a75.png"
 <p>ถ้าเปรียบเรื่องนี้เป็นเบียร์ ก็คงจะเป็นเบียร์ที่คราฟต์ความรู้แบบอัดแน่นเต็มแก้ว ชนิดที่ว่ายกซดกันจนอืดไปถึงเช้าเลยทีเดียว<!-- notionvc: 7919ef04-3122-4e1c-ad2d-a21267971169 --></p>
 
 <p><em><strong>19 มีนาคมนี้ พบกับ พี่ชิต ได้ที่งาน DAMN EXPO 2025 (Dining And Mixology Networking Expo 2025)</strong></em></p>
-<p><em><strong>????งานนี้เข้าฟรีตลอดทั้งวัน ตั้งแต่เที่ยงวันยันเที่ยงคืน ????</strong></em><br />
-ลงทะเบียนได้เลยที่ ???? <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
+<p><em><strong>งานนี้เข้าฟรีตลอดทั้งวัน ตั้งแต่เที่ยงวันยันเที่ยงคืน </strong></em><br />
+ลงทะเบียนได้เลยที่ <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
 
 <p><em><strong>รวมชง ‘อนาคตใหม่’ ให้ ‘ธุรกิจกลางคืนไทย’ กับงาน DAMN EXPO 2025 (Dining And Mixology Networking Expo 2025) 19 – 20 มีนาคม 2568 นี้</strong></em></p>
 <p>งานเอ็กซ์โปครั้งใหญ่แห่งปี ของคนทำ ‘ร้านอาหารกลางคืน’ โดยเฉพาะ ไม่ว่าจะเป็น ผับ บาร์ โรงแรม สถานบันเทิง</p>
 
-<p><em><strong>รวมพลตัวจริงในวงการ ????</strong></em></p>
+<p><em><strong>รวมพลตัวจริงในวงการ </strong></em></p>
 <p>พบกับ <em><strong>‘Stage Session’</strong></em> ที่จะรวมเหล่า Speaker ชื่อดังที่เป็นผู้เชี่ยวชาญในแวดวงธุรกิจร้านอาหารกลางคืน ที่มาพร้อมกับ Session กว่า 12 หัวข้อ ให้ผู้ประกอบการได้นำไอเดียไปพัฒนาต่อยอดร้านของตัวเองในอนาคต อาทิเช่น</p>
 <div>– พี่ชิต – วิชิต ซ้ายเกล้า เจ้าของร้าน Chit Beer<br />– น้าเน็ก – เกตุเสพย์สวัสดิ์ ปาลกะวงศ์ ณ อยุธยา เจ้าของเพจ NANAKE 555 และ – เจ้าของร้าน Sliding Doors<br />– คุณอิสระ ฮาตะ จาก Rubsarb<br />–  คุณลูกเต๋า – นนทเดช บูรณะสิทธิพร เจ้าของร้าน THE ROCK PUB<br />– คุณจอม วมินทร์ ประกอบสุข – เจ้าของร้านท่าช้างคาเฟ่<br />– คุณอ๊อบ – ณัฐชัย อึ๊งศรีวงศ์ เจ้าของแบรนด์สาโท เทพนม และ นายกสมาคมฯคราฟท์เบียร์<br />– คุณกิ๊ก – ชนาสิน บำรุงชน กรรมการผู้จัดการ บริษัทเพลินเจริญ จำกัด (ร้านชงเจริญ)<br />– คุณภัทร – ภัทรพงศ์ วงค์เที่ยง เจ้าของช่อง OKWEGO CHANNEL<br />– ต่อเพนกวิน – ธนพงศ์ วงศ์ชินศรี เจ้าของเพจ Torpenguin<br />– คุณเป้ – ธรณ์ธัณย์ ศิริวิทยเจริญ ผู้ร่วมก่อตั้ง Paper Plane Project<br />– คุณไก่ – สุกฤษฎิ์ ผ่องคำพัน เจ้าของร้าน Jim’s Burgers &amp; Beers<br />– คุณกอล์ฟ – นิติพัฒน์ แต้มไพโรจน์ กรรมการบริษัท ส้มจี๊ด เอ็นเตอร์ไพรส์ จำกัด<br />– คุณส้ม – สีตลา ชาญวิเศษ ที่ปรึกษาด้านธุรกิจและการตลาด บริษัท Group B Beer และเจ้าของแบรนด์คราฟท์เบียร์ Motto Beer<br />– คุณมีนา – ณัฐกมล นาคะพรหม ทีมบริหารโรงเบียร์สหประชาชื่นและผู้ร่วมก่อตั้งร้าน CODE CRAFT Beer Bar<br />– คุณเฮง – ณัฐชัย เตชะวิเชียร ผู้ก่อตั้งโรงเบียร์ Brewave<br />– คุณโม – ดร.สุวิชา สว่าง เจ้าของร้าน PRUNG Cafe<br />– คุณโท – จิรศักดิ์ วัฒนาพุทธากร Managing Director บริษัท MPC Music จำกัด<br />– คุณเบน – ชลัช ว่องสิริชนม์ เจ้าของแบรนด์คราฟท์เบียร์ The Brewing Project<br />– คุณโอ – โอภาส ตันติภนา เจ้าของร้าน Ninetail on Radio<br />– คุณกฤษ ชลันธรทรัพย์ CEO TERRA GROUP<br />– คุณแบงค์ – วัชรพงษ์ สุริยพันธุ์ เจ้าของเพจ Tales of the Spirits<br />– คุณตั้ม – อานนท์ มั่นคง The Tasting Room &amp; Co.</div>
 
 <p>ไม่ได้มีแค่นี้ พบกับโซนต่าง ๆ และกิจกรรมที่จัดมาเพื่อคนทำร้านอาหารกลางคืนโดยเฉพาะตลอดทั้งวัน ไม่ว่าจะเป็น</p>
 
-<p><strong><em>รวมพลสินค้าและบริการเพื่อธุรกิจกลางคืน ????</em></strong></p>
+<p><strong><em>รวมพลสินค้าและบริการเพื่อธุรกิจกลางคืน </em></strong></p>
 <p>โซน Exhibitors บูธแสดงสินค้าและบริการด้านการจัดการร้านอาหารกลางคืน จากบริษัทชั้นนำกว่า 90 บูธ ไม่ว่าจะเป็น</p>
 <ul>
 <li>ผู้ผลิต ผู้นำเข้า ตัวแทนจำหน่ายเครื่องดื่มแอลกอฮออล์ทั้งไทยและต่างประเทศ</li>
@@ -74,31 +74,31 @@ image: "/imported/img-91e25574da283a75.png"
 <li>ระบบจ่ายเงิน และ POS</li>
 <li>อาหาร กับแกล้ม</li>
 </ul>
-<p><strong><em>รวมพลคนทำร้าน ????</em></strong></p>
+<p><strong><em>รวมพลคนทำร้าน </em></strong></p>
 <p>สวนาจบคนไม่จบ มาชนแก้วกันต่อกับเจ้าของร้านอาหารกลางคืนจากทั่วประเทศใน Nightlife Networking Party</p>
 
-<p><em><strong>LIVE BAND &amp; DJ Showcase ????</strong></em></p>
+<p><em><strong>LIVE BAND &amp; DJ Showcase </strong></em></p>
 <p>พื้นที่ดนตรีสด เปิดโอกาสให้นักดนตรีและ DJ มาแสดงสดในงาน เพื่อพบเจอเจ้าของร้านอาหารที่ต้องการหาวงดนตรีหรือ DJ ไปแสดงที่ร้าน</p>
 
 <p><em><strong>งาน DAMN EXPO 2025</strong></em></p>
-<p>????วันที่ 19 – 20 มีนาคม 2568<br />
+<p>วันที่ 19 – 20 มีนาคม 2568<br />
 ⏰11.00 น. – 23.00 น.<br />
-???? MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
+ MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
 
-<p><em><strong>????งานนี้เข้าฟรีตลอดทั้งวัน ตั้งแต่เที่ยงวันยันเที่ยงคืน ????</strong></em><br />
-ลงทะเบียนได้เลยที่ ???? <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
+<p><em><strong>งานนี้เข้าฟรีตลอดทั้งวัน ตั้งแต่เที่ยงวันยันเที่ยงคืน </strong></em><br />
+ลงทะเบียนได้เลยที่ <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
 
 <p>มาร่วมสร้าง Community และพลิกโฉมวงการ ‘ธุรกิจแอลกอฮอล์ร้านอาหารกลางคืน’ ไปด้วยกัน</p>
 
 <p><img loading="lazy" decoding="async" src="/imported/img-2612749a64b924eb.jpg" alt="Chitbeer" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-2612749a64b924eb.jpg 1024w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-1536x1536.jpg 1536w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b9%82%e0%b8%a3%e0%b8%87%e0%b8%9a%e0%b9%88%e0%b8%a1%e0%b9%80%e0%b8%97%e0%b8%9e%e0%b8%99%e0%b8%a1/">บ่มสาโทเคล้าวิธีคิดธุรกิจในแบบ ‘โรงบ่มเทพนม’ กับคุณอ๊อบ – ณัฐชัย อึ๊งศรีวงศ์ เจ้าของแบรนด์สาโท Devanom</a></li>
 <li><a href="https://torpenguin.com/whisky-sommelier/">ผูกไทจิบวิสกี้ คลาสซี่แบบเจมส์บอนด์ กับตั้ม อานนท์ Whisky Sommelier อายุน้อยที่สุดในเอเชีย</a></li>

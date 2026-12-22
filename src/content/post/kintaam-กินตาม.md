@@ -65,13 +65,13 @@ image: "/imported/img-c916568cddd051d6.jpg"
 <p><b>คุณน้ำทิพย์ :</b><span> ใช่ &#8211; ทั้งคู่สบตากัน ก่อนจะหัวเราะพร้อมกัน </span></p>
 <p><img loading="lazy" decoding="async" src="/imported/img-ddfbb2a370d20051.jpg" alt="kintaam" width="640" height="427" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-ddfbb2a370d20051.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/05/Kintaam-10-1-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/05/Kintaam-10-1-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/05/Kintaam-10-1-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/05/Kintaam-10-1-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/05/Kintaam-10-1-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/05/Kintaam-10-1-681x454.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/05/Kintaam-10-1.jpg 1620w" sizes="(max-width: 640px) 100vw, 640px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="‘เจดีย์’ คาเฟ่ที่ตั้งใจเป็น Healing Space กับการจัดสรรพื้นที่ทุกสัดส่วนให้สร้างรายได้" href="https://torpenguin.com/%e0%b9%80%e0%b8%88%e0%b8%94%e0%b8%b5%e0%b8%a2%e0%b9%8c-%e0%b8%84%e0%b8%b2%e0%b9%80%e0%b8%9f%e0%b9%88/" rel="bookmark">‘เจดีย์’ คาเฟ่ที่ตั้งใจเป็น Healing Space กับการจัดสรรพื้นที่ทุกสัดส่วนให้สร้างรายได้</a></p>
 <p><a title="ยักษ์กะโจน ร้านอาหารที่ชวนคนกินมาร่วมแก้ปัญหาสุขภาพ สังคม และสิ่งแวดล้อมไปพร้อม ๆ กัน" href="https://torpenguin.com/%e0%b8%a2%e0%b8%b1%e0%b8%81%e0%b8%a9%e0%b9%8c%e0%b8%81%e0%b8%b0%e0%b9%82%e0%b8%88%e0%b8%99-%e0%b8%9b%e0%b8%a3%e0%b8%b8%e0%b8%87%e0%b8%95%e0%b8%b2%e0%b8%a1%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8/" rel="bookmark">ยักษ์กะโจน ร้านอาหารที่ชวนคนกินมาร่วมแก้ปัญหาสุขภาพ สังคม และสิ่งแวดล้อมไปพร้อม ๆ กัน</a></p>
 <p><a title="สุดฤทธิ์น่าน ร้านกาแฟที่ตั้งใจผลักดันกาแฟมณีพฤกษ์จากน่าน ให้เป็นที่รู้จักทั่วโลก" href="https://torpenguin.com/%e0%b8%aa%e0%b8%b8%e0%b8%94%e0%b8%a4%e0%b8%97%e0%b8%98%e0%b8%b4%e0%b9%8c%e0%b8%99%e0%b9%88%e0%b8%b2%e0%b8%99/" rel="bookmark">สุดฤทธิ์น่าน ร้านกาแฟที่ตั้งใจผลักดันกาแฟมณีพฤกษ์จากน่าน ให้เป็นที่รู้จักทั่วโลก</a></p>

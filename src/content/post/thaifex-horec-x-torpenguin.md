@@ -34,19 +34,19 @@ image: "/imported/img-b08afdfc9b0b4a1c.jpg"
 &#8211; คุณธนพงศ์ วงศ์ชินศรี- Managing Director PenguinX</p>
 
 <p><em><strong>THAIFEX &#8211; HOREC X Torpenguin</strong></em></p>
-<p>???? 5 – 7 มีนาคม 2025⁣<br />
-???? THAIFEX – HOREC Academy⁣</p>
+<p>5 – 7 มีนาคม 2025⁣<br />
+ THAIFEX – HOREC Academy⁣</p>
 
-<p>???? ฟรี! ไม่มีค่าใช้จ่าย ลงทะเบียนล่วงหน้าได้เลยที่ <a href="https://form.jotform.com/KoelnmesseSG/thaifexhorecacademy2025registration⁣" target="_blank" rel="noopener">https://form.jotform.com/KoelnmesseSG/thaifexhorecacademy2025registration⁣</a></p>
+<p>ฟรี! ไม่มีค่าใช้จ่าย ลงทะเบียนล่วงหน้าได้เลยที่ <a href="https://form.jotform.com/KoelnmesseSG/thaifexhorecacademy2025registration⁣" target="_blank" rel="noopener">https://form.jotform.com/KoelnmesseSG/thaifexhorecacademy2025registration⁣</a></p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></b></p>
+<p><b><strong>อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></b></p>
 <ul>
 <li><a href="https://torpenguin.com/japan-need-trick-talk/">Japan-Need Trick Talk 10 มี.ค.นี้ มาอัพเดทเทรนด์ร้านอาหารญี่ปุ่น 2025 กัน</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talk-11/">ลงแขก Talk 11 มาแล้ว 26 ก.พ. นี้ ใครกำลังสนใจเรื่องระบบแฟรนไชส์ไม่ควรพลาด</a></li>

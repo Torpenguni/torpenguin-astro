@@ -75,7 +75,7 @@ image: "/imported/img-1a31aeb46d92aeed.jpg"
 <p>และทั้งหมดนี้ก็คือ เทคนิคเพิ่มยอดขาย แบบร้าน Fast Food และเชนร้านอาหารใหญ่ ๆ ค่ะ สามารถลองเอาไปเป็นแนวทางปรับใช้กับร้านของตัวเองได้นะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ 😄</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
@@ -83,7 +83,7 @@ image: "/imported/img-1a31aeb46d92aeed.jpg"
 
 
 
-<p><b><strong>???? </strong>อ่านจบแล้ว อ่านอะไรต่อดี ?</b></p>
+<p><b>อ่านจบแล้ว อ่านอะไรต่อดี ?</b></p>
 <p><a title="ตั้งราคาขายยังไง ให้มีชัยตั้งแต่ยังไม่เริ่มขาย" href="https://torpenguin.com/%e0%b8%95%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%a3%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%82%e0%b8%b2%e0%b8%a2%e0%b8%a2%e0%b8%b1%e0%b8%87%e0%b9%84%e0%b8%87/" rel="bookmark">ตั้งราคาขายยังไง ให้มีชัยตั้งแต่ยังไม่เริ่มขาย</a></p>
 <p><a title="ตั้งราคาอาหาร ให้ได้กำไร ได้ใจลูกค้า ด้วย 3 ขั้นตอน" href="https://torpenguin.com/%e0%b8%95%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%a3%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" rel="bookmark">ตั้งราคาอาหาร ให้ได้กำไร ได้ใจลูกค้า ด้วย 3 ขั้นตอน</a></p>
 <p><a title="กลยุทธ์ลดราคา ทำโปรฯแบบไหนลูกค้าพอใจ ร้านได้กำไรเพิ่ม" href="https://torpenguin.com/%e0%b8%81%e0%b8%a5%e0%b8%a2%e0%b8%b8%e0%b8%97%e0%b8%98%e0%b9%8c%e0%b8%a5%e0%b8%94%e0%b8%a3%e0%b8%b2%e0%b8%84%e0%b8%b2/" rel="bookmark">กลยุทธ์ลดราคา ทำโปรฯแบบไหนลูกค้าพอใจ ร้านได้กำไรเพิ่ม</a></p>

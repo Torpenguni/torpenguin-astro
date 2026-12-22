@@ -55,19 +55,19 @@ image: "/imported/img-c11c4479241d86e4.png"
 <p>อย่าเลือกทำเลแค่เพราะราคาถูก หรือเพราะเราชอบ หรือเอาที่ใกล้บ้านเอาที่สะดวก ทางที่ดีให้เราลงพื้นที่ไปดูของจริง ไม่ใช่ไปดูแค่วันสองวัน แต่ให้ดูยาว ๆ ซักระยะเลย แล้วสังเกตพฤติกรรมคน ดู Trafic ดูปริมาณรถ ดูป้ายโฆษณาแถว ๆ นั้น แล้วประเมินให้ดีก่อนลงทุน <!-- notionvc: ff08c32c-abbc-48ea-937b-9790be05d2c1 --></p>
 <div>
 <div>
-<p>หวังว่าบทความนี้จะเป็นประโยชน์ให้กับผู้ประการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความนี้จะเป็นประโยชน์ให้กับผู้ประการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 </div>
 </div>
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b9%84%e0%b8%a1%e0%b8%95%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%97%e0%b8%b3-feasibility-study/">ทำไมต้องทำ Feasibility Study ก่อนลงทุนทำร้านอาหาร? มันช่วยอะไรเราได้บ้าง?</a></li>
 <li><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%84%e0%b8%99%e0%b8%b4%e0%b8%84%e0%b8%a7%e0%b8%b4%e0%b9%80%e0%b8%84%e0%b8%a3%e0%b8%b2%e0%b8%b0%e0%b8%ab%e0%b9%8c%e0%b8%97%e0%b8%b3%e0%b9%80%e0%b8%a5/">แจกเทคนิควิเคราะห์ทำเล ว่าคุ้มกับค่าเช่าหรือไม่</a></li>

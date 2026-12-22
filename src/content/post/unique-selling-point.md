@@ -26,12 +26,12 @@ image: "/imported/img-b48464d2b91b998d.jpg"
 <p><span><em><strong>#Step3 </strong></em></span></p>
 <p>ดูแนวโน้มและความต้องการ อาจจดูจากการเติบโตของกลุ่มลูกค้า เช่น กลุ่มลูกค้ามังสวิรัตที่มีเพิ่มมากขึ้นทุกปี หรือการที่กลุ่มคนในปัจจุบันทานเจในช่วงเทศกาลกินเจมากขึ้น หรืออาจใช้วิธีเก็บข้อมูลความสนใจของลูกค้าบน Social เป็นต้น</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="ปรับธุรกิจให้เข้ากับคนพื้นที่ ด้วยกลยุทธ์ Localization Strategy ที่ร้านเชนใหญ่มักใช้" href="https://torpenguin.com/%e0%b8%9b%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b9%80%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%81%e0%b8%b1%e0%b8%9a%e0%b8%84%e0%b8%99/" rel="bookmark">ปรับธุรกิจให้เข้ากับคนพื้นที่ ด้วยกลยุทธ์ Localization Strategy ที่ร้านเชนใหญ่มักใช้</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%a3%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%95%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%a3%e0%b8%b5%e0%b8%a2%e0%b8%a1%e0%b9%83%e0%b8%ab%e0%b9%89/">เช็กลิสต์ว่าที่เจ้าของร้าน มัดรวม เรื่องที่ต้องเตรียมให้พร้อมก่อนเปิดร้าน</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%95%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%a3%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b9%81%e0%b8%95%e0%b9%88%e0%b8%a5%e0%b8%b0%e0%b9%80%e0%b8%a1%e0%b8%99%e0%b8%b9%e0%b8%a2%e0%b8%b1%e0%b8%87%e0%b9%84%e0%b8%87/">ตั้งราคาแต่ละเมนูยังไง เริ่มแบบไหนไปต่อได้ง่ายในอนาคต</a></p>

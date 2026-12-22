@@ -47,15 +47,15 @@ image: "/imported/img-e40a500025e27773.png"
 <p><em><strong><span>#ฝากถึงคนที่อยากเข้ามาทำธุรกิจนี้</span></strong></em></p>
 <p>การทำ Brewpub ไม่ใช่แค่เรื่องทำเบียร์แต่มันเป็นเรื่องของสถานที่ คน เป็นเรื่องของ Community ที่ทุกคนมารวมกัน บางคนไม่เคยเจอหน้ากันมีเบียร์แก้วนึง นั่งข้างกันยังคุยกันได้เลยมันเป็นเรื่องที่แบบเป็นเครื่องดื่มที่เปิดเป็น Open Relationship แบบง่าย ๆ มานั่งคุยกัน ฉะนั้นสร้างให้มันเป็น Community แล้วจะอยู่ได้ยาว</p>
 
-<p>หวังว่าเรื่องราวของพี่จิ๋วจะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะคะ</p>
+<p>หวังว่าเรื่องราวของพี่จิ๋วจะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%99%e0%b8%b5%e0%b9%88-basil-%e0%b8%81%e0%b8%b0%e0%b9%80%e0%b8%9e%e0%b8%a3%e0%b8%b2%e0%b8%9b%e0%b9%88%e0%b8%b2/">ที่นี่ Basil กะเพราป่า ร้านกะเพราลูกครึ่งบาร์ ที่เกิดจาก ‘โอกาส’ ในวันที่บาร์เจอวิกฤติ</a></li>
 <li><a href="https://torpenguin.com/chomcha/">Chomcha ร้านชาโอมากาเสะที่ตั้งใจให้ลูกค้ารู้สึก ‘เหมือนมาบ้านเพื่อนมากกว่ามาร้านชา’</a></li>

@@ -20,13 +20,13 @@ image: "/imported/img-23cdd08d4276fb0f.jpg"
 
 <p><a href="https://www.facebook.com/FoodRepublicThailand/posts/pfbid02Aetxp62qkzArm5SMfSpL5fNL9CUynpJaAaLUC6h3L5icJPy1eotUu4gv2Hnpgst6l" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><strong>???? อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ</strong></p>
+<p><strong>อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ</strong></p>
 <ul>
 <li><a href="https://torpenguin.com/rmba/">RMBA หลักสูตรปริญญาโทด้านการจัดการร้านอาหารที่แรกของไทย เปิดรับนักศึกษาใหม่ รุ่นที่ 2 แล้ว !</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%a7%e0%b8%b1%e0%b8%a2%e0%b8%a3%e0%b8%b8%e0%b9%88%e0%b8%99%e0%b8%95%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%95%e0%b8%b1%e0%b8%a7-franchise-and-investment-2024/">“วัยรุ่นตั้งตัว Franchise and Investment 2024” งานแฟร์ที่รวมทุกเรื่องการลงทุน เพื่อคนอยากตั้งตัว</a></li>

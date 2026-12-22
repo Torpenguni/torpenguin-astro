@@ -35,16 +35,16 @@ image: "/imported/img-0e937410d01988eb.png"
 
 <p>การตั้งราคาแบบนี้ก็มีทั้งจุดที่ดีและจุดที่ไม่ดี หากเราทำความเข้าใจหลักการและนำจุดสำคัญมาปรับใช้มันก็มีประโยชน์กับธุรกิจ แต่อย่างที่บอกกันมาเสมอว่าการลดราคาไม่ใช่ทั้งหมดของการทำการตลาด ยิ่งการเป็นร้านเล็ก ๆ เกมราคาเป็นเกมที่ไม่เหมาะกับเราเอาซะเลย ยังมีอีกหลายกลยุทธ์ที่เราสามารถสร้างแต้มต่อในธุรกิจโดยไม่ต้องเข้าเนื้อตัวเองอยู่เหมือนกัน</p>
 
-<p>หวังว่าบทความเรื่อง Loss Leader Strategy ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความเรื่อง Loss Leader Strategy ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%9b%e0%b8%b5-2025/">ธุรกิจร้านอาหารปี 2025 ภาพรวมจะเปลี่ยนแปลงไปจากเดิมขนาดไหน?</a></li>
 <li><a title="ตั้งราคาขายยังไง ให้มีชัยตั้งแต่ยังไม่เริ่มขาย" href="https://torpenguin.com/%e0%b8%95%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%a3%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%82%e0%b8%b2%e0%b8%a2%e0%b8%a2%e0%b8%b1%e0%b8%87%e0%b9%84%e0%b8%87/" rel="bookmark">ตั้งราคาขายยังไง ให้มีชัยตั้งแต่ยังไม่เริ่มขาย</a></li>

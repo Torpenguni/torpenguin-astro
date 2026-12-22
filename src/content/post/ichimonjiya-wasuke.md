@@ -27,19 +27,19 @@ image: "/imported/img-233fa05c4ebc1885.jpg"
 <p>อย่างไรก็ตาม ธุรกิจอายุนับพันปี น้ำหนักของกาลเวลาก็ย่อมมากตาม Hasegawa ยอมรับว่าอายุของกิจการทำให้คนในครอบครัวรู้สึกกดดัน แต่ตราบใดที่ตระกูลยังไม่สิ้นสุด Ichiwa ก็จะยังดำรงอยู่ต่อไป</p>
 <p>“เพราะเราเกลียดความคิดที่จะปล่อยมันทิ้งไป” &#8211; Hasegawa</p>
 
-<p>หวังว่า Study Case ธุรกิจร้านอาหารในต่างประเทศที่นำมาฝากกันในวันนี้จะเป็นประโยชน์และเป็นไอเดียในการทำธุรกิจของผู้ประกอบการได้นะครับ ไว้พบกันใหม่ในบทความหน้าครับ ????</p>
+<p>หวังว่า Study Case ธุรกิจร้านอาหารในต่างประเทศที่นำมาฝากกันในวันนี้จะเป็นประโยชน์และเป็นไอเดียในการทำธุรกิจของผู้ประกอบการได้นะครับ ไว้พบกันใหม่ในบทความหน้าครับ </p>
 <p><a href="https://www.nytimes.com/.../busi.../japan-old-companies.html" target="_blank" rel="noopener">Source1</a></p>
 <p><a href="https://www.businessinsider.in/.../articleshow/82524187.cms" target="_blank" rel="noopener">Source2</a></p>
 <p><a href="https://brandinside.asia/ichiwa-1000-year-old-mochi-shop/" target="_blank" rel="noopener">Source3</a></p>
 <p><a href="https://traditionalkyoto.com/.../imamiya/ichiwa-rice-cakes/" target="_blank" rel="noopener">Source4</a></p>
 <p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a><br />
 </span><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a><br />
 </span><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
-<p><strong>???????? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%aa%e0%b8%9a%e0%b8%84%e0%b8%a7%e0%b8%b2/">ร้านอาหารที่ประสบความสำเร็จ เขาทำอะไรกันบ้างที่ต่างจากเรา?</a></p>
 <p><a title="4 เรื่องต้องรู้ ก่อนคิดจะ ขยายสาขาร้านอาหาร" href="https://torpenguin.com/%e0%b8%82%e0%b8%a2%e0%b8%b2%e0%b8%a2%e0%b8%aa%e0%b8%b2%e0%b8%82%e0%b8%b2%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" rel="bookmark">4 เรื่องต้องรู้ ก่อนคิดจะ ขยายสาขาร้านอาหาร</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%b9%e0%b8%81%e0%b8%84%e0%b9%89%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a2/" target="_blank" rel="noopener">เช็กด่วน ร้านเราบกพร่องตรงไหน ทำไมลูกค้าหายหมด</a></p>

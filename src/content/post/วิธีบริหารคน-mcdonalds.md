@@ -14,12 +14,12 @@ updatedAt: 2025-06-18T12:01:45
 <h2><span><strong>ส่องหลังบ้าน McDonald&#8217;s<br />
 วิธีบริหารคน ให้ได้มาตรฐานทั่วโลก</strong></span></h2>
 <p>วันนี้มาแอบส่องหลังบ้านของเชนฟาสต์ฟู้ดระดับโลกอย่าง McDonald&#8217;s กันครับว่า เขาบริหารคนกันยังไง ทำไมถึงขยายสาขาทั่วโลกได้โดยที่มาตรฐานและการบริการไม่ตกเลย</p>
-<p><strong>???? เริ่มตั้งแต่วันปฐมนิเทศ</strong><br />
+<p><strong>เริ่มตั้งแต่วันปฐมนิเทศ</strong><br />
 ในการปฐมนิเทศพนักงานของ McDonald&#8217;s หัวหน้างานจะบอกรายละเอียดทุกอย่าง ตั้งแต่สิ่งที่คุณจะต้องเรียนรู้ สิ่งที่คุณจะต้องเจอในแต่ละ step ในระยะเวลาสัปดาห์แรก 1 เดือนแรก 3 เดือน ในการทำงานจะต้องผ่านด่านอะไรบ้างถึงจะก้าวขึ้นไปอีกตำแหน่งได้ ก่อนที่จะสตาร์ทวิ่ง McDonald&#8217;s จะบอกเส้นชัยและวิธีที่จะวิ่งไปถึงเส้นชัยกับพนักงานทุกคน เพื่อให้พนักงานไม่ต้องมางม เพื่อหาเส้นทางกันเอง เป็นการดูวินัยของตัวพนักงานเองด้วยอีกทางหนึ่ง</p>
-<p><strong>???? Learning by Doing</strong><br />
+<p><strong>Learning by Doing</strong><br />
 เริ่มเรียนรู้จากการลงมือทำ ตั้งแต่สิ่งที่ง่าย แล้วค่อย ๆ ยากขึ้น ตาม step ถ้าไม่ผ่านก็สามารถย้อนกลับมาได้ ไม่มีการจำกัดว่าจะต้องไปพร้อม ๆ กันกับเพื่อนพนักงาน แต่ขึ้นอยู่กับความสามารถของแต่ละคน</p>
 <p>รวมถึงการใช้แบบประเมินผล Observation checklist วัดคะแนนจากแต่ละ step ที่แจงไว้ตั้งแต่วันปฐมนิเทศ เป็นคะแนนสะสมไปเรื่อย ๆ รวมคะแนนแล้วมีการฟีดแบคให้กับพนักงานด้วยว่าเขาตกข้อไหนบ้างเพื่อให้พนักงานรู้ว่าเขาพลาดตรงส่วนไหนไป จะได้กลับไปแก้ให้ถูกจุด</p>
-<p><strong>???? หลัก QSC คือหัวใจในการบริการของ McDonalds</strong><br />
+<p><strong>หลัก QSC คือหัวใจในการบริการของ McDonalds</strong><br />
 McDonald&#8217;s เชื่อว่าสิ่งที่แบรนด์ทำไม่ใช่แค่ Food Business แต่เป็น People Business คือธุรกิจที่เกี่ยวกับคน โดยมีสินค้าเป็นอาหาร ดังนั้น McDonald&#8217;s จึงให้ความสำคัญกับบริการเป็นอย่างมาก และ หลัก QSC นี่เองที่เป็นสิ่งที่พนักงานทุกคนจะต้องยึดหลักนี้ไว้</p>
 <p><strong><img fetchpriority="high" decoding="async" src="/imported/img-987853034c1eaa14.jpg" alt="วิธีบริหารคน" width="300" height="225" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-987853034c1eaa14.jpg 300w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-1024x768.jpg 1024w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-768x576.jpg 768w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-1536x1152.jpg 1536w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-2048x1536.jpg 2048w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-560x420.jpg 560w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-80x60.jpg 80w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-100x75.jpg 100w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-180x135.jpg 180w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-238x178.jpg 238w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-265x198.jpg 265w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-640x480.jpg 640w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-681x511.jpg 681w, https://torpenguin.com/wp-content/uploads/2023/03/bite-taken-out-of-hamburger-2022-11-15-02-07-29-utc-scaled.jpg 1439w" sizes="(max-width: 300px) 100vw, 300px" /></strong></p>
 <p><strong>Q = Quality คุณภาพ</strong><br />
@@ -34,11 +34,11 @@ McDonald&#8217;s จะมีตารางทำความสะอาดป
 <p>ต้องบอกว่า <strong>QSC</strong> ทั้ง 3 สิ่งนี้ทำให้เกิด V Value หรือ คุณค่า คุณค่าทั้งกับตัวเอง กับร้าน กับลูกค้า ถ้าตอบสนองความต้องการของลูกค้าได้เกินกว่าที่ลูกค้าคาดหวัง ไม่ว่าจะเป็นเรื่องของคุณภาพ ความสะอาด การบริการ เราก็จะอยู่ในใจของลูกค้า นั่นคือ Value ที่เราจะได้รับนั่นเอง</p>
 <p>พูดได้เต็มปากเลยว่าร้านอาหารทุกร้านจำเป็นต้องมี วิธีบริหารคน ที่ดีซึ่งหนึ่งในนั้นก็คือการ Training ไม่อย่างนั้น คุณจะโตได้ยังไงถ้าคุณวัดผลอะไรต่อมิอะไรไม่ได้เลย คุณจะขยายสาขาได้ยังไงโดยไม่มีแนวทางให้พนักงานทำงาน ใช่มั้ยครับ ระบบ Training พนักงาน สำคัญมากกว่าที่เราคิด เป็นจุดเริ่มต้นของทุก ๆ อย่าง ไม่ว่าจะเป็นเรื่องของระบบระเบียบ ไปจนถึงเรื่องของสโคปงาน การปกครอง และแนวทางที่จะรักษาพนักงานให้อยู่กับเราได้นาน ๆ นั่นเอง</p>
 <p>ขอบคุณภาพ : wikimedia commons</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong><br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong><br />
 <a href="https://www.facebook.com/TORPENGUIN" target="_blank" rel="noopener">Facebook : Torpenguin &#8211; ผู้ชายขายบริการ</a><br />
 <a href="https://torpenguin.com/" target="_blank" rel="noopener">Website : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/" target="_blank" rel="noopener">Instargram : torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/sushiro/" target="_blank" rel="noopener">คิดแบบ Sushiro ร้านซูชิสายพานที่ใช้ทุกอย่างในร้านเก็บข้อมูลลูกค้า ยันทำคอนเทนต์</a><br />
 <a href="https://torpenguin.com/luckys-hungry/" target="_blank" rel="noopener">Lucky’s Hungry ข้าวผัดอเมริกันบนเดลิเวอรี ที่ไม่ได้ใช้แค่ “โชค” เป็นส่วนประกอบ</a><br />
 <a href="https://torpenguin.com/%e0%b8%a5%e0%b8%94%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">เช็กเลย! คุณกำลัง ลดต้นทุนร้านอาหาร แบบผิด ๆ อยู่หรือเปล่า?</a><br />

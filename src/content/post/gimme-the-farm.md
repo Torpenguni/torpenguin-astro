@@ -38,13 +38,13 @@ image: "/imported/img-d5a9f97d0e5d60d3.jpg"
 <p><span>“สำหรับคนที่ทำงานประจำแล้วอยากออกมาเปิดร้านอาหาร เราแนะนำให้ทำงานประจำควบคู่ไปด้วยเพื่อประเมินศักยภาพของธุรกิจ แต่มันจะเหนื่อยมากเพราะต้องใช้สมอง 2 ส่วน ต้องคิดงานที่ร้าน และต้องคิดงานที่ออฟฟิศ </span></p>
 <p><span>“แต่เดี๋ยวมันจะเห็นผลครับ”</span></p>
 <p><img loading="lazy" decoding="async" src="/imported/img-8e564aa12888708e.jpg" alt="Gimme the Farm" width="640" height="427" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-8e564aa12888708e.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/Gimme-13-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/Gimme-13-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/Gimme-13-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/Gimme-13-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/Gimme-13-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/Gimme-13-681x454.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/06/Gimme-13.jpg 1620w" sizes="(max-width: 640px) 100vw, 640px" /></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="รู้งี้ Slowbar กับการทำ TikTok ยังไงให้คนตามไปกิน แม้ทำเลเข้าถึงยาก" href="https://torpenguin.com/%e0%b8%a3%e0%b8%b9%e0%b9%89%e0%b8%87%e0%b8%b5%e0%b9%89-slowbar/" rel="bookmark">รู้งี้ Slowbar กับการทำ TikTok ยังไงให้คนตามไปกิน แม้ทำเลเข้าถึงยาก</a></p>
 <p><a title="หมูสองชั้น ความสำเร็จจากเชียงใหม่ กับการเป็นผู้เล่นใหม่ในกรุงเทพ ฯ บนทำเลสุดหิน" href="https://torpenguin.com/%e0%b8%ab%e0%b8%a1%e0%b8%b9%e0%b8%aa%e0%b8%ad%e0%b8%87%e0%b8%8a%e0%b8%b1%e0%b9%89%e0%b8%99-%e0%b8%ab%e0%b8%a1%e0%b8%b9%e0%b8%81%e0%b8%a3%e0%b8%b0%e0%b8%97%e0%b8%b0/" rel="bookmark">หมูสองชั้น ความสำเร็จจากเชียงใหม่ กับการเป็นผู้เล่นใหม่ในกรุงเทพ ฯ บนทำเลสุดหิน</a></p>
 <p><a title="กู่หลงเปา ซาลาเปาสูตร 100 ปี กับการปรับโมเดลธุรกิจให้ร่วมสมัย ที่มีลูกค้าเป็นหัวใจสำคัญ" href="https://torpenguin.com/%e0%b8%81%e0%b8%b9%e0%b9%88%e0%b8%ab%e0%b8%a5%e0%b8%87%e0%b9%80%e0%b8%9b%e0%b8%b2/" rel="bookmark">กู่หลงเปา ซาลาเปาสูตร 100 ปี กับการปรับโมเดลธุรกิจให้ร่วมสมัย ที่มีลูกค้าเป็นหัวใจสำคัญ</a></p>

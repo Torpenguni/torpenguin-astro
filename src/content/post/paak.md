@@ -52,12 +52,12 @@ image: "/imported/img-659c692cc4714c29.jpg"
 <p>แต่สำหรับใครที่กำลังท้อกับปัญหา เราอาจเริ่มต้นจากการจัดลำดับความสำคัญ แล้วเริ่มแก้ไปทีละจุดตามความเร่งด่วน เราเชื่อว่าทุกคนมีความเป็นนักสู้อยู่ในตัว และขอเป็นกำลังใจให้กับทุกคนครับ</p>
 <p><img loading="lazy" decoding="async" src="/imported/img-8098aeac9f63603a.jpg" alt="PAAK" width="300" height="200" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-8098aeac9f63603a.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/02/Paak_LOGO-13-1024x682.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/02/Paak_LOGO-13-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/02/Paak_LOGO-13-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/02/Paak_LOGO-13-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/02/Paak_LOGO-13-537x360.jpg 537w, https://torpenguin.com/wp-content/uploads/2024/02/Paak_LOGO-13-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/02/Paak_LOGO-13-681x454.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/02/Paak_LOGO-13.jpg 1620w" sizes="(max-width: 300px) 100vw, 300px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="บ้านเฮง แบรนด์กุนเชียง ที่ใช้ธุรกิจร้านอาหารผลักดันกิจการโต 100% ด้วยงบการตลาดต่อปีไม่ถึง 1%" href="https://torpenguin.com/%e0%b8%9a%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b9%80%e0%b8%ae%e0%b8%87/" rel="bookmark">บ้านเฮง แบรนด์กุนเชียง ที่ใช้ธุรกิจร้านอาหารผลักดันกิจการโต 100% ด้วยงบการตลาดต่อปีไม่ถึง 1%</a><br />
 <a title="บริหารร้านฉบับตั้งใจไม่บังเอิญของเชฟไอ กับการทำร้านนิยมปักษ์ใต้ ที่มี ‘I LOVE PASTA &amp; RISOTTO’ ซ่อนตัวอยู่ข้างใน" href="https://torpenguin.com/%e0%b8%99%e0%b8%b4%e0%b8%a2%e0%b8%a1%e0%b8%9b%e0%b8%b1%e0%b8%81%e0%b8%a9%e0%b9%8c%e0%b9%83%e0%b8%95%e0%b9%89/" rel="bookmark">บริหารร้านฉบับตั้งใจไม่บังเอิญของเชฟไอ กับการทำร้านนิยมปักษ์ใต้ ที่มี ‘I LOVE PASTA &amp; RISOTTO’ ซ่อนตัวอยู่ข้างใน</a><br />
 <a title="Khiri Thai Tea ร้านชาไทย ที่ตั้งใจส่งมอบเอกลักษณ์ของชาท้องถิ่นในไทย" href="https://torpenguin.com/khiri-thai-tea/" rel="bookmark">Khiri Thai Tea ร้านชาไทย ที่ตั้งใจส่งมอบเอกลักษณ์ของชาท้องถิ่นในไทย</a><br />

@@ -25,12 +25,12 @@ updatedAt: 2026-02-26T15:17:36
 <p><span>คุณก็อดยังเป็นตัวอย่างของเจ้าของกิจการ ที่รักการเรียนรู้และพร้อมจะเติบโตอยู่ตลอดเวลา หากคุณเป็นเจ้าของธุรกิจร้านอาหาร สิ่งหนึ่งที่คุณจะลืมไม่ได้เลยก็คือ การเรียนรู้ต่อไปเรื่อย ๆ เพราะร้านคุณก็จะเติบโตเหมือนกับความคิด และมุมมองที่เพิ่มขึ้นของคุณเช่นกัน<br />
 </span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%81%e0%b8%b2%e0%b8%99%e0%b9%80%e0%b8%a7%e0%b8%a5%e0%b8%b2/">กานเวลา คราฟต์ช็อกโกแลตเชียงใหม่ ผลผลิตของเกษตรกรไทย ไปไกลถึงระดับโลก</a></li>
 <li><a href="https://torpenguin.com/baan-ar-jor/" target="_blank" rel="noopener">บ้านอาจ้อ ร้าน MICHELIN ที่ไม่ได้มีดีแค่อาหาร แต่ดีต่อชุมชน</a></li>

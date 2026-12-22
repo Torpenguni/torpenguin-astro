@@ -52,14 +52,14 @@ image: "/imported/img-515834662750f2d0.jpg"
 <p>อ้างอิง</p>
 <p><a href="https://readthecloud.co/talat-phlu/" rel="bookmark noopener" target="_blank">นั่งรถไฟไปตลาดพลู ทางรถไฟยุคแรกที่เชื่อมกรุงเทพฯ-มหาชัย โลเคชันถ่ายทำภาพยนตร์หลานม่า</a></p>
 
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a><br />
 </span><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a><br />
 </span><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 
-<p><strong>???????? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/mother-roaster/">Mother Roaster ร้านกาแฟของป้าพิม มนุษย์วัยเกษียณที่ไม่เคยหยุดฝัน และมีอีก 167 ล้านสิ่งที่อยากทำ </a></p>
 <p><a href="https://torpenguin.com/kintaam-%e0%b8%81%e0%b8%b4%e0%b8%99%e0%b8%95%e0%b8%b2%e0%b8%a1/">kintaam : ร้านไอศกรีมแซนด์วิชที่มีส่วนผสมหลักเป็นความ Creativity กับเบื้องหลังรสชาติที่ครบรสความสนุกในทุก ๆ คำ</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b8%e0%b8%94%e0%b8%a4%e0%b8%97%e0%b8%98%e0%b8%b4%e0%b9%8c%e0%b8%99%e0%b9%88%e0%b8%b2%e0%b8%99/">สุดฤทธิ์น่าน ร้านกาแฟที่ตั้งใจผลักดันกาแฟมณีพฤกษ์จากน่าน ให้เป็นที่รู้จักทั่วโลก</a></p>

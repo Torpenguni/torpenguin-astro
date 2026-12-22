@@ -59,7 +59,7 @@ image: "/imported/img-2c1935570675c60d.jpg"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 </div>
 <div>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
@@ -67,7 +67,7 @@ image: "/imported/img-2c1935570675c60d.jpg"
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/10010bar/">เพราะ ‘ความแปลก’ คือจุดขายที่ตั้งใจ 10010bar ร้านคราฟต์ไอศกรีมที่เชื่อว่า ไอศกรีมเป็นได้ทุกรสชาติ</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%ab%e0%b8%a1%e0%b8%b9%e0%b8%97%e0%b8%ad%e0%b8%94%e0%b8%95%e0%b8%b4%e0%b8%94%e0%b8%9f%e0%b8%b1%e0%b8%99/">หมูทอดติดฟัน จากร้านหมูทอดข้างถนน สู่การเป็นแบรนด์แฟรนไชส์หมูทอด</a></li>

@@ -25,14 +25,14 @@ image: "/imported/img-ca7dcca69dc17c2a.png"
 
 <div>
 <div>
-<p>หวังว่าเทคนิคากเชฟหมีที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์กับผู้ประกอบการทุกคนนะคะ ไว้เจอกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าเทคนิคากเชฟหมีที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์กับผู้ประกอบการทุกคนนะคะ ไว้เจอกันใหม่ในบทความหน้าค่ะ </p>
 </div>
 </div>
 
 
 <div>
 <div>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a><br />
 </span><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a><br />
@@ -43,7 +43,7 @@ image: "/imported/img-ca7dcca69dc17c2a.png"
 
 <div>
 <div>
-<p><strong>???????? อ่านบทความ Cookวงใน อะไรต่อดี?</strong></p>
+<p><strong>อ่านบทความ Cookวงใน อะไรต่อดี?</strong></p>
 </div>
 </div>
 <div>

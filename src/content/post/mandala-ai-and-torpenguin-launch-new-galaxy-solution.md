@@ -29,13 +29,13 @@ image: "/imported/img-c314261913343876.jpg"
 
 <p><span>Galaxy เครื่องมือล่าสุดที่ออกแบบมาเพื่อช่วยให้ธุรกิจต่าง ๆ สามารถรวบรวม และจัดเรียงข้อมูลขนาดใหญ่ ได้อย่างง่ายดาย ด้วยฟีเจอร์ที่ใช้งานง่าย ระบบจะคอยแนะนำและตรวจสอบข้อมูล โดยการนำเสนอตัวเลือกที่เหนือชั้นกว่า การเลือกใช้งาน Galaxy จะช่วยให้ธุรกิจต่าง ๆ จัดระเบียบข้อมูลได้อย่างมีประสิทธิภาพโดยที่ผู้ใช้งานไม่จำเป็นต้องทำการตั้งค่าหรือสร้างแคมเปญเองให้ยุ่งยาก และสามารถเข้าถึงข้อมูลเชิงลึกได้อย่างรวดเร็ว</span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b2%e0%b8%a2%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%88%e0%b8%b1%e0%b8%9a%e0%b9%80%e0%b8%97%e0%b8%a3%e0%b8%99%e0%b8%94%e0%b9%8c/">สายลับจับเทรนด์ เรียนรู้ลูกค้าและคู่แข่ง ผ่าน Social Monitoring งานสัมมนาที่คนเป็นเจ้าของร้านอาหารไม่ควรพลาด</a></p>
 <p><a href="https://torpenguin.com/tiktok-%e0%b9%80%e0%b8%95%e0%b8%a3%e0%b8%b5%e0%b8%a2%e0%b8%a1%e0%b8%94%e0%b8%b1%e0%b8%99%e0%b8%84%e0%b8%a5%e0%b8%b4%e0%b8%9b%e0%b8%a7%e0%b8%b4%e0%b8%94%e0%b8%b5%e0%b9%82%e0%b8%ad%e0%b9%81%e0%b8%99/">TikTok เตรียมดันคลิปวิดีโอแนวนอน ใครทำบูสต์ยอดวิวให้ถึง 72 ชั่วโมง</a></p>

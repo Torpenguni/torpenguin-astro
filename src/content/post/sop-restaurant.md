@@ -54,7 +54,7 @@ image: "/imported/img-ce1d0a4417bb4d36.jpg"
 
 
 
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
 <p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
@@ -63,7 +63,7 @@ image: "/imported/img-ce1d0a4417bb4d36.jpg"
 
 
 
-<p><strong>???????? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%9b%e0%b8%b1%e0%b8%8d%e0%b8%ab%e0%b8%b2%e0%b8%9e%e0%b8%99%e0%b8%b1%e0%b8%81%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">หาพนักงานร้านอาหาร ได้จากไหน? ทำไมหาคนไม่ได้สักที</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%a7%e0%b8%b2%e0%b8%87%e0%b8%9c%e0%b8%b1%e0%b8%87%e0%b8%84%e0%b8%a3%e0%b8%b1%e0%b8%a7%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">9 เทคนิค วางผังครัวร้านอาหาร ให้ทำงานราบรื่น แถมประหยัดต้นทุน</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%84%e0%b8%b8%e0%b8%93%e0%b8%aa%e0%b8%a1%e0%b8%9a%e0%b8%b1%e0%b8%95%e0%b8%b4-%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b8%88%e0%b8%b1%e0%b8%94%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99/" target="_blank" rel="noopener">คุณสมบัติสำคัญ 7 ข้อ ที่ ผู้จัดการร้านอาหาร ควรมี</a></p>

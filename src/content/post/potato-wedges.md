@@ -32,16 +32,16 @@ image: "/imported/img-8a9a60aaf1d9a8c9.png"
 
 <p>และนอกจากจะรับประทานคู่กับอาหารต่างๆ เช่น สเต็ก , เบอร์เกอร์,ไก่ทอด,แซนด์วิช แล้วเรายังสามารถเสิร์ฟคู่กับซอสต่างๆเพื่อเพิ่มความอร่อยได้ ไม่ว่าจะเป็น ซอสมะเขือเทศ มายองเนส ซอสสวีทซิลลี่ ซอสบาร์บีคิว ซอสชีส ซอสกระเทียม ซอสกระเทียมผสมมายองเนส ซาวครีม เป็นต้น ส่วนท็อปปิ้งที่สามารถเพิ่มรสชาติให้ Potato Wedges อร่อยขึ้น ประกอบไปด้วย ชีสละลาย เบคอนทอดกรอบ ต้นหอมซอย ปาปริก้า พาร์เมซานชีส</p>
 
-<p>หวังว่าเทคนิคเพิ่มมูลค่ามันฝรั่งจากเชฟหมีที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์กับผู้ประกอบการทุกคนนะคะ ไว้เจอกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าเทคนิคเพิ่มมูลค่ามันฝรั่งจากเชฟหมีที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์กับผู้ประกอบการทุกคนนะคะ ไว้เจอกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a><br />
 </span><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a><br />
 </span><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 <p>
-<p><strong>???????? อ่านบทความ Cookวงใน อะไรต่อดี?</strong></p>
+<p><strong>อ่านบทความ Cookวงใน อะไรต่อดี?</strong></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%a3%e0%b8%b9%e0%b8%a5%e0%b8%b2%e0%b8%94-roulade/">รูลาด (Roulade) เทคนิคการทำอาหารด้วยการม้วน เพิ่ม Value เมนูอาหารธรรมดาให้ดูพิเศษขึ้น</a></li>
 <li><a href="https://torpenguin.com/caramelized/">Caramelized เทคนิคการทำน้ำตาลไหม้ เพิ่มมิติความหอม ให้กลิ่นและรสเฉพาะ ทั้งคาวหวานไม่ซ้ำใคร</a></li>

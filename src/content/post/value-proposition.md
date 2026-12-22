@@ -20,12 +20,12 @@ image: "/imported/img-3d0d868eee493796.jpg"
 <p>สำหรับ เพื่อน ๆ ที่ทำร้านอยู่ แล้วอยากทดสอบว่าแบรนด์เรามีคุณค่ามากแค่ไหน เราอาจทดลองออกสินค้าของแบรนด์ เหมือนอย่างที่ <a href="https://torpenguin.com/starbucks/">Starbucks</a> ใช้กับการออกแก้วน้ำ หรือเราอาจวัดจากการมีส่วนร่วมบนออนไลน์ และความคิดเห็นของลูกค้า เหล่านี้เป็นต้น</p>
 <p>หวังว่าจะเป็นประโยชน์กับทุกคนนะครับ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/งบไม่เยอะเปิดร้านได้ไห/">งบไม่เยอะเปิดร้านได้ไหม ? 4 ไอเดียเริ่มต้นทำร้านอาหารฉบับคนงบน้อย</a><br />
 <a href="https://torpenguin.com/%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%a5%e0%b8%b1%e0%b8%9a/">ร้านลับ ที่ขายดี ถ้าอยากเป็นร้านแบบนี้ต้องทำยังไง?</a><br />
 <a href="https://torpenguin.com/%e0%b8%81%e0%b9%88%e0%b8%ad%e0%b8%99%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">7 เรื่องต้องรู้ ก่อนเปิดร้านอาหาร เป็นของตัวเอง</a><br />

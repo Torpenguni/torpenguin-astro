@@ -32,13 +32,13 @@ image: "/imported/img-0e97d0b7dc364589.png"
 <p><a href="https://medium.com/choice-hacking/three-ways-ikea-used-psychology-to-become-the-worlds-largest-furniture-retailer-ae649d536baa" target="_blank" rel="noopener">Source</a></p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/loss-leader/">Loss Leader Strategy ‘ยอมเสียเพื่อให้ได้มากกว่าเดิม’ กลยุทธ์ราคาที่ทุนจีนมักใช้เมื่อเข้ามาตีตลาด</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%88%e0%b8%b4%e0%b8%95%e0%b8%a7%e0%b8%b4%e0%b8%97%e0%b8%a2%e0%b8%b2-starbucks/">จิตวิทยา Starbucks ทำไมถึงเลือกใช้โต๊ะทรงกลมในร้าน?</a></li>

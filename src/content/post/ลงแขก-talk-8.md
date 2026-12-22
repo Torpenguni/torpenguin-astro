@@ -11,7 +11,7 @@ image: "/imported/img-fd2b6d86dd92795a.png"
 
 <p><strong>ลงแขก Talk 8 กลับมาแล้ว วันที่ 18 ธ.ค. นี้ คนอยากขยายสาขาไม่ควรพลาด!</strong></p>
 
-<p>ลงทะเบียนได้เลยที่ ???? <span><a tabindex="0" href="https://forms.gle/VkPCtC4PpMhkDger7?fbclid=IwZXh0bgNhZW0CMTAAAR3wYbcFF4dyybAD1Cz0RO3jgghLHh8L7x2GWeBBBx16OIgkm671reEQFsA_aem_ZjPFRRKKzhbPz8671wLePg" target="_blank" rel="nofollow noopener noreferrer">https://forms.gle/VkPCtC4PpMhkDger7</a></span></p>
+<p>ลงทะเบียนได้เลยที่ <span><a tabindex="0" href="https://forms.gle/VkPCtC4PpMhkDger7?fbclid=IwZXh0bgNhZW0CMTAAAR3wYbcFF4dyybAD1Cz0RO3jgghLHh8L7x2GWeBBBx16OIgkm671reEQFsA_aem_ZjPFRRKKzhbPz8671wLePg" target="_blank" rel="nofollow noopener noreferrer">https://forms.gle/VkPCtC4PpMhkDger7</a></span></p>
 
 <p>มาร่วมกันเปลี่ยนคู่แข่งให้เป็นเครือข่ายคนทำร้านอาหารกับสัมมนาที่ช่วยเพิ่มศักยภาพการทำร้านอาหาร ใครที่กำลังอยากที่จะขยายสาขาร้านอาหานของตัวเองไม่ควรพลาดรอบนี้เลย เพราะเราจะมาพูดคุยกันในหัวข้อ &#8216;การจัดการครัวกลาง&#8217; โดยวิทยากรในวงการธุรกิจร้านอาหารชั้นนำของประเทศ</p>
 
@@ -20,12 +20,12 @@ image: "/imported/img-fd2b6d86dd92795a.png"
 <div>✨ คุณกิจ &#8211; ศุภกิจ ตระกูลกิจเจริญ เจ้าของร้าน นายอ้วนเย็นตาโฟ</div>
 <div>
 
-<div>???? วันที่ 18 ธ.ค. 2567<br />
+<div>วันที่ 18 ธ.ค. 2567<br />
 ⏰ เวลา 16.00 &#8211; 21.00 น.<br />
-???? The Light House เจริญนคร ชั้น 1<br />
+ The Light House เจริญนคร ชั้น 1<br />
 Map : <a href="https://maps.app.goo.gl/1n1KYvUL295kfHab8" target="_blank" rel="noopener">https://maps.app.goo.gl/1n1KYvUL295kfHab8</a></p>
 <div>
-<p>???? และหลังจบงานสัมมนามาจอยกันต่อได้กับงาน ‘ลงแขกกินข้าวร้านเพื่อน’ งานรวมตัวผู้ประกอบการกิจกรรมพูดคุยสังสรรค์และแลกเปลี่ยนประสบการณ์กันในเหล่า Community ของผู้ประกอบการ (งานนี้ใครที่ไม่ได้มีธุรกิจก็สามารถมาเข้าร่วมได้นะ)</p>
+<p>และหลังจบงานสัมมนามาจอยกันต่อได้กับงาน ‘ลงแขกกินข้าวร้านเพื่อน’ งานรวมตัวผู้ประกอบการกิจกรรมพูดคุยสังสรรค์และแลกเปลี่ยนประสบการณ์กันในเหล่า Community ของผู้ประกอบการ (งานนี้ใครที่ไม่ได้มีธุรกิจก็สามารถมาเข้าร่วมได้นะ)</p>
 
 <div>
 <p><span><strong>งานนี้จะมีค่าเข้าร่วมงาน 600 บาท (รวมค่าอาหารและน้ำดื่มแล้ว)<br />
@@ -54,13 +54,13 @@ Map : <a href="https://maps.app.goo.gl/1n1KYvUL295kfHab8" target="_blank" rel="n
 </div>
 </div>
 </div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></b></p>
+<p><b><strong>อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></b></p>
 <ul>
 <li><a href="https://torpenguin.com/powerpuff-three-new-year-party/">งานรวมตัวของ 3 เพจ แห่งวงการคนทำร้านอาหารในงาน ‘Powerpuff Three ‘ New Year Party ปาร์ตี้คนทำร้านอาหารส่งท้ายปี 2567</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%9b%e0%b8%b1%e0%b9%89%e0%b8%99%e0%b9%81%e0%b8%9a%e0%b8%a3%e0%b8%99%e0%b8%94%e0%b9%8c%e0%b8%aa%e0%b8%b9%e0%b9%88%e0%b9%81%e0%b8%9f%e0%b8%a3%e0%b8%99%e0%b9%84%e0%b8%8a%e0%b8%aa%e0%b9%8c/">12 – 13 ธ.ค. 2567 ปั้นแบรนด์สู่แฟรนไชส์ by Makro x Torpenguin</a></li>

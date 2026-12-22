@@ -25,12 +25,12 @@ updatedAt: 2023-08-15T10:42:41
 <div>ยิ่งเจ้าของธุรกิจที่ตั้งใจจะทำร้านอาหารประเภทคาเฟ่ ผมเชื่อว่ามีเยอะมาก ที่ยังไม่กล้าทำเพราะอาจจะเห็นว่าคนอื่นทำกันเยอะแล้ว หรือยังไม่มีไอเดียที่แปลกใหม่ ลองนำเอาแนวคิดของคุณแมวไปลองปรับใช้กันดูนะครับ เพราะแนวคิดที่แตกต่างนั้นย่อมนำมาซึ่งผลลัพธ์ที่ไม่เหมือนเดิมอย่างแน่นอน</div>
 <div></div>
 <div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong></p>
 <p><a title="สร้างคุณค่าให้กาแฟทุกแก้ว ลาเต้อาร์ตข้างถนน Sukhumvit Street Coffee" href="https://torpenguin.com/%e0%b8%aa%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%87%e0%b8%84%e0%b8%b8%e0%b8%93%e0%b8%84%e0%b9%88%e0%b8%b2%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%81%e0%b8%b2%e0%b9%81%e0%b8%9f%e0%b8%97%e0%b8%b8%e0%b8%81%e0%b9%81/" rel="bookmark">สร้างคุณค่าให้กาแฟทุกแก้ว ลาเต้อาร์ตข้างถนน Sukhumvit Street Coffee</a><br />
 <a title="จากโปรกอล์ฟสู่โปรคอฟ(ฟี)จุดเปลี่ยนชีวิตคือ “กาแฟ”" href="https://torpenguin.com/%e0%b8%88%e0%b8%b2%e0%b8%81%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b8%81%e0%b8%ad%e0%b8%a5%e0%b9%8c%e0%b8%9f%e0%b8%aa%e0%b8%b9%e0%b9%88%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b8%84%e0%b8%ad%e0%b8%9f%e0%b8%9f%e0%b8%b5/" rel="bookmark">จากโปรกอล์ฟสู่โปรคอฟ(ฟี)จุดเปลี่ยนชีวิตคือ “กาแฟ”</a><br />

@@ -46,12 +46,12 @@ image: "/imported/img-9419af02eff74347.jpg"
 <p><span>นอกจากบทเรียนธุรกิจ คุณลี่ยังทำให้เราเข้าใจหัวใจของการทำอาหารมากขึ้น แม้ว่าผลกำไร และผลประโยชน์ต้องมาก่อนเป็นอันดับแรกในการทำธุรกิจ แต่ในเวลาเดียวกัน เราต้องไม่ลืมว่าลูกค้าที่สนับสนุนเรา สังคม สิ่งแวดล้อม และธรรมชาติที่เป็นจุดกำเนิดของวัตถุดิบก็ต้องการการดูแลใส่ใจเช่นกัน </span></p>
 <p><img loading="lazy" decoding="async" src="/imported/img-1f33ef7cbcd7368e.jpg" alt="แม่เพ็ญ, MaepenSeafood" width="1920" height="1280" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-1f33ef7cbcd7368e.jpg 1620w, https://torpenguin.com/wp-content/uploads/2024/06/weB-06-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/weB-06-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/weB-06-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/weB-06-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/weB-06-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/weB-06-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/weB-06-681x454.jpg 681w" sizes="(max-width: 1920px) 100vw, 1920px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/%e0%b8%9c%e0%b8%b1%e0%b8%94%e0%b9%84%e0%b8%97%e0%b8%a2%e0%b8%ab%e0%b8%a1%e0%b8%b5%e0%b9%88%e0%b8%81%e0%b8%a3%e0%b8%ad%e0%b8%9a/" target="_blank" rel="noopener">ถอดความสำเร็จ ผัดไทยหมี่กรอบ เจ้าแรกของไทย ร้านแม่ทุมผัดไทยเข่ง</a></p>
 <p><a href="https://torpenguin.com/the-bridge-bistro-office-space/" target="_blank" rel="noopener">ถอดความสำเร็จ The Bridge Bistro &amp; Office Space เปิดคาเฟ่ชานเมืองให้ดึงดูดลูกค้า</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%9e%e0%b8%b5%e0%b9%88%e0%b9%80%e0%b8%82%e0%b8%b5%e0%b8%a2%e0%b8%a7%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%a7%e0%b9%80%e0%b8%ab%e0%b8%99%e0%b8%b5%e0%b8%a2%e0%b8%a7%e0%b8%ab%e0%b9%88%e0%b8%ad/" target="_blank" rel="noopener">ถอดบทเรียน พี่เขียวข้าวเหนียวห่อ ทำคอนเทนต์ยังไงให้ปังบน TikTok</a></p>

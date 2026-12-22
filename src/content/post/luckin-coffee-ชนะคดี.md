@@ -11,7 +11,7 @@ image: "/imported/img-5bc71245f5e2afb7.png"
 
 <p><strong>Luckin Coffee ชนะคดี เครื่องหมายการค้าในไทยแล้ว</strong></p>
 
-<p>(เผื่อใครอยากอ่านสั้น ๆ สรุปเรื่องนี้ง่าย ๆ ก็คือจีนเทาก็อปจีนแท้มาเปิดที่ไทย จีนแท้ฟ้องจีนเทาจีนแท้ชนะแล้วก็มาเปิดที่ไทยเหมือนเดิม จบค่ะ ???? )</p>
+<p>(เผื่อใครอยากอ่านสั้น ๆ สรุปเรื่องนี้ง่าย ๆ ก็คือจีนเทาก็อปจีนแท้มาเปิดที่ไทย จีนแท้ฟ้องจีนเทาจีนแท้ชนะแล้วก็มาเปิดที่ไทยเหมือนเดิม จบค่ะ )</p>
 
 <p>ถ้าใครยังจำเรื่องร้านกาแฟโลโก้รูปกวางหันหน้าคนละด้านกันได้ ล่าสุดตอนนี้ผลสรุปออกมาแล้ว Tilleke &amp; Gibbins สำนักงานกฎหมาย สำนักงานกฎหมายระดับภูมิภาคในเอเชียตะวันออกเฉียงใต้ ได้ออกมาให้ข้อมูลหลังศาลมีคำสั่งให้แบรนด์ได้รับค่าชดเชยสูงถึง 10 ล้านบาท จากกรณีพิพาทเรื่องเครื่องหมายการค้า</p>
 
@@ -32,13 +32,13 @@ image: "/imported/img-5bc71245f5e2afb7.png"
 
 <p><a href="https://www.jeenthainews.com/china-news/136974_20250312?fbclid=IwY2xjawJAmptleHRuA2FlbQIxMAABHcKEjZ3AFuJjRZGMb8RxmrNWfRKqSlPns8tcIbwTHtyGKxc2YV-__HHHWQ_aem_VYlwoo3jPdrxQN4EOyf7YQ" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? ข่าวอื่น ๆ ที่น่าสนใจ</strong></b></p>
+<p><b><strong>ข่าวอื่น ๆ ที่น่าสนใจ</strong></b></p>
 <ul>
 <li><a href="https://torpenguin.com/damn-expo-2025/">DAMN EXPO 2025 งานเอ็กซ์โปครั้งใหญ่ที่จัดมาเพื่อคนทำร้านอาหารกลางคืนโดยเฉพาะ พบกัน 19-20 มีนาคม 2568 นี้</a></li>
 <li><a href="https://torpenguin.com/thaifex-horec-x-torpenguin/">THAIFEX – HOREC X Torpenguin ยกระดับธุรกิจร้านอาหารและโรงแรม กับเสวนาฟรีที่งาน THAIFEX – HOREC 2025</a></li>

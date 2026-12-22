@@ -100,23 +100,23 @@ image: "/imported/img-7616aebc60576fb5.png"
 <p>พื้นที่ดนตรีสด เปิดโอกาสให้นักดนตรีและ DJ มาแสดงสดในงาน เพื่อพบเจอเจ้าของร้านอาหารที่ต้องการหาวงดนตรีหรือ DJ ไปแสดงที่ร้าน</p>
 
 <p><span><em><strong>งาน DAMN EXPO 2025</strong></em></span></p>
-<p>????วันที่ 19 – 20 มีนาคม 2568<br />
+<p>วันที่ 19 – 20 มีนาคม 2568<br />
 ⏰11.00 น. – 23.00 น.<br />
-???? MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
+ MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
 
-<p><em><strong>????งานนี้เข้าฟรีตลอดทั้งวัน ตั้งแต่เที่ยงวันยันเที่ยงคืน ????</strong></em><br />
-ลงทะเบียนได้เลยที่ ???? <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
+<p><em><strong>งานนี้เข้าฟรีตลอดทั้งวัน ตั้งแต่เที่ยงวันยันเที่ยงคืน </strong></em><br />
+ลงทะเบียนได้เลยที่ <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
 
 <p>มาร่วมสร้าง Community และพลิกโฉมวงการ ‘ธุรกิจร้านอาหารกลางคืน’ ไปด้วยกัน</p>
 <p><img fetchpriority="high" decoding="async" src="/imported/img-2328627fee8b894b.jpg" alt="งาน DAMN EXPO 2025" width="640" height="800" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-2328627fee8b894b.jpg 819w, https://torpenguin.com/wp-content/uploads/2025/02/481249476_1186792069473092_8238200639204723272_n-240x300.jpg 240w, https://torpenguin.com/wp-content/uploads/2025/02/481249476_1186792069473092_8238200639204723272_n-768x960.jpg 768w, https://torpenguin.com/wp-content/uploads/2025/02/481249476_1186792069473092_8238200639204723272_n-336x420.jpg 336w, https://torpenguin.com/wp-content/uploads/2025/02/481249476_1186792069473092_8238200639204723272_n-640x800.jpg 640w, https://torpenguin.com/wp-content/uploads/2025/02/481249476_1186792069473092_8238200639204723272_n-681x851.jpg 681w, https://torpenguin.com/wp-content/uploads/2025/02/481249476_1186792069473092_8238200639204723272_n.jpg 864w" sizes="(max-width: 640px) 100vw, 640px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b8%e0%b8%a3%e0%b8%b2%e0%b9%84%e0%b8%97%e0%b8%a2/">สุราไทย กับการต่อสู้เกือบ‘ทศวรรษ’ ของคนทำ ลดผูกขาด สร้างสนามแข่งขันให้ ‘แฟร์’ กับผู้เล่นทุกคน</a></li>
 <li><a href="https://torpenguin.com/call-me-papa/">Call Me Papa จากคนต้มเบียร์อยู่หลังบ้าน สู่การส่งออกไกลไปถึงยุโรป</a></li>

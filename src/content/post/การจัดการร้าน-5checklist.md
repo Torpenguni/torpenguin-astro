@@ -24,12 +24,12 @@ image: "/imported/img-1436b7f073f3ba7c.jpg"
 <p>SOP (Standard Operating Procedure) เป็นคู่มือการทำงานของทุก ๆ ตำแหน่งในร้านอาหารไม่ว่าจะเป็นขั้นตอนการประกอบอาหาร การบริการ การเปิด &#8211; ปิดร้าน การใช้งานและดูแลอุปกรณ์ จนถึงการจัดการเมื่อเกิดปัญหา เราควรทำ SOP ขั้นตอนเหล่านั้นเอาไว้ เพื่อให้พนักงานปฏิบัติไปในแนวทางเดียวกัน จนเกิดมาตรฐานเดียวกัน</p>
 <p>ทั้งหมดนี้ก็คือ 5 เช็คลิสต์ การจัดการร้าน ที่ช่วยทำให้ร้านของงเราดีขึ้น และยังช่วยลด Cost อีกด้วย หวังว่าจะเป็นประโยชน์กบทุกคนนะครับ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong></p>
 <p><a title="เคล็ดลับ นับสต๊อกร้านอาหาร และจัดการวัตถุดิบ ทำเป็นเห็นกำไร" href="https://torpenguin.com/%e0%b8%99%e0%b8%b1%e0%b8%9a%e0%b8%aa%e0%b8%95%e0%b9%8a%e0%b8%ad%e0%b8%81%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" rel="bookmark">เคล็ดลับ นับสต๊อกร้านอาหาร และจัดการวัตถุดิบ ทำเป็นเห็นกำไร</a><br />
 <a href="https://torpenguin.com/%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8%e0%b8%94%e0%b8%b4%e0%b8%9a%e0%b8%aa%e0%b8%b9%e0%b8%87/" target="_blank" rel="noopener">ต้นทุนวัตถุดิบสูง ปัญหาใหญ่เจ้าของร้านอาหาร หาทางออกอย่างไร ให้ลูกค้าไม่หนี</a><br />

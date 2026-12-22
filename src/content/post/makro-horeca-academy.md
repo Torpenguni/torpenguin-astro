@@ -25,13 +25,13 @@ image: "/imported/img-279f3c74b2165505.jpg"
 
 <p><span>#Makro #Torpenguin #MHA #MakroHorecaAcademy</span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%ad%e0%b8%b4%e0%b8%a1%e0%b9%81%e0%b8%9e%e0%b9%87%e0%b8%84-x-%e0%b9%80%e0%b8%8a%e0%b8%a5%e0%b8%a5%e0%b9%8c%e0%b8%8a%e0%b8%a7%e0%b8%99%e0%b8%8a%e0%b8%b4%e0%b8%a1/">อิมแพ็ค x เชลล์ชวนชิม อีเวนต์รวมความอร่อย จัดเต็ม 10 วัน 29 มี.ค. -7 เม.ย. 67 นี้</a></p>
 <p><a title="SME D Bank จับมือ Torpenguin เสริมแกร่ง SME ร้านอาหาร จัดสัมมนาติดอาวุธการตลาดให้ธุรกิจ" href="https://torpenguin.com/sme-d-bank/" rel="bookmark">SME D Bank จับมือ Torpenguin เสริมแกร่ง SME ร้านอาหาร จัดสัมมนาติดอาวุธการตลาดให้ธุรกิจ</a></p>

@@ -29,16 +29,16 @@ image: "/imported/img-7cda18a2db5ccff9.png"
 <p>ความสำเร็จของแคมเปญนี้ทำให้ในปี 2012 เจ้าใบเสร็จสูตรอาหาร (Recipe Receipt) ได้รับการยกย่องเรื่องไอเดียสร้างสรรค์ โดยได้รับรางวัลถึง 4 สาขาจากเทศกาลประกวดรางวัลโฆษณานานาชาติ Cannes Lions เลยทีเดียว</p>
 <p>การให้ &#8216;ทริค&#8217; หรือข้อมูลที่เป็นประโยชน์แก่ลูกค้า ช่วยกระตุ้นความสนใจลูกค้าได้เป็นอย่างดี มันคือการตลาดที่ให้ประสบการณ์ความฉลาดแก่ลูกค้า และ การให้ประสบการณ์จากการได้ลงมือทำ เป็นพลังที่ช่วยสร้างความผูกพันของลูกค้ากับแบรนด์</p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 <p>Source: หนังสือการตลาดยุคใหม่ ใช้ประสบการณ์</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/cotti-coffee/">ม้ามืดร้านกาแฟจากจีน Cotti Coffee ที่โตเร็วจนกลายเป็นแบรนด์กาแฟที่มีสาขามากเป็นอันดับ 4 ของโลก</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b9%e0%b8%95%e0%b8%a3%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b9%82%e0%b8%95%e0%b8%9e%e0%b8%b1%e0%b8%99%e0%b8%a5%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%89%e0%b8%9a%e0%b8%b1%e0%b8%9a-after-you/">สูตรลับโตพันล้านฉบับ After You 5 สิ่งที่ให้ After You กลายเป็นร้านขนมที่มีนามสกุลมหาชนอย่างทุกวันนี้</a></li>
