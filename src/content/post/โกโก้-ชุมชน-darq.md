@@ -8,6 +8,7 @@ excerpt: |-
 author: torpenguin
 publishedAt: 2023-02-21T06:42:24
 updatedAt: 2023-08-15T10:42:41
+image: "/imported/img-014b9b686fd8e29d.webp"
 ---
 
 <h2>โกโก้ จากชุมชน สู่คาเฟ่คราฟ์ช็อกโกแลต DARQ</h2>

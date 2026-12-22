@@ -8,6 +8,7 @@ excerpt: |-
 author: torpenguin
 publishedAt: 2022-08-02T07:26:38
 updatedAt: 2025-06-18T12:01:46
+image: "/imported/img-27e19309838f6fec.webp"
 ---
 
 <p><strong>Brand Awareness สิ่งที่ต้องสร้างเป็นรากฐานก่อนเริ่มทำธุรกิจ</strong></p>

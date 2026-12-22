@@ -8,6 +8,7 @@ excerpt: |-
 author: torpenguin
 publishedAt: 2022-08-02T06:26:19
 updatedAt: 2025-06-18T12:01:46
+image: "/imported/img-f9b9a3e4d2422ea1.webp"
 ---
 
 <p><strong>Lean Canvas 4 ข้อคิดจากโมเดลธุรกิจ ที่จะทำให้ธุรกิจหาตัวเองเจอได้เร็วขึ้น</strong></p>

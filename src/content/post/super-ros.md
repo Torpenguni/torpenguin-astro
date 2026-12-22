@@ -8,15 +8,16 @@ excerpt: |-
 author: torpenguin
 publishedAt: 2026-09-18T18:00:18
 updatedAt: 2026-09-18T18:16:54
+image: "/imported/img-8cfac9c53532524c.webp"
 ---
 
 <p><span>ใครที่แวะไปงาน Restech 2026 x TRC 2026 ที่ผ่านมา เชื่อว่าต้องผ่านตากับบูธของ SUPER ที่จัดเต็มขนาดนี้แน่นอน เพราะนี่คือโมเมนต์สำคัญที่ SUPER เลือกใช้เปิดตัวโปรดักต์ SUPER rOS หรือ SUPER restaurantOS อย่างเป็นทางการครั้งแรก บอกเลยว่างานนี้ไม่ธรรมดา เพราะทั้งขนาดบูธ การนำเสนอโปรดักต์ และการตอบรับจากผู้ประกอบการร้านอาหาร ทำให้ SUPER กลายเป็นแบรนด์ที่หลายคนพูดถึงตลอด 3 วันของการจัดงาน Restech 2026</span></p>
 
-<p><!-- pending-image https://torpenguin.com/wp-content/uploads/2026/09/SPG03467-1024x683.jpg | SUPER rOS --></p>
+<p><img src="/imported/img-ea35541904ddc188.webp" alt="SUPER rOS" loading="lazy"></p>
 
-<p><!-- pending-image https://torpenguin.com/wp-content/uploads/2026/09/SPG05174-1-1024x683.jpg | SUPER rOS --></p>
+<p><img src="/imported/img-e92a735966920052.webp" alt="SUPER rOS" loading="lazy"></p>
 
-<p><!-- pending-image https://torpenguin.com/wp-content/uploads/2026/09/SPG06261-1024x683.jpg | SUPER rOS --></p>
+<p><img src="/imported/img-cb0648d8f0070310.webp" alt="SUPER rOS" loading="lazy"></p>
 
 <h5><b>บูธใหญ่ ดีไซน์จัดเต็ม บริษัทที่ต้องจับตามอง</b></h5>
 <p><b> </b><b><br />
@@ -24,7 +25,7 @@ updatedAt: 2026-09-18T18:16:54
 <p><span>ตลอดงาน บูธ SUPER คึกคักไม่มีตก มีผู้ประกอบการร้านอาหารเข้ามาอย่างต่อเนื่องทุกวัน สะท้อนชัดว่าตลาดร้านอาหารกำลังมองหาโซลูชันที่ตอบโจทย์มากกว่าการเป็น </span><b>&#8220;ระบบคีย์ขาย&#8221; </b><span>ธรรมดา และนี่แหละคือจังหวะที่ SUPER เดินเกมได้ตรงจุดพอดี</span><span><br />
 </span></p>
 
-<p><!-- pending-image https://torpenguin.com/wp-content/uploads/2026/09/SPG03475-1024x683.jpg | SUPER rOS --></p>
+<p><img src="/imported/img-d94e998365ed2e7b.webp" alt="SUPER rOS" loading="lazy"></p>
 
 <h5><b>เปิดตัวครั้งแรก SUPER rOS ระบบปฏิบัติการร้านอาหารที่รวมทุกอย่างไว้ในที่เดียว</b></h5>
 
@@ -54,20 +55,20 @@ updatedAt: 2026-09-18T18:16:54
 
 <p><span>ทีม SUPER ร่วมแบ่งปันมุมมองด้านเทคโนโลยีและการเปลี่ยนผ่านของธุรกิจร้านอาหาร ผ่านหัวข้อสำคัญ </span></p>
 
-<p><!-- pending-image https://torpenguin.com/wp-content/uploads/2026/09/SPG04086-1024x683.jpg | SUPER rOS --></p>
+<p><img src="/imported/img-ddedef1a1b3aafef.webp" alt="SUPER rOS" loading="lazy"></p>
 
 <p><em><b>คุณทินภัทร ดีเดช (คุณตัง )  </b><b><br />
 </b><b>AI Team Lead แบรนด์ SUPERจาก AI ที่โลกกำลังใช้ สู่ Intelligence ที่ช่วยบริหารร้านอาหาร</b></em></p>
 <p><span>นำเสนอมุมมองการนำ AI และข้อมูลมาใช้ เพื่อช่วยเจ้าของร้านวิเคราะห์ วางแผน และตัดสินใจได้อย่างมีประสิทธิภาพมากขึ้น</span></p>
 
-<p><!-- pending-image https://torpenguin.com/wp-content/uploads/2026/09/SPG04975-1024x683.jpg | SUPER rOS --></p>
+<p><img src="/imported/img-a6f310cfadf54a76.webp" alt="SUPER rOS" loading="lazy"></p>
 
 <p><em><b>คุณพฤฒ นทีพายัพทิศ (คุณหนึ่ง) </b><b><br />
 </b><b>Director of Restaurant Consultant แบรนด์ SUPER</b></em></p>
 <p><b>Mobile First, The Restaurant in Your Hand ทั้งร้านอยู่ในมือคุณ</b><b><br />
 </b><span>แชร์แนวคิดการบริหารร้านอาหารผ่าน Mobile First เพื่อให้เจ้าของร้านสามารถเข้าถึงข้อมูลและจัดการธุรกิจได้สะดวกทุกที่ ทุกเวลา</span></p>
 
-<p><!-- pending-image https://torpenguin.com/wp-content/uploads/2026/09/SPG05672-1024x683.jpg | SUPER rOS --></p>
+<p><img src="/imported/img-892c91f4a3713cb5.webp" alt="SUPER rOS" loading="lazy"></p>
 
 <p><em><b>คุณธภัทร ธนปุญยนนท์ (คุณฟลุ๊ค) </b><b><br />
 </b><b>Head of Operation แบรนด์ SUPER</b></em></p>
@@ -90,7 +91,7 @@ updatedAt: 2026-09-18T18:16:54
 
 <p><span>การขึ้นเวทีครั้งนี้สะท้อนให้เห็นชัดว่า SUPER ไม่ได้มองตัวเองเป็นแค่ผู้พัฒนาระบบปฏิบัติการร้านอาหารเท่านั้น แต่ตั้งใจเป็นส่วนหนึ่งในการผลักดันอุตสาหกรรมร้านอาหารทั้งวงการให้ก้าวเข้าสู่ยุคใหม่ ด้วยเทคโนโลยีที่เข้าใจการทำงานจริงของผู้ประกอบการร้านอาหาร ผ่านแนวคิดของ SUPER rOS หรือ SUPER restaurantOS ระบบปฏิบัติการร้านอาหารที่เชื่อมทุกมิติของธุรกิจไว้ในระบบเดียว เพื่อให้ร้านอาหารบริหารจัดการได้ง่ายขึ้น เห็นข้อมูลชัดขึ้น และพร้อมเติบโตไดอย่างเป็นระบบ</span></p>
 
-<p><!-- pending-image https://torpenguin.com/wp-content/uploads/2026/09/SPG04801-1024x683.jpg | SUPER rOS --></p>
+<p><img src="/imported/img-6d8a30eff8d55113.webp" alt="SUPER rOS" loading="lazy"></p>
 
 <h5><b>ก้าวต่อไปของ SUPER rOS กับมาตรฐานใหม่ของธุรกิจร้านอาหาร</b></h5>
 

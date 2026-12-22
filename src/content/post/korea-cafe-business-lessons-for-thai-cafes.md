@@ -8,6 +8,7 @@ excerpt: |-
 author: torpenguin
 publishedAt: 2026-11-27T19:22:00
 updatedAt: 2026-11-27T19:22:00
+image: "/imported/img-42554ccf22ef8034.webp"
 ---
 
 <p><span>ธุรกิจคาเฟ่เกาหลีใต้: ตลาดที่แข่งกันหนักที่สุดในโลก และบทเรียนสำหรับคาเฟ่ไทย</span></p>
