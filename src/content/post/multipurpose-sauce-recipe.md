@@ -41,7 +41,7 @@ image: "/imported/img-27407e714f0bfd1f.jpg"
 <p>คิดราคาต้นทุนแยกส่วนผสมทุกอย่างในสูตร นำมาบวกรวมกัน แล้วบวกค่าอื่นๆ 20 % จะได้เท่ากับ ราคาต้นทุนของซอสผัด ซึ่งเราสามารถนำค่าที่ได้นี้มาคำนวณต้นทุนของสูตรอาหารอื่น ๆ ต่อได้</p>
 <p>การทำซอสผัดอเนกประสงค์ อาจจะต้องเพิ่มเวลาในการเตรียม แต่จะช่วยประหยัดเวลาในการปรุงลงไปได้มากเลยทีเดียว แถมยังควบคุมต้นทุนและคุณภาพอาหารได้ในทุก ๆ จาน เก็บในอุณหภูมิห้องได้ 10 วัน หรือเก็บในตู้เย็นได้นานถึง 2 เดือน เลยทีเดียว</p>
 <h3><span><strong>ดูวิธีการทำซอสผัดอเนกประสงค์ได้ในคลิปด้านล่างนี้เลย</strong></span></h3>
-<p><iframe title="แจกสูตร ซอสเงินล้าน !! ใครๆก็ทำได้อร่อยครบปรุงจบในซอสเดียว | Cook วงใน Ep.2" width="500" height="281" src="https://www.youtube.com/embed/L7exPL_2988?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe title="แจกสูตร ซอสเงินล้าน !! ใครๆก็ทำได้อร่อยครบปรุงจบในซอสเดียว | Cook วงใน Ep.2" width="500" height="281" src="https://www.youtube-nocookie.com/embed/L7exPL_2988?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 <p><strong>เชื่อว่า สูตรซอสผัดครอบจักรวาลที่นำมาฝากนี้ จะช่วยให้ร้านอาหารหลายๆ ร้านสามารถควบคุมคุณภาพอาหาร และคุมต้นทุนได้ดียิ่งขึ้น&#8230;หากใครมีคำถามหรือข้อสงสัยเกี่ยวกับตัวซอสอเนกประสงค์ หรือใครอยากรู้เคล็ดลับหลังครัวเรื่องอื่น ๆ สามารถทักทีมงานมาได้เลย</strong></p>
 <p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>

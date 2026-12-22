@@ -56,7 +56,7 @@ image: "/imported/img-3366f110d29082d7.jpg"
 <p>&#8220;พอเราแฮปปี้ ลูกค้าก็แฮปปี้ แล้วก็ไปบอกต่อเพื่อนๆ เพื่อนๆ ก็กลับมาทาน ก็แฮปปี้ พอเงินเข้ามาสู่ตัวร้าน ก็กระจายออกไปให้คนที่เกี่ยวข้อง ตั้งแต่พนักงานที่มาทำงาน หรือคนขับแท็กซี่ เขาก็อยู่ดีกินดี เราเองก็สุขภาพจิตดี</p>
 <p><strong>&#8220;เหนื่อยนะที่ต้องทำให้ดีทุกวัน แต่เราก็แฮปปี้กับการที่มันดีขึ้นทุกวัน&#8221;</strong></p>
 <p><span>ชมคลิปสัมภาษณ์ได้ที่นี่</span></p>
-<p><iframe title="&#039;บ้านอาจ้อ&#039; ร้าน MICHELIN ที่ไม่ได้มีดีแค่อาหาร แต่ดีต่อชุมชน | ธุรกิจคิดดี" width="500" height="281" src="https://www.youtube.com/embed/Beo7TazDlUM?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe title="&#039;บ้านอาจ้อ&#039; ร้าน MICHELIN ที่ไม่ได้มีดีแค่อาหาร แต่ดีต่อชุมชน | ธุรกิจคิดดี" width="500" height="281" src="https://www.youtube-nocookie.com/embed/Beo7TazDlUM?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 <p><strong>ติดตามร้านโต๊ะแดง-บ้านอาจ้อ ได้ที่</strong></p>
 <p><a href="https://www.facebook.com/BaanArJor/" target="_blank" rel="noopener"><span>Facebook ร้านโต๊ะแดง &#8211; บ้านอาจ้อ</span></a></p>
 <p><a href="https://www.instagram.com/baanarjor/" target="_blank" rel="noopener">Instagram <span>ร้านโต๊ะแดง &#8211; บ้านอาจ้อ</span></a></p>

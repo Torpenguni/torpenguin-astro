@@ -1,0 +1,95 @@
+---
+// Cookie consent card. Shown until the visitor answers; the answer is kept for 180 days and
+// can be changed from the "Cookies" button in the footer. Nothing that measures visits loads
+// before "ยอมรับ". Set PUBLIC_GA_ID (GA4, e.g. G-XXXXXXX) to turn measurement on.
+const gaId = import.meta.env.PUBLIC_GA_ID ?? '';
+---
+
+<section class="ck" data-cookie-consent data-ga={gaId} aria-label="การใช้คุกกี้" hidden>
+  <img class="ck-logo" src="/penguin.png" alt="" width="52" height="52" />
+  <div class="ck-text">
+    <h2 class="ck-title">ขอใช้คุกกี้หน่อยนะ</h2>
+    <p>เราขอใช้คุกกี้ดูว่าเรื่องไหนมีคนอ่านเยอะ จะได้ทำเรื่องที่คนทำร้านอยากรู้ต่อ ถ้าไม่รับ ก็ยังอ่านได้ครบทุกเรื่อง <a href="/privacy">อ่านรายละเอียด</a></p>
+  </div>
+  <div class="ck-btns">
+    <button type="button" class="ck-no" data-answer="no">ไม่รับ</button>
+    <button type="button" class="ck-yes" data-answer="yes">ยอมรับ</button>
+  </div>
+</section>
+
+<script>
+  const KEY = 'tp-cookie-consent';
+  const KEEP = 180 * 24 * 60 * 60 * 1000;
+  const card = document.querySelector<HTMLElement>('[data-cookie-consent]')!;
+  const read = (): string | null => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+      return saved && Date.now() - saved.at < KEEP ? saved.answer : null;
+    } catch { return null; }
+  };
+  const measure = () => {
+    const id = card.dataset.ga;
+    if (!id || document.getElementById('ga4')) return;
+    const w = window as unknown as { dataLayer: unknown[]; gtag: (...a: unknown[]) => void };
+    w.dataLayer = w.dataLayer || [];
+    // gtag.js needs the raw `arguments` object, not an array.
+    w.gtag = function () { w.dataLayer.push(arguments); };
+    w.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    w.gtag('js', new Date());
+    w.gtag('config', id);
+    const s = document.createElement('script');
+    s.id = 'ga4'; s.async = true; s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+    document.head.append(s);
+  };
+  const before = read();
+  if (before === 'yes') measure();
+  if (before === null) card.hidden = false;
+
+  card.querySelectorAll<HTMLButtonElement>('[data-answer]').forEach((b) => b.addEventListener('click', () => {
+    const answer = b.dataset.answer!;
+    try { localStorage.setItem(KEY, JSON.stringify({ answer, at: Date.now() })); } catch { /* private mode: ask again next time */ }
+    card.hidden = true;
+    if (answer === 'yes') measure();
+    else if (document.getElementById('ga4')) {
+      document.cookie.split('; ').map((c) => c.split('=')[0]).filter((n) => n.startsWith('_ga')).forEach((n) => {
+        document.cookie = `${n}=; Max-Age=0; path=/`;
+        document.cookie = `${n}=; Max-Age=0; path=/; domain=.${location.hostname.replace(/^www\./, '')}`;
+      });
+      location.reload();
+    }
+  }));
+  document.querySelectorAll('[data-open-cookies]').forEach((b) => b.addEventListener('click', () => {
+    card.hidden = false;
+    card.querySelector<HTMLButtonElement>('.ck-no')!.focus();
+  }));
+</script>
+
+<style>
+  .ck {
+    position: fixed; z-index: 90; left: 24px; bottom: 24px; width: min(440px, calc(100vw - 48px));
+    display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px 16px; align-items: start;
+    padding: 20px; border-radius: 14px;
+    background: var(--ink); color: #fff; border-top: 4px solid var(--accent);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.32);
+    animation: ck-in 0.35s ease-out both;
+  }
+  .ck[hidden] { display: none; }
+  .ck-logo { display: block; width: 52px; height: 52px; border-radius: 50%; }
+  .ck-title { font-family: var(--font-heading); font-size: 18px; font-weight: 700; line-height: 1.35; color: var(--accent); }
+  .ck p { font-size: 14.5px; line-height: 1.65; color: rgba(255, 255, 255, 0.88); margin-top: 2px; }
+  .ck p a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; border: none; }
+  .ck-btns { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .ck-btns button { min-height: 44px; border-radius: 999px; font-family: var(--font-sans); font-size: 15px; font-weight: 700; cursor: pointer; }
+  .ck-yes { background: var(--accent); color: var(--on-accent); border: 2px solid var(--accent); }
+  .ck-no { background: #fff; color: var(--ink); border: 2px solid #fff; }
+  .ck-btns button:hover { opacity: 0.88; }
+  .ck a:focus-visible, .ck button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  @keyframes ck-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  @media (max-width: 600px) {
+    .ck { left: 12px; right: 12px; bottom: 12px; width: auto; padding: 16px; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; }
+    .ck-logo { width: 40px; height: 40px; }
+    .ck p { font-size: 14px; line-height: 1.55; }
+  }
+  @media (prefers-reduced-motion: reduce) { .ck { animation: none; } }
+  @media print { .ck { display: none; } }
+</style>
