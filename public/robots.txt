@@ -6,6 +6,7 @@ Allow: /
 
 # Keep crawlers out of the CMS admin only.
 Disallow: /admin/
+Disallow: /downloads/
 
 # AI / LLM crawlers — explicitly welcome.
 User-agent: GPTBot

@@ -2,6 +2,17 @@
 title: "5 ตัวเลขที่เจ้าของร้านต้องรู้ทุกวัน | บริหารร้านให้รอดด้วยตัวเลข"
 category: cost-profit
 featured: true
+resource:
+  title: "ไฟล์คำนวณต้นทุนร้านอาหาร"
+  description: "กรอกยอดขายกับค่าใช้จ่ายของเดือนนี้ แล้วดูได้เลยว่าร้านเหลือกำไรเท่าไร และเงินหายไปตรงไหน"
+  url: "/downloads/restaurant-cost-structure-template.xlsx"
+  label: "รับไฟล์ฟรี"
+  gate: "cost-structure"
+  includes:
+    - "ต้นทุน 8 หมวด พร้อมเกณฑ์เทียบ"
+    - "Prime Cost และจุดคุ้มทุนต่อวัน"
+    - "เทียบกำไรหน้าร้านกับเดลิเวอรี"
+    - "ลองปรับราคาและค่าแรงดูผลต่อกำไร"
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "5 ตัวเลขที่เจ้าของร้านต้องรู้ท"
 author: torpenguin

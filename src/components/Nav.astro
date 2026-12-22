@@ -11,16 +11,19 @@ const YOUTUBE = 'https://www.youtube.com/@torpenguin';
 const FACEBOOK = 'https://www.facebook.com/torpenguin';
 
 const secondary = [
-  { label: 'เกี่ยวกับเรา', href: '/about' },
-  { label: 'ร่วมงานกับเรา', href: '/partner' },
-  { label: 'ติดต่อ', href: '/contact' },
+  { label: 'About us', href: '/about' },
+  { label: 'Work with us', href: '/partner' },
+  { label: 'Contact', href: '/contact' },
 ];
 ---
 
 <div class="topbar">
   <div class="container topbar-inner">
     <span>สื่อธุรกิจอาหารและร้านอาหาร<span class="topbar-more"> · ส่วนหนึ่งของ Penguin X</span></span>
-    <a href="/partner" class="topbar-link">ร่วมงานกับเรา</a>
+    <span class="topbar-links">
+      <a href="/partner" class="topbar-link">Work with us</a>
+      <a href="/contact" class="topbar-link">Contact</a>
+    </span>
   </div>
 </div>
 
@@ -98,6 +101,7 @@ const secondary = [
 </script>
 
 <style>
+  .topbar-links { display: flex; gap: 20px; white-space: nowrap; }
   .masthead {
     background: var(--paper);
     padding: 16px 0;

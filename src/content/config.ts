@@ -50,6 +50,8 @@ const post = defineCollection({
         description: z.string().optional(),
         url: z.string(),
         label: z.string().optional(),
+        gate: z.string().optional(), // short id; set it to ask for an email before the download
+        includes: z.array(z.string()).optional(),
       })
       .optional(),
     // Conflict-of-interest note shown at the top of the article.

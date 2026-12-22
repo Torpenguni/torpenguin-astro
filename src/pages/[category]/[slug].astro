@@ -11,6 +11,7 @@ import SupplierGuide from '../../components/SupplierGuide.astro';
 import ArticleBrief from '../../components/ArticleBrief.astro';
 import ArticleViews from '../../components/ArticleViews.astro';
 import ResourceBox from '../../components/ResourceBox.astro';
+import ToolGate from '../../components/ToolGate.astro';
 import { founder } from '../../data/brand';
 import { categoryBySlug } from '../../data/categories';
 import { howToTopicBySlug } from '../../data/howto';
@@ -129,7 +130,7 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
     <div class="container-narrow">
       <ArticleBrief whyItMatters={d.whyItMatters} keyPoints={d.keyPoints} />
 
-      {d.resource && <ResourceBox resource={d.resource} />}
+      {d.resource && (d.resource.gate ? <ToolGate resource={d.resource} /> : <ResourceBox resource={d.resource} />)}
 
       {/* Supplier Guides answer first: criteria, questions, options — then the discussion. */}
       {d.guide && <SupplierGuide guide={d.guide} />}
