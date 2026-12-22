@@ -41,7 +41,7 @@ const takeWithImage = async (slug: string, n: number, keep: (p: PostMeta) => boo
 const topicRows = await Promise.all(
   ['start-business', 'operations', 'cost-profit', 'marketing'].map(async (slug) => ({
     cat: categoryBySlug(slug)!,
-    posts: await takeWithImage(slug, 3),
+    posts: await takeWithImage(slug, 2),
   })),
 );
 const caseStudies = await takeWithImage('case-studies', 3, (p) => p.format !== 'interview');
