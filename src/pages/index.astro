@@ -17,10 +17,13 @@ const fd = featureEntry.data;
 const latest = posts.filter((p) => p.slug !== feature.slug).slice(0, 5);
 
 const take = async (slug: string, n: number) => (await getPostsByCategory(slug)).slice(0, n);
-const caseStudies = await take('case-studies', 3);
-const howTo = (await take('how-to', 4)).filter((p) => p.slug !== feature.slug).slice(0, 3);
-const feasibility = await take('feasibility', 3);
-const interviews = await take('interviews', 2);
+// These rows are built around a photo, so posts still waiting for their picture are skipped.
+const takeWithImage = async (slug: string, n: number) =>
+  (await getPostsByCategory(slug)).filter((p) => p.image && p.slug !== feature.slug).slice(0, n);
+const howTo = await takeWithImage('how-to', 3);
+const feasibility = await takeWithImage('feasibility', 3);
+const caseStudies = await takeWithImage('case-studies', 3);
+const interviews = await takeWithImage('interviews', 2);
 const guides = await take('supplier-guides', 2);
 const shownUp = new Set([feature.slug, ...latest.map((p) => p.slug)]);
 const newsPool = (await getPostsByCategory('news')).filter((p) => !shownUp.has(p.slug)).slice(0, 6);
@@ -179,9 +182,14 @@ const ecosystem = [
             <h2>How-to <span>· ทำยังไง ลงมือได้จริง</span></h2>
             <a href="/how-to">ดูทั้งหมด →</a>
           </div>
-          <ol class="numbered">
+          <ol class="thumb-list">
             {howTo.map((p, i) => (
-              <li><span class="num">{String(i + 1).padStart(2, '0')}</span><a href={href(p)}>{p.title}</a></li>
+              <li>
+                <a class="thumb-row" href={href(p)}>
+                  <span class="thumb"><img src={p.image} alt="" loading="lazy" /><span class="num">{String(i + 1).padStart(2, '0')}</span></span>
+                  <span class="card-title"><ShortTitle text={p.title} max={80} /></span>
+                </a>
+              </li>
             ))}
           </ol>
         </div>
@@ -192,13 +200,16 @@ const ecosystem = [
             <h2>Feasibility <span>· ควรทำไหม ก่อนลงเงิน</span></h2>
             <a href="/feasibility">ดูทั้งหมด →</a>
           </div>
-          <a class="thumb-row" href={href(feasibility[0])}>
-            {feasibility[0].image ? <img src={feasibility[0].image} alt="" loading="lazy" /> : <span class="img-fill"></span>}
-            <span class="card-title">{feasibility[0].title}</span>
-          </a>
-          {feasibility.slice(1).map((p) => (
-            <a class="text-row" href={href(p)}>{p.title}</a>
-          ))}
+          <ul class="thumb-list">
+            {feasibility.map((p) => (
+              <li>
+                <a class="thumb-row" href={href(p)}>
+                  <span class="thumb"><img src={p.image} alt="" loading="lazy" /></span>
+                  <span class="card-title"><ShortTitle text={p.title} max={80} /></span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       )}
     </section>
@@ -312,15 +323,13 @@ const ecosystem = [
   .sg-card { background: #fff; border-radius: 10px; padding: 20px; display: flex; align-items: flex-start; }
 
   .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
-  .numbered { list-style: none; margin: 0; padding: 0; }
-  .numbered li { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--hairline); }
-  .numbered .num { font-family: var(--font-brand); font-weight: 800; font-size: 22px; color: var(--accent-ink); line-height: 1.2; }
-  .numbered a { font-family: var(--font-sans); font-size: 17px; font-weight: 700; line-height: 1.5; color: var(--ink); }
-  .numbered a:hover { color: var(--accent-ink); }
-  .thumb-row { display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: start; margin-bottom: 10px; }
-  .thumb-row img, .thumb-row .img-fill { width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
-  .text-row { display: block; padding: 14px 0; border-bottom: 1px solid var(--hairline); font-family: var(--font-sans); font-size: 17px; font-weight: 700; line-height: 1.5; color: var(--ink); }
-  .text-row:hover { color: var(--accent-ink); }
+  .thumb-list { list-style: none; margin: 0; padding: 0; }
+  .thumb-list li { padding: 14px 0; border-bottom: 1px solid var(--hairline); }
+  .thumb-list li:first-child { padding-top: 0; }
+  .thumb-row { display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: start; }
+  .thumb { position: relative; display: block; }
+  .thumb img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+  .thumb .num { position: absolute; left: 6px; top: 6px; padding: 2px 7px; border-radius: 4px; background: var(--accent); color: var(--on-accent); font-family: var(--font-brand); font-weight: 800; font-size: 14px; line-height: 1.3; }
 
   .cards-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
   .h-card { display: grid; grid-template-columns: 240px 1fr; gap: 18px; align-items: start; }
@@ -385,7 +394,6 @@ const ecosystem = [
     .h-card { grid-template-columns: 140px 1fr; }
     .h-card img, .h-card .img-fill { width: 140px; }
     .thumb-row { grid-template-columns: 120px 1fr; }
-    .thumb-row img, .thumb-row .img-fill { width: 120px; }
     .px-grid { grid-template-columns: 1fr; }
     .news-row { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
     .news-title { font-size: 16px; }
