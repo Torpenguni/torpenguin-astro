@@ -1,0 +1,100 @@
+---
+// Free tool in exchange for an email (Toast "On the Line"-style). The file opens on the page
+// right after the form is sent. Emails go to the same insert-only table as the newsletter; `source`
+// records the tool, the visitor's stage and whether they also asked for the newsletter:
+//   tool:<id>|own or plan|news or no-news|<page>
+import { NEWSLETTER } from '../data/brand';
+interface Props { resource: { title: string; description?: string; url: string; label?: string; gate?: string; includes?: string[] } }
+const { resource: r } = Astro.props;
+---
+
+<aside class="tg" aria-label="เครื่องมือฟรี">
+  <div class="tg-info">
+    <div class="tg-kicker">Free Tool · แจกฟรี</div>
+    <div class="tg-title">{r.title}</div>
+    {r.description && <p class="tg-desc">{r.description}</p>}
+    {r.includes && <ul class="tg-list">{r.includes.map((x) => <li>{x}</li>)}</ul>}
+  </div>
+  <div class="tg-side">
+    <form data-tool-gate data-endpoint={NEWSLETTER.endpoint} data-key={NEWSLETTER.publishableKey} data-tool={r.gate} novalidate>
+      <fieldset class="tg-stage">
+        <legend>ตอนนี้ทุกคนอยู่ช่วงไหน</legend>
+        <label><input type="radio" name="stage" value="own" checked /> <span>มีร้านแล้ว</span></label>
+        <label><input type="radio" name="stage" value="plan" /> <span>กำลังจะเปิดร้าน</span></label>
+      </fieldset>
+      <input class="tg-email" type="email" name="email" placeholder="อีเมลของคุณ" aria-label="อีเมล" autocomplete="email" required />
+      <input class="tg-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label class="tg-news"><input type="checkbox" name="news" /> <span>ส่งข่าวธุรกิจร้านอาหารให้ด้วย</span></label>
+      <button type="submit">{r.label ?? 'รับไฟล์ฟรี'}</button>
+      <p class="tg-fine">เราใช้อีเมลแจ้งเมื่อไฟล์มีเวอร์ชันใหม่ <a href="/privacy">นโยบายความเป็นส่วนตัว</a></p>
+    </form>
+    <p class="tg-msg" role="status" aria-live="polite"></p>
+    <a class="tg-dl" href={r.url} download hidden>ดาวน์โหลดไฟล์ ↓</a>
+  </div>
+</aside>
+
+<script>
+  const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+  document.querySelectorAll<HTMLFormElement>('form[data-tool-gate]').forEach((form) => {
+    const box = form.parentElement!;
+    const msg = box.querySelector<HTMLElement>('.tg-msg')!;
+    const link = box.querySelector<HTMLAnchorElement>('.tg-dl')!;
+    const btn = form.querySelector<HTMLButtonElement>('button')!;
+    const label = btn.textContent;
+    const say = (t: string, ok: boolean) => { msg.textContent = t; msg.dataset.state = ok ? 'ok' : 'err'; };
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const data = new FormData(form);
+      const email = String(data.get('email') ?? '').trim();
+      if (data.get('website')) return;
+      if (!EMAIL.test(email)) { say('อีเมลไม่ถูกต้อง ลองเช็กอีกครั้ง', false); form.querySelector<HTMLInputElement>('.tg-email')!.focus(); return; }
+      btn.disabled = true; btn.textContent = 'กำลังส่ง…';
+      try {
+        const source = `tool:${form.dataset.tool}|${data.get('stage')}|${data.get('news') ? 'news' : 'no-news'}|${location.pathname}`.slice(0, 100);
+        const res = await fetch(form.dataset.endpoint!, {
+          method: 'POST',
+          headers: { apikey: form.dataset.key!, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+          body: JSON.stringify({ email, source }),
+        });
+        // 409 = this email is already on the list; they still get the file.
+        if (!res.ok && res.status !== 409) throw new Error(String(res.status));
+        form.hidden = true; link.hidden = false; link.focus();
+        say('ไฟล์พร้อมแล้ว เปิดได้ทั้ง Excel และ Google Sheets', true);
+      } catch {
+        say('ส่งไม่สำเร็จ ลองใหม่อีกครั้ง', false);
+        btn.disabled = false; btn.textContent = label;
+      }
+    });
+  });
+</script>
+
+<style>
+  .tg { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px 28px; margin: 0 0 36px; padding: 24px; border-radius: 14px; background: var(--ink); color: #fff; border-top: 4px solid var(--accent); }
+  .tg-kicker { font-size: 13px; font-weight: 700; color: var(--accent); }
+  .tg-title { font-family: var(--font-heading); font-size: 23px; font-weight: 700; line-height: 1.35; margin: 4px 0 6px; }
+  .tg-desc { font-size: 15px; line-height: 1.65; color: rgba(255, 255, 255, 0.86); }
+  .tg-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 5px; font-size: 14.5px; line-height: 1.55; }
+  .tg-list li { padding-left: 20px; position: relative; }
+  .tg-list li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  .tg form { display: grid; gap: 10px; }
+  .tg form[hidden], .tg-dl[hidden] { display: none; }
+  .tg-stage { border: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .tg-stage legend { font-size: 14px; font-weight: 600; margin-bottom: 6px; padding: 0; }
+  .tg-stage label { display: block; cursor: pointer; }
+  .tg-stage input { position: absolute; opacity: 0; }
+  .tg-stage span { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 6px; text-align: center; font-size: 14px; font-weight: 600; line-height: 1.3; border: 1.5px solid rgba(255, 255, 255, 0.4); border-radius: 8px; }
+  .tg-stage input:checked + span { border-color: var(--accent); color: var(--accent); }
+  .tg-email { width: 100%; min-height: 46px; padding: 0 14px; border: none; border-radius: 8px; font: inherit; font-size: 16px; color: var(--ink); background: #fff; }
+  .tg-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .tg-news { display: flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; min-height: 28px; }
+  .tg-news input { width: 18px; height: 18px; accent-color: var(--accent); flex: none; }
+  .tg button, .tg-dl { display: flex; align-items: center; justify-content: center; min-height: 48px; border: none; border-radius: 8px; background: var(--accent); color: var(--on-accent); font-family: var(--font-sans); font-size: 16px; font-weight: 700; text-decoration: none; cursor: pointer; }
+  .tg button:disabled { opacity: 0.7; }
+  .tg-fine { font-size: 12.5px; line-height: 1.5; color: rgba(255, 255, 255, 0.72); }
+  .tg-fine a { color: #fff; text-decoration: underline; border: none; }
+  .tg-msg { font-size: 14.5px; font-weight: 600; line-height: 1.5; margin: 8px 0; }
+  .tg-msg:empty { display: none; }
+  .tg-msg[data-state='err'] { color: #ff9b8a; }
+  .tg :focus-visible, .tg-stage input:focus-visible + span { outline: 3px solid #fff; outline-offset: 2px; }
+  @media (max-width: 640px) { .tg { grid-template-columns: minmax(0, 1fr); padding: 18px; } .tg-title { font-size: 20px; } }
+</style>

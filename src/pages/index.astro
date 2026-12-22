@@ -6,6 +6,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ShortTitle from '../components/ShortTitle.astro';
 import { categoryBySlug } from '../data/categories';
+import NewsletterForm from '../components/NewsletterForm.astro';
 import promo from '../data/promo/home.json';
 import { getAllEntries, getEditorialPosts, getPostsByCategory, tagSlug, type PostMeta } from '../lib/content';
 import { getLongVideos, youtubeChannelUrl } from '../lib/youtube';
@@ -240,6 +241,18 @@ const ecosystem = [
     </section>
   )}
 
+  {/* NEWSLETTER — mid-page, after the case studies; the footer has the compact version */}
+  <section class="container sub" aria-labelledby="sub-title">
+    <div class="sub-card">
+      <img class="sub-photo" src="/imported/img-2c047d3b17341a4e.webp" alt="" loading="lazy" />
+      <div class="sub-body">
+        <h2 id="sub-title">Subscribe to Torpenguin</h2>
+        <p>ข่าวที่กระทบร้าน เคสจากร้านจริง และเครื่องมือที่เอาไปใช้ได้เลย ส่งตรงถึงอีเมลทุกคน</p>
+        <NewsletterForm variant="page" />
+      </div>
+    </div>
+  </section>
+
   {/* PRACTICAL TOPICS — thumb lists, two per row */}
   <section class="container sec two-col">
     {topicRows.filter((r) => r.posts.length > 0).map(({ cat, posts: rows }) => (
@@ -405,6 +418,12 @@ const ecosystem = [
 
   /* SECTIONS */
   .sec { margin-top: 32px; }
+  .sub { padding-top: 32px; }
+  .sub-card { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); border-radius: 18px; overflow: hidden; background: var(--paper-soft); border: 1px solid var(--hairline-strong); }
+  .sub-photo { display: block; width: 100%; height: 100%; min-height: 250px; object-fit: cover; }
+  .sub-body { padding: 32px 36px; align-self: center; min-width: 0; }
+  .sub-body h2 { font-size: 30px; line-height: 1.25; }
+  .sub-body > p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); margin: 6px 0 16px; }
   .sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 2px solid var(--ink); padding-top: 12px; margin-bottom: 18px; }
   .sec-head h2 { font-size: 24px; line-height: 1.3; }
   .sec-head h2 span { font-size: 15px; color: var(--ink-faint); font-weight: 500; }
@@ -483,6 +502,10 @@ const ecosystem = [
     .news { grid-template-columns: 1fr; gap: 20px; }
   }
   @media (max-width: 760px) {
+    .sub-card { grid-template-columns: minmax(0, 1fr); }
+    .sub-photo { min-height: 0; aspect-ratio: 2 / 1; }
+    .sub-body { padding: 20px; }
+    .sub-body h2 { font-size: 24px; }
     .latest-row { grid-template-columns: minmax(0, 1fr); gap: 14px; }
     .latest-item { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 12px; align-items: start; }
     .latest-item img { margin-bottom: 0; }
