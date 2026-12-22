@@ -1,340 +1,288 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Breadcrumb from '../components/Breadcrumb.astro';
-import { stats, STATS_AS_OF, PARTNER_EMAIL } from '../data/brand';
+import { stats, STATS_AS_OF, PARTNER_EMAIL, TOR_EMAIL } from '../data/brand';
 
+// Facts, services and case results on this page come from penguinx.co.
+// When a figure changes there, change it here too.
 const crumbs = [
   { name: 'หน้าแรก', href: '/' },
   { name: 'ร่วมงานกับเรา', href: '/partner' },
 ];
+const PX = 'https://www.penguinx.co/th';
 
-const audience = [
-  { t: 'เจ้าของร้านอาหารและคาเฟ่', d: 'คนที่ตัดสินใจเรื่องวัตถุดิบ อุปกรณ์ ระบบ และซัพพลายเออร์ของร้านด้วยตัวเอง' },
-  { t: 'คนที่กำลังจะเปิดร้าน', d: 'กำลังวางงบ เลือกอุปกรณ์ หาซัพพลายเออร์ และอยากได้ข้อมูลก่อนลงเงินจริง' },
-  { t: 'คนในวงการอาหาร', d: 'ผู้บริหาร ผู้จัดการร้าน และผู้ประกอบการที่ติดตามเทรนด์และเคสธุรกิจอาหาร' },
+const logos: [string, string][] = [
+  ['pepsi', 'Pepsi'], ['makro', 'Makro'], ['lineman', 'LINE MAN'], ['wongnai', 'Wongnai'], ['line', 'LINE'], ['grab', 'Grab'],
+  ['cp', 'CP'], ['betagro', 'Betagro'], ['unilever', 'Unilever'], ['knorr', 'Knorr'], ['ajinomoto', 'Ajinomoto'], ['kcg', 'KCG'],
+  ['singha', 'Singha'], ['tyson', 'Tyson'], ['mitr-phol', 'Mitr Phol'], ['go-wholesale', 'GO Wholesale'], ['thaifex-horeca', 'THAIFEX HOREC Asia'], ['impact', 'IMPACT'],
+  ['jagota', 'Jagota'], ['tops-daily', 'Tops daily'], ['lalamove', 'Lalamove'], ['netflix', 'Netflix'], ['bmw', 'BMW'], ['shell', 'Shell'],
 ];
 
-const fits = [
-  'วัตถุดิบ เครื่องปรุง และเครื่องดื่ม',
-  'อุปกรณ์ครัวและอุปกรณ์ร้าน',
-  'แพ็กเกจจิ้งและของใช้ในร้าน',
-  'POS ซอฟต์แวร์ และบริการสำหรับร้านอาหาร',
-  'แบรนด์ต่างชาติที่อยากเข้าตลาดไทย',
-  'แบรนด์ที่กำลังขยายแฟรนไชส์',
+const services = [
+  { img: 'story', t: 'Brand Storytelling', d: 'เล่าเรื่องแบรนด์ให้คนทำร้านเชื่อ ผ่านบทความ คลิป และโพสต์ของ Torpenguin', w: 'แบรนด์ที่ขายเข้าร้านอาหาร' },
+  { img: 'exhibit', t: 'Exhibit & Meet', d: 'ออกบูธในงานของเรา พบเจ้าของร้านตัวจริงที่มาหาของเข้าร้าน', w: 'ซัพพลายเออร์และแบรนด์ต่างชาติ' },
+  { img: 'seminar', t: 'Co-host Seminars', d: 'ร่วมจัดสัมมนาให้ความรู้ แล้วได้ความเชื่อใจจากเจ้าของร้านกลับไป', w: 'แบรนด์ ธนาคาร และแพลตฟอร์ม' },
+  { img: 'testing', t: 'Market Testing', d: 'แจกชิมและฟังความเห็นเจ้าของร้าน ก่อนลงทุนจริง', w: 'แบรนด์ต่างชาติและสินค้าใหม่' },
+  { img: 'matching', t: 'Business Matching', d: 'หาตัวแทนจำหน่าย ผู้ซื้อแฟรนไชส์ และนักลงทุนในไทย', w: 'แบรนด์ต่างชาติและเครือร้านที่กำลังขยาย' },
+  { img: 'training', t: 'Team Training', d: 'เทรนทีมขายให้เข้าใจว่าเจ้าของร้านซื้อของอย่างไร', w: 'ทีมขายและเครือร้านอาหาร' },
+  { img: 'franchise', t: 'Franchise Growth', d: 'พาแบรนด์ไปเจอคนที่พร้อมซื้อแฟรนไชส์', w: 'แฟรนไชส์ร้านอาหารและคาเฟ่' },
 ];
 
-// Skift-style: what we can do for a brand, grouped into three capabilities.
-const pillars = [
-  {
-    tag: 'Content Studio',
-    t: 'เล่าเรื่องแบรนด์ให้คนทำร้านอยากฟัง',
-    items: ['Sponsored Content บนเว็บ', 'คลิปร่วมกับช่อง Torpenguin', 'พื้นที่ใน Supplier Guides', 'ซีรีส์คอนเทนต์ตามแคมเปญ'],
-  },
-  {
-    tag: 'Research',
-    t: 'ข้อมูลเจ้าของร้านตามโจทย์ของแบรนด์',
-    items: ['แบบสำรวจเจ้าของร้านผ่านคอมมูนิตี้และหน้างานอีเวนต์', 'สรุปผลเป็นรายงานหรือสไลด์สำหรับทีมแบรนด์', 'ต่อยอดผลสำรวจเป็นคอนเทนต์ที่เผยแพร่ได้'],
-  },
-  {
-    tag: 'Events & Matching',
-    t: 'เจอเจ้าของร้านตัวจริงแบบตัวต่อตัว',
-    items: ['บูธและ session ในงาน Thailand Restaurant Conference, Cafcon และ Restech', 'กิจกรรมพบปะธุรกิจกับเจ้าของร้าน', 'กิจกรรมร่วมกับคอมมูนิตี้คนทำร้าน'],
-  },
+const cases = [
+  { img: 'case-makro', name: 'Makro', d: 'ร่วมจัดงานเปิดตัวสินค้าให้เจ้าของร้านชาบูและหม้อไฟ 65 คน', r: '45%', rl: 'อัตราปิดการขาย', href: `${PX}/work/makro.html` },
+  { img: 'case-lineman', name: 'LINE MAN Wongnai', d: 'สร้างการรับรู้กับเจ้าของร้านทั่วประเทศ ด้วยคอนเทนต์และกิจกรรมในพื้นที่จริง', href: `${PX}/work/lineman-wongnai.html` },
+  { img: 'case-thaifex', name: 'THAIFEX – HOREC Asia', d: 'ดูแลงานสัมมนาทั้งโปรแกรม ตั้งแต่ธีมงาน วิทยากร จนถึงหน้างาน', href: `${PX}/work/thaifex-horec.html` },
+];
+const pepsi = [['4,000+', 'เจ้าของร้านที่เข้าถึง'], ['32', 'จังหวัด'], ['10M+', 'ครั้งที่คนเห็นออนไลน์'], ['15%+', 'อัตราปิดการขาย']];
+
+const events = [
+  { img: 'trc', t: 'Thailand Restaurant Conference', d: 'งานสัมมนาใหญ่ของเจ้าของร้านและผู้บริหาร' },
+  { img: 'cafcon', t: 'CafCon', d: 'เจ้าของร้านกาแฟ โรงคั่ว และซัพพลายเออร์คาเฟ่' },
+  { img: 'restech', t: 'Restech', d: 'เทคโนโลยีและอุปกรณ์ร้านอาหาร' },
+  { img: 'damn', t: 'DAMN Expo', d: 'บาร์ เครื่องดื่ม และธุรกิจกลางคืน' },
 ];
 
-const steps = [
-  { n: '1', t: 'ส่ง brief', d: 'บอกสินค้า เป้าหมาย กลุ่มร้านที่อยากเข้าถึง งบ และช่วงเวลา' },
-  { n: '2', t: 'รับข้อเสนอ', d: 'ทีมเสนอแนวทางที่ผสม Content, Research และ Events ให้ตรงเป้า' },
-  { n: '3', t: 'ทำและสรุปผล', d: 'ลงมือตามแผน แล้วสรุปผลหลังจบแคมเปญให้ทีมแบรนด์' },
+const faqs = [
+  ['ค่าใช้จ่ายเท่าไร', 'ขึ้นอยู่กับบริการ งาน และจำนวนช่องทางที่ใช้ หลังคุยกันครั้งแรก เราส่งข้อเสนอที่บอกขอบเขตงาน เวลา และงบ ให้เทียบก่อนตัดสินใจ'],
+  ['วัดผลอย่างไร', 'เราตกลงตัวชี้วัดกันก่อนเริ่ม เช่น รายชื่อร้านที่สนใจ จำนวนคนแวะบูธ ความเห็นจากการชิม หรือยอดเข้าถึงของคอนเทนต์ แล้วรายงานผลตามนั้นหลังจบงาน'],
+  ['เนื้อหาที่แบรนด์สนับสนุน คนอ่านรู้ไหม', 'รู้ ทุกชิ้นมีป้าย Sponsored ชัดเจน และแบรนด์ซื้ออันดับหรือคำแนะนำในคู่มือเลือกซัพพลายเออร์ไม่ได้'],
+  ['แบรนด์ต่างชาติเริ่มอย่างไร', 'เริ่มจากคุยเรื่องสินค้า ลูกค้าเป้าหมาย และความพร้อมเรื่องผู้นำเข้ากับ อย. จากนั้นเราแนะนำก้าวแรก ซึ่งมักเป็นการทดสอบตลาด ออกบูธ หรือแนะนำพาร์ตเนอร์ในไทย'],
 ];
 
-const packages = [
-  {
-    goal: 'ให้คนรู้จัก',
-    name: 'Awareness',
-    items: ['Sponsored Content บนเว็บ', 'โพสต์บน Facebook Torpenguin'],
-    note: 'เหมาะกับแบรนด์ใหม่หรือสินค้าใหม่ที่อยากให้เจ้าของร้านรู้จัก',
-  },
-  {
-    goal: 'ให้คนอยากลอง',
-    name: 'Consideration',
-    items: ['Sponsored Content บนเว็บ', 'คลิปร่วมกับช่อง Torpenguin บน YouTube และ Facebook'],
-    note: 'เล่าวิธีใช้จริงในร้าน ให้เจ้าของร้านเห็นภาพว่าสินค้าช่วยร้านเขายังไง',
-  },
-  {
-    goal: 'ให้เกิดการขาย',
-    name: 'Campaign',
-    items: ['คอนเทนต์บนเว็บและคลิป', 'ต่อยอดถึงคอมมูนิตี้ อีเวนต์ และกิจกรรมพบปะธุรกิจในระบบ Penguin X'],
-    note: 'ออกแบบตามเป้าหมายของแบรนด์ ตั้งแต่สร้างการรับรู้ไปจนถึงได้รายชื่อลูกค้า',
-  },
-];
-
-const ecosystem = [
-  { t: 'เว็บไซต์ Torpenguin', d: 'บทความเจาะลึกที่ค้นเจอได้บน Google และ AI search' },
-  { t: 'YouTube และ Facebook', d: 'ช่อง Torpenguin ที่เจ้าของร้านติดตามประจำ' },
-  { t: 'คอมมูนิตี้', d: 'คนทำร้านอาหารทั่วประเทศ' },
-  { t: 'Restaurant Business Academy', d: 'หลักสูตรสำหรับผู้ประกอบการร้านอาหาร' },
-  { t: 'อีเวนต์', d: 'Thailand Restaurant Conference, Cafcon และ Restech' },
-];
-
-const brief = [
-  'ชื่อแบรนด์และสินค้าที่อยากโปรโมต',
-  'เป้าหมาย: ให้คนรู้จัก ให้คนอยากลอง หรือให้เกิดการขาย',
-  'กลุ่มร้านที่อยากเข้าถึง (เช่น คาเฟ่ ร้านอาหารไทย ร้านที่มีหลายสาขา)',
-  'ช่วงงบประมาณและช่วงเวลาที่อยากเริ่ม',
-];
-
-const subject = 'สนใจร่วมงานกับ Torpenguin';
-const body = `${brief.map((b, i) => `${i + 1}. ${b}:\n`).join('\n')}\nชื่อผู้ติดต่อ / เบอร์โทร:\n`;
-const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+const brief = ['แบรนด์และสินค้า', 'อยากได้อะไร: ให้คนรู้จัก ให้คนลอง หรือให้เกิดการขาย', 'ร้านแบบไหนที่อยากเข้าถึง', 'งบและช่วงเวลาที่อยากเริ่ม'];
+const body = `${brief.map((b, i) => `${i + 1}. ${b}\n`).join('\n')}\nชื่อผู้ติดต่อ / เบอร์โทร:\n`;
+const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใจร่วมงานกับ Torpenguin')}&body=${encodeURIComponent(body)}`;
 ---
 
 <BaseLayout
   title="ลงโฆษณาและทำแคมเปญกับ Torpenguin | เข้าถึงเจ้าของร้านอาหาร"
-  description="Sponsored Content คลิป และแคมเปญสำหรับแบรนด์และซัพพลายเออร์ที่อยากเข้าถึงเจ้าของร้านอาหาร คาเฟ่ และคนที่กำลังจะเปิดร้าน ผ่านเว็บ YouTube Facebook คอมมูนิตี้ และอีเวนต์ของ Penguin X"
+  description="พาแบรนด์ไปเจอเจ้าของร้านอาหารตัวจริง ผ่านคอนเทนต์ อีเวนต์ สัมมนา และคอมมูนิตี้ของ Torpenguin และ Penguin X ดูผลงานและบริการทั้งหมด"
   breadcrumbs={crumbs}
 >
-  <section class="page">
+  <section class="hero">
+    <picture>
+      <source media="(max-width: 720px)" srcset="/partner/hero-m.webp" />
+      <img src="/partner/hero.webp" alt="ผู้ฟังเต็มฮอลล์ในงาน Thailand Restaurant Conference" width="1920" height="1000" fetchpriority="high" />
+    </picture>
+    <div class="container hero-in">
+      <h1><span>พาแบรนด์ไปเจอ</span> <span>เจ้าของร้านอาหารตัวจริง</span></h1>
+      <p>เขาอ่านเรา ดูคลิปเรา และมางานของเราอยู่แล้ว แบรนด์เข้ามาคุยกับเขาได้ทุกจุด</p>
+      <a class="btn" href={mailto}>ส่งโจทย์ให้เรา</a>
+    </div>
+  </section>
+
+  <section class="stats">
     <div class="container">
-      <Breadcrumb items={crumbs} />
-      <div class="eyebrow">สำหรับแบรนด์และซัพพลายเออร์</div>
-      <h1 class="page-h1">เข้าถึงเจ้าของร้านอาหารตัวจริง ในที่ที่เขามาหาความรู้</h1>
-      <p class="lead">เจ้าของร้านมาที่ Torpenguin เพื่อหาคำตอบเรื่องต้นทุน ระบบร้าน และการเปิดร้าน แบรนด์ของทุกคนจึงได้เล่าเรื่องในจังหวะที่เขากำลังตัดสินใจจริง</p>
-      <a class="pbtn" href={mailto}>ส่งรายละเอียดแบรนด์</a>
+      <dl>
+        {stats.map((s) => <div><dt>{s.label}</dt><dd>{s.value}</dd></div>)}
+      </dl>
+      <p>ข้อมูล ณ {STATS_AS_OF}</p>
+    </div>
+  </section>
 
-      {/* STATS */}
-      <div class="stats">
-        {stats.map((s) => (
-          <div class="stat">
-            <div class="stat-value">{s.value}</div>
-            <div class="stat-label">{s.label}</div>
-          </div>
-        ))}
-      </div>
-      <p class="asof">ข้อมูล ณ {STATS_AS_OF}</p>
-
-      {/* AUDIENCE */}
-      <h2 class="h2">คนที่แบรนด์ของทุกคนจะเข้าถึง</h2>
-      <div class="grid grid-3">
-        {audience.map((a) => (
-          <div class="card">
-            <h3>{a.t}</h3>
-            <p>{a.d}</p>
-          </div>
-        ))}
-      </div>
-
-      {/* FIT */}
-      <h2 class="h2">เหมาะกับแบรนด์แบบไหน</h2>
-      <ul class="chips">
-        {fits.map((f) => <li>{f}</li>)}
+  <div class="container">
+    <section class="blk">
+      <h2>แบรนด์ที่เคยทำงานกับ Penguin&nbsp;X</h2>
+      <p class="sub">Torpenguin เป็นสื่อในเครือ Penguin X ที่ดูแลมาแล้วกว่า 200 แบรนด์</p>
+      <ul class="logos">
+        {logos.map(([f, n]) => <li><img src={`/partner/logos/${f}.webp`} alt={n} loading="lazy" /></li>)}
       </ul>
+    </section>
 
-      {/* PILLARS (Skift-style) */}
-      <h2 class="h2">สิ่งที่เราทำให้แบรนด์ได้</h2>
-      <div class="pillars">
-        {pillars.map((p) => (
-          <div class="pillar">
-            <div class="pillar-tag">{p.tag}</div>
-            <h3>{p.t}</h3>
-            <ul>
-              {p.items.map((i) => <li>{i}</li>)}
-            </ul>
-          </div>
-        ))}
-      </div>
-
-      {/* PACKAGES */}
-      <h2 class="h2">รูปแบบการร่วมงาน</h2>
-      <p class="sub">ผสมสามส่วนด้านบนตามเป้าหมายของแบรนด์ ราคาขึ้นกับขอบเขตงาน ส่งรายละเอียดมาแล้วเราเสนอแพ็กเกจที่เหมาะให้</p>
-      <div class="grid grid-3">
-        {packages.map((p) => (
-          <div class="card pkg">
-            <div class="pkg-goal">{p.goal}</div>
-            <h3>{p.name}</h3>
-            <ul>
-              {p.items.map((i) => <li>{i}</li>)}
-            </ul>
-            <p>{p.note}</p>
-          </div>
-        ))}
-      </div>
-
-      {/* SUPPLIER GUIDES */}
-      <div class="sg">
-        <div>
-          <div class="pkg-goal">ใหม่</div>
-          <h2>พื้นที่ใน Supplier Guides</h2>
-          <p>คู่มือเลือกซัพพลายเออร์ของเรา คือหน้าที่เจ้าของร้านเปิดอ่านตอนกำลังจะเลือกซื้อจริง แบรนด์สนับสนุนเพื่อให้มีชื่อและข้อมูลสินค้าอยู่ในคู่มือได้ หรือทำเนื้อหา "ใช้จริงในร้าน" ที่มีป้าย Sponsored ประกอบคู่มือได้</p>
+    <section class="blk">
+      <h2>Selected work</h2>
+      <a class="lead-case" href={`${PX}/work/pepsi-co.html`} target="_blank" rel="noopener">
+        <img src="/partner/case-pepsi.webp" alt="บูธ Pepsi มิตรชวนกิน ในงานของ Penguin X" width="1200" height="800" loading="lazy" />
+        <div class="lead-case-txt">
+          <h3>PepsiCo</h3>
+          <p>อยากเข้าถึงร้านอิสระที่โฆษณาทั่วไปไปไม่ถึง เราจึงใช้ทั้งบทความ บูธในงาน และมื้อ #ลงแขก ในต่างจังหวัด</p>
+          <dl>{pepsi.map(([v, l]) => <div><dt>{l}</dt><dd>{v}</dd></div>)}</dl>
+          <span class="more">อ่านเคสนี้ ↗</span>
         </div>
-        <ul>
-          <li>มีป้ายกำกับทุกเจ้าที่สนับสนุน</li>
-          <li>ซื้ออันดับหรือคำแนะนำไม่ได้</li>
-          <li>เกณฑ์การเลือก กองบรรณาธิการเขียนเอง</li>
-        </ul>
-      </div>
-
-      {/* ECOSYSTEM */}
-      <h2 class="h2">ทุกช่องทางในระบบ Penguin X</h2>
-      <p class="sub">Torpenguin เป็นส่วนหนึ่งของ Penguin X แบรนด์ของทุกคนจึงต่อยอดจากบทความไปถึงคลิป คอมมูนิตี้ และอีเวนต์ได้ในที่เดียว</p>
-      <div class="grid grid-5">
-        {ecosystem.map((e) => (
-          <div class="eco">
-            <h3>{e.t}</h3>
-            <p>{e.d}</p>
-          </div>
+      </a>
+      <div class="cases">
+        {cases.map((c) => (
+          <a href={c.href} target="_blank" rel="noopener">
+            <img src={`/partner/${c.img}.webp`} alt={`งานของ ${c.name}`} width="900" height="600" loading="lazy" />
+            <h3>{c.name}</h3>
+            <p>{c.d}</p>
+            {c.r && <p class="res"><b>{c.r}</b> {c.rl}</p>}
+          </a>
         ))}
       </div>
+    </section>
 
-      {/* TRANSPARENCY */}
-      <div class="note">
-        <h2>โปร่งใสกับคนอ่าน</h2>
-        <p>เนื้อหาที่แบรนด์สนับสนุนมีป้าย Sponsored ชัดเจนทุกชิ้น เราเล่าแบบที่คนทำร้านได้ประโยชน์จริง และไม่เขียนเกินจริง เพราะความเชื่อใจของคนอ่านคือสิ่งที่ทำให้เนื้อหาของแบรนด์ได้ผล <a href="/editorial-policy">อ่านนโยบายเนื้อหาและการสนับสนุน</a></p>
-      </div>
-
-      {/* HOW IT WORKS */}
-      <h2 class="h2">เริ่มต้นยังไง</h2>
-      <ol class="steps">
-        {steps.map((s) => (
-          <li class="step">
-            <span class="step-n">{s.n}</span>
-            <div>
-              <h3>{s.t}</h3>
-              <p>{s.d}</p>
-            </div>
-          </li>
+    <section class="blk">
+      <h2>What we do</h2>
+      <div class="svc">
+        {services.map((s) => (
+          <article>
+            <img src={`/partner/${s.img}.webp`} alt="" width="900" height="600" loading="lazy" />
+            <h3>{s.t}</h3>
+            <p>{s.d}</p>
+            <p class="who">เหมาะกับ{s.w}</p>
+          </article>
         ))}
-      </ol>
+      </div>
+    </section>
+  </div>
 
-      {/* CTA */}
-      <div class="cta">
-        <h2>คุยกับทีมของเรา</h2>
-        <p>ส่งข้อมูลเหล่านี้มาที่ <a href={mailto}>{PARTNER_EMAIL}</a> เราจะเสนอแนวทางและแพ็กเกจกลับไป</p>
-        <ol>
-          {brief.map((b) => <li>{b}</li>)}
-        </ol>
-        <a class="pbtn" href={mailto}>ส่งอีเมลถึงทีม Partnership</a>
+  <section class="ev">
+    <div class="container">
+      <h2>Our events</h2>
+      <p class="sub">งานที่เราจัดเอง แบรนด์ออกบูธ ขึ้นเวที หรือจัดเวิร์กช็อปได้</p>
+      <div class="ev-row">
+        {events.map((e) => (
+          <figure>
+            <img src={`/partner/${e.img}.webp`} alt={`บรรยากาศงาน ${e.t}`} width="800" height="1000" loading="lazy" />
+            <figcaption><b>{e.t}</b>{e.d}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <section class="blk comm">
+      <img src="/partner/longkhaek.webp" alt="เจ้าของร้านถ่ายรูปรวมในมื้อ #ลงแขก" width="1400" height="788" loading="lazy" />
+      <div>
+        <h2>#ลงแขก กินข้าวร้านเพื่อน</h2>
+        <p>มื้อค่ำที่เจ้าของร้านในย่านเดียวกันมานั่งคุยกัน จากคู่แข่งกลายเป็นเพื่อน แบรนด์ร่วมเป็นเจ้าภาพได้</p>
+        <dl><div><dt>ครั้งที่จัดแล้ว</dt><dd>102</dd></div><div><dt>จังหวัด</dt><dd>52</dd></div></dl>
+      </div>
+    </section>
+
+    <section class="blk faq">
+      <h2>คำถามที่แบรนด์ถามบ่อย</h2>
+      <div>
+        {faqs.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+        <p class="pol"><a href="/editorial-policy">อ่านนโยบายเนื้อหาและการสนับสนุน</a></p>
+      </div>
+    </section>
+  </div>
+
+  <section class="cta">
+    <div class="container">
+      <div>
+        <h2>เล่าโจทย์ให้เราฟัง</h2>
+        <a class="mail" href={mailto}>{PARTNER_EMAIL}</a>
+        <p>อยากคุยกับต่อเพนกวินโดยตรง <a href={`mailto:${TOR_EMAIL}`}>{TOR_EMAIL}</a></p>
+      </div>
+      <div>
+        <p class="cta-h">บอกเรา 4 เรื่องนี้ จะได้เสนอตรงโจทย์</p>
+        <ol>{brief.map((b) => <li>{b}</li>)}</ol>
       </div>
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  .page { padding: 28px 0 80px; }
-  .eyebrow {
-    font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em;
-    text-transform: uppercase; color: var(--ink-soft); margin: 18px 0 10px;
-  }
-  .page-h1 {
-    font-family: var(--font-heading);
-    font-size: clamp(30px, 5vw, 48px);
-    font-weight: 800;
-    line-height: 1.3;
-    color: var(--ink);
-    margin: 0 0 16px;
-    max-width: 860px;
-  }
-  .lead { font-size: 19px; line-height: 1.8; color: var(--ink-soft); max-width: 760px; margin-bottom: 26px; }
-  .pbtn {
-    display: inline-block;
-    font-family: var(--font-sans); font-size: 16px; font-weight: 700;
-    color: var(--on-accent); background: var(--accent);
-    padding: 13px 24px; border-radius: 999px;
-    text-decoration: none; border-bottom: none;
-  }
-  .pbtn:hover { background: var(--accent-deep); }
+  h2, h3 { font-family: var(--font-heading); color: var(--ink); }
+  h2 { font-size: clamp(26px, 3.4vw, 36px); font-weight: 700; line-height: 1.3; margin: 0 0 8px; }
+  h3 { font-size: 20px; font-weight: 700; line-height: 1.35; margin: 14px 0 4px; }
+  img { display: block; width: 100%; height: auto; }
+  a { border-bottom: none; }
+  dl { margin: 0; }
+  dl > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+  dd { margin: 0; font-family: var(--font-heading); font-weight: 700; line-height: 1.15; }
+  .sub { font-size: 17px; line-height: 1.7; color: var(--ink-soft); margin: 0 0 24px; }
+  .blk { margin-top: 72px; }
 
-  .stats {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
-    margin-top: 48px; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--hairline);
-  }
-  .stat { padding: 24px 20px 22px 0; }
-  .stat + .stat { padding-left: 20px; border-left: 1px solid var(--hairline); }
-  .stat-value {
-    font-family: var(--font-sans); font-size: clamp(28px, 4vw, 40px); font-weight: 800;
-    color: var(--ink); line-height: 1.1; margin-bottom: 8px;
-  }
-  .stat-label { font-size: 15px; line-height: 1.5; color: var(--ink-soft); }
-  .asof { font-size: 13px; color: var(--ink-faint); margin-top: 10px; }
+  .hero { position: relative; background: #0a0a0a; overflow: hidden; }
+  .hero img { position: absolute; inset: 0; height: 100%; object-fit: cover; }
+  .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.88), rgba(0,0,0,.45) 60%, rgba(0,0,0,.2)); }
+  .hero-in { position: relative; z-index: 1; min-height: min(620px, 76vh); display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; padding-top: 120px; padding-bottom: 48px; }
+  .hero h1 { font-family: var(--font-heading); font-size: clamp(34px, 5.6vw, 64px); font-weight: 700; line-height: 1.22; letter-spacing: -0.01em; color: #fff; margin: 0 0 12px; }
+  .hero h1 span { display: inline-block; }
+  .hero p { font-size: clamp(17px, 1.8vw, 20px); line-height: 1.7; color: #fff; max-width: 620px; margin: 0 0 24px; }
+  .btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; background: var(--accent); color: #0a0a0a; font-family: var(--font-heading); font-size: 17px; font-weight: 700; letter-spacing: 0; text-decoration: none; }
+  .btn:hover { background: #fff; color: #0a0a0a; }
 
-  .h2 {
-    font-family: var(--font-heading); font-size: clamp(24px, 3vw, 30px); font-weight: 800;
-    color: var(--ink); margin: 64px 0 12px;
-  }
-  .sub { font-size: 17px; line-height: 1.75; color: var(--ink-soft); max-width: 760px; margin-bottom: 24px; }
-  .grid { display: grid; gap: 20px; margin-top: 20px; }
-  .grid-3 { grid-template-columns: repeat(3, 1fr); }
-  .grid-5 { grid-template-columns: repeat(5, 1fr); }
-  .card { padding: 24px; background: var(--paper-soft); border-radius: 12px; }
-  .card h3 { font-family: var(--font-heading); font-size: 18px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
-  .card p { font-size: 15px; line-height: 1.7; color: var(--ink-soft); }
-  .pkg-goal {
-    font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.05em;
-    color: var(--ink-soft); margin-bottom: 6px;
-  }
-  .pkg ul { margin: 4px 0 14px; padding-left: 18px; font-size: 15px; line-height: 1.7; color: var(--ink); }
+  .stats { background: #0a0a0a; color: #fff; padding: 8px 0 24px; }
+  .stats dl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; border-top: 1px solid rgba(255,255,255,.3); padding-top: 26px; }
+  .stats dd { font-size: clamp(30px, 4vw, 46px); color: var(--accent); margin-bottom: 8px; }
+  .stats dt { font-size: 15px; line-height: 1.55; color: #fff; }
+  .stats p { font-size: 13px; color: rgba(255,255,255,.65); margin: 18px 0 0; }
 
-  .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
-  .pillar { padding: 26px 24px 28px; border: 1px solid var(--hairline-strong); border-radius: 14px; background: var(--paper); }
-  .pillar-tag {
-    display: inline-block; font-family: var(--font-sans); font-size: 13px; font-weight: 800;
-    color: var(--on-accent); background: var(--accent); padding: 5px 12px; border-radius: 6px; margin-bottom: 14px;
-  }
-  .pillar h3 { font-family: var(--font-heading); font-size: 20px; font-weight: 800; color: var(--ink); line-height: 1.4; margin-bottom: 12px; }
-  .pillar ul { margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8; color: var(--ink-soft); }
+  .logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: 26px 32px; align-items: center; }
+  .logos li { display: flex; align-items: center; justify-content: center; height: 56px; }
+  .logos img { width: auto; max-width: 100%; max-height: 52px; }
 
-  .steps { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .step { display: flex; gap: 14px; padding-top: 18px; border-top: 2px solid var(--ink); }
-  .step-n {
-    flex-shrink: 0; width: 34px; height: 34px; border-radius: 8px; background: var(--ink); color: #fff;
-    font-family: var(--font-sans); font-weight: 800; display: flex; align-items: center; justify-content: center;
-  }
-  .step h3 { font-family: var(--font-heading); font-size: 18px; font-weight: 800; color: var(--ink); margin-bottom: 4px; }
-  .step p { font-size: 15px; line-height: 1.7; color: var(--ink-soft); }
+  .lead-case { display: grid; grid-template-columns: 1.35fr 1fr; margin-top: 16px; background: var(--accent); color: var(--ink); text-decoration: none; }
+  .lead-case img { height: 100%; object-fit: cover; }
+  .lead-case-txt { padding: 32px; display: flex; flex-direction: column; }
+  .lead-case h3 { font-size: 30px; margin: 0 0 8px; }
+  .lead-case p { font-size: 16px; line-height: 1.75; margin: 0 0 22px; }
+  .lead-case dl { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px; margin-bottom: 22px; }
+  .lead-case dd { font-size: 36px; }
+  .lead-case dt { font-size: 14px; line-height: 1.5; }
+  .more { margin-top: auto; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 24px; margin-top: 28px; }
+  .cases a { color: var(--ink); text-decoration: none; }
+  .cases a:hover h3, .lead-case:hover .more { text-decoration: underline; text-decoration-thickness: 3px; }
+  .cases p, .svc p { font-size: 16px; line-height: 1.7; color: var(--ink-soft); margin: 0; }
+  .cases .res { color: var(--ink); margin-top: 6px; }
+  .res b { font-family: var(--font-heading); font-size: 28px; line-height: 1.2; }
 
-  .chips { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
-  .chips li {
-    font-size: 15px; font-weight: 600; color: var(--ink);
-    border: 1px solid var(--hairline-strong); border-radius: 999px; padding: 8px 16px;
-  }
+  .svc { display: grid; grid-template-columns: repeat(12, 1fr); gap: 40px 24px; margin-top: 16px; }
+  .svc article { grid-column: span 4; }
+  .svc article:nth-child(-n+4) { grid-column: span 6; }
+  .svc article:nth-child(-n+4) h3 { font-size: 24px; }
+  .svc article:nth-child(-n+4) img { aspect-ratio: 16 / 9; object-fit: cover; }
+  .svc .who { font-size: 14.5px; color: var(--ink-faint); margin-top: 4px; }
 
-  .eco { padding: 18px 0; border-top: 2px solid var(--ink); }
-  .eco h3 { font-family: var(--font-heading); font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
-  .eco p { font-size: 14px; line-height: 1.6; color: var(--ink-soft); }
+  .ev { margin-top: 80px; padding: 56px 0; background: #0a0a0a; }
+  .ev h2 { color: var(--accent); }
+  .ev .sub { color: #fff; }
+  .ev-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .ev figure { margin: 0; }
+  .ev figcaption { color: rgba(255,255,255,.8); font-size: 15px; line-height: 1.6; margin-top: 12px; }
+  .ev figcaption b { display: block; font-family: var(--font-heading); font-size: 18px; line-height: 1.35; color: #fff; margin-bottom: 2px; }
 
-  .sg {
-    display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px; align-items: center;
-    margin-top: 56px; padding: 28px; background: var(--ink); color: #fff; border-radius: 14px;
-  }
-  .sg h2 { font-family: var(--font-heading); font-size: 24px; font-weight: 800; color: #fff; margin-bottom: 10px; }
-  .sg p { font-size: 16px; line-height: 1.8; color: rgba(255,255,255,0.8); }
-  .sg .pkg-goal { color: var(--accent); }
-  .sg ul { margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.9; color: #fff; }
-  .note a { color: var(--ink); font-weight: 700; }
-  @media (max-width: 720px) { .sg { grid-template-columns: 1fr; gap: 16px; } }
-  .note { margin-top: 64px; padding: 28px; border: 1px solid var(--hairline-strong); border-radius: 14px; }
-  .note h2 { font-family: var(--font-heading); font-size: 22px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
-  .note p { font-size: 16px; line-height: 1.8; color: var(--ink-soft); max-width: 820px; }
+  .comm { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: center; }
+  .comm p { font-size: 17px; line-height: 1.8; color: var(--ink-soft); margin: 0 0 20px; }
+  .comm dl { display: flex; gap: 40px; }
+  .comm dd { font-size: 48px; }
+  .comm dt { font-size: 15px; color: var(--ink-soft); }
 
-  .cta { margin-top: 32px; padding: 32px; background: var(--accent-soft); border-radius: 14px; }
-  .cta h2 { font-family: var(--font-heading); font-size: 24px; font-weight: 700; color: var(--ink); margin-bottom: 10px; }
-  .cta p { font-size: 17px; line-height: 1.8; color: var(--ink-soft); }
-  .cta a:not(.pbtn) { color: var(--ink); font-weight: 700; }
-  .cta ol { margin: 14px 0 24px; padding-left: 22px; font-size: 16px; line-height: 1.9; color: var(--ink); }
-  .cta .pbtn { background: var(--ink); color: #fff; }
-  .cta .pbtn:hover { background: #2a2a2a; }
+  .faq { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; margin-bottom: 80px; }
+  .faq details { border-top: 1px solid var(--ink); }
+  .faq details:last-of-type { border-bottom: 1px solid var(--ink); }
+  .faq summary { font-family: var(--font-heading); font-size: 18px; font-weight: 700; line-height: 1.5; padding: 16px 0; cursor: pointer; color: var(--ink); }
+  .faq details p { font-size: 16px; line-height: 1.8; color: var(--ink-soft); margin: 0 0 18px; }
+  .pol { font-size: 15px; margin-top: 16px; }
+  .pol a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+  .cta { background: var(--accent); padding: 56px 0; color: var(--ink); }
+  .cta .container { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; }
+  .mail { display: inline-block; font-family: var(--font-heading); font-size: clamp(28px, 4.6vw, 52px); font-weight: 700; line-height: 1.25; color: var(--ink); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; margin: 4px 0 22px; }
+  .cta p, .cta ol { font-size: 16px; line-height: 1.8; margin: 0; color: var(--ink); }
+  .cta p a { color: var(--ink); font-weight: 700; text-decoration: underline; }
+  .cta .cta-h { font-weight: 700; margin-bottom: 6px; }
+  .cta ol { padding-left: 22px; }
 
   @media (max-width: 900px) {
-    .grid-5 { grid-template-columns: repeat(2, 1fr); }
-    .stats { grid-template-columns: repeat(2, 1fr); }
-    .stat:nth-child(3) { padding-left: 0; border-left: none; }
-    .stat:nth-child(n+3) { border-top: 1px solid var(--hairline); }
+    .logos { grid-template-columns: repeat(6, 1fr); }
+    .lead-case, .comm, .faq, .cta .container { grid-template-columns: 1fr; gap: 20px; }
+    .lead-case { gap: 0; }
+    .stats dl { grid-template-columns: 1fr 1fr; }
+    .faq { gap: 8px; }
   }
   @media (max-width: 720px) {
-    .grid-3, .pillars, .steps { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 480px) {
-    .stats, .grid-5 { grid-template-columns: 1fr; }
-    .stat + .stat { padding-left: 0; border-left: none; border-top: 1px solid var(--hairline); }
+    .blk { margin-top: 56px; }
+    .hero-in { min-height: 480px; padding-bottom: 32px; }
+    .logos { grid-template-columns: repeat(4, 1fr); gap: 18px 20px; }
+    .logos li { height: 44px; }
+    .logos img { max-height: 40px; }
+    .cases { grid-template-columns: 1fr; }
+    .svc { gap: 20px; }
+    .svc article { display: grid; grid-template-columns: 42% 1fr; column-gap: 14px; align-content: start; grid-template-rows: auto auto 1fr; }
+    .svc article img { grid-row: 1 / 4; }
+    .svc article h3, .svc article:nth-child(-n+4) h3 { font-size: 18px; margin-top: 0; }
+    .svc article img, .svc article:nth-child(-n+4) img { aspect-ratio: 1; object-fit: cover; }
+    .svc p { font-size: 15px; line-height: 1.6; }
+    .svc .who { font-size: 13.5px; }
+    .svc article, .svc article:nth-child(-n+4) { grid-column: 1 / -1; }
+    .ev-row { grid-template-columns: 1fr 1fr; gap: 24px 12px; }
+    .lead-case-txt { padding: 24px 20px; }
   }
 </style>

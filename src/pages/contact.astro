@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
-import { INSTAGRAM_URL, LINE_URL } from '../data/brand';
+import { INSTAGRAM_URL, LINE_URL, CONTACT_EMAIL, TOR_EMAIL } from '../data/brand';
 
 const crumbs = [
   { name: 'หน้าแรก', href: '/' },
@@ -9,9 +9,8 @@ const crumbs = [
 ];
 
 const items = [
-  { label: 'เรื่องทั่วไป', value: 'hello@torpenguin.com', note: 'ทักทาย เสนอเรื่องที่อยากให้เราเล่า หรือมีอะไรอยากบอก' },
-  { label: 'ร่วมงาน / โฆษณา', value: 'partner@torpenguin.com', note: 'Sponsored content และแคมเปญร่วมกับแบรนด์' },
-  { label: 'แจ้งข้อมูลผิดพลาด', value: 'editor@torpenguin.com', note: 'เจอข้อมูลที่คลาดเคลื่อน บอกเราได้เลย เราแก้และบันทึกการแก้ไว้เสมอ' },
+  { label: 'เรื่องทั่วไป / ติดต่อโฆษณา', value: CONTACT_EMAIL, note: 'เสนอเรื่องที่อยากให้เราเล่า ลงโฆษณา ร่วมงานกับแบรนด์ หรือแจ้งข้อมูลที่คลาดเคลื่อน' },
+  { label: 'พูดคุยกับต่อเพนกวิน', value: TOR_EMAIL, note: 'ชวนต่อไปบรรยาย ให้สัมภาษณ์ หรือคุยเรื่องธุรกิจร้านอาหาร' },
 ];
 
 const YOUTUBE = 'https://www.youtube.com/@torpenguin';
@@ -56,7 +55,7 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   .lead { font-size: 18px; color: var(--ink-soft); margin-bottom: 36px; }
   .contact-list { list-style: none; margin: 0; padding: 0; }
   .contact-list li { padding: 22px 0; border-bottom: 1px solid var(--hairline); }
-  .c-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 8px; }
+  .c-label { font-size: 15px; font-weight: 600; color: var(--ink-soft); margin-bottom: 8px; }
   .c-value { font-family: var(--font-sans); font-size: 20px; font-weight: 700; color: var(--ink); text-decoration: none; border-bottom: none; }
   .c-value:hover { color: var(--accent-ink); }
   .c-note { font-size: 15px; line-height: 1.7; color: var(--ink-soft); margin-top: 6px; }

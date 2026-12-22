@@ -36,7 +36,10 @@ export const YOUTUBE_URL = 'https://www.youtube.com/@torpenguin';
 export const FACEBOOK_URL = 'https://www.facebook.com/torpenguin';
 export const INSTAGRAM_URL = 'https://www.instagram.com/torpenguin.tor';
 export const LINE_URL = 'https://line.me/R/ti/p/@torpenguin';
-export const PARTNER_EMAIL = 'partner@torpenguin.com';
+// Mailboxes the team really reads.
+export const CONTACT_EMAIL = 'info@penguinx.co';
+export const TOR_EMAIL = 'tor@penguinx.co';
+export const PARTNER_EMAIL = CONTACT_EMAIL;
 
 // Newsletter signups are stored in the Supabase project "torpenguin"
 // (table public.newsletter_subscribers). The publishable key can only INSERT
