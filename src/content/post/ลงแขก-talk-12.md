@@ -1,6 +1,6 @@
 ---
 title: "ลงแขก Talk 12 & ลงแขก 40 มาแล้ว เจอกัน 31 มี.ค. นี้"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์"]
 excerpt: "ลงแขก Talk 12 & ลงแขก 40 ม"
 author: torpenguin
@@ -14,14 +14,14 @@ image: "/imported/img-e16d7e92550040e1.jpg"
 <p>มาเจอกันเถอะครับอยากคุยด้วย!</p>
 <p>ครั้งนี้มาพบกันที่ ร้านเส่ย สาขาเอเชียทีค มาได้หมดทั้งทุกธุรกิจเล็กและใหญ่ ไม่ได้ทำธุรกิจอะไรเลยก็มาร่วมได้ พบกับ</p>
 <p>ต่อเพนกวิน &#8211; ธนพงศ์ วงศ์ชินศรี เจ้าของเพจ Torpenguin<br />พี่ธามม์ &#8211; ธามม์ ประวัติตรี&#8221; เจ้าของร้านปลาร้าเด้อ และ Pad Thai World</p>
-<p>ลงทะเบียนได้เลยที่ ???? <a href="https://forms.gle/DZcN1X783Gd9oG5G8" target="_blank" rel="noopener">https://forms.gle/DZcN1X783Gd9oG5G8</a></p>
+<p>ลงทะเบียนได้เลยที่ <a href="https://forms.gle/DZcN1X783Gd9oG5G8" target="_blank" rel="noopener">https://forms.gle/DZcN1X783Gd9oG5G8</a></p>
 
-<p>???? วันที่ 31 มี.ค. 2568<br />
+<p>วันที่ 31 มี.ค. 2568<br />
 ⏰ เวลา 16.00 &#8211; 21.00 น.<br />
-???? สถานที่ ร้านเส่ย Soei Restaurant @Asiatique<br />
+ สถานที่ ร้านเส่ย Soei Restaurant @Asiatique<br />
 Map : https://maps.app.goo.gl/eeNMvYghgGySWZVf6</p>
 
-<p>???? และหลังจบงานสัมมนามาจอยกันต่อได้กับงาน ‘ลงแขกกินข้าวร้านเพื่อน’ งานรวมตัวผู้ประกอบการกิจกรรมพูดคุยสังสรรค์และแลกเปลี่ยนประสบการณ์กันในเหล่า Community ของผู้ประกอบการ (งานนี้ใครที่ไม่ได้มีธุรกิจก็สามารถมาเข้าร่วมได้นะ)</p>
+<p>และหลังจบงานสัมมนามาจอยกันต่อได้กับงาน ‘ลงแขกกินข้าวร้านเพื่อน’ งานรวมตัวผู้ประกอบการกิจกรรมพูดคุยสังสรรค์และแลกเปลี่ยนประสบการณ์กันในเหล่า Community ของผู้ประกอบการ (งานนี้ใครที่ไม่ได้มีธุรกิจก็สามารถมาเข้าร่วมได้นะ)</p>
 
 <p><em><strong><span>โดยงานนี้จะมีค่าเข้าร่วมงาน (รวมค่าอาหารและน้ำดื่มแล้ว) * ค่าเข้างาน 600 บาท (รวมค่าอาหารและน้ำดื่ม)</span></strong></em></p>
 <p><strong>* งาน &#8220;ลงแขก Talk 12 และ ลงแขก 40&#8221; ขออนุญาตสงวนสิทธิ์ให้</strong></p>
@@ -34,13 +34,13 @@ Map : https://maps.app.goo.gl/eeNMvYghgGySWZVf6</p>
 
 <p><img loading="lazy" decoding="async" src="/imported/img-7f5dd372dbcb4cf1.jpg" alt="ลงแขก Talk 12" width="960" height="960" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-7f5dd372dbcb4cf1.jpg 960w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-681x681.jpg 681w" sizes="(max-width: 960px) 100vw, 960px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? ข่าวอื่น ๆ ที่น่าสนใจ</strong></b></p>
+<p><b><strong>ข่าวอื่น ๆ ที่น่าสนใจ</strong></b></p>
 <ul>
 <li><a href="https://torpenguin.com/luckin-coffee-%e0%b8%8a%e0%b8%99%e0%b8%b0%e0%b8%84%e0%b8%94%e0%b8%b5/">Luckin Coffee ชนะคดี เครื่องหมายการค้าในไทยแล้ว</a></li>
 <li><a href="https://torpenguin.com/torpenguin-openhouse/">Torpenguin จัดงาน Openhouse สัมมนาอัปเดตเทรนด์ร้านอาหาร 2025 และเปิดตัว Restaurant Business Ecosystem เครือข่ายเชื่อมโยงทุกธุรกิจในอุตสาหกรรมอาหารให้เติบโตไปด้วยกัน</a></li>

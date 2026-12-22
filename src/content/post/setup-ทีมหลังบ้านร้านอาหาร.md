@@ -1,6 +1,6 @@
 ---
 title: "Setup ทีมหลังบ้านร้านอาหาร แบบ Step by step สำหรับเจ้าของร้านอาหาร"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "Setup ทีมหลังบ้านร้านอาหาร แบบ"
 author: torpenguin

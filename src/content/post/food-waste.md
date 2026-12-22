@@ -1,6 +1,6 @@
 ---
 title: "สร้างเมนูใหม่กำไรเข้าร้าน ด้วยไอเดีย จัดการ Food Waste สไตล์ตะวันตก"
-category: how-to
+category: cost-profit
 tags: ["systems", "การจัดการ", "Food Waste", "Torpenguin", "การจัดการร้านอาหาร", "จัดการ Food Waste สไตล์ตะวันตก", "ร้านอาหาร"]
 excerpt: "ว่าด้วยเรื่องของการ จัดการ Foo []"
 author: torpenguin
@@ -30,12 +30,12 @@ image: "/imported/img-ee88a0997a04b332.jpg"
 <strong>ผักหรือผลไม้ที่สุกมาก</strong> : เป็นวัตถุดิบที่เหมาะจะทำชัทนีย์ที่สุด ช่วยให้เก็บไว้ได้นาน<br />
 <strong>ผักดอง</strong> : ผักหรือผลไม้ดองเป็นส่วนผสมที่ดีเยี่ยมสำหรับค็อกเทล ใส่ในแซนวิชหรือเป็นของว่าง</p>
 <p>ต่อไปก็ลองสังเกตร้านของคุณดูว่า มีวัตถุดิบอะไรที่มักจะเหลือทิ้งอยู่เป็นประจำ แล้วนำมันมาสร้างสรรค์เมนูใหม่ ๆ ไม่แน่นะอาจจะถูกใจลูกค้า หรือได้ลูกค้าใหม่ แถมยังช่วย จัดการ Food Waste ไปได้ในตัว และมีเงินเข้าร้านเพิ่มขึ้นอีกด้วย</p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8%e0%b8%94%e0%b8%b4%e0%b8%9a%e0%b8%aa%e0%b8%b9%e0%b8%87/" target="_blank" rel="noopener">ต้นทุนวัตถุดิบสูง ปัญหาใหญ่เจ้าของร้านอาหาร หาทางออกอย่างไร ให้ลูกค้าไม่หนี</a><br />
 <a href="https://torpenguin.com/%e0%b8%aa%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%87%e0%b8%a2%e0%b8%ad%e0%b8%94%e0%b8%82%e0%b8%b2%e0%b8%a2/" target="_blank" rel="noopener">มีครบมั้ย? 4 ปัจจัยหลักที่ทำให้คุณ สร้างยอดขาย แบบฉบับเร่งด่วนได้</a><br />
 <a href="https://torpenguin.com/sushiro/" target="_blank" rel="noopener">คิดแบบ Sushiro ร้านซูชิสายพานที่ใช้ทุกอย่างในร้านเก็บข้อมูลลูกค้า ยันทำคอนเทนต์</a><br />

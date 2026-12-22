@@ -1,6 +1,6 @@
 ---
 title: "Cash Flow เหลือน้อย แบบไม่รู้สาเหตุ ให้ไปหาจาก 5 จุดนี้ ยังไงก็ได้คำตอบ"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี", "Cash Flow", "Torpenguin", "การเงินร้านอาหาร", "ต่อเพนกวิน", "ปัญหาการเงินร้านอาหาร"]
 excerpt: "Cash Flow เหลือน้อย แบบไม่รู้ส"
 author: torpenguin
@@ -30,17 +30,17 @@ image: "/imported/img-2f43a8cb3af008df.png"
 <p>การบริหารเงินทุนหมุนเวียน จำเป็นต้องใส่ใจให้มากดูแลให้ดี อย่าให้เงินขาด เพราะจะทำให้บริษัทเราขาดความน่าเชื่อถือ ควรหมั่นตรวจสอบอยู่เสมอ<!-- notionvc: aad4f385-655e-45f7-b826-f76468df0ed0 --></p>
 <p>Cash Flow เหลือน้อย ปัญหาเงินสดไม่พอ ก็เหมือนปัญหาอื่น คือเกิดขึ้นได้ก็แก้ไขได้ ขอให้หาสาเหตุที่แท้จริงให้ได้ก่อนเป็นอย่างแรก จะได้รู้ว่าทำอะไรต่อไป ที่เห็นธุรกิจพังกันมากมายก็เพราะไม่ยอมหาสาเหตุที่แท้จริงเองทั้งนั้น<!-- notionvc: fa07e932-df51-402b-a038-ed6e96b31f62 --></p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 <p>Source: หนังสือวิชาธุรกิจ ที่ชีวิตจริงเป็นคนสอน สนใจสั่งซื้อหนังสือ ได้ที่ <a href="https://bit.ly/3t2MAWZ" target="_blank" rel="noopener">https://bit.ly/3t2MAWZ</a><!-- notionvc: d16571a8-181b-4d7a-b99c-f959dfac7732 --></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%9b%e0%b8%b1%e0%b8%8d%e0%b8%ab%e0%b8%b2%e0%b9%80%e0%b8%a3%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%80%e0%b8%87%e0%b8%b4%e0%b8%99%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99/">Check-List ปัญหาเรื่องการเงินที่เจ้าของร้านอาหารมักลืมคิด</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b9%81%e0%b8%9d%e0%b8%87%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">ต้นทุนแฝงร้านอาหาร ภัยเงียบที่ทำให้ร้านเราเจ๊งได้</a></li>

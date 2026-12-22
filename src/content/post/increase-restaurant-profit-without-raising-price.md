@@ -1,6 +1,6 @@
 ---
 title: "3 วิธีเพิ่มกำไรร้านอาหาร โดยไม่ต้องเพิ่มราคาขาย"
-category: how-to
+category: cost-profit
 tags: ["systems", "cost", "การจัดการ", "การเงินการบัญชี"]
 excerpt: "3 วิธีเพิ่มกำไรร้านอาหาร โดยไม"
 author: torpenguin

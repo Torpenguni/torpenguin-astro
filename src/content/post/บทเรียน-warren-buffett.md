@@ -1,6 +1,6 @@
 ---
 title: "บทเรียน Warren Buffett ที่คนทำธุรกิจควรอ่าน"
-category: feasibility
+category: mindset
 tags: ["เปิดร้านอาหาร", "แนวคิด"]
 excerpt: "บทเรียน Warren Buffett ที่คนทำ"
 author: torpenguin
@@ -40,12 +40,12 @@ image: "/imported/img-4551a3cea61480b3.jpg"
 
 <p>หวังว่า บทเรียน Warren Buffett นี้จะทำให้เรามองการลงทุนและการทำธุรกิจอย่างรอบครอบมากขึ้นนะครับ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/%e0%b8%81%e0%b9%88%e0%b8%ad%e0%b8%99%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">7 เรื่องต้องรู้ ก่อนเปิดร้านอาหาร เป็นของตัวเอง</a><br />
 <a href="https://torpenguin.com/value-proposition/">ร้านจะอยู่นานได้ ต้องมี Value Proposition</a><br />
 <a href="https://torpenguin.com/%e0%b8%a1%e0%b8%b5%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%80%e0%b8%9b%e0%b9%87%e0%b8%99%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b8%95%e0%b8%b1%e0%b8%a7%e0%b9%80%e0%b8%ad%e0%b8%87-%e0%b8%84/">6 เหตุผลดี ๆ ที่คุณควร มีธุรกิจเป็นของตัวเอง</a><br />

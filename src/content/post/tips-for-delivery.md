@@ -1,6 +1,6 @@
 ---
 title: "เทคนิคการทำเดลิเวอรี่ โดนหัก GP ยังไงให้มีกำไร"
-category: how-to
+category: cost-profit
 tags: ["systems", "การจัดการ", "เดลิเวอรี"]
 excerpt: "เทคนิคการทำเดลิเวอรี่ โดนหัก G"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "‘Hunt The Treasure' กลยุทธ์แบบการเล่นเกม ที่ช่วยให้ลูกค้าสนุกและอยู่กับแบรนด์นานยิ่งขึ้น"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Gamification", "Hunt The Treasure", "Marketing", "Torpenguin", "ต่อเพนกวิน", "เทคนิคร้านอาหาร"]
 excerpt: "‘Hunt The Treasure&#8217 []"
 author: torpenguin
@@ -23,15 +23,15 @@ image: "/imported/img-622cc81c1cc93ff5.png"
 
 <p>source: หนังสือ AUTOMATION MARKETING การตลาดอัตโนมัติ<!-- notionvc: 8685772e-1c80-4995-99bf-107398296129 --></p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b9%e0%b8%95%e0%b8%a3%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b9%82%e0%b8%95%e0%b8%9e%e0%b8%b1%e0%b8%99%e0%b8%a5%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%89%e0%b8%9a%e0%b8%b1%e0%b8%9a-after-you/">สูตรลับโตพันล้านฉบับ After You 5 สิ่งที่ให้ After You กลายเป็นร้านขนมที่มีนามสกุลมหาชนอย่างทุกวันนี้</a></li>
 <li><a href="https://torpenguin.com/cute-marketing/">‘ความน่ารัก’ มักทำให้เราหวั่นไหว รู้จัก Cute Marketing กลยุทธ์การตลาดที่จู่โจมหัวใจลูกค้าด้วย ‘ความน่ารัก’</a></li>

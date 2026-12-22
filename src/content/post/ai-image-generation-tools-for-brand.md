@@ -1,6 +1,6 @@
 ---
 title: "AI เจนภาพสำหรับแบรนด์ เปิด 7 เครื่องมือ AI สายภาพ ที่ไม่ใช่แค่ ChatGPT"
-category: how-to
+category: marketing
 tags: ["marketing", "systems", "การตลาด", "เทคโนโลยีร้านอาหาร", "AI ทำคอนเทนต์ภาพ", "AI ทำภาพโฆษณา", "AI สร้างภาพสินค้า", "AI สำหรับเจ้าของร้านอาหาร", "AI แก้ไขภาพสินค้า", "เครื่องมือ AI สายภาพ"]
 excerpt: "AI เจนภาพสำหรับแบรนด์ เปิด 7 เ"
 author: torpenguin
@@ -173,7 +173,7 @@ image: "/imported/img-1482b1f50a048e47.webp"
 
 
 <p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

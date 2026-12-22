@@ -1,6 +1,6 @@
 ---
 title: "Lonely Marketing การตลาดที่เน้นกลุ่มคนขี้เหงา ที่จะเป็นกำลังซื้อหลักในอนาคต"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การตลาดร้านอาหาร", "Lonely Marketing", "Marketing"]
 excerpt: "Lonely Marketing การตลาดคนขี้เ"
 author: torpenguin
@@ -23,17 +23,17 @@ image: "/imported/img-364c2ec1935ba835.jpg"
 <p><span><em><strong>Lonely Marketing สำหรับร้านอาหาร</strong></em></span></p>
 <p>สำหรับการสร้างกลยุทธ์เพื่อจับกลุ่มคนเหงา เราจะเป็นต้องพิจารณาตั้งแต่ตัวคอนเทนต์ของเราที่โปรโมทอยู่บนออนไลน์ เมนูอาหาร การจัดเชตอาหารต้องมีเซตที่เหมาะกับการมาทานคนเดียว ไปจนถึงการจัดที่นั่ง ต้องมีที่นั่งสำหรับนั่งทานคนเดียวได้อย่างไม่เคอะเขิน เหล่านี้เป็นต้น</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><b>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </b></p>
 <p><a title="เทรนด์ Marketing Content 2024 ปีนี้ธุรกิจเล่นท่าไหนได้บ้างในปีนี้?" href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b8%84%e0%b8%ad%e0%b8%99%e0%b9%80%e0%b8%97%e0%b8%99%e0%b8%95%e0%b9%8c%e0%b8%a2%e0%b8%b1%e0%b8%87%e0%b9%84%e0%b8%87%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%82%e0%b8%b2%e0%b8%a2%e0%b8%82/" rel="bookmark">เทรนด์ Marketing Content 2024 ปีนี้ธุรกิจเล่นท่าไหนได้บ้างในปีนี้?</a><br />
 <a href="https://torpenguin.com/local-store-marketing/">Local Store Marketing เทคนิคเข้าถึงลูกค้าด้วยการสำรวจพฤติกรรม</a><br />
-<b></b><a href="https://torpenguin.com/scent-marketing/">Scent Marketing กลยุทธ์ใช้ ‘กลิ่น’ ที่ช่วยกระตุ้นยอดขายได้</a><br />
-<b></b><a href="https://torpenguin.com/%e0%b9%80%e0%b8%84%e0%b8%a5%e0%b9%87%e0%b8%94%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%97%e0%b8%b3%e0%b9%81%e0%b8%9a%e0%b8%a3%e0%b8%99%e0%b8%94%e0%b9%8c/">เคล็ดลับการทำแบรนด์ ด้วยการเล่นกับอารมณ์ลูกค้า</a><br />
+<a href="https://torpenguin.com/scent-marketing/">Scent Marketing กลยุทธ์ใช้ ‘กลิ่น’ ที่ช่วยกระตุ้นยอดขายได้</a><br />
+<a href="https://torpenguin.com/%e0%b9%80%e0%b8%84%e0%b8%a5%e0%b9%87%e0%b8%94%e0%b8%a5%e0%b8%b1%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%97%e0%b8%b3%e0%b9%81%e0%b8%9a%e0%b8%a3%e0%b8%99%e0%b8%94%e0%b9%8c/">เคล็ดลับการทำแบรนด์ ด้วยการเล่นกับอารมณ์ลูกค้า</a><br />
 <a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b5%e0%b9%81%e0%b8%ab%e0%b9%88%e0%b8%87%e0%b8%9b%e0%b8%b5-2024/">สีแห่งปี 2024 จาก Pantone ‘สี Peach Fuzz’ ผู้ประกอบการใช้ประโยชน์อะไรได้บ้าง</a><br />
 <a href="https://torpenguin.com/apple-model/">Apple Model สูตรลับเบื้องหลังงานบริการลูกค้า แบบ Apple</a><br />
 <a href="https://torpenguin.com/%e0%b8%ab%e0%b8%b2-customer-insight/">หา Customer Insight เขาหากันยังไง?</a></p>

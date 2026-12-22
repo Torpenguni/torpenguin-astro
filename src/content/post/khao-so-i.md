@@ -1,13 +1,15 @@
 ---
 title: |-
   เคล็ดลับฉบับ Khao-Sō-i ร้านข้าวซอยเมืองเชียงใหม่ที่อยากยกระดับของกิ๋นคนเมืองให้ลือเลื่องไประดับโลก
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: |-
   Khao-Sō-i ร้านข้าวซอยเมืองเชีย
 author: torpenguin
 publishedAt: 2022-08-01T09:12:14
 updatedAt: 2026-02-26T15:17:12
+image: "/imported/img-9741e162a8f41b41.webp"
 ---
 
 <p><strong>Khao-Sō-i ร้านข้าวซอยเมืองเชียงใหม่ที่อยากยกระดับของกิ๋นคนเมืองให้ลือเลื่องไประดับโลก</strong></p>
@@ -36,13 +38,13 @@ updatedAt: 2026-02-26T15:17:12
 </span><b><br />
 “ความซื่อสัตย์สำคัญมาก นอกจากลูกค้าแล้ว ต้องซื่อสัตย์กับตัวเองด้วยว่าในความตั้งใจที่เราใส่ไป ต้องรู้ว่ามันเพียงพอแล้วจริงๆ นะ กับราคาที่เราจะใส่ ในโลกนี้ไม่มีของถูกหรือแพงครับ มีแค่ของสมราคากับไม่สมราคา และผมเชื่อว่าอาหารของผม เซอร์วิสของผม เป็นของที่สมราคา”</b><span> เจ้าของร้านข้าวซอยที่กลายเป็นจุดเช็กอินสุดฮิตในเชียงใหม่ในตอนนี้ฝากทิ้งท้าย</span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%81%e0%b8%b2%e0%b8%99%e0%b9%80%e0%b8%a7%e0%b8%a5%e0%b8%b2/">กานเวลา คราฟต์ช็อกโกแลตเชียงใหม่ ผลผลิตของเกษตรกรไทย ไปไกลถึงระดับโลก</a></li>
 <li><a href="https://torpenguin.com/baan-ar-jor/" target="_blank" rel="noopener">บ้านอาจ้อ ร้าน MICHELIN ที่ไม่ได้มีดีแค่อาหาร แต่ดีต่อชุมชน</a></li>

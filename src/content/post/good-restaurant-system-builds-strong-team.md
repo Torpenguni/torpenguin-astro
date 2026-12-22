@@ -1,6 +1,6 @@
 ---
 title: "ระบบร้านอาหารที่ดี คือหัวใจของทีมเก่งในองค์กร"
-category: how-to
+category: operations
 tags: ["systems", "team", "การจัดการ", "การจัดการพนักงาน"]
 excerpt: "ระบบร้านอาหารที่ดี คือหัวใจของ"
 author: torpenguin
@@ -89,7 +89,7 @@ image: "/imported/img-c6a997cec0771dbd.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

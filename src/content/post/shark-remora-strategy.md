@@ -1,6 +1,6 @@
 ---
 title: "กลยุทธ์เหาฉลาม: ถ้าเอาชนะไม่ได้ ก็ร่วมมือกันซะเลย เพื่อโตไปกับธุรกิจใหญ่"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การหาลูกค้า", "การเติบโตทางธุรกิจ", "ขยายฐานลูกค้า", "ธุรกิจร้านอาหาร", "พาร์ทเนอร์ธุรกิจ", "ร่วมมือกับคู่แข่ง"]
 excerpt: "ถ้าเอาชนะไม่ได้ ก็ร่วมมือกันซะ"
 author: torpenguin
@@ -78,7 +78,7 @@ image: "/imported/img-c75d97a878527c6a.webp"
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

@@ -1,6 +1,6 @@
 ---
 title: "Working Capital ร้านอาหาร เงินก้อนที่ร้านอาหารเปิดใหม่ขาดไม่ได้มากที่สุด"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร"]
 excerpt: "Working Capital ร้านอาหาร เงิน"
 author: torpenguin
@@ -147,7 +147,7 @@ image: "/imported/img-679bf6988b00021e.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

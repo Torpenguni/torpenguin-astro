@@ -1,13 +1,15 @@
 ---
 title: |-
   ร้าน Sukhumvit Street Coffee ลาเต้อาร์ตข้างถนน
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: |-
   ธุรกิจร้านอาหารประเภทเครื่องดื
 author: torpenguin
 publishedAt: 2022-08-01T09:06:58
 updatedAt: 2026-02-26T15:16:02
+image: "/imported/img-bebb2622dd94cb9c.webp"
 ---
 
 <p><span>ธุรกิจร้านอาหารประเภทเครื่องดื่ม อย่างร้านกาแฟ เป็นธุรกิจที่ใครหลายคนอยากทำ แต่การจะทำให้แตกต่าง และน่าสนใจก็ขึ้นอยู่กับเจ้าของธุรกิจเองด้วย ว่าจะทำอย่างไรให้มันน่าสนใจ ซึ่ง คุณแบงค์ &#8211; ศราวุธ หมั่นงาน เจ้าของ ร้าน Sukhumvit Street Coffee ร้านกาแฟข้างถนนแนวลาเต้อาร์ต ได้พิสูจน์เรื่องนี้ให้เราเห็นแล้ว</span></p>
@@ -24,12 +26,12 @@ updatedAt: 2026-02-26T15:16:02
 <p><span>จนกระทั่งไปเจอว่ามีการประกวดลาเต้อาร์ต คุณแบงค์เลยไปร่วมแข่งขันด้วย ความยากของการทำลาเต้อาร์ตในเวทีแข่งขันนั้นคือ มีโอกาสทำแค่ครั้งเดียวถ้าพลาดก็จบเลย คุณแบงค์จึงฝึกซ้อมอย่างหนักเวลาอยู่ที่ร้าน จนกระทั่งคว้าแชมป์ลาเต้อาร์ตมาเป็นของตัวเองได้ในที่สุด คุณแบงค์บอกว่า ถ้าอยากเก่งอะไรให้ลองไปลงแข่งดู เพราะมันจะเป็นการบังคับให้เรายิ่งฝึกมาขึ้น แล้วเราก็จะเก่งไปโดยปริยาย</span></p>
 <p><span>สิ่งที่คุณแบงค์อยากจะฝากถึงคนที่อยากเริ่มต้นทำธุรกิจร้านอาหารก์คือ ทำเลย อย่ามีข้ออ้างที่จะไม่ทำ และเลือกทำในสิ่งที่รัก เพราะเราจะสามารถอยู่กับมันได้นาน งานที่เรารักแม้มันจะมีปัญหาเราก็จะไม่ถอดใจและพร้อมที่จะแก้ไขให้มันดีขึ้นไปเรื่อย ๆ ซึ่งเป็นสิ่งสำคัญมาก ๆ สำหรับเจ้าของธุรกิจที่จะต้องอบู่กับธุรกิจของตัวเองให้ได้นานที่สุด </span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <ul>
 <li><a href="https://torpenguin.com/cafe-cococano/">Cafe Cococano ร้านกาแฟคิดต่าง โดดเด่นและมีจุดยืน จนลูกค้ากลับมาซื้อซ้ำ</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b9%80%e0%b8%95%e0%b9%89%e0%b8%b2%e0%b8%ab%e0%b8%b9%e0%b9%89%e0%b8%9b%e0%b8%b9%e0%b8%9b%e0%b8%a5%e0%b8%b2/" target="_blank" rel="noopener">น้ำเต้าหู้ปูปลา ร้านน้ำเต้าหู้แนวใหม่ ส่งมอบความสุขในความทรงจำแบบครบเครื่อง</a></li>

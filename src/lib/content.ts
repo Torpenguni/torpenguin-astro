@@ -8,6 +8,7 @@ export interface PostMeta {
   slug: string;
   title: string;
   category: string;
+  format?: 'trend' | 'interview';
   tags: string[];
   excerpt: string;
   author: string;
@@ -15,6 +16,7 @@ export interface PostMeta {
   updatedAt?: Date;
   readingTime: number;
   isSponsored: boolean;
+  featured: boolean;
   sponsorName?: string;
   image?: string;
 }
@@ -114,6 +116,7 @@ export function toMeta(entry: PostEntry): PostMeta {
     slug: entry.slug,
     title: entry.data.title,
     category: entry.data.category,
+    format: entry.data.format,
     tags: entry.data.tags,
     excerpt: excerptOf(entry),
     author: entry.data.author,
@@ -121,6 +124,7 @@ export function toMeta(entry: PostEntry): PostMeta {
     updatedAt: entry.data.updatedAt,
     readingTime: readingTime(entry),
     isSponsored: entry.data.isSponsored,
+    featured: entry.data.featured,
     sponsorName: entry.data.sponsorName,
     image: entry.data.image,
   };
@@ -145,6 +149,18 @@ export async function getActiveCategories(): Promise<Category[]> {
   return categories.filter((c) => used.has(c.slug));
 }
 
+const secondarySlugs = new Set(categories.filter((c) => c.secondary).map((c) => c.slug));
+
+/** Active categories for the main menu (secondary ones are linked from the footer only). */
+export async function getMenuCategories(): Promise<Category[]> {
+  return (await getActiveCategories()).filter((c) => !c.secondary);
+}
+
+/** Editorial posts, newest first: everything except our own event announcements. */
+export async function getEditorialPosts(): Promise<PostMeta[]> {
+  return (await getAllPosts()).filter((p) => !secondarySlugs.has(p.category));
+}
+
 export async function getPostsByCategory(slug: string): Promise<PostMeta[]> {
   return (await getAllEntries()).filter((e) => e.data.category === slug).map(toMeta);
 }
@@ -167,10 +183,8 @@ export async function getAllTagSlugs(): Promise<{ slug: string; label: string }[
   return [...map].map(([slug, label]) => ({ slug, label }));
 }
 
-export async function howToCount(tag: string): Promise<number> {
-  return (await getPostsByCategory('how-to')).filter((p) =>
-    p.tags.some((t) => tagSlug(t) === tagSlug(tag)),
-  ).length;
+export async function subTopicCount(tag: string): Promise<number> {
+  return (await getPostsByTag(tagSlug(tag))).length;
 }
 
 export async function getPostsByAuthor(slug: string): Promise<PostMeta[]> {

@@ -1,7 +1,7 @@
 ---
 title: "Beer Batter แจกสูตรแป้งทอดกรอบใส่เบียร์ กรอบฟู กรอบทนนาน ไม่อมน้ำมัน"
-category: how-to
-tags: ["cost", "การบริหารจัดการวัตถุดิบ"]
+category: operations
+tags: ["recipes", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "แจกสูตรแป้งทอดกรอบ Beer Batter"
 author: torpenguin
 publishedAt: 2025-03-06T10:00:45
@@ -57,17 +57,17 @@ image: "/imported/img-404e0d06681d2236.png"
 </ul>
 
 <p>การเติมเบียร์ลงในแป้งทอดไม่ใช่แค่เรื่องของรสชาติ แต่เป็นเคล็ดลับที่ช่วยให้แป้งกรอบ ฟูเบา และไม่อมน้ำมัน หวังว่าสูตรที่นำมาฝากกันวันนี้จะเป็นประโยชน์นะคะ ลองนำเทคนิคนี้ไปใช้ แล้วได้ผลลัพธ์เป็นอย่างไรอย่าลืมเอามาแชร์กันนะคะ<!-- notionvc: 8e8721ee-c5ca-4203-a408-4ddd4477bed0 --></p>
-<p>ฝากติดตาม Cook วงใน และ Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>ฝากติดตาม Cook วงใน และ Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a><br />
 </span><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a><br />
 </span><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 
-<p><strong>???????? อ่านบทความ Cookวงใน อะไรต่อดี?</strong></p>
+<p><strong>อ่านบทความ Cookวงใน อะไรต่อดี?</strong></p>
 <ul>
 <li><a href="https://torpenguin.com/potato-wedges/">Potato Wedges เปลี่ยนเมนูมันฝรั่งธรรมดาให้มีมูลค่าขึ้นด้วยเทคนิคง่าย ๆ สูตรสำหรับคนทำร้านอาหาร</a></li>
 <li><a href="https://torpenguin.com/brown-butter-%e0%b8%97%e0%b8%b3%e0%b8%a2%e0%b8%b1%e0%b8%87%e0%b9%84%e0%b8%87/">Brown Butter ทำยังไง เนยละลายสีน้ำตาล เคล็ดลับกลิ่นหอมที่มีมิติในขนมหวานสไตล์ฝรั่งเศส</a></li>

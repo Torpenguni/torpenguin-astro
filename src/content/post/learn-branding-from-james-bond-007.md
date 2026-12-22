@@ -77,7 +77,7 @@ image: "/imported/img-fd08d7005261f195.webp"
 
 <p>เนื้อหาส่วนหนึ่งจากหนังสือ : หนังสือวิชาธุรกิจ ที่ชีวิตจริงเป็นคนสอน 2<br />สนใจสั่งซื้อหนังสือ <a href="https://shop.line.me/@106fcylw/product/1004396347" target="_blank" rel="noopener">https://shop.line.me/@106fcylw/product/1004396347</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

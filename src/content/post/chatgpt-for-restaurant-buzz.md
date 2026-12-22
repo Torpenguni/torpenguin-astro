@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT สำหรับร้านอาหาร ปั้นยังไงให้สื่อสารได้ตรงใจลูกค้า"
-category: how-to
+category: marketing
 tags: ["marketing", "systems", "การตลาด", "เทคโนโลยีร้านอาหาร"]
 excerpt: "ChatGPT สำหรับร้านอาหาร ปั้น C"
 author: torpenguin
@@ -55,13 +55,13 @@ image: "/imported/img-a8ffd6626180118d.png"
 <p>หวังว่า ChatGPT สำหรับร้านอาหาร ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%84%e0%b8%99%e0%b8%b4%e0%b8%84%e0%b8%aa%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%87-storytelling/">เทคนิคสร้าง Storytelling ร้านอาหาร ฉบับคนตัวเล็ก</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%9b%e0%b8%b1%e0%b9%89%e0%b8%99%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b8%a2%e0%b8%b1%e0%b8%87%e0%b9%84%e0%b8%87%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b9%82%e0%b8%94%e0%b8%99%e0%b9%83%e0%b8%88%e0%b8%a5%e0%b8%b9/">ปั้นโปรยังไงให้โดนใจลูกค้า 5 หลักพื้นฐานในการทำ Sale Promotion</a></li>

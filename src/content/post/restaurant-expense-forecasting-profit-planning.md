@@ -1,6 +1,6 @@
 ---
 title: "คาดการณ์รายจ่ายให้เป็น ก็เห็นกำไรตั้งแต่ยังไม่เริ่ม"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "คาดการณ์รายจ่ายให้เป็น ก็เห็นก"
 author: torpenguin
@@ -140,7 +140,7 @@ image: "/imported/img-6fc3d0ca1e3de2ba.png"
 
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

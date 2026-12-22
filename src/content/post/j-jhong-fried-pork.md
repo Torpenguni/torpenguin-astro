@@ -1,6 +1,7 @@
 ---
 title: "ขายดีทั้งชีวิต ถ้าเข้าใจความคิดลูกค้า กลยุทธ์หมูทอดเจ๊จง"
-category: interviews
+category: case-studies
+format: interview
 tags: ["กรณีศึกษา", "บทสัมภาษณ์", "หมูทอดเจ๊จง", "เจ๊จง"]
 excerpt: "ขายดีทั้งชีวิต ถ้าเข้าใจความคิ"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "เทรนด์ผู้บริโภค 2026 เปลี่ยนไปแค่ไหน และพื้นที่โอกาสของผู้ประกอบการอยู่ตรงไหน"
-category: how-to
+category: news
+format: trend
 tags: ["marketing", "การตลาด", "Insight ผู้บริโภค", "พฤติกรรม Gen Z", "พฤติกรรม Millennials", "พฤติกรรมผู้บริโภค 2026", "เจเนอเรชัน 2026", "เทรนด์ลูกค้าไทย 2026"]
 excerpt: "เทรนด์ผู้บริโภค 2026 เปลี่ยนไป"
 author: torpenguin
@@ -257,7 +258,7 @@ image: "/imported/img-125db905b5a130bc.webp"
 
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

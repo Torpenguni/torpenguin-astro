@@ -1,6 +1,6 @@
 ---
 title: "ภาษีป้าย ล่าสุด สรุปทุกอย่างที่คนทำหน้าร้านต้องรู้ เกี่ยวกับภาษีป้าย"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "ภาษีป้าย ล่าสุด สรุปทุกอย่างที"
 author: torpenguin

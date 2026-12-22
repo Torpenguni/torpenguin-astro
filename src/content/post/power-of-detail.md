@@ -74,16 +74,16 @@ image: "/imported/img-04bdbbb3edb3c550.jpg"
 <p>ทุกคนในทีมจะมองว่าเราจะไปในทิศทางไหน ความเชื่อมั่นในองค์กรขึ้นอยู่กับเรา นอกจากเรื่องเงิน คนเราทำงานด้วย ‘ความเชื่อ’ เสมอ เชื่อว่าชีวิตเราจะดีขึ้น CEO ต้องทำให้องค์กรเป็นแบบนั้น</p>
 
 <p><strong>ความสำเร็จ วัดกันที่รายละเอียด</strong> คำพูดนี้คงไม่เกินจริงเลย รายละเอียดที่ถูกคิดอย่างใส่ใจ คือกุญแจสำคัญที่ทำให้แบรนด์เติบโตได้อย่างยั่งยืน และนี่ก็คือ Power of Detail สิ่งที่เราหลายคนอาจลืมนึกถึงไป หวังว่าบทความนี้จะเป็นแรงบันดาลใจดี ๆ ให้กับผู้ประการทุกท่านนะคะ</p>
-<p>ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/jollibee/">ชนยักษ์ใหญ่ในแบบ Jollibee แบรนด์ไก่ทอดจากฟิลิปปินส์ ที่เอาจุดแข็งและจุดอ่อนของ McDonald’s มาสร้างร้านของตัวเอง</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%94%e0%b8%b6%e0%b8%87%e0%b8%94%e0%b8%b9%e0%b8%94%e0%b8%a5%e0%b8%b9%e0%b8%81%e0%b8%84%e0%b9%89%e0%b8%b2%e0%b9%81%e0%b8%9a%e0%b8%9a-starbucks/">ดึงดูดลูกค้าแบบ Starbucks พาส่อง 5 หลักจิตวิทยาที่ Starbucks ใช้</a></li>

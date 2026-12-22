@@ -1,6 +1,6 @@
 ---
 title: "จุดคุ้มทุน สำหรับร้านอาหาร แจกสูตรวิเคราะห์ รู้ไว้ ไม่มีขาดทุน"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร", "Torpenguin", "จุดคุ้มทุน"]
 excerpt: "จุดคุ้มทุน สำหรับร้านอาหาร แจก"
 author: torpenguin
@@ -51,7 +51,7 @@ image: "/imported/img-eccc86cc19fb4185.png"
 
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
@@ -60,7 +60,7 @@ image: "/imported/img-eccc86cc19fb4185.png"
 
 
 
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%88%e0%b8%b1%e0%b8%94%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">6 เทคนิค การจัดการร้านอาหาร ให้ประสบความสำเร็จ</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%94%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%88%e0%b9%88%e0%b8%b2%e0%b8%a2%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">S-Pure ผนึก Shabu Nashi ยกระดับตลาด ร้านชาบู พรีเมียม</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%84%e0%b8%99%e0%b8%b4%e0%b8%84%e0%b8%95%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%8a%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99/">10 เทคนิคตั้งชื่อร้านอาหาร ให้ลูกค้าจำง่าย ใครๆ ก็รู้จัก</a></p>

@@ -6,14 +6,18 @@ const post = defineCollection({
   schema: z.object({
     title: z.string(),
     category: z.enum([
-      'news',
+      'start-business',
+      'operations',
+      'cost-profit',
+      'marketing',
+      'mindset',
       'case-studies',
-      'trends',
-      'interviews',
-      'how-to',
-      'feasibility',
+      'news',
+      'events',
       'supplier-guides',
     ]),
+    // Kind of piece inside a merged category: trends live in news, interviews in case-studies.
+    format: z.enum(['trend', 'interview']).optional(),
     tags: z.array(z.string()).default([]),
     excerpt: z.string().default(''),
     keyPoints: z.array(z.string()).default([]),
@@ -23,6 +27,7 @@ const post = defineCollection({
     publishedAt: z.coerce.date(),
     updatedAt: z.coerce.date().optional(),
     isPillar: z.boolean().default(false),
+    featured: z.boolean().default(false), // lead story on the homepage; newest featured post wins
     youtubeUrl: z.string().url().optional(),
     isSponsored: z.boolean().default(false),
     sponsorName: z.string().optional(),

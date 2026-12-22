@@ -1,6 +1,6 @@
 ---
 title: "บริหารความเสี่ยงร้านอาหาร อย่างไรให้รอดในยุคที่เต็มไปด้วยความไม่แน่นอน"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "Cash Flow ร้านอาหาร", "Worst Case ร้านอาหาร", "การจัดการความเสี่ยง SME", "การวางแผนธุรกิจร้านอาหาร", "ร้านอาหารเจ๊งเพราะอะไร", "วางแผนความเสี่ยงร้านอาหาร"]
 excerpt: "บริหารความเสี่ยงร้านอาหาร ไม่ใ"
 author: torpenguin
@@ -119,7 +119,7 @@ image: "/imported/img-4d8e87a151f26fe7.webp"
 
 </div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

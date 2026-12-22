@@ -1,6 +1,7 @@
 ---
 title: "เปิดเบื้องหลังการทำธุรกิจ Fine Dining ของ “เริน Rern” ร้านอาหารใต้ย่านเสนานิคม และความยากที่มากกว่าเรื่องของความอร่อย"
-category: interviews
+category: case-studies
+format: interview
 tags: ["กรณีศึกษา", "บทสัมภาษณ์"]
 excerpt: "เปิดเบื้องหลังการทำธุรกิจ Fine"
 author: torpenguin
@@ -107,7 +108,7 @@ image: "/imported/img-94e472c9221297cb.webp"
 
 <p>หวังว่าเรื่องราวของคุณยีนส์ และร้าน เริน Rern จะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguinในทุก ๆ ช่องทางด้วยนะคะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

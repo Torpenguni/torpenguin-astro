@@ -1,6 +1,7 @@
 ---
 title: "จากเชียงใหม่ สู่ใจกลางเมือง เส้นทางของ Khao-Sō-i และก้าวแรกสู่เวทีโลก"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "จากเชียงใหม่ สู่ใจกลางเมือง เส"
 author: torpenguin

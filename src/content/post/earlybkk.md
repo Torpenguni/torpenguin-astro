@@ -1,6 +1,7 @@
 ---
 title: "earlybkk ร้านกาแฟที่ลดขยะตั้งแต่ก่อสร้างยันเสิร์ฟ และการเป็นโรงเรียนแห่งการเรียนรู้ในเรื่องการจัดการสิ่งแวดล้อมขนาดย่อม ๆ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "earlybkk", "Sustainable Business", "กาแฟ", "ร้านกาแฟ", "ร้านคาเฟ่", "อยากเปิดร้านกาแฟ"]
 excerpt: "earlybkk ร้านกาแฟที่ลดขยะตั้งแ"
 author: torpenguin
@@ -100,17 +101,17 @@ image: "/imported/img-aeef227e7dde83e4.jpg"
 <p>เราเห็นว่าสิ่งที่เขาพยายามทำ เขาไม่ได้แค่ทำเพื่อตัวเขาเองอย่างเดียว แต่เขาพยายามทำร้านกาแฟเพื่อเป็นโรงเรียนแห่งการเรียนรู้ในจัดการสิ่งแวดล้อมขนาดย่อม ๆ ให้ลูกค้าได้มาเรียนรู้ไปพร้อม ๆ กัน ร่วมถึงพวกเราทีมงาน Torpenguin ด้วย</p>
 <p>มันเหมือนเป็นจุดเริ่มต้นของการดูแลสังคม แต่ละมุมของ earlybkk ไม่ว่าจะเป็นงานดีไซน์ อุปกรณ์ หรือวิธีการต่าง ๆ ในร้านมันจะสื่อสารบางอย่างออกมาเพื่อให้คนได้เรียนรู้เรื่องนั้นให้เกิด awareness ในเรื่องนั้นมากยิ่งขึ้น</p>
 
-<p>และนี่ก็คือเรื่องราวของ earlybkk หวังว่าเรื่องราวของคุณกิ๊ฟจะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะคะ</p>
+<p>และนี่ก็คือเรื่องราวของ earlybkk หวังว่าเรื่องราวของคุณกิ๊ฟจะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ</p>
 
 <p><a href="https://youtu.be/S84hJsxcyMc?si=A3udLnSys5d44Uhu" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/omakahed/">จากไส้เดือน สู่ เห็ด เรื่องราวของชายผู้เกิดมาจากหนอน สู่ คนบ้าเห็ด และโอมากาเสะในแบบ ‘โอมากาเห็ด’</a></li>
 <li><a href="https://torpenguin.com/call-me-papa/">Call Me Papa จากคนต้มเบียร์อยู่หลังบ้าน สู่การส่งออกไกลไปถึงยุโรป</a></li>

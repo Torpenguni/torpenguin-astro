@@ -1,6 +1,6 @@
 ---
 title: "ดึงดูดลูกค้าแบบ Starbucks พาส่อง 5 หลักจิตวิทยาที่ Starbucks ใช้"
-category: how-to
+category: case-studies
 tags: ["marketing", "การตลาด", "Starbucks", "Torpenguin", "การหาลูกค้า", "จิตวิทยา", "ดึงดูดลูกค้า", "ต่อเพนกวิน", "ลูกค้า"]
 excerpt: "ดึงดูดลูกค้าแบบ Starbucks พาส่"
 author: torpenguin
@@ -77,7 +77,7 @@ image: "/imported/img-71941b1679b1ee6a.jpg"
 
 <p>
 </div>
-<div>และทั้งหมดนี้ก็คือเทคนิค ดึงดูดลูกค้าแบบ Starbucks ที่นำมาฝากกันวันนี้ค่ะ หวังว่าจะเป็นประโยชน์กับผู้ประกอบการทุกคนนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วเจอกันใหม่ในบทความหน้าค่ะ ????</div>
+<div>และทั้งหมดนี้ก็คือเทคนิค ดึงดูดลูกค้าแบบ Starbucks ที่นำมาฝากกันวันนี้ค่ะ หวังว่าจะเป็นประโยชน์กับผู้ประกอบการทุกคนนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วเจอกันใหม่ในบทความหน้าค่ะ </div>
 <div>
 
 <p>
@@ -86,13 +86,13 @@ image: "/imported/img-71941b1679b1ee6a.jpg"
 <div></div>
 <div>
 
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a><br />
 </span><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a><br />
 </span><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
-<p><strong>???????? อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</strong></p>
+<p><strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</strong></p>
 <ul>
 <li><a href="https://torpenguin.com/first-place-coffee/">‘First Place Coffee’ Coffee Truck ที่ยอดโตกว่า 550% ด้วยการปั้นคอมมูนิตี้</a></li>
 <li><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%84%e0%b8%99%e0%b8%b4%e0%b8%84%e0%b8%97%e0%b8%b3%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%84%e0%b8%99%e0%b8%ab%e0%b8%a5%e0%b8%87/">เทคนิคทำธุรกิจให้คนหลงรัก แบบ Disneyland</a></li>

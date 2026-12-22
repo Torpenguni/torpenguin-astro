@@ -1,7 +1,7 @@
 ---
 title: "ธุรกิจจบ ถ้าไม่พบ หลัก New S-curve 4 วิธีสำคัญในการหา New S-Curve ของธุรกิจตัวเอง"
-category: interviews
-tags: ["แนวคิด"]
+category: marketing
+tags: ["marketing", "แนวคิด"]
 excerpt: "ธุรกิจจบ ถ้าไม่พบ หลัก New S-c"
 author: torpenguin
 publishedAt: 2026-03-03T14:00:39
@@ -79,7 +79,7 @@ image: "/imported/img-62339e8c5b8576a7.jpg"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

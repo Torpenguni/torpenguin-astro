@@ -1,6 +1,6 @@
 ---
 title: "Sense of Purpose ทฤษฎีสร้างแรงจูงใจให้พนักงาน แม้ไฟในใจมอดก็ยังอยากทำงานให้สำเร็จ"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน", "Torpenguin", "ต่อเพนกวิน", "พนักงาน", "พนักงานร้านอาหาร", "สร้างแรงจูงใจ"]
 excerpt: "Sense of Purpose ทฤษฎีสร้างแรง"
 author: torpenguin
@@ -36,15 +36,15 @@ image: "/imported/img-c36d83904b164238.png"
 
 <p>อีกหนึ่งสิ่งพื้นฐานที่พนักงานต้องการ คือการมีคุณภาพชีวิตที่ดี มีสุขภาพที่แข็งแรง ดังนั้นนอกจากการโฟกัสที่จะผลักดันกิจการให้เติบใหญ่ไปข้างหน้า ในเวลาเดียวกันเราอยากให้ทุกคนโฟกัสที่ความพร้อมและความต้องการของพนักงานด้วย เพราะเราคงไม่สามารถเติบโตได้ หากคนในองค์กรของเรายังไม่พร้อมที่จะเติบโต<!-- notionvc: 4540690a-c5be-46f2-95aa-7a181ad66c42 --></p>
 
-<p>หวังว่า Sense of Purpose ทฤษฎีสร้างแรงจูงใจให้พนักงาน ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้านะคะ ????</p>
+<p>หวังว่า Sense of Purpose ทฤษฎีสร้างแรงจูงใจให้พนักงาน ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้านะคะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%a3%e0%b8%99%e0%b8%9e%e0%b8%99%e0%b8%b1%e0%b8%81%e0%b8%87%e0%b8%b2%e0%b8%99/">เทรนพนักงานด้วย 70 20 10 เทคนิคที่องค์ชั้นนำใช้เพิ่มศักยภาพให้กับคนในองค์กร</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%87-growth-mindset-%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%9e%e0%b8%99%e0%b8%b1%e0%b8%81%e0%b8%87%e0%b8%b2%e0%b8%99/">สร้าง Growth Mindset ให้พนักงาน เจ้าของร้านสามารถทำยังไงได้บ้าง?</a></li>

@@ -1,6 +1,6 @@
 ---
 title: "Hard Cost คืออะไร? ต้นทุนก้อนใหญ่ที่เจ้าของร้านคิดว่ารู้แล้ว แต่พลาดกันมากที่สุด"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร", "Hard Cost คืออะไร", "Start-up Costs ร้านอาหาร", "งบตกแต่งร้านอาหาร", "ต้นทุนก่อสร้างร้านอาหาร", "เงินทุนร้านตั้งต้น", "เงินลงทุนเปิดร้านอาหาร"]
 excerpt: "Hard Cost คืออะไร? ต้นทุนก้อนใ"
 author: torpenguin
@@ -133,7 +133,7 @@ image: "/imported/img-df10356e29567239.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

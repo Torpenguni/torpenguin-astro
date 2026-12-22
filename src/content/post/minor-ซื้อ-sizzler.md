@@ -15,7 +15,7 @@ image: "/imported/img-e1ca9ac688c74d66.jpg"
 <p>โดยการซื้อในครั้งนี้ทางไมเนอร์ต้องการที่จะผลักดันทำให้ แบรนด์ “ Sizzler เกิดการเติบโตที่มากขึ้นกว่าเดิม และสามารถขยายสาขาไปทั่วโลก</p>
 <p><a href="https://www.facebook.com/SizzlerThai" target="_blank" rel="noopener">Source</a><br />
 <a href="https://weblink.set.or.th/dat/news/202306/0128NWS270620230825390186T.pdf?fbclid=IwAR2sAom_VOFrbgv4PkxLuaiXdSwclZOmLUzXMinGZDdqNES1jkzefeyJkBg" target="_blank" rel="noopener">Source</a></p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
 <p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>

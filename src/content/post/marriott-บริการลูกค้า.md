@@ -44,25 +44,25 @@ image: "/imported/img-f6f8baa38ae85e76.png"
 
 <p>พูดได้เต็มปากเลยว่าการที่ร้านอาหารร้านหนึ่งจะประสบความสำเร็จได้ปัจจัยหนึ่งก็มาจากงานบริการด้วยเหมือนกัน และการบริการที่ดีจะเกิดขึ้นได้ ส่วนหนึ่งมาจากการ Training ที่มีประสิทธิภาพ อย่าลืมให้ความสำคัญกับเรื่องของการ Training ด้วยนะคะ</p>
 
-<p>หวังว่าเบื้องหลังงานบริการของ Marriott จะเป็นแรงบันดาลใจให้กับผู้ประการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าเบื้องหลังงานบริการของ Marriott จะเป็นแรงบันดาลใจให้กับผู้ประการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 </div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong><br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong><br />
 <a href="https://www.facebook.com/TORPENGUIN" target="_blank" rel="noopener">Facebook : Torpenguin – ผู้ชายขายบริการ</a><br />
 <a href="https://torpenguin.com/" target="_blank" rel="noopener">Website : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/" target="_blank" rel="noopener">Instargram : torpenguin</a></p>
 
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <ul>
 <li><a href="https://torpenguin.com/starbucks/">วิธีที่ Starbucks รับมือลูกค้านักคอมเพลนแบบแบรนด์ระดับโลก</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%a7%e0%b8%b4%e0%b8%98%e0%b8%b5%e0%b8%9a%e0%b8%a3%e0%b8%b4%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%84%e0%b8%99-mcdonalds/">วิธีบริหารคน แบบฉบับ McDonald’s ทำอย่างไร ถึงสร้างมาตรฐานเหมือนกันทุกสาขาทั่วโลก</a></li>

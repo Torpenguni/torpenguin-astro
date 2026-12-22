@@ -1,6 +1,6 @@
 ---
 title: "WOW Moment 1 ในการตลาดสุดทรงพลัง ที่ไม่เน้นเงินแต่ใช้ความใส่ใจ"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การตลาดร้านอาหาร"]
 excerpt: "WOW Moment การตลาดสุดทรงพลัง ท"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "‘ความน่ารัก’ มักทำให้เราหวั่นไหว รู้จัก Cute Marketing กลยุทธ์การตลาดที่จู่โจมหัวใจลูกค้าด้วย ‘ความน่ารัก’"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Cute Marketing", "Marketing", "Torpenguin", "การตลาดร้านอาหาร", "ต่อเพนกวิน", "เทคนิคการตลาด"]
 excerpt: "Cute Marketing กลยุทธ์การตลาดท []"
 author: torpenguin
@@ -28,17 +28,17 @@ image: "/imported/img-1b8119ac1399ca5b.png"
 <p>ข้อดีอีกอย่างของการใช้ Cute Marketing คือ ช่วยทำให้แบรนด์ดูเข้าถึงง่าย และดูเป็นมิตรมากขึ้น ซึ่งเราก็สามารถนำ Cute Marketing ไปปรับใช้ได้ตั้งแต่ต้นทางเลยทีเดียว อย่างการทำโลโก้ร้าน มาสคอตประจำร้าน เรื่องของงานภาพต่างๆ หรือเวลาที่เราผลิตสินค้าอะไรบางอย่าง ก็อย่าลืมใส่ความคิ้วท์ ลงไปด้วย เพื่อให้แบรนด์หรือสินค้าเราดูมีชีวิตชีวามากขึ้น</p>
 <p>ในเรื่องการปฏิสัมพันธ์กับลูกค้าก็สามารถทำได้เช่นกัน อย่าโฟกัสกับการขายของอย่างจริงจังอย่างเดียว พยายามชวนคุย ถามไถ่ ชม หรือหยอกล้อกับลูกค้าบ้าง นี่ก็เป็นเสน่ห์ความน่ารักด้วยเหมือนกัน</p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 <p><a href="https://medium.com/@sofianna/the-science-behind-cute-in-marketing-3b7b2babe5d5" target="_blank" rel="noopener">Source1</a> <a href="https://blog.vmgstudios.com/the-power-of-cute-in-marketing?fbclid=IwAR3syPrCHxqneNTfnhOFW5fWjUiclrhwV5eFDEmDYzenaApK2Mb8ptqdE78" target="_blank" rel="noopener">Source2</a> <a href="https://www.marketthink.co/14831" target="_blank" rel="noopener">Source3</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a title="Butterbear กับการต่อยอดความสำเร็จจาก “Mascot Marketing”" href="https://torpenguin.com/butterbear/" rel="bookmark">Butterbear กับการต่อยอดความสำเร็จจาก “Mascot Marketing”</a></li>
 <li><a title="Karun Thai Tea ปั้นแบรนด์ปัง ด้วยงบการตลาดเพียง 7%" href="https://torpenguin.com/karun-thai-tea/" rel="bookmark">Karun Thai Tea ปั้นแบรนด์ปัง ด้วยงบการตลาดเพียง 7%</a></li>

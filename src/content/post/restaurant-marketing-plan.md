@@ -1,6 +1,6 @@
 ---
 title: "วางแผนการตลาด ร้านอาหาร บริหารร้านใน 4 ช่วงยังไงให้ได้ผลลัพธ์ที่ดีที่สุด"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาดร้านอาหาร", "บริหารร้านอาหาร", "วางแผนการตลาด", "วางแผนการตลาด ร้านอาหาร", "เปิดร้านอาหาร"]
 excerpt: "วางแผนการตลาด ร้านอาหาร บริหาร"
 author: torpenguin
@@ -44,7 +44,7 @@ image: "/imported/img-456a8b3a335e97c7.jpg"
 
 </div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
@@ -52,7 +52,7 @@ image: "/imported/img-456a8b3a335e97c7.jpg"
 
 
 
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%a7%e0%b8%87%e0%b8%95%e0%b9%88%e0%b8%ad%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%81%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">รับช่วงต่อกิจการ อย่างไรไม่ให้เจ๊ง!</a><br />
 <a href="https://torpenguin.com/%e0%b9%80%e0%b8%8b%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b8%a7%e0%b8%b4%e0%b8%aa%e0%b8%8a%e0%b8%b2%e0%b8%a3%e0%b9%8c%e0%b8%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">เทคนิคเก็บ เซอร์วิสชาร์จร้านอาหาร ทำอย่างไรให้ลูกค้าพอใจที่ต้องจ่าย</a><br />
 <a href="https://torpenguin.com/%e0%b9%80%e0%b8%a1%e0%b8%99%e0%b8%b9-qr-code/" target="_blank" rel="noopener">ข้อดีและข้อเสียของการทำ เมนู QR CODE หรือ เมนูอาหารออนไลน์</a><br />

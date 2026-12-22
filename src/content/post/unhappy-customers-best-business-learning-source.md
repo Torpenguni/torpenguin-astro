@@ -1,6 +1,6 @@
 ---
 title: "ลูกค้าที่ไม่พอใจคุณมากที่สุด คือแหล่งเรียนรู้ที่ดีที่สุด"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "ลูกค้าที่ไม่พอใจคุณมากที่สุด ค"
 author: torpenguin
@@ -60,7 +60,7 @@ image: "/imported/img-8f5c85330890f585.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

@@ -1,6 +1,7 @@
 ---
 title: "Bottomless ร้านกาแฟ Specialty Coffee ที่เริ่มจากการเป็นร้านเล็ก ๆ ในซอยลึกที่นนทบุรี สู่ 6 สาขาในทำเลสุขุมวิท ทองหล่อ จนถึงห้างสรรพสินค้าชื่อดังในกรุงเทพ ฯ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "Bottomless ร้านกาแฟ Specialty"
 author: torpenguin
@@ -32,15 +33,15 @@ image: "/imported/img-d4badff0f842e1f5.png"
 
 <p><em><strong>“โปรดักซ์ที่ทำถึง หาสมดุลระหว่างตัวเองและลูกค้า ใส่ใจแผนธุรกิจ”</strong></em> ขอสรุปสั้นเป็น Key Take away ให้กับผู้ประกอบการทุกคนค่ะ</p>
 
-<p>หวังว่าที่ Talk สั้น ๆ นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าที่ Talk สั้น ๆ นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/prung-cafe/">PRUNG Cafe ปรุงด้วยเสน่ห์ของวัตถุดิบท้องถิ่น บาร์ที่เสิร์ฟทั้งขนมไทยและค็อกเทล ย่านตลิ่งชัน</a></li>
 <li><a href="https://torpenguin.com/chitbeer/">เรียนรู้การทำธุรกิจและวิธีคิดแบบ Chitbeer ทำยังไงให้ลูกค้าเต็มโต๊ะตั้งแต่เที่ยงวัน</a></li>

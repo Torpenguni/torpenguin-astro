@@ -1,6 +1,6 @@
 ---
 title: "สินค้าของเราขายได้กับทุกคน คือกับดักธุรกิจที่ไปไม่รอด กลยุทธ์กำหนดกลุ่มเป้าหมาย"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การหาลูกค้า"]
 excerpt: "สินค้าของเราขายได้กับทุกคน คือ"
 author: torpenguin

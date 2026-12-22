@@ -57,13 +57,13 @@ image: "/imported/img-8a709c674a9b08d6.jpg"
 </ul>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%9c%e0%b8%b1%e0%b8%94%e0%b9%84%e0%b8%97%e0%b8%a2-%e0%b8%95%e0%b8%b4%e0%b8%94-top-10/">’ผัดไทย‘ ติด Top 10 อาหารว่างที่คนฝรั่งเศสหลงรัก</a></p>
 <p><a href="https://torpenguin.com/triva-x-torpenguin/">TRIVA x Torpenguin จัดงานเทรนด์เครื่องดื่ม กำไรเนื้อๆ “เพิ่มกำไรให้ร้านอาหาร ด้วยเมนูเครื่องดื่ม”</a></p>

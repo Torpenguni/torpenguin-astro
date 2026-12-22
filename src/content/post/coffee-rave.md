@@ -1,6 +1,7 @@
 ---
 title: "Coffee Rave ปาร์ตี้ยามเช้าแบบเด็ก Gen Z ที่กำลังจะพลิกเกมธุรกิจคาเฟ่"
-category: how-to
+category: news
+format: trend
 tags: ["marketing", "การตลาด"]
 excerpt: "Coffee Rave ปาร์ตี้ยามเช้าแบบเ"
 author: torpenguin

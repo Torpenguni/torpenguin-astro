@@ -1,6 +1,6 @@
 ---
 title: "FIFO vs FEFO ทั้ง 2 อย่างนี้ต่างกันยังไง? เลือกใช้งานยังไง?"
-category: how-to
+category: operations
 tags: ["cost", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "FIFO FEFO ทั้ง 2 อย่างนี้ต่างก"
 author: torpenguin
@@ -41,15 +41,15 @@ image: "/imported/img-4171c330ab5e6185.png"
 
 <p>ที่สำคัญอย่าลืมว่าต้องมีการตรวจสอบสต๊อกสม่ำเสมอด้วย จะเช็กสต๊อกทุกวันหรือทุกสัปดาห์ ก็แล้วแต่จัดตารางให้เข้ากับร้านของตัวเองเลย</p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/portion-control-%e0%b8%97%e0%b8%b3%e0%b8%a2%e0%b8%b1%e0%b8%87%e0%b9%84%e0%b8%87/">Portion Control ทำยังไง ได้บ้าง? 3 ขั้นตอนเริ่มต้นง่าย ๆ สำหรับคนทำร้านอาหาร</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%95%e0%b9%8a%e0%b8%ad%e0%b8%81%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8%e0%b8%94%e0%b8%b4%e0%b8%9a/">สต๊อกวัตถุดิบ ก็นับออกจะบ่อย ทำไมยังมีปัญหาเรื่องสต๊อกอยู่? เราพลาดตรงไหนกันแน่</a></li>

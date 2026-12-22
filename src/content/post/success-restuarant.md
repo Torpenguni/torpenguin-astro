@@ -1,6 +1,6 @@
 ---
 title: "10 สิ่งที่ต้องทำ ถ้าอยาก เปิดร้านอาหารให้ประสบความสำเร็จ"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร", "Torpenguin"]
 excerpt: "ใครๆ ก็สามารถเปิดร้านอาหารได้"
 author: torpenguin
@@ -59,12 +59,12 @@ image: "/imported/img-23435e8b6f597629.png"
 <p><span>ร้านไหนที่มีความเสี่ยงด้านสภาพคล่อง ก็แปลได้ว่า ร้านนั้นอาจมีเงินสดหมุนเวียนไม่เพียงพอสำหรับจ่ายค่าเช่า ค่าน้ำ ค่าไฟ ค่าแรงพนักงาน ค่าวัตถุดิบ หรือแม้กระทั่งจ่ายดอกเบี้ยเงินกู้ ซึ่งอาจนำไปสู่จุดจบของร้านอาหารได้</span></p>
 <p><span>ดังนั้นเจ้าของร้านต้องไม่ลืมเช็กสภาพคล่องของกิจการตัวเองอยู่เสมอ เพราะบางครั้งแม้ว่าดูเผินๆ เหมือนจะมีรายรับเข้ามาเยอะ แต่พอมาดูฝั่งรายจ่ายแล้ว กลายเป็นว่าเงินติดลบ แถมยังมีเงินเหลือสำหรับดำเนินกิจการต่อไปได้แค่ไม่กี่เดือน เรียกง่ายๆ ว่า เงินตึงมือ หรือขาดสภาพคล่องของกิจการนั่นเอง</span></p>
 <p><b>หวังว่า 10 ข้อข้างต้น จะช่วยให้ผู้ประกอบการสามารถเปิดร้านอาหารให้ประสบความสำเร็จได้อย่างที่ตั้งใจไว้ </b></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b9%81%e0%b8%9f%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%aa%e0%b8%b3%e0%b9%80%e0%b8%a3%e0%b9%87%e0%b8%88/">6 คำถามที่คุณต้องตอบให้ได้ก่อนคิดจะ เปิดร้านกาแฟให้สำเร็จ</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%81%e0%b8%ab%e0%b8%a5%e0%b9%88%e0%b8%87%e0%b8%8b%e0%b8%b7%e0%b9%89%e0%b8%ad%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8%e0%b8%94%e0%b8%b4%e0%b8%9a/">5 ปัจจัยที่มีผลต่อการหา แหล่งซื้อวัตถุดิบ และอุปกรณ์เข้าร้าน ได้ของดีคุมต้นทุนได้</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%88%e0%b8%b1%e0%b8%94%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">6 เทคนิค การจัดการร้านอาหาร ให้ประสบความสำเร็จ</a></p>

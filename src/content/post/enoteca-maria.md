@@ -26,17 +26,17 @@ image: "/imported/img-0cca7436bc57d543.jpg"
 <p>เพราะแน่นอนว่าประสบการณ์ในการทำงาน ความ humble ต่าง ๆ</p>
 <p>ผู้สูงอายุหลายท่านต้องออกจากชีวิตการทำงานด้วยเพราะอายุ ทั้ง ๆ ที่ไฟความอยากทำงานยังคงลุกโชนอยู่ นี่เป็นโอกาสที่ดีเลยครับสำหรับผู้ประกอบการ ที่นอกจากช่วยส่งเสริมสังคมผู้สูงวัยแล้ว ยังเป็นอีกหนึ่งทางที่ร้านได้ภาพลักษณ์ที่ดีกลับไปอีกด้วย</p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 <p><a href="https://people.com/food/enoteca-maria-new-york-city-nonnas-of-the-world/" target="_blank" rel="noopener">Source1</a>  <a href="https://abc7ny.com/enoteca-maria-neighborhood-eats-staten-island-nonna/14489961/" target="_blank" rel="noopener">Source2</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ<br />
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ<br />
 </b></p>
 <ul>
 <li><a href="https://torpenguin.com/loud-budgeting/">Loud budgeting เทรนด์มาแรง 2024 ที่ใคร ๆ ก็อวดกันประหยัด ธุรกิจปรับตัวยังไงดี?</a></li>

@@ -1,6 +1,6 @@
 ---
 title: "กลยุทธ์ SME 2026 ด้วยคาถา A-B-C-D Framework การตลาดเพื่ออยู่รอดปีหน้า"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "กลยุทธ์ SME 2026 คาถา A-B-C-D"
 author: torpenguin
@@ -116,7 +116,7 @@ image: "/imported/img-f7bb06fdc4121775.webp"
 <p>และนี่ก็คือ คาถา A-B-C-D Framework กลยุทธ์ SME 2026 ที่แอดมินนำมาฝากกันในวันนี้ หวังว่าบทความนี้จะเป็นประโยชน์ให้กับผู้ประการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 🤗🐧</p>
 <div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

@@ -1,6 +1,7 @@
 ---
 title: "Mother Roaster ร้านกาแฟของป้าพิม มนุษย์วัยเกษียณที่ไม่เคยหยุดฝัน และมีอีก 167 ล้านสิ่งที่อยากทำ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Mother Roaster", "Slow bar", "Specialty Coffee", "Speed bar", "ร้านกาแฟของคนวัยเกษียณ"]
 excerpt: "Mother Roaster ร้านกาแฟของป้าพ"
 author: torpenguin
@@ -24,7 +25,7 @@ image: "/imported/img-bd83b212ed790e93.jpg"
 </span><span>“แต่ละสาขาจะมีสิ่งที่แตกต่างกันอย่างเห็นได้ชัด แต่ยังมีความเป็น &#8216;Mother Roaster&#8217;  อยู่ในนั้น แทรกผ่านรายละเอียดเล็ก ๆ เพราะภาพจำคือสิ่งสำคัญ “</span></p>
 <p><span>ป้าพิมพูดพร้อมกับหยิบแก้วกาแฟที่มีข้อความว่า ‘coffee not make you sleepless, love do’ ให้เราดูด้วยสายตาเป็นประกาย </span></p>
 <p><span><img loading="lazy" decoding="async" src="/imported/img-172aa6ca9fa30e63.jpg" alt="Mother Roaster" width="640" height="427" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-172aa6ca9fa30e63.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-05-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-05-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-05-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-05-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-05-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-05-681x454.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-05.jpg 1920w" sizes="(max-width: 640px) 100vw, 640px" />แม้จะบอกว่าแต่ละสาขาแตกต่างกัน แต่หนึ่งสิ่งที่เหมือนกันของ &#8216;Mother Roaster&#8217; ทุกสาขา คือการเสิร์ฟกาแฟแบบไม่ใส่น้ำตาล สำหรับคนที่อยากได้รสหวานเพิ่ม ที่นี่จะใช้วิธีเพิ่มความหวานจากส่วนผสมหลัก เช่นนมก็เลือกแบรนด์ที่มีส่วนผสมเพื่อให้รสเข้ากับกาแฟมาทดแทน เพราะ &#8216;Mother Roaster&#8217; เริ่มต้นจากคนวัยเกษียณ ที่หวังอยากเห็นคนหนุ่มสาวจนถึงวัยเกษียณด้วยกัน ดื่มกาแฟแล้วยังมีสุขภาพที่ดี </span></p>
-<h4><span><b>Drip</b><span> </span></span></h4>
+<h4><span><b>Drip</b></span></h4>
 <p><span><br />
 </span><span>หนึ่งส่วนสำคัญที่ทำให้ &#8216;Mother Roaster&#8217; เป็นที่ชื่นชอบทั้งในและนอกประเทศ คือที่นี่เสิร์ฟกาแฟ Specialty มากกว่า 30 ตัว คัดสรรเมล็ดกาแฟดี จากทั่วโลก</span></p>
 <p><span><img loading="lazy" decoding="async" src="/imported/img-94e7d5478205241b.jpg" alt="Mother Roaster" width="640" height="427" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-94e7d5478205241b.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-03-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-03-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-03-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-03-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-03-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-03-681x454.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-03.jpg 1620w" sizes="(max-width: 640px) 100vw, 640px" />“ถ้าคุณจะเปิดร้านกาแฟ สิ่งสำคัญคือ เราต้องกินกาแฟเป็น ต้องเรียนรู้ว่ากาแฟแต่ละชนิดมันมีรสชาติ มีกลิ่น หรือโพรเสส รวมถึงกาแฟที่ปลูกแต่ละถิ่นมันมีความแตกต่างกันยังไง นั่นคือสิ่งที่เราควรรู้เป็นอันดับแรกสำหรับการจะเป็นคนชงกาแฟ</span></p>
@@ -44,7 +45,7 @@ image: "/imported/img-bd83b212ed790e93.jpg"
 <p><span>“ตราบใดที่เราล้มเลิกมันจะไม่มีทางประสบความสำเร็จ </span></p>
 <p><span>“สำคัญที่สุดคืออย่าเสียความเป็นตัวของตัวเอง รักษามาตรฐานของเราไว้ให้ดี รสชาติเคยเป็นยังไงก็ควรเป็นอย่างนั้น มีความเสมอต้นเสมอปลาย สำหรับป้าลูกค้าอาจไม่ได้เป็นพระเจ้า แต่เราก็ควรดูแลเขาเป็นอย่างดี ไม่ให้เกิดความผิดหวังที่ได้เดินเข้ามาหาเรา”</span></p>
 <p><img loading="lazy" decoding="async" src="/imported/img-c2295aceddf72028.jpg" alt="Mother Roaster" width="640" height="427" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-c2295aceddf72028.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-02-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-02-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-02-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-02-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-02-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-02-681x454.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/05/Mother-roaster-02.jpg 1620w" sizes="(max-width: 640px) 100vw, 640px" /></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

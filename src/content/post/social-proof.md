@@ -1,6 +1,6 @@
 ---
 title: "ทำร้านอาหารให้น่าเชื่อถือ ด้วยการหลัก Social Proof"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Marketing", "Social Proof", "Torpenguin", "การตลาดร้านอาหาร", "การหาลูกค้า", "ต่อเพนกวิน", "หาลูกค้า"]
 excerpt: "Social Proof หลักการ Marketing []"
 author: torpenguin
@@ -24,15 +24,15 @@ image: "/imported/img-46c57e89ce621eab.png"
 <p>วิธีนี้เหมาะกับที่คนที่กำลังออกแบบร้านหรือกำลังจะรีโนเวทร้านใหม่ เราควรออกแบบร้านเป็นกระจกเพื่อให้มองเห็นบรรยากาศภายในร้าน รวมไปถึงการจัดโต๊ะไม่จำเป็นต้องแน่นคับร้าน แค่จัดให้พอดีกับการรองรับลูกค้าก็พอแล้ว</p>
 <p>เพราะในบางครั้งการที่เราจัดโต๊ะเยอะเกินไป แต่ลูกค้าไม่ได้นั่งเต็มทุกโต๊ะก็อาจจะทำให้ร้านของเราดูโล่งจนเกินไป<!-- notionvc: b7892dde-35f0-4573-93a8-21bb831d7f39 --></p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/hunt-the-treasure/">‘Hunt The Treasure’ กลยุทธ์แบบการเล่นเกม ที่ช่วยให้ลูกค้าสนุกและอยู่กับแบรนด์นานยิ่งขึ้น</a></li>
 <li><a href="https://torpenguin.com/cute-marketing/">‘ความน่ารัก’ มักทำให้เราหวั่นไหว รู้จัก Cute Marketing กลยุทธ์การตลาดที่จู่โจมหัวใจลูกค้าด้วย ‘ความน่ารัก’</a></li>

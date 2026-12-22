@@ -1,6 +1,6 @@
 ---
 title: "ไม่มีดีไซเนอร์คนไหนประหยัดงบให้คุณ นอกจากตัวคุณเอง วิธีคุมงบแต่งร้านอาหารให้ไม่บานปลาย"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร", "คุมงบแต่งร้าน", "งบเปิดร้านอาหาร", "ต้นทุนร้านอาหาร", "บริหารงบร้านอาหาร", "ร้านอาหารบานปลาย", "รีโนเวทร้านอาหาร", "ออกแบบร้านอาหาร"]
 excerpt: "ไม่มีดีไซเนอร์คนไหนประหยัดงบให"
 author: torpenguin
@@ -130,7 +130,7 @@ image: "/imported/img-e118484f0719869e.webp"
 
 </div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

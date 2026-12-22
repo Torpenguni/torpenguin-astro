@@ -1,6 +1,7 @@
 ---
 title: "ที่นี่ Basil กะเพราป่า ร้านกะเพราลูกครึ่งบาร์ ที่เกิดจาก ‘โอกาส’ ในวันที่บาร์เจอวิกฤติ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "กะเพรา", "ที่นี่ Basil กะเพราป่า", "ธุรกิจ", "บาร์", "อยากเปิดร้านอาหาร", "เบียร์คราฟต์", "เปิดร้านอาหาร"]
 excerpt: "ที่นี่ Basil กะเพราป่า ร้านกะเ"
 author: torpenguin
@@ -45,7 +46,7 @@ image: "/imported/img-a3849eb2b52735a2.jpg"
 <p>สิ่งที่เราได้เห็นจากการคุยกับคุณคิวคือ &#8216;ความไม่ยอมแพ้&#8217; ทักษะสำคัญของการเป็นผู้ประกอบการที่ต้องมีเลย เราไม่เห็นความผิดหวังผ่านมุมมองของคุณคิวเลย เมื่อเจออุปสรรคก็แค่หาหนทางใหม่ แล้วคุณคิวทำงานด้วยความจริงใจ เน้นความแตกต่าง มีความสร้างสรรค์ในการทำงาน เราเลยได้เห็นความสำเร็จของร้าน ที่นี่ Basil กะเพราป่า อย่างชัดเจนเช่นทุกวันนี้</p>
 <p><a href="https://fb.watch/hR4pV0gAxO/" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <ul>
 <li><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a></li>
 <li><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a></li>
@@ -53,7 +54,7 @@ image: "/imported/img-a3849eb2b52735a2.jpg"
 <li><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></li>
 </ul>
 
-<p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b></p>
 <ul>
 <li><a title="Fishmonger ร้านฟิชแอนด์ชิพ ที่เชื่อมคนเมือง กับ ประมงท้องถิ่น ผ่านปลาไทย" href="https://torpenguin.com/fishmonger/" rel="bookmark">Fishmonger ร้านฟิชแอนด์ชิพ ที่เชื่อมคนเมือง กับ ประมงท้องถิ่น ผ่านปลาไทย</a></li>
 <li><a title="ร้าน Henryfry ความกรุบกรอบพิถีพิถัน ที่ต้องรอนานหน่อยนะ" href="https://torpenguin.com/henryfry-interview/" rel="bookmark">ร้าน Henryfry ความกรุบกรอบพิถีพิถัน ที่ต้องรอนานหน่อยนะ</a></li>

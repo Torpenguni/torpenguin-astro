@@ -1,6 +1,7 @@
 ---
 title: "Vana Brewing (The Brewing Project) จากโปรเจกต์สานฝันนักต้มเบียร์ สู่แบรนด์เบียร์ ที่ Represent เสน่ห์ไทย ผ่านแพคเกจจิ้ง"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "Vana Brewing (The Brewing Proj"
 author: torpenguin
@@ -60,13 +61,13 @@ image: "/imported/img-81a5f0d41ee4bd82.png"
 
 <p>ทำเบียร์ว่ายากแล้ว ขายเบียร์ให้ได้ ยากยิ่งกว่า เพราะกฎหมายหลายอย่างปิดกั้นให้คนทำเบียร์โฆษณาให้ลูกค้ารู้จักไม่ได้เลย แล้วเรายังพอมีทางไหนอีกบ้างในการทำการตลาด มาร่วมหาทางรอด ศึกษาเทรนด์ตลาดคราฟต์เบียร์ในไทยว่ายังมีโอกาสหรือช่องว่างให้ไปต่อได้อีกมั้ย กับคุณเบน &#8211; ชลัช ว่องสิริชนม์ Brewer Vana Brewing (The Brewing Project)</p>
 <p>ที่งาน <strong>Damn Expo 2025</strong> งานนี้เข้าฟรี! ตลอดทั้ง 2 วัน ตั้งแต่ห้างเปิดยันปิด<br />ลงทะเบียนได้เลยที่ : <span><a tabindex="0" href="https://bit.ly/DamnExpo2025?fbclid=IwZXh0bgNhZW0CMTAAAR0hoNJhWSoWA1rsFC-tQkIZuHGoLqLuqcrDCQ6f31J_yMclYAaeKJ6AXgI_aem_kygsCLA9AX1wFgBkEKVZBQ" target="_blank" rel="nofollow noopener noreferrer">https://bit.ly/DamnExpo2025</a></span></p>
-<p><strong><span><span aria-label="✨">✨</span><span aria-label="????">????</span> <span aria-label="????">????</span> เทศกาลรวมคราฟต์เบียร์ สุราชุมชน ที่ต้องมาลองซักครั้ง!</span></strong></p>
+<p><strong><span><span aria-label="✨">✨</span><span aria-label=""></span> <span aria-label=""></span> เทศกาลรวมคราฟต์เบียร์ สุราชุมชน ที่ต้องมาลองซักครั้ง!</span></strong></p>
 <p>งานนี้เข้าฟรี! ตลอด 2 วัน ตั้งแต่ห้างเปิดยันปิด ลงทะเบียนได้เลยที่ : <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
-<p><span aria-label="????">????</span> วันที่ 19 – 20 มีนาคม 2568<br />
+<p><span aria-label=""></span> วันที่ 19 – 20 มีนาคม 2568<br />
 <span aria-label="⏰">⏰</span> 11.00 น. – 23.00 น.<br />
-<span aria-label="????">????</span> MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
+<span aria-label=""></span> MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
 
-<p><span aria-label="????">????</span> มา Sip &amp; Spend จิบจ่ายใช้สอย คราฟต์เบียร์ไทย ไวน์ สุราชุมชน และไม่ได้มีแค่เครื่องดื่มเท่านั้น ยังมีสินค้าเพื่อนักดื่มและเจ้าของร้านอาหารกลางคืนอีกมากมายแบบ ครบ จบ ในงานเดียว</p>
+<p><span aria-label=""></span> มา Sip &amp; Spend จิบจ่ายใช้สอย คราฟต์เบียร์ไทย ไวน์ สุราชุมชน และไม่ได้มีแค่เครื่องดื่มเท่านั้น ยังมีสินค้าเพื่อนักดื่มและเจ้าของร้านอาหารกลางคืนอีกมากมายแบบ ครบ จบ ในงานเดียว</p>
 <ul>
 <li>ผู้ผลิต ผู้นำเข้า ตัวแทนจำหน่ายเครื่องดื่มแอลกอฮออล์ทั้งไทยและต่างประเทศ</li>
 <li>อุปกรณ์ตกแต่งร้าน อุปกรณ์บาร์เทนเดอร์ , Bartools</li>
@@ -78,7 +79,7 @@ image: "/imported/img-81a5f0d41ee4bd82.png"
 </ul>
 
 <p>งานนี้ไม่ได้มีดีแค่มาดื่มมาดริ้ง พบกับ</p>
-<p><span aria-label="????">????</span> Insight ร้านอาหารกลางคืนที่คุณไม่เคยรู้มาก่อน ใน Stage Sessions กับ เจ้าของร้านดังและคนในวงการธุรกิจร้านอาหารกลางคืนกว่า 20 ชีวิต ตลอด 2 วัน อาทิเช่น</p>
+<p><span aria-label=""></span> Insight ร้านอาหารกลางคืนที่คุณไม่เคยรู้มาก่อน ใน Stage Sessions กับ เจ้าของร้านดังและคนในวงการธุรกิจร้านอาหารกลางคืนกว่า 20 ชีวิต ตลอด 2 วัน อาทิเช่น</p>
 <ul>
 <li>พี่ชิต – วิชิต ซ้ายเกล้า เจ้าของร้าน Chit Beer</li>
 <li>น้าเน็ก – เกตุเสพย์สวัสดิ์ ปาลกะวงศ์ ณ อยุธยา เจ้าของเพจ NANAKE 555 และ เจ้าของร้าน Sliding Doors</li>
@@ -110,21 +111,21 @@ image: "/imported/img-81a5f0d41ee4bd82.png"
 <li><strong>LIVE BAND &amp; DJ Showcase</strong> แฮงเอาท์เคล้าดนตรีสด พื้นที่ดนตรีสด เปิดโอกาสให้นักดนตรีและ DJ มาแสดงสดในงาน เพื่อพบเจอเจ้าของร้านอาหารที่ต้องการหาวงดนตรีหรือ DJ ไปแสดงที่ร้าน</li>
 </ul>
 
-<p>ลงทะเบียนร่วมงาน “DAMN EXPO 2025” (ฟรี! ไม่มีค่าใช้จ่าย) <span aria-label="????">????</span> <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
+<p>ลงทะเบียนร่วมงาน “DAMN EXPO 2025” (ฟรี! ไม่มีค่าใช้จ่าย) <span aria-label=""></span> <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
 
-<p><span aria-label="????">????</span> วันที่ 19 – 20 มีนาคม 2568<br />
+<p><span aria-label=""></span> วันที่ 19 – 20 มีนาคม 2568<br />
 <span aria-label="⏰">⏰</span> 11.00 น. – 23.00 น.<br />
-<span aria-label="????">????</span> MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
+<span aria-label=""></span> MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
 
-<p>มาร่วมสร้าง Community และพลิกโฉมวงการ ‘แอลกอฮอล์ไทย’ ไปด้วยกัน ????</p>
+<p>มาร่วมสร้าง Community และพลิกโฉมวงการ ‘แอลกอฮอล์ไทย’ ไปด้วยกัน </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%84%e0%b8%a3%e0%b8%b2%e0%b8%9f%e0%b8%95%e0%b9%8c%e0%b9%80%e0%b8%9a%e0%b8%b5%e0%b8%a2%e0%b8%a3%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/">คราฟต์เบียร์ไทย จะรอดได้ยังไง เมื่อทำการตลาดแล้วผิดกฎหมาย?</a></li>
 <li><a href="https://torpenguin.com/chitbeer/">เรียนรู้การทำธุรกิจและวิธีคิดแบบ Chitbeer ทำยังไงให้ลูกค้าเต็มโต๊ะตั้งแต่เที่ยงวัน</a></li>

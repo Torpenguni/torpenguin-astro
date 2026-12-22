@@ -1,6 +1,7 @@
 ---
 title: "นายอ้วนเย็นตาโฟ บะเต็งเสาชิงช้า สร้างแบรนด์ให้ชัด เพื่อเป็นเข็มทิศของการขยายธุรกิจในอนาคต"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "นายอ้วนเย็นตาโฟ บะเต็งเสาชิงช้"
 author: torpenguin

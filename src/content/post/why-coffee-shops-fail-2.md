@@ -1,6 +1,6 @@
 ---
 title: "ทำไมร้านกาแฟถึงเจ๊ง ทั้งที่ตั้งใจแทบตาย?"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร", "กลยุทธ์ร้านกาแฟ", "การทำร้านกาแฟไม่ให้เจ๊ง", "ขายกาแฟให้ใคร", "ทำเลร้านกาแฟ", "ร้านกาแฟยอดขายตก", "เจ๊งร้านกาแฟ", "เปิดร้านกาแฟ", "เลือกลูกค้าร้านกาแฟ"]
 excerpt: "ทำไมร้านกาแฟถึงเจ๊ง ทั้งที่ตั้"
 author: torpenguin
@@ -155,7 +155,7 @@ image: "/imported/img-396c6f06725ed3ea.webp"
 
 </div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

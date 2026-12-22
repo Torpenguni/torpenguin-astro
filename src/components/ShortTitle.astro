@@ -1,0 +1,26 @@
+---
+// Long headlines in lists are cut at a word boundary and end with "… (อ่านต่อ)".
+// `max` counts visible characters, so Thai vowels and tone marks above or below
+// a letter are not counted.
+interface Props { text: string; max: number }
+const { text, max } = Astro.props;
+
+const width = (s: string) => s.replace(/\p{Mn}/gu, '').length;
+let short = text;
+// A title only slightly over the limit is shown in full: cutting one word saves nothing.
+if (width(text) > max + 12) {
+  short = '';
+  for (const { segment } of new Intl.Segmenter('th', { granularity: 'word' }).segment(text)) {
+    if (width(short + segment) > max) break;
+    short += segment;
+  }
+  // Do not end on an opening quote, bracket, dash or separator.
+  short = short.replace(/[\s“‘"'(|:·–-]+$/u, '');
+}
+const cut = short !== text;
+---
+{cut ? <Fragment><span title={text}>{short}…</span>{' '}<span class="read-more">(อ่านต่อ)</span></Fragment> : text}
+
+<style>
+  .read-more { color: var(--accent-ink); font-weight: 600; white-space: nowrap; font-size: 0.9em; }
+</style>

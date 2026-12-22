@@ -1,6 +1,6 @@
 ---
 title: "หา Customer Insight เขาหากันยังไง?"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การหาลูกค้า", "Customer Insight", "Torpenguin", "ต่อเพนกวิน", "หา Customer Insight"]
 excerpt: "หา Customer Insight ยังไง ถ้าเ"
 author: torpenguin

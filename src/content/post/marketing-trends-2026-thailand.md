@@ -1,6 +1,7 @@
 ---
 title: "Marketing Trends 2026 ผลสำรวจจากนักการตลาด 126 คนในงาน Thailand Marketing Day 2025"
-category: how-to
+category: news
+format: trend
 tags: ["marketing", "การตลาด", "AI การตลาด", "Thailand Marketing Day 2025", "งบการตลาด 2026", "ดร.สมชาติ", "ดร.เอกก์", "พฤติกรรมผู้บริโภค 2026", "สมาคมการตลาดแห่งประเทศไทย", "เทรนด์การตลาด 2026", "เทรนด์ผู้บริโภค"]
 excerpt: "Marketing Trends 2026 ผลสำรวจจ"
 author: torpenguin
@@ -150,7 +151,7 @@ image: "/imported/img-4b7f926ec2ac1719.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

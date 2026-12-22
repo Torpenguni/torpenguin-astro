@@ -1,6 +1,6 @@
 ---
 title: "จิตวิทยา Starbucks ทำไมถึงเลือกใช้โต๊ะทรงกลมในร้าน?"
-category: how-to
+category: case-studies
 tags: ["systems", "marketing", "การจัดการ", "การตลาด", "cafe", "Starbucks", "Torpenguin", "จิตวิทยา", "จิตวิทยา Starbucks", "ต่อเพนกวิน", "ร้านกาแฟ", "อยากเปิดร้านกาแฟ", "เปิดคาเฟ่", "เปิดร้านกาแฟ", "แต่งร้าน"]
 excerpt: "จิตวิทยา Starbucks ทำไมถึงเลือ"
 author: torpenguin
@@ -26,17 +26,17 @@ image: "/imported/img-faf9b52d74c33467.png"
 
 <p>ฉะนั้นสิ่งที่สตาร์บัคส์ต้องการก็คือ การทำให้ร้านดูเหงาน้อยลงจนอยากเข้า และในขณะเดียวกัน ก็ไม่อยากให้ลูกค้านั่งแช่อยู่ในร้านนานเกินไป เพื่อเปิดโอกาสให้ลูกค้าคนอื่น ๆ ได้มีโต๊ะนั่ง เพื่อเป็นเพิ่มรายได้เฉลี่ยต่อบิลโดยที่ไม่ไล่ลูกค้าจนผิดใจกัน</p>
 
-<p>หวังว่าบทความเรื่อง จิตวิทยา Starbucks ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความเรื่อง จิตวิทยา Starbucks ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 <p>Source: หนังสือ Grande Expectations: A Year in the Life of Starbucks&#8217; Stock</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/paradox-of-choice/">Paradox of Choice เมื่อการมีตัวเลือกมากเกินไป อาจทำให้ลูกค้าไม่เลือกอะไรเลย</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b5%e0%b9%81%e0%b8%ab%e0%b9%88%e0%b8%87%e0%b8%9b%e0%b8%b5-2025-pantone/">สีแห่งปี 2025 Pantone ประกาศให้ ‘สี Mocha Mousse’ เป็น Color of the year ประจำปี 2025 นี้</a></li>

@@ -20,12 +20,12 @@ const UA = { 'User-Agent': 'Mozilla/5.0 (TorPenguin importer)' };
 // WP category slug -> our silo. First match (by PRIORITY) wins as primary.
 const CAT_TO_SILO = {
   news: 'news', events: 'news',
-  interview: 'interviews', mindset: 'interviews',
+  interview: 'case-studies', mindset: 'mindset',
   casestudy: 'case-studies',
-  restaurant: 'feasibility',
-  management: 'how-to', staffmanagement: 'how-to', foodmanagement: 'how-to',
-  marketing: 'how-to', restaurantmarketing: 'how-to', accounting: 'how-to',
-  findcustomer: 'how-to', restauranttechnology: 'how-to',
+  restaurant: 'start-business',
+  management: 'operations', staffmanagement: 'operations', foodmanagement: 'operations',
+  marketing: 'marketing', restaurantmarketing: 'marketing', accounting: 'cost-profit',
+  findcustomer: 'marketing', restauranttechnology: 'operations',
 };
 const PRIORITY = [
   'interview', 'casestudy', 'news', 'events', 'restaurant',
@@ -113,7 +113,7 @@ async function run() {
     const slug = p.slug;
     const catSlugs = (p.categories || []).map((id) => catById.get(id)?.slug).filter(Boolean);
     const primary = PRIORITY.find((s) => catSlugs.includes(s));
-    const silo = CAT_TO_SILO[primary] || 'how-to';
+    const silo = CAT_TO_SILO[primary] || 'operations';
 
     // tags: sub-topic + Thai category names + WP tag names
     const subTags = catSlugs.map((s) => SUBTOPIC[s]).filter(Boolean);

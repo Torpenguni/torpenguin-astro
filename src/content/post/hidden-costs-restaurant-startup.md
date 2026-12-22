@@ -1,6 +1,6 @@
 ---
 title: "ค่าใช้จ่ายแฝง เปิดร้านอาหาร เงินที่ไม่อยู่ในใบเสนอราคา แต่เจ้าของร้านต้องจ่ายจริง"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร"]
 excerpt: "ค่าใช้จ่ายแฝง เปิดร้านอาหาร เง"
 author: torpenguin
@@ -181,7 +181,7 @@ image: "/imported/img-cf588670096c298c.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

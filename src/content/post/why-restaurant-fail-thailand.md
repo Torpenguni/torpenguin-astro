@@ -1,6 +1,6 @@
 ---
 title: "เปิดร้านอาหารแล้วเจ๊งเพราะอะไร รวม 5 พฤติกรรมเจ้าของร้านที่พาธุรกิจพังแบบไม่รู้ตัว"
-category: interviews
+category: mindset
 tags: ["แนวคิด", "ข้อผิดพลาดเจ้าของร้านอาหาร", "ต้นทุนร้านอาหาร", "ทำร้านอาหารไม่รอด", "ปัญหาร้านอาหาร", "ร้านอาหารเจ๊งเพราะอะไร", "อีโก้เจ้าของร้าน"]
 excerpt: "เปิดร้านอาหารแล้วเจ๊งเพราะอะไร"
 author: torpenguin
@@ -125,7 +125,7 @@ image: "/imported/img-4d509b79c0a13751.webp"
 
 </div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

@@ -1,6 +1,6 @@
 ---
 title: "สร้าง Growth Mindset ให้พนักงาน เจ้าของร้านสามารถทำยังไงได้บ้าง?"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน", "Growth Mindset", "พนักงาน", "พนักงานร้านอาหาร", "แนวคิด"]
 excerpt: "สร้าง Growth Mindset ให้พนักงา"
 author: torpenguin
@@ -34,13 +34,13 @@ image: "/imported/img-674578b82f300f96.jpg"
 
 <p>และสิ่งสำคัญที่สุดของการพัฒนา Growth Mindset ให้กับพนักงานนั่นก็คือ การที่คุณจะต้องซัพพอร์ตอย่างต่อเนื่องและสม่ำเสมอ การช่วยพัฒนาทักษะเหล่านี้จะทำให้พนักงานและทีมทุกคนก้าวหน้าไปสู่ความสำเร็จตามเป้าหมายส่วนตัวและเป้าหมายทางธุรกิจขององค์กรได้</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%b9%e0%b8%81%e0%b8%99%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%94%e0%b8%b5-%e0%b9%86/">ลูกน้องดี ๆ แบบไหนที่เราเจ้าของธุรกิจควรรักษาไว้ให้ได้</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%aa%e0%b8%b2%e0%b8%a3%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%a1%e0%b9%80%e0%b8%88%e0%b8%99/">สื่อสารข้ามเจน ให้ไม่มีติดขัด ด้วยหลัก 4E</a></li>

@@ -1,6 +1,6 @@
 ---
 title: "Standard Recipes กับ SOP 2 อย่างนี้มันต่างกันยังไง?"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "Standard Recipes กับ SOP 2 อย่"
 author: torpenguin
@@ -58,15 +58,15 @@ image: "/imported/img-49ff85ac0fb9ef5b.png"
 
 <p>ในการวางระบบหลังบ้านร้านอาหารนั้น จะขาดอย่างใดอย่างหนึ่งไม่ได้ ทั้งสองสิ่งนี้ทำงานร่วมกันเพื่อให้ร้านอาหารของคุณสามารถดำเนินการได้อย่างราบรื่น มีคุณภาพ และสร้างประสบการณ์ที่ดีให้กับลูกค้าค่ะ</p>
 
-<p><span>และเมื่อเราทำทั้งสองสิ่งนี้ขึ้นมาแล้ว จะได้ผลหรือไม่ สิ่งที่ขาดไม่ได้เลยคือการ &#8216;เทรนนิ่งพนักงาน&#8217; ให้มีความเข้าใจที่ตรงกัน และเห็นภาพเดียวกันกับเจ้าของร้าน หวังว่าบทความนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ ????</span></p>
+<p><span>และเมื่อเราทำทั้งสองสิ่งนี้ขึ้นมาแล้ว จะได้ผลหรือไม่ สิ่งที่ขาดไม่ได้เลยคือการ &#8216;เทรนนิ่งพนักงาน&#8217; ให้มีความเข้าใจที่ตรงกัน และเห็นภาพเดียวกันกับเจ้าของร้าน หวังว่าบทความนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ </span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a title="มาตรฐานสูตรอาหาร (Standard Recipes) คืออะไร ทำไมร้านอาหารทุกร้านถึงควรทำ" href="https://torpenguin.com/%e0%b8%a1%e0%b8%b2%e0%b8%95%e0%b8%a3%e0%b8%90%e0%b8%b2%e0%b8%99%e0%b8%aa%e0%b8%b9%e0%b8%95%e0%b8%a3%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" rel="bookmark">มาตรฐานสูตรอาหาร (Standard Recipes) คืออะไร ทำไมร้านอาหารทุกร้านถึงควรทำ</a></li>
 <li><a title="ทำความเข้าใจเรื่อง SOP ร้านอาหาร สิ่งสำคัญที่ทุกร้านต้องมี" href="https://torpenguin.com/sop-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" rel="bookmark">ทำความเข้าใจเรื่อง SOP ร้านอาหาร สิ่งสำคัญที่ทุกร้านต้องมี</a></li>

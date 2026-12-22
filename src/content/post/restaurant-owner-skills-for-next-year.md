@@ -1,6 +1,6 @@
 ---
 title: "ทักษะที่เจ้าของร้านอาหารต้องมีในปีหน้า เพื่อให้ธุรกิจไม่ตกขบวน"
-category: interviews
+category: mindset
 tags: ["แนวคิด", "การปรับตัวร้านอาหาร", "การปั้นแบรนด์ร้านอาหาร", "การเก็บข้อมูลลูกค้า", "ทักษะธุรกิจร้านอาหาร", "ทักษะเจ้าของร้านอาหารยุคใหม่", "พัฒนาทักษะเจ้าของร้านอาหาร", "เทคโนโลยีร้านอาหาร"]
 excerpt: "ทักษะที่เจ้าของร้านอาหารต้องมี"
 author: torpenguin
@@ -145,7 +145,7 @@ image: "/imported/img-1d3640b53462521f.webp"
 <p>ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

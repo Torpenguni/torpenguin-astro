@@ -1,6 +1,7 @@
 ---
 title: "Soft Food : สัมผัสนุ่มของอาหาร 4 ระดับ  กับโจทย์การเปิดร้านในวันที่ไทยกำลังก้าวเข้าสู่สังคมสูงวัย"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Soft Food", "สังคมสูงวัย", "อาหารเพื่อสุขภาพ", "แบ่งระดับความนุ่ม"]
 excerpt: "Soft Food : สัมผัสนุ่มของอาหาร"
 author: torpenguin
@@ -52,13 +53,13 @@ image: "/imported/img-43141dba494ebe44.jpg"
 
 <figure aria-describedby="caption-attachment-7642"><img loading="lazy" decoding="async" src="/imported/img-638b208f4a1d277c.jpg" alt="Soft Food" width="1920" height="1280" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-638b208f4a1d277c.jpg 1620w, https://torpenguin.com/wp-content/uploads/2024/06/Soft-Food-12-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/Soft-Food-12-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/Soft-Food-12-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/Soft-Food-12-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/Soft-Food-12-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/Soft-Food-12-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/Soft-Food-12-681x454.jpg 681w" sizes="(max-width: 1920px) 100vw, 1920px" /><figcaption>credit image : soft food</figcaption></figure>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b8%e0%b8%94%e0%b8%a4%e0%b8%97%e0%b8%98%e0%b8%b4%e0%b9%8c%e0%b8%99%e0%b9%88%e0%b8%b2%e0%b8%99/">สุดฤทธิ์น่าน ร้านกาแฟที่ตั้งใจผลักดันกาแฟมณีพฤกษ์จากน่าน ให้เป็นที่รู้จักทั่วโลก</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%a2%e0%b8%b1%e0%b8%81%e0%b8%a9%e0%b9%8c%e0%b8%81%e0%b8%b0%e0%b9%82%e0%b8%88%e0%b8%99-%e0%b8%9b%e0%b8%a3%e0%b8%b8%e0%b8%87%e0%b8%95%e0%b8%b2%e0%b8%a1%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8/">ยักษ์กะโจน ร้านอาหารที่ชวนคนกินมาร่วมแก้ปัญหาสุขภาพ สังคม และสิ่งแวดล้อมไปพร้อม ๆ กัน</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%88%e0%b8%94%e0%b8%b5%e0%b8%a2%e0%b9%8c-%e0%b8%84%e0%b8%b2%e0%b9%80%e0%b8%9f%e0%b9%88/">‘เจดีย์’ คาเฟ่ที่ตั้งใจเป็น Healing Space กับการจัดสรรพื้นที่ทุกสัดส่วนให้สร้างรายได้</a></p>

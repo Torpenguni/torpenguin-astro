@@ -1,6 +1,6 @@
 ---
 title: "White Space Strategy ช่องว่างทางธุรกิจที่กลายเป็นโอกาสทำเงิน"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "White Space Strategy ช่องว่างท"
 author: torpenguin

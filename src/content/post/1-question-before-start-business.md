@@ -1,6 +1,6 @@
 ---
 title: "ทำไมลูกค้าต้องเลือกเรา คือ คำถามแรกของการเริ่มทำธุรกิจ"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "ทำไมลูกค้าต้องเลือกเรา คือ ‘คำ"
 author: torpenguin

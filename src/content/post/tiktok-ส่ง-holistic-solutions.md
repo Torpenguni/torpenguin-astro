@@ -10,12 +10,11 @@ image: "/imported/img-ecd6506011a40b9c.jpg"
 ---
 
 <p><b>TikTok ส่ง Holistic Solutions ต่อยอดความสำเร็จช่วงเทศกาล Mega Sales</b></p>
-<p><i></i></p>
 <ul>
 <li aria-level="1"><i><span>ชูเฟรมเวิร์ก &#8216;PACE&#8217; กระตุ้นแบรนด์-ร้านค้า เร่งปรับตัวสร้างโอกาสและเพิ่มรายได้รับ Mega Sales พร้อมมัดใจผู้บริโภคด้วย TikTok Solutions </span></i></li>
 </ul>
-<p><i></i><br />
-<i></i></p>
+<p><br />
+</p>
 <ul>
 <li aria-level="1"><i><span>TikTok Shop เผยยอด GMV ครึ่งปีแรกโต 500% ผ่าน Livestream </span></i><i><span>[1] </span></i><i><span>พร้อมมุ่งสนับสนุนธุรกิจไทยผ่าน 3 กลไกสำคัญที่ขับเคลื่อนความสำเร็จให้กับ Mega Campaign ครึ่งปีหลังนี้ได้แก่ 1) การจัด Year-End Mega Campaigns Sales, 2) ส่งเสริม Live Commerce, และ 3) เปิดโอกาสให้แบรนด์และร้านค้าพาร์ทเนอร์กับ Creators Affiliate </span></i></li>
 </ul>
@@ -42,7 +41,7 @@ image: "/imported/img-ecd6506011a40b9c.jpg"
 <p><b>C-Content</b><span> &#8211; การสร้างแรงบันดาลใจด้วยคอนเทนต์คุณภาพเพื่อนำไปสู่การตัดสินใจซื้อสินค้า</span></p>
 <p><b>E-Empowerment</b><span> &#8211; เพิ่มประสิทธิภาพของการโปรโมตและยอดขายด้วยเครื่องมือโฆษณาต่าง ๆ แบรนด์และร้านค้าสามารถนำองค์กรประกอบเหล่านี้ไปใช้ต่อยอดการรังสรรค์แคมเปญการตลาดได้ในทุกมิติ เตรียมพร้อมเพื่อรับประโยชน์อย่างเต็มที่จากมหกรรม Mega Sales ที่กำลังจะมาถึง</span></p>
 
-<p><span>&#8220;</span><b>Holistic Solutions ของ TikTok</b><span> จะช่วยให้แบรนด์และร้านค้าสามารถกำหนดกลยุทธ์เพื่อใช้โอกาสจากกระแส Shoppertainment ในช่วง Mega Sales ซึ่งประกอบด้วย 3 โซลูชันหลักได้แก่ </span><b>Ads Solution, In-App Shop Solution และ Live Commerce Solution</b><span> ที่จะครอบคลุมกิจกรรมการตลาดใน TikTok ได้อย่างครบวงจร ช่วยให้แบรนด์และร้านค้าสามารถเพิ่มยอดขาย สร้างการรับรู้แบรนด์ และมอบ Seamless Experience ในการทำ Full-Funnel Marketing ได้ตรงตามเป้าหมาย ไม่ว่าจะเป็นการเริ่มโปรโมต 1 เดือนก่อน Mega Sales, กระตุ้นให้คนดูปักตะกร้าและทำ Retargeting ช่วงแคมเปญเพื่อปิดการขาย, ไปจนถึงการเลือก Top Affiliate Content มาใช้ช่วง After Party ที่เป็นช่วงหลังแคมเปญไปแล้ว โดยดำเนินการร่วมกับเฟรมเวิร์ก PACE ได้อย่างลงตัว&#8221; </span><b>คุณสิรินิธิ์ กล่าวสรุป</b><span> </span></p>
+<p><span>&#8220;</span><b>Holistic Solutions ของ TikTok</b><span> จะช่วยให้แบรนด์และร้านค้าสามารถกำหนดกลยุทธ์เพื่อใช้โอกาสจากกระแส Shoppertainment ในช่วง Mega Sales ซึ่งประกอบด้วย 3 โซลูชันหลักได้แก่ </span><b>Ads Solution, In-App Shop Solution และ Live Commerce Solution</b><span> ที่จะครอบคลุมกิจกรรมการตลาดใน TikTok ได้อย่างครบวงจร ช่วยให้แบรนด์และร้านค้าสามารถเพิ่มยอดขาย สร้างการรับรู้แบรนด์ และมอบ Seamless Experience ในการทำ Full-Funnel Marketing ได้ตรงตามเป้าหมาย ไม่ว่าจะเป็นการเริ่มโปรโมต 1 เดือนก่อน Mega Sales, กระตุ้นให้คนดูปักตะกร้าและทำ Retargeting ช่วงแคมเปญเพื่อปิดการขาย, ไปจนถึงการเลือก Top Affiliate Content มาใช้ช่วง After Party ที่เป็นช่วงหลังแคมเปญไปแล้ว โดยดำเนินการร่วมกับเฟรมเวิร์ก PACE ได้อย่างลงตัว&#8221; </span><b>คุณสิรินิธิ์ กล่าวสรุป</b></p>
 
 <p><b>คุณกรณิการ์ นิวัติศัยวงศ์, Head of FMCG, E-Commerce &#8211; TikTok Shop Thailand กล่าวว่า</b><span> &#8220;TikTok Shop เป็น Entertainment First Shopping Platform ที่นำเสนอข้อมูลและประสบการณ์การช้อปแบบอินเตอร์แอคทีฟเต็มประสิทธิภาพ ที่สร้างแรงบันดาลใจใหม่ ๆ ให้กับผู้บริโภคที่มองการช้อปปิ้งเป็นกิจกรรมสนุกสนานและสร้างความพึงพอใจ โดยตั้งแต่ต้นปีจนถึงแคมเปญ 8.8 ที่ผ่านมาเราเติบโตเคียงข้างธุรกิจไทยอย่างต่อเนื่อง TikTok Shop มียอด GMV เพิ่มขึ้นถึง 500% ผ่านช่องทางการซื้อสินค้าผ่าน Livestream </span><span>[1]</span><span> นอกจากนี้ Shop Tab ซึ่งเป็นฟีเจอร์ที่เปิดตัวเมื่อปี 2023 เพื่อให้ความสะดวกแก่ลูกค้าในการค้นหาสินค้าที่ต้องการอย่างรวดเร็วมียอดการเติบโตสูงถึง 100% </span><span>[1]</span><span> ขณะที่ยอดผู้ขายที่ลงทะเบียนเป็นร้านค้าใน TikTok Shop Mall เองก็เพิ่มขึ้นถึง 3 เท่า </span><span>[1]</span><span> ส่งผลให้ยอด GMV ของ TikTok Shop Mall มีการเติบโตถึง 18 เท่า </span><span>[1]</span><span> ตอกย้ำว่า TikTok Shop ได้เข้ามาเป็นอีกหนึ่งฟันเฟืองสำคัญที่ช่วยเติมเต็มประสบการณ์ One-Stop Shopping ให้แก่ผู้บริโภคไทย พร้อมเปลี่ยน Shopping Journey ให้กระชับและยังมอบผลลัพธ์ทางธุรกิจที่น่าทึ่งให้กับแบรนด์และร้านค้าอย่างต่อเนื่อง&#8221;</span></p>
 <p><span>&#8220;TikTok Shop แพลตฟอร์มที่สร้างโอกาสการเพิ่มรายได้ให้กับทุกคน ไม่ว่าจะเป็นแบรนด์ ร้านค้าหรือครีเอเตอร์ </span><b>ในช่วงเทศกาลลดราคา ผู้ใช้ TikTok ถึง 80% </b><b>[4] </b><b>มีแนวโน้มที่จะซื้อสินค้าใน TikTok Shop ซึ่งสอดคล้องกับยอดขาย (GMV) ของแบรนด์และร้านค้าผ่านช่องทาง Live Commerce ใน TikTok Shop ที่เพิ่มขึ้นถึง 140% ในช่วง Mega Sales </b><b>[5]</b><span> เมื่อเปรียบเทียบกับช่วงเวลาปกติ นอกจากนี้เราพบว่าการดูคลิปวิดีโอบน TikTok ส่งผลต่อพฤติกรรมการช้อปสินค้าของผู้บริโภค </span></p>
@@ -70,14 +69,13 @@ image: "/imported/img-ecd6506011a40b9c.jpg"
 <li><i><span>[6]</span></i><i><span> อ้างอิงข้อมูลจาก MizuMi Internal Data, Thailand, as of Aug 2024 </span></i></li>
 <li><i><span>[7]</span></i><i><span> อ้างอิงข้อมูลจาก Promthong Internal Data, Thailand, as of Aug 2024 </span></i></li>
 </ul>
-<p><span> </span></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><strong>???? อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ</strong></p>
+<p><strong>อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ</strong></p>
 <ul>
 <li><a href="https://torpenguin.com/after-you/">After You โตต่อเนื่อง ไตรมาส 2/67 โตพุ่ง 68% เตรียมขยายสาขาเพิ่ม ทั้งในไทยและต่างประเทศ</a></li>
 <li><a href="https://torpenguin.com/chaixi-plus/">ชายสี่ เดินเกมขยายตลาด แตกไลน์ใหม่ ‘CHAIXI Plus+’ เน้นเจาะตลาดกำลังซื้อสูง</a></li>
@@ -86,4 +84,3 @@ image: "/imported/img-ecd6506011a40b9c.jpg"
 <li><a href="https://torpenguin.com/restech-2024/">Restech 2024 กลับมาอีกครั้ง! 13 – 15 ก.ย. นี้ ฮอลล์ 6 อิมแพค เมืองทองธานี</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%94%e0%b8%b9%e0%b8%a2%e0%b9%89%e0%b8%ad%e0%b8%99%e0%b8%ab%e0%b8%a5%e0%b8%b1%e0%b8%87-trc-2024/">ดูย้อนหลัง TRC 2024 ได้แล้ว เปิดขายบัตรชมย้อนหลังสัมมนา TRC 2024</a></li>
 </ul>
-<p><span> </span></p>

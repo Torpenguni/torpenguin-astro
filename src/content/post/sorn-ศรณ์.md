@@ -60,18 +60,18 @@ image: "/imported/img-6f89e1f334b1ddb6.png"
 </div>
 <div>
 
-<p>ขอแสดงความยินดีกับทุกร้านครับผม ????????</p>
+<p>ขอแสดงความยินดีกับทุกร้านครับผม </p>
 </div>
 
 <p><a href="https://guide.michelin.com/th/th/article/michelin-guide-ceremony/michelin-guide-thailand-2025?fbclid=IwZXh0bgNhZW0CMTAAAR0FfZp8AMHop3xEwNHOdUv1Ewjve0e34rT2U7QVLX6GXGeVOOkSJ7SCDKk_aem_5hWX7fzfwp7aFkOKiKvEwg" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%9a%e0%b8%b4%e0%b8%9a-%e0%b8%81%e0%b8%b9%e0%b8%a3%e0%b9%8c%e0%b8%a1%e0%b8%ad%e0%b8%87%e0%b8%94%e0%b9%8c-2025/">ประกาศแล้ว! ร้านที่ได้คว้า ‘บิบ กูร์มองด์’ ใน ‘มิชลิน ไกด์’ ประเทศไทย ประจำปี 2025</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talktour-%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b8%95%e0%b8%b0%e0%b8%a7%e0%b8%b1%e0%b8%99%e0%b8%ad%e0%b8%ad%e0%b8%81/">ลงแขก Talk&amp;Tour ภาคตะวันออก (ชลบุรี, พัทยา, ระยอง, จันทบุรี) 25-28 พ.ย. 67</a></li>

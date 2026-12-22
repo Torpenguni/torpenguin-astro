@@ -1,7 +1,7 @@
 ---
 title: "คิดแบบนี้ถึงโดนหัก GP ก็ยังกำไร | ทริคตั้งราคา Delivery ไม่ให้เข้าเนื้อ"
-category: feasibility
-tags: ["systems", "การจัดการ", "เปิดร้านอาหาร", "GP ร้านอาหาร", "กำไรร้านอาหาร", "คิดต้นทุนเดลิเวอรี", "คิดราคาขายอาหาร", "ตั้งราคาเดลิเวอรี", "วิธีตั้งราคาอาหารออนไลน์"]
+category: cost-profit
+tags: ["cost", "systems", "การจัดการ", "เปิดร้านอาหาร", "GP ร้านอาหาร", "กำไรร้านอาหาร", "คิดต้นทุนเดลิเวอรี", "คิดราคาขายอาหาร", "ตั้งราคาเดลิเวอรี", "วิธีตั้งราคาอาหารออนไลน์"]
 excerpt: "คิดแบบนี้ถึงโดนหัก GP ก็ยังกำไ"
 author: torpenguin
 publishedAt: 2025-11-11T14:33:01
@@ -97,7 +97,7 @@ image: "/imported/img-cc8be5fa1608e646.webp"
 
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

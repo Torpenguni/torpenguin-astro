@@ -1,6 +1,6 @@
 ---
 title: "DAMN EXPO 2025 งานเอ็กซ์โปครั้งใหญ่ที่จัดมาเพื่อคนทำร้านอาหารกลางคืนโดยเฉพาะ พบกัน 19-20 มีนาคม 2568 นี้"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์", "DAMN EXPO 2025", "Torpenguin", "งานอีเวนต์", "งานอีเวนต์ฟรี", "ต่อเพนกวิน", "บาร์", "ผับ", "ร้านอาหาร", "ร้านอาหารกลางคืน", "อยากเปิดบาร์", "อยากเปิดร้านอาหาร", "อีเวนต์ร้านอาหาร", "เจ้าของร้านอาหาร"]
 excerpt: "DAMN EXPO 2025 งานเอ็กซ์โปครั้"
 author: torpenguin
@@ -13,7 +13,7 @@ image: "/imported/img-1e8139f6bfe5204a.jpg"
 
 <p>เตรียมพบกับงานเอ็กซ์โปครั้งใหญ่ที่จัดมาเพื่อคนทำร้านอาหารกลางคืนโดยเฉพาะ ไม่ว่าจะเป็น ผับ บาร์ โรงแรม สถานบันเทิง ในงาน &#8216;DAMN EXPO 2025&#8217; (Dining And Mixology Networking Expo 2025) ในวันที่ 19-20 มีนาคม 2568 ณ MCC Hall The Mall Bangkapi ชั้น 3</p>
 
-<p><strong><span>????พบกับบูธแสดงสินค้าและบริการด้านการจัดการร้านอาหารกลางคืน </span></strong></p>
+<p><strong><span>พบกับบูธแสดงสินค้าและบริการด้านการจัดการร้านอาหารกลางคืน </span></strong></p>
 <p>จากบริษัทชั้นนำกว่า 90 บูธ ไม่ว่าจะเป็น</p>
 <p>✅ ผู้ผลิต ผู้นำเข้า ตัวแทนจำหน่ายเครื่องดื่มแอลกอฮออล์ทั้งไทยและต่างประเทศ<br />
 ✅ คราฟต์เบียร์ไทย ไวน์ สุราชุมชน<br />
@@ -22,7 +22,7 @@ image: "/imported/img-1e8139f6bfe5204a.jpg"
 ✅ เครื่องมือด้านการตลาด<br />
 ✅ อาหาร กับแกล้ม</p>
 
-<p><span><strong>????เสวนายกระดับธุรกิจร้านอาหารกลางคืนและเวิร์คช็อป</strong></span></p>
+<p><span><strong>เสวนายกระดับธุรกิจร้านอาหารกลางคืนและเวิร์คช็อป</strong></span></p>
 <p>เพื่อนําไปพัฒนาต่อยอดกับเมนูของร้านตัวเอง โดยวิทยากรผู้เชี่ยวชาญในด้านธุรกิจร้านอาหารกลางคืน 18 หัวข้อตลอด 2 วัน ไม่ว่าจะเป็น</p>
 <div>พี่ชิต &#8211; วิชิต ซ้ายเกล้า เจ้าของร้าน Chit Beer</div>
 <div>คุณอ๊อบ &#8211; ณัฐชัย อึ๊งศรีวงศ์ เจ้าของแบรนด์สาโท เทพนม และ นายกสมาคมคราฟท์เบียร์ไทย</div>
@@ -38,20 +38,20 @@ image: "/imported/img-1e8139f6bfe5204a.jpg"
 <div>คุณเฮง &#8211; ณัฐชัย เตชะวิเชียร ผู้ก่อตั้งโรงเบียร์ Brewave</div>
 <div>คุณโม ดร.สุวิชา สว่าง เจ้าของร้าน PRUNG Cafe</div>
 
-<p><span><strong>????LIVE BAND &amp; DJ AUDITION</strong></span></p>
+<p><span><strong>LIVE BAND &amp; DJ AUDITION</strong></span></p>
 <p>พื้นที่ดนตรีสด เปิดโอกาสให้นักดนตรีและ DJ มาแสดงสดในงาน เพื่อพบเจอเจ้าของร้านอาหารที่ต้องการหาวงดนตรีหรือ DJ ไปแสดงที่ร้าน</p>
 
-<p><strong><span><span aria-label="????">????</span> Business Matching Party</span></strong> <!-- notionvc: 4cf4526a-2050-4bdf-8aa6-d901a0506d98 --></p>
+<p><strong><span><span aria-label=""></span> Business Matching Party</span></strong> <!-- notionvc: 4cf4526a-2050-4bdf-8aa6-d901a0506d98 --></p>
 <p>จับคู่ธุรกิจ! เพิ่มโอกาสในการขยายธุรกิจ เปลี่ยนคู่แข่งเป็นคู่ค้า<!-- notionvc: 5319e67a-a7ac-4eb8-b566-f33201d62320 --></p>
 
-<p>ลงทะเบียนได้เลยที่ ???? <a href="https://bit.ly/4hH0XZu" target="_blank" rel="noopener">https://bit.ly/4hH0XZu</a></p>
+<p>ลงทะเบียนได้เลยที่ <a href="https://bit.ly/4hH0XZu" target="_blank" rel="noopener">https://bit.ly/4hH0XZu</a></p>
 
 <p>พบกัน</p>
-<p>???? วันที่ 19 &#8211; 20 มีนาคม 2568<br />
+<p>วันที่ 19 &#8211; 20 มีนาคม 2568<br />
 ⏰ 11.30 น. &#8211; 23.00 น.<br />
-???? MCC Hall The Mall Bangkapi ชั้น 3</p>
+ MCC Hall The Mall Bangkapi ชั้น 3</p>
 
-<p><em><strong>????งานนี้เข้าฟรีตลอดทั้งวัน ตั้งแต่เที่ยงวันยันเที่ยงคืน ????</strong></em></p>
+<p><em><strong>งานนี้เข้าฟรีตลอดทั้งวัน ตั้งแต่เที่ยงวันยันเที่ยงคืน </strong></em></p>
 
 <p>มาร่วมสร้าง Community และพลิกโฉมวงการ &#8216;ธุรกิจร้านอาหารกลางคืน&#8217; ไปด้วยกัน</p>
 <div>สำหรับท่านใดสนใจจองบูธ สามารถหรือติดต่อสอบถามรายละเอียดเกี่ยวกับบูธเพิ่มเติมได้ทาง</div>
@@ -65,12 +65,12 @@ image: "/imported/img-1e8139f6bfe5204a.jpg"
 </div>
 <div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></b></p>
+<p><b><strong>อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></b></p>
 <p><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talk-9/">ลงแขก Talk 9 กลับมาแล้ว วันที่ 15 ม.ค. นี้ มาอัพเดทการตลาดออนไลน์ร้านอาหาร 2025 กัน</a></p>
 </div>

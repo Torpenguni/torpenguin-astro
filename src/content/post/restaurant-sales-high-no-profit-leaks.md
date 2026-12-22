@@ -1,6 +1,6 @@
 ---
 title: "ขายดีแต่ไม่มีเงินเหลือ ? เช็ก 4 รูรั่วตัวร้ายในการบริหารร้านอาหารให้มีกำไร"
-category: how-to
+category: cost-profit
 tags: ["systems", "cost", "การจัดการ", "การเงินการบัญชี"]
 excerpt: "ขายดีจนเหนื่อย แต่เงินในบัญชีห"
 author: torpenguin
@@ -54,7 +54,7 @@ image: "/imported/img-619f6019d4757eb6.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

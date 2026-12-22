@@ -1,6 +1,6 @@
 ---
 title: "ทำไมร้านกาแฟเจ๊งเยอะ? 7 ปัญหาที่คนอยากเปิดร้านกาแฟควรรู้"
-category: how-to
+category: start-business
 tags: ["systems", "การจัดการ", "Torpenguin", "ร้านกาแฟ", "เปิดร้านกาแฟ"]
 excerpt: "ทำไมร้านกาแฟเจ๊งเยอะ? รวมปัญหา"
 author: torpenguin
@@ -51,14 +51,14 @@ image: "/imported/img-773f9ab6243def9d.png"
 <p><b>สาเหตุที่ทำให้ร้านเจ๊งเยอะ มีอยู่ด้วยกันหลายสาเหตุ หากคุณกำลังเปิดร้านกาแฟอยู่ ลองเช็กตัวเองดูว่า มีข้อไหนที่กำลังผิดพลาด หรือหากคุณกำลังวางแผนจะเปิดร้านกาแฟ ก็สามารถนำข้อผิดพลาดเหล่านี้มาใช้ในการวางแผนธุรกิจได้</b></p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
 
-<p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b><b><br />
+<p><b>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b><b><br />
 </b><a href="https://torpenguin.com/%e0%b8%9e%e0%b9%88%e0%b8%ad%e0%b8%84%e0%b8%a3%e0%b8%b1%e0%b8%a7%e0%b8%ab%e0%b8%a7%e0%b8%87%e0%b8%aa%e0%b8%b9%e0%b8%95%e0%b8%a3/" target="_blank" rel="noopener">พ่อครัวหวงสูตร ปัญหาน่าหนักใจเจ้าของร้านอาหาร ที่จัดการและป้องกันได้</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b9%81%e0%b8%9f%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%aa%e0%b8%b3%e0%b9%80%e0%b8%a3%e0%b9%87%e0%b8%88/" target="_blank" rel="noopener">6 คำถามที่คุณต้องตอบให้ได้ก่อนคิดจะ เปิดร้านกาแฟให้สำเร็จ</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%a7%e0%b8%b4%e0%b9%80%e0%b8%84%e0%b8%a3%e0%b8%b2%e0%b8%b0%e0%b8%ab%e0%b9%8c-%e0%b8%88%e0%b8%b8%e0%b8%94%e0%b8%84%e0%b8%b8%e0%b9%89%e0%b8%a1%e0%b8%97%e0%b8%b8%e0%b8%99/" target="_blank" rel="noopener">สูตรวิเคราะห์ จุดคุ้มทุน สำหรับร้านอาหาร รู้ไว้ ไม่มีขาดทุน</a></p>

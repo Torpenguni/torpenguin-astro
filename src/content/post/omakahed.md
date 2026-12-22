@@ -1,6 +1,7 @@
 ---
 title: "จากไส้เดือน สู่ เห็ด เรื่องราวของชายผู้เกิดมาจากหนอน สู่ คนบ้าเห็ด และโอมากาเสะในแบบ ‘โอมากาเห็ด’"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Omakahed", "PeopleStory", "Torpenguin", "ต่อเพนกวิน", "ทำร้านอาหาร", "ธุรกิจร้านอาหาร", "ร้านอาหาร", "เจ้าของร้านอาหาร", "เปิดร้านอาหาร", "โอมากาเห็ด"]
 excerpt: "Omakahed Mashroom Table จากไส้"
 author: torpenguin
@@ -94,17 +95,17 @@ image: "/imported/img-6e6223623d3fdf34.png"
 <p>ร้าน Omakahed นี้ถ้าให้พูดในมุมธุรกิจทำเลเนี่ย คือตกเลยเต็ม 10 อาจจะได้ 1 หรือ 2 แต่กลายเป็น destination ที่ต้อง Booking กันล่วงหน้า และที่สำคัญตัวลุงรีย์เองก็ยังมีชีวิตในแบบที่ตัวเองอยากเป็น<!-- notionvc: aa1883c1-b0c6-42d0-a0e9-ee8394a2cb0b --></p>
 <p>นี่คือความสำคัญของการทำธุรกิจ สุดท้ายเราทำธุรกิจ เรามีทุกอย่างเลยยกเว้นเราไม่มีเวลา กับเราไม่มีความสุข มันก็คงไม่มีประโยชน์ นี่คือความยั่งยืนในอีกมุม การบาลานซ์สังคมกับความสุขส่วนตัวของเราเข้าไปด้วย<!-- notionvc: 0219532f-3590-4ed5-a981-bb2fc7979252 --></p>
 
-<p>และนี่ก็คือเรื่องราวของ Omakahed และชายที่เติบโตมาจากหนอน ‘ลุงรีย์’ ชารีย์ บุญญวินิจ แห่ง Uncleree Farm หวังว่าเรื่องราวของลุงรีย์จะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะคะ</p>
+<p>และนี่ก็คือเรื่องราวของ Omakahed และชายที่เติบโตมาจากหนอน ‘ลุงรีย์’ ชารีย์ บุญญวินิจ แห่ง Uncleree Farm หวังว่าเรื่องราวของลุงรีย์จะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ</p>
 <p>#Torpenguin #ต่อเพนกวิน #Omakahed #โอมากาเห็ด<!-- notionvc: d958b786-bbd9-4fa0-b7b2-fb987ec97531 --></p>
 <p><a href="https://youtu.be/ZBiE3_9CWgI?si=Zf_u-78un6FrxKZl" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/chomcha/">Chomcha ร้านชาโอมากาเสะที่ตั้งใจให้ลูกค้ารู้สึก ‘เหมือนมาบ้านเพื่อนมากกว่ามาร้านชา’</a></li>
 <li><a href="https://torpenguin.com/aircraft/">Aircraft คราฟต์โคล่าไทย ที่เกิดจากความหลงใหลในน้ำซ่า</a></li>

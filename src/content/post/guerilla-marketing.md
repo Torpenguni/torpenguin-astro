@@ -1,6 +1,6 @@
 ---
 title: "Guerilla Marketing การตลาดกองโจร กลยุทธ์เรียกลูกค้าด้วยงบที่น้อย แต่จู่โจมอย่างต่อเนื่อง"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาดร้านอาหาร", "GuerillaMarketing", "Torpenguin", "การตลาด", "ต่อเพนกวิน"]
 excerpt: "Guerilla Marketing การตลาดกองโ"
 author: torpenguin
@@ -43,18 +43,18 @@ image: "/imported/img-07c5541b137d1911.jpg"
 <p>การทำการตลาดแบบกองโจรจำเป็นต้องดี แปลก และใหม่ เพื่อให้คอนเทนต์ออกมาดีที่สุด และเพื่อช่วยให้แคมเปญไม่ออกมาล้มเหลว และเกิดเป็นกระแสที่ส่งผลดีมากกว่าผลเสีย ซึ่งการคาดการณ์ความคิดเห็นของลูกค้าที่มีต่อแคมเปญทั้งแบบทั้งดีและไม่ดีไว้ถือเป็นวิธีที่ดี เพื่อเมื่อเกิดปัญหาจะสามารถแก้ไขได้ทันที</p>
 <p>จะเห็นได้ว่าการทำการตลาดเราไม่จำเป็นต้องใช้งบที่เยอะเลย เพียงแค่เรามีไอเดียที่ดี แปลกใหม่ และแตกต่างกับคนอื่น เราก็สามารถสร้าง Guerrilla Marketing ที่จะจู่โจ่มลูกค้าได้อย่างถูกจุด จนทำให้เกิดเป็นกระแสไวรัลและส่งผลให้เราถูกมองเห็นและเป็นที่รู้จักมากขึ้น ได้เป็นคนแรกสำหรับลูกค้า</p>
 
-<div>และทั้งหมดนี้ก็คือเรื่องของ Guerilla Marketing ที่นำมาฝากกันวันนี้ค่ะ หวังว่าจะเป็นประโยชน์กับผู้ประกอบการทุกคนนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วเจอกันใหม่ในบทความหน้าค่ะ ????</div>
+<div>และทั้งหมดนี้ก็คือเรื่องของ Guerilla Marketing ที่นำมาฝากกันวันนี้ค่ะ หวังว่าจะเป็นประโยชน์กับผู้ประกอบการทุกคนนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วเจอกันใหม่ในบทความหน้าค่ะ </div>
 <div></div>
 <div>
 
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a><br />
 </span><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a><br />
 </span><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
 
-<p><strong>???????? อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</strong></p>
+<p><strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</strong></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%94%e0%b8%b6%e0%b8%87%e0%b8%94%e0%b8%b9%e0%b8%94%e0%b8%a5%e0%b8%b9%e0%b8%81%e0%b8%84%e0%b9%89%e0%b8%b2%e0%b9%81%e0%b8%9a%e0%b8%9a-starbucks/">ดึงดูดลูกค้าแบบ Starbucks พาส่อง 5 หลักจิตวิทยาที่ Starbucks ใช้</a></li>
 <li><a href="https://torpenguin.com/loud-budgeting/">Loud budgeting เทรนด์มาแรง 2024 ที่ใคร ๆ ก็อวดกันประหยัด ธุรกิจปรับตัวยังไงดี?</a></li>

@@ -1,6 +1,6 @@
 ---
 title: "Paradox of Choice เมื่อการมีตัวเลือกมากเกินไป อาจทำให้ลูกค้าไม่เลือกอะไรเลย"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Marketing", "Paradox of Choice", "Torpenguin", "การตลาดร้านอาหาร", "ต่อเพนกวิน", "อยากเปิดร้านอาหาร", "เปิดร้านอาหาร", "เมนู", "เมนูร้านอาหาร"]
 excerpt: "Paradox of Choice เมื่อการมีตั"
 author: torpenguin
@@ -31,16 +31,16 @@ image: "/imported/img-a0c6c318fe81ace0.png"
 
 <p>แต่ไม่ว่าร้านคุณจะมีกี่เมนู จงมั่นใจว่าทุกเมนูที่คุณใส่ลงไปนั้น ต้องมีรสชาติที่ดีและโดดเด่นไว้จะดีที่สุด เพราะเราไม่สามารถรู้ได้เลยว่าลูกค้าจะเลือกเมนูไหน และอย่าลืมหมั่นวิเคราะห์เมนูของตัวเองบ่อยๆ ด้วยนะคะ</p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a title="ตั้งราคาแต่ละเมนูยังไง เริ่มแบบไหนไปต่อได้ง่ายในอนาคต" href="https://torpenguin.com/%e0%b8%95%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%a3%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b9%81%e0%b8%95%e0%b9%88%e0%b8%a5%e0%b8%b0%e0%b9%80%e0%b8%a1%e0%b8%99%e0%b8%b9%e0%b8%a2%e0%b8%b1%e0%b8%87%e0%b9%84%e0%b8%87/" rel="bookmark">ตั้งราคาแต่ละเมนูยังไง เริ่มแบบไหนไปต่อได้ง่ายในอนาคต</a></li>
 <li><a title="เมนูเยอะเกิน แต่ไม่รู้จะตัดอันไหนออก? เราจะรู้ได้ยังไงว่าเมนูไหนควรอยู่ เมนูไหนควรไป" href="https://torpenguin.com/%e0%b9%80%e0%b8%a1%e0%b8%99%e0%b8%b9%e0%b9%80%e0%b8%a2%e0%b8%ad%e0%b8%b0%e0%b9%80%e0%b8%81%e0%b8%b4%e0%b8%99/" rel="bookmark">เมนูเยอะเกิน แต่ไม่รู้จะตัดอันไหนออก? เราจะรู้ได้ยังไงว่าเมนูไหนควรอยู่ เมนูไหนควรไป</a></li>

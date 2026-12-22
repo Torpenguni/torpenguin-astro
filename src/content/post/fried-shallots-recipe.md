@@ -1,7 +1,7 @@
 ---
 title: "วิธีทำหอมเจียว กระเทียมเจียว ให้สีสวย กรอบนาน เก็บได้ยาวเป็นเดือน"
-category: how-to
-tags: ["cost", "การบริหารจัดการวัตถุดิบ", "cookวงใน", "สูตรอาหาร"]
+category: operations
+tags: ["recipes", "การบริหารจัดการวัตถุดิบ", "cookวงใน", "สูตรอาหาร"]
 excerpt: "ซื้อหอมเจียว และกระเทียมเจียวส []"
 author: torpenguin
 publishedAt: 2023-06-02T08:30:18
@@ -35,13 +35,13 @@ image: "/imported/img-d40f3e379aa37015.jpg"
 <li>เก็บหอมเจียวและกระเทียมเจียวในตู้แช่เย็น แทนการวางไว้ที่อุณหภูมิห้อง จะช่วยให้คงความกรอบได้นานถึง 1 เดือน</li>
 </ul>
 <p><strong>เมื่อรู้ วิธีทำหอมเจียว กระเทียมเจียว ที่ช่วยให้กรอบทน กรอบนานแล้ว&#8230;เสียเวลาในการเตรียมเพิ่มขึ้นสักนิด เพื่อทำหอมเจียว และกระเทียมเจียวใช้เอง แทนการซื้อสำเร็จ นอกจากจะทำให้เมนูอาหารในร้านของเราอร่อยขึ้นแล้ว ยังช่วยควบคุณคุณภาพของวัตถุดิบให้ได้มาตรฐานความอร่อยอย่างสม่ำเสมอในทุกๆครั้งด้วยค่ะ</strong></p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
 <p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
 <p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
 <p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
-<p><strong>???????? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%9c%e0%b8%b1%e0%b8%94%e0%b9%84%e0%b8%97%e0%b8%a2%e0%b8%ab%e0%b8%a1%e0%b8%b5%e0%b9%88%e0%b8%81%e0%b8%a3%e0%b8%ad%e0%b8%9a/" target="_blank" rel="noopener">ถอดความสำเร็จ ผัดไทยหมี่กรอบ เจ้าแรกของไทย ร้านแม่ทุมผัดไทยเข่ง</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%b2%e0%b8%9a%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b8%a2%e0%b8%9a-%e0%b8%ad%e0%b8%b4%e0%b8%8b%e0%b8%b2%e0%b8%81%e0%b8%b2%e0%b8%a2%e0%b8%b0%e0%b8%aa%e0%b9%84%e0%b8%95%e0%b8%a5%e0%b9%8c%e0%b8%ad/" target="_blank" rel="noopener">ลาบเสียบ อิซากายะสไตล์อีสานแซ่บ ๆ กับการปลุกปั้นร้านให้เป็นคอมมูนิตี้ของมิตรรักนักดื่ม</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8%e0%b8%94%e0%b8%b4%e0%b8%9a%e0%b8%aa%e0%b8%b9%e0%b8%87/" target="_blank" rel="noopener">ต้นทุนวัตถุดิบสูง ปัญหาใหญ่เจ้าของร้านอาหาร หาทางออกอย่างไร ให้ลูกค้าไม่หนี</a></p>

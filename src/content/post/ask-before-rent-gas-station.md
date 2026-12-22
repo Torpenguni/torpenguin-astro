@@ -1,6 +1,6 @@
 ---
 title: "เช่าที่ในปั๊ม 5 สิ่งที่ควรต้องถามให้ชัดก่อนเช่าที่ทำธุรกิจใน ‘ปั๊มน้ำมัน’"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร", "เช่าที่ในปั๊ม"]
 excerpt: "เช่าที่ในปั๊ม 5 สิ่งที่ควรต้อง"
 author: torpenguin

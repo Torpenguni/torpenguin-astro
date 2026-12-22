@@ -1,7 +1,7 @@
 ---
 title: "เทคนิค ทอดปลาไม่ติดกระทะ สีสวย กรอบนอกนุ่มใน ไม่อมน้ำมัน"
-category: how-to
-tags: ["cost", "การบริหารจัดการวัตถุดิบ", "ทอดปลาไม่ติดกระทะ", "วิธีทอดปลา ไม่ติดกระทะ", "วิธีเลือกปลา", "เคล็ดลับทอดปลา", "เทคนิคการดับกลิ่นคาวปลา", "เทคนิคทอดปลาไม่ติดกระทะ"]
+category: operations
+tags: ["recipes", "การบริหารจัดการวัตถุดิบ", "ทอดปลาไม่ติดกระทะ", "วิธีทอดปลา ไม่ติดกระทะ", "วิธีเลือกปลา", "เคล็ดลับทอดปลา", "เทคนิคการดับกลิ่นคาวปลา", "เทคนิคทอดปลาไม่ติดกระทะ"]
 excerpt: "ปลา เป็นอีกหนึ่งวัตถุดิบที่นิย"
 author: torpenguin
 publishedAt: 2025-04-06T09:00:36
@@ -40,18 +40,18 @@ image: "/imported/img-3f46d61cc17f8ac8.jpg"
 </ol>
 <p>สำหรับใครที่มีเทคนิคดี ๆ ในการ ทอดปลา ไม่ให้ติดกระทะ หรือเทคนิคอื่น ๆ ในการทำอาหาร อย่าลืมเอามาแชร์กันนะ</p>
 <div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/dry-aged-food-preservation/" target="_blank" rel="noopener">Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร</a></li>
 <li><a href="https://torpenguin.com/food-rotation-labels/" target="_blank" rel="noopener">Food Rotation Labels อุปกรณ์ที่ครัวโรงแรมและร้านอาหารเชนใหญ่ ๆ มักใช้ในการช่วยการบริหารจัดการวัตถุดิบ</a></li>
 <li><a href="https://torpenguin.com/terrine/" target="_blank" rel="noopener">Terrine “เทอร์รีน” เทคนิคการถนอมอาหารแบบดั้งเดิม เพิ่ม Value ในเมนูอาหารด้วยวิธีการทำอาหารสไตล์ฝรั่งเศส</a></li>
 <li><a href="https://torpenguin.com/fifo-fefo/" target="_blank" rel="noopener">FIFO vs FEFO ทั้ง 2 อย่างนี้ต่างกันยังไง? เลือกใช้งานยังไง?</a><br />
-<b></b></li>
+</li>
 <li><a href="https://torpenguin.com/%e0%b8%94%e0%b8%b1%e0%b8%9a%e0%b8%81%e0%b8%a5%e0%b8%b4%e0%b9%88%e0%b8%99%e0%b8%84%e0%b8%b2%e0%b8%a7%e0%b8%9b%e0%b8%a5%e0%b8%b2-%e0%b8%81%e0%b8%b8%e0%b9%89%e0%b8%87-%e0%b8%ab%e0%b8%a1%e0%b8%b6%e0%b8%81/" target="_blank" rel="noopener">ดับกลิ่นคาวปลา กุ้ง หมึก หอย เคล็ดลับทำให้สดใหม่เหมือนพึ่งซื้อ สำหรับร้านอาหาร</a></li>
 <li><a href="https://torpenguin.com/sous-vide-%e0%b8%84%e0%b8%b7%e0%b8%ad%e0%b8%ad%e0%b8%b0%e0%b9%84%e0%b8%a3/" target="_blank" rel="noopener">Sous Vide คืออะไร ? ทำความรู้จักเทคนิคการทำอาหารให้สุกช้า แต่อร่อยนุ่มชุ่มฉ่ำ เพิ่มมูลค่าให้กับเนื้อสัตว์</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%97%e0%b8%ad%e0%b8%94%e0%b8%96%e0%b8%b1%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%a1%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%a2%e0%b9%87%e0%b8%99/" target="_blank" rel="noopener">ทอดถั่วน้ำมันเย็น เคล็ดลับการทอดถั่ว กรอบทน กรอบนาน ประหยัดเวลา สุกทั่วทุกเม็ด ไม่อมน้ำมันด้วย</a></li>

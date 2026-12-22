@@ -1,6 +1,6 @@
 ---
 title: "วิธีคิดธุรกิจหมื่นล้าน 6 Mindset ที่พา SME จากร้านเล็กสู่การเติบโตแบบก้าวกระโดด"
-category: interviews
+category: mindset
 tags: ["แนวคิด", "Mindset SME", "Scaling Business", "กลยุทธ์ SME", "การเติบโตธุรกิจ", "ความสำเร็จธุรกิจ", "วิธีคิดผู้ประกอบการ", "วิธีคิดเจ้าของกิจการ"]
 excerpt: "วิธีคิดธุรกิจหมื่นล้าน 6 Minds"
 author: torpenguin
@@ -154,7 +154,7 @@ image: "/imported/img-47bde9aeb701de60.webp"
 <p>
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

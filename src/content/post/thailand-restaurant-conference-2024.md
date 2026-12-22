@@ -1,6 +1,6 @@
 ---
 title: "Thailand Restaurant Conference 2024 กำลังจะกลับมาอีกครั้ง รอบนี้จัดเต็มสุด ๆ"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์", "Thailand Restaurant Conference 2024", "Torpenguin", "TRC2024", "งานสัมมนาร้านอาหาร", "ต่อเพนกวิน", "ธุรกิจร้านอาหาร"]
 excerpt: "Thailand Restaurant Conference"
 author: torpenguin
@@ -30,7 +30,7 @@ image: "/imported/img-28a3169c4b2190b6.jpg"
 
 </div>
 <div>
-<div>เตรียมตัวพบกับงาน<em><strong> Thailand Restaurant Conference 2024</strong></em> : เล็กฟัดใหญ่ ???? รอบนี้เจอกันตัวเป็น ๆ กับครั้งแรกในรูปแบบออฟไลน์!</div>
+<div>เตรียมตัวพบกับงาน<em><strong> Thailand Restaurant Conference 2024</strong></em> : เล็กฟัดใหญ่ รอบนี้เจอกันตัวเป็น ๆ กับครั้งแรกในรูปแบบออฟไลน์!</div>
 <div>
 <div>
 <div></div>
@@ -48,7 +48,7 @@ image: "/imported/img-28a3169c4b2190b6.jpg"
 </div>
 <p><img loading="lazy" decoding="async" src="/imported/img-97962262034d2878.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="300" height="188" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-97962262034d2878.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass-768x480.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass-672x420.jpg 672w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass-640x400.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass-681x426.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass.jpg 800w" sizes="(max-width: 300px) 100vw, 300px" /></p>
 
-<p>????ซัดกันมันส์หยอดกับเนื้อหาและความรู้แบบจัดเต็มกับ Speaker มากกว่า 20 ชีวิต ทั้งคนตัวใหญ่และคนตัวเล็กในวงการธุรกิจร้านอาหาร ตลอด 2 วันเต็ม! อาทิเช่น</p>
+<p>ซัดกันมันส์หยอดกับเนื้อหาและความรู้แบบจัดเต็มกับ Speaker มากกว่า 20 ชีวิต ทั้งคนตัวใหญ่และคนตัวเล็กในวงการธุรกิจร้านอาหาร ตลอด 2 วันเต็ม! อาทิเช่น</p>
 <div>
 <ul>
 <li>คุณพันธ์รบ กำลา<br />
@@ -116,22 +116,22 @@ CEO &#8211; <strong>QGEN Consultant</p>
 </div>
 <div>
 
-<p><img loading="lazy" decoding="async" src="/imported/img-408fe1624521e2be.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="300" height="188" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-408fe1624521e2be.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-768x480.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-672x420.jpg 672w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-640x400.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-681x426.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2.jpg 800w" sizes="(max-width: 300px) 100vw, 300px" />???? พบกับบูธแสดงสินค้าเพื่อผู้ประกอบการธุรกิจร้านอาหารมากกว่า 70 บูธ และโปรโมชั่นพิเศษมากมายเฉพาะงาน TRC 2024 นี้เท่านั้น</p>
+<p><img loading="lazy" decoding="async" src="/imported/img-408fe1624521e2be.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="300" height="188" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-408fe1624521e2be.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-768x480.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-672x420.jpg 672w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-640x400.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-681x426.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2.jpg 800w" sizes="(max-width: 300px) 100vw, 300px" />พบกับบูธแสดงสินค้าเพื่อผู้ประกอบการธุรกิจร้านอาหารมากกว่า 70 บูธ และโปรโมชั่นพิเศษมากมายเฉพาะงาน TRC 2024 นี้เท่านั้น</p>
 
 <p><strong> ปักวันไว้เลย!</strong></p>
-<p>???? วันที่ 15-16 มิถุนายน 2567</p>
-<p>???? ฮอลล์ 5 อิมเเพ็ค เมืองทองธานี</p>
-<p>ซื้อได้เลยตอนนี้ทาง Eventpass ???? <a tabindex="0" href="https://evcnx.co/ooPmE?fbclid=IwAR0PKkJtCfRYmZfcS9VPMfNPcxBXAw-yKXb6PraXerC34BJapt0ML-WtVyM_aem_Abz2mRR_e7rPrPtQV-cU7KxKaCUhfI-k9iiysFfM7vBgSCm7D1NNk4uM1ivwnCWbbUjIJPZn5DV0mRE_vQkS6PlY" target="_blank" rel="nofollow noopener noreferrer">https://evcnx.co/ooPmE</a></p>
+<p>วันที่ 15-16 มิถุนายน 2567</p>
+<p>ฮอลล์ 5 อิมเเพ็ค เมืองทองธานี</p>
+<p>ซื้อได้เลยตอนนี้ทาง Eventpass <a tabindex="0" href="https://evcnx.co/ooPmE?fbclid=IwAR0PKkJtCfRYmZfcS9VPMfNPcxBXAw-yKXb6PraXerC34BJapt0ML-WtVyM_aem_Abz2mRR_e7rPrPtQV-cU7KxKaCUhfI-k9iiysFfM7vBgSCm7D1NNk4uM1ivwnCWbbUjIJPZn5DV0mRE_vQkS6PlY" target="_blank" rel="nofollow noopener noreferrer">https://evcnx.co/ooPmE</a></p>
 
 </div>
 <div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><strong>???? อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ<br />
+<p><strong>อ่านข่าวอื่น ๆ ที่น่าสนใจต่อ<br />
 </strong></p>
 <p><a title="โอ้กะจู๋ เตรียมเข้าตลาดหลักทรัพย์ แล้ว" href="https://torpenguin.com/%e0%b9%82%e0%b8%ad%e0%b9%89%e0%b8%81%e0%b8%b0%e0%b8%88%e0%b8%b9%e0%b9%8b-%e0%b9%80%e0%b8%95%e0%b8%a3%e0%b8%b5%e0%b8%a2%e0%b8%a1%e0%b9%80%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%95%e0%b8%a5%e0%b8%b2%e0%b8%94/" rel="bookmark">โอ้กะจู๋ เตรียมเข้าตลาดหลักทรัพย์ แล้ว</a><br />
 <a href="https://torpenguin.com/%e0%b9%80%e0%b8%82%e0%b8%b5%e0%b8%a2%e0%b8%87-%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b9%82%e0%b8%ad%e0%b8%8b%e0%b8%b2%e0%b8%81%e0%b9%89%e0%b8%b2/">‘เขียง’ แบรนด์สตรีทฟู้ดไทย เตรียมบุกตลาดญี่ปุ่น ประเดิมสาขาแรกในโอซาก้า</a><br />

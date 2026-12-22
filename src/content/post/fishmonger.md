@@ -1,6 +1,7 @@
 ---
 title: "Fishmonger ร้านฟิชแอนด์ชิพ ที่เชื่อมคนเมือง กับ ประมงท้องถิ่น ผ่านปลาไทย"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "FishandChips", "Fishmonger", "PeopleStory", "Torpenguin", "ความรู้ร้านอาหาร", "ต่อเพนกวิน", "ปลาทอด", "ปลาไทย", "ฟิชแอนด์ชิพ", "ราชเทวี", "ลันตาปลาไทย", "เปิดร้านอาหาร"]
 excerpt: "Fishmonger ร้านฟิชแอนด์ชิพ ที่"
 author: torpenguin
@@ -131,13 +132,13 @@ image: "/imported/img-a6282dc3daae4dfe.jpeg"
 </div>
 <div></div>
 <div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <ul>
 <li>
 <p><a title="Better Moon café คาเฟ่กรีน ๆ ที่เชื่อว่า ‘สิ่งแวดล้อม’ กับ ‘ธุรกิจร้านอาหาร’ สามารถเดินไปด้วยกันได้" href="https://torpenguin.com/better-moon-cafe/" rel="bookmark">Better Moon café คาเฟ่กรีน ๆ ที่เชื่อว่า ‘สิ่งแวดล้อม’ กับ ‘ธุรกิจร้านอาหาร’ สามารถเดินไปด้วยกัน</a></p>

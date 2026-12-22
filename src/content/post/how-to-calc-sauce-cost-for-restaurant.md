@@ -1,7 +1,7 @@
 ---
 title: "ถ้าลูกค้าขอซอสเพิ่ม เราจะคิดต้นทุนยังไงดี? คู่มือร้านอาหารที่ห้ามมองข้ามต้นทุนเล็กๆ น้อยๆ"
-category: feasibility
-tags: ["เปิดร้านอาหาร", "Portion Control", "คิดต้นทุนซอส", "ต้นทุนอาหารร้านอาหาร", "ต้นทุนแฝงร้านอาหาร", "วิธีคิด Food Cost"]
+category: cost-profit
+tags: ["cost", "เปิดร้านอาหาร", "Portion Control", "คิดต้นทุนซอส", "ต้นทุนอาหารร้านอาหาร", "ต้นทุนแฝงร้านอาหาร", "วิธีคิด Food Cost"]
 excerpt: "ถ้าลูกค้าขอซอสเพิ่ม เราจะคิดต้"
 author: torpenguin
 publishedAt: 2025-12-15T10:00:06
@@ -76,7 +76,7 @@ image: "/imported/img-1d3fb2e7223299b5.webp"
 
 </div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

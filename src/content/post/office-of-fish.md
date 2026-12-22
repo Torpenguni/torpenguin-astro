@@ -1,6 +1,7 @@
 ---
 title: "Office of Fish โอมากะเสะในเชียงใหม่ กับแนวคิดทะลายกรอบรสชาติด้วยปลา Dry aged"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Office of Fish", "ร้านอาหารญี่ปุ่น", "อยากเปิดร้านอาหาร", "เชียงใหม่", "เปิดร้านอาหาร", "โอมากะเสะ"]
 excerpt: "Office of Fish โอมากะเสะใจกลาง"
 author: torpenguin
@@ -68,19 +69,19 @@ image: "/imported/img-d39e889368c2b2df.jpg"
 <div>
 <p>คุณเอิทเป็นคนที่คิดอะไรนอกกรอบ อีกทั้งยังชอบเรียนรู้พัฒนาต่อยอดความรู้ความสามารถที่ตัวเองมีอยู่ จนสามารถสร้างร้านที่เป็นเอกลักษณ์ได้มากขนาดนี้ ไม่ยึดติดกับคำว่า โอมากาเสะ จะต้องเป็นอาหารญี่ปุ่นแท้ ๆ แต่เอาบทเรียนที่เคยได้รับมาปรับปรุงจนสามารถสร้าง โอมากาเสะ ที่ตอบโจทย์ทั้งตัวเองและลูกค้าได้ในที่สุด</p>
 <div></div>
-<p>เป็นอีกหนึ่งร้านคุณภาพที่น่าจะเป็นแรงบันดาลใจให้กับผู้ประกอบการหลาย ๆ ท่านได้นะครับ มีแนวคิดหลายอย่างที่คนทำร้านอาหารอย่างเราสามารถนำไปต่อยอดได้ไม่ยากเลย ????</p>
+<p>เป็นอีกหนึ่งร้านคุณภาพที่น่าจะเป็นแรงบันดาลใจให้กับผู้ประกอบการหลาย ๆ ท่านได้นะครับ มีแนวคิดหลายอย่างที่คนทำร้านอาหารอย่างเราสามารถนำไปต่อยอดได้ไม่ยากเลย </p>
 </div>
 
-<p>ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะครับ</p>
+<p>ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะครับ</p>
 <div></div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/mother-roaster/">Mother Roaster ร้านกาแฟของป้าพิม มนุษย์วัยเกษียณที่ไม่เคยหยุดฝัน และมีอีก 167 ล้านสิ่งที่อยากทำ </a></p>
 <p><a href="https://torpenguin.com/35-dry-aged-beef/">35 Dry Aged Beef ร้านเนื้อดรายเอจจาก Passion กับแนวคิดธุรกิจเล็กพริกขี้หนู</a></p>
 <p><a href="https://torpenguin.com/gimme-the-farm/">Gimme the Farm ร้านอาหารฮาลาลลับ ๆ กับกลยุทธ์ปั้นร้านให้อยู่มากว่า 10 ปี ในทำเลที่ตาย</a></p>

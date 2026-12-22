@@ -1,6 +1,7 @@
 ---
 title: "คาเฟ่ Fjord คาเฟ่ฝีมือคนไทยในเกาหลีใต้ เจาะลึกกลยุทธ์การใช้ Data และ Design เอาชนะสมรภูมิ Red Ocean ในโซล"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "คาเฟ่ Fjord คาเฟ่ฝีมือคนไทยในเ"
 author: torpenguin

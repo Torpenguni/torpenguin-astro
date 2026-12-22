@@ -1,6 +1,7 @@
 ---
 title: "แม่คำนวณ ต่อยอดความมุ่งมั่นที่อยากเห็นคนกินสุขภาพดี สู่ร้านอาหารจานด่วนที่คำนวณแคล ฯ ทุกจาน"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "maekamnuan", "ร้านอาหารนับแคล", "อาหารเพื่อสุขภาพ", "แม่คำนวณ", "ไม่คลีนก็ลีนได้"]
 excerpt: "เมื่อพูดถึงร้านอาหารที่จริงจัง"
 author: torpenguin
@@ -13,7 +14,7 @@ image: "/imported/img-d09ea13f4366a4d7.jpg"
 <p><span>ในวันที่ประเทศไทยกำลังจะเข้าสู่สังคมสูงวัย คนเกิดน้อยลง ผู้สูงอายุมากขึ้น และ ‘การดูแลสุขภาพ’ กลายเป็นเทรนด์ที่คนทุกวัยให้ความสำคัญ เราจึงไม่ลังเลที่จะเดินทางไปที่ ‘แม่คำนวณ’ เพื่อพูดคุยกับ </span><b>คุณต๊ะ &#8211; ปารณีย์ พวงเงิน </b><span>เจ้าของร้านแม่คำนวณ</span></p>
 <p><span>ด้วยหวังว่า แนวคิดการทำร้าน เทคนิคการบริหารจัดการ และเรื่องราวแม่คำนวณ จะเป็นอีกหนึ่งกรณีศึกษา ที่สามารถสร้างแรงบรรดาลใจ และนำไปต่อยอดกับธุรกิจของเราได้ </span></p>
 <h4><span><img loading="lazy" decoding="async" src="/imported/img-136207cfdb0c8f75.jpg" alt="แม่คำนวณ" width="1920" height="1280" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-136207cfdb0c8f75.jpg 1620w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-11-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-11-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-11-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-11-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-11-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-11-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-11-681x454.jpg 681w" sizes="(max-width: 1920px) 100vw, 1920px" /></span></h4>
-<h4><span><b>แม่คำนวณ </b></span><b></b></h4>
+<h4><span><b>แม่คำนวณ </b></span></h4>
 
 <p><span>I am what I eat ตัวเรา คือผลสะท้อนที่เกิดจากพฤติกรรมการกิน </span><span><br />
 </span><b><br />
@@ -59,13 +60,13 @@ image: "/imported/img-d09ea13f4366a4d7.jpg"
 </span></p>
 <p><img loading="lazy" decoding="async" src="/imported/img-637fcee142c5a6ee.jpg" alt="แม่คำนวณ" width="1920" height="1280" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-637fcee142c5a6ee.jpg 1620w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/Meakamnuan-09-681x454.jpg 681w" sizes="(max-width: 1920px) 100vw, 1920px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a title="5 a.m. คาเฟ่น้ำเต้าหู้แบบ Specialty กับแนวคิดธุรกิจที่อยากเติบโตไปพร้อมกับย่านปากคลองตลาด" href="https://torpenguin.com/5-a-m-%e0%b8%84%e0%b8%b2%e0%b9%80%e0%b8%9f%e0%b9%88%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b9%80%e0%b8%95%e0%b9%89%e0%b8%b2%e0%b8%ab%e0%b8%b9%e0%b9%89/" rel="bookmark">5 a.m. คาเฟ่น้ำเต้าหู้แบบ Specialty กับแนวคิดธุรกิจที่อยากเติบโตไปพร้อมกับย่านปากคลองตลาด</a></p>
 <p><a title="แม่เพ็ญซีฟู๊ด จากเงินแค่ 2 พัน สู่ร้านซีฟูดเจ้าดังในเชียงใหม่ ที่ใคร ๆ ก็รู้จัก" href="https://torpenguin.com/%e0%b9%81%e0%b8%a1%e0%b9%88%e0%b9%80%e0%b8%9e%e0%b9%87%e0%b8%8d%e0%b8%8b%e0%b8%b5%e0%b8%9f%e0%b8%b9%e0%b9%8a%e0%b8%94-maepenseafood/" rel="bookmark">แม่เพ็ญซีฟู๊ด จากเงินแค่ 2 พัน สู่ร้านซีฟูดเจ้าดังในเชียงใหม่ ที่ใคร ๆ ก็รู้จัก</a></p>
 <p><a title="Office of Fish โอมากะเสะในเชียงใหม่ กับแนวคิดทะลายกรอบรสชาติด้วยปลา Dry aged" href="https://torpenguin.com/office-of-fish/" rel="bookmark">Office of Fish โอมากะเสะในเชียงใหม่ กับแนวคิดทะลายกรอบรสชาติด้วยปลา Dry aged</a></p>

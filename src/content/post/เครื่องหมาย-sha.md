@@ -1,6 +1,6 @@
 ---
 title: "เครื่องหมาย SHA คืออะไร? ร้านอาหารจำเป็นต้องสมัครมั้ย?"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "SHA", "Torpenguin", "ต่อเพนกวิน", "มาตรฐานความปลอดภัย", "เครื่องหมาย SHA"]
 excerpt: "เครื่องหมาย SHA คืออะไร และสมั"
 author: torpenguin
@@ -29,12 +29,12 @@ image: "/imported/img-5ecf2d65e472750f.jpg"
 3. การป้องกันสำหรับเจ้าหน้าที่ผู้ปฏิบัติงาน ทั้งนี้ มีรายละเอียดของมาตรฐานเฉพาะประเภทกิจการเพิ่มเติม โดยผู้ที่ผ่านเกณฑ์มาตรฐานจะได้รับตราสัญลักษณ์ SHA ต่อไป</p>
 <p>หากผู้ประกอบการร้านจำหน่ายอาหารหรือเครื่องดื่มจะเข้ารับการตรวจประเมินความพร้อมมาตรฐานความปลอดภัยด้านสุขอนามัย SHA สามารถลงทะเบียนผ่านทางเว็บไซต์ <a href="http://thailandsha.com" target="_blank" rel="noopener">thailandsha.com</a> หรือสามารอ่านคู่มือเพิ่มเติมได้ที่คู่มือการลงทะเบียน Amazing Thailand Safety and Health Administration (SHA) ได้เลยครับ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><b><strong>???? </strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b><b><br />
+<p><b>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</b><b><br />
 </b><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%a3%e0%b8%99%e0%b8%9e%e0%b8%99%e0%b8%b1%e0%b8%81%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%84%e0%b8%a3%e0%b8%b1%e0%b8%a7/">7 วันก่อนเปิดร้าน แชร์เทคนิค เทรนพนักงานครัว ให้เป๊ะ เป็นงานไว<br />
 </a><a href="https://torpenguin.com/%e0%b8%9a%e0%b8%b2%e0%b8%a5%e0%b8%b2%e0%b8%99%e0%b8%8b%e0%b9%8c%e0%b9%80%e0%b8%a1%e0%b8%99%e0%b8%b9-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">ร้านอาหารต้องรู้ บาลานซ์เมนู ร้านอาหาร ให้ดี เสิร์ฟได้ไว ไม่ติดขัด<br />
 </a><a href="https://torpenguin.com/%e0%b8%81%e0%b8%a5%e0%b9%82%e0%b8%81%e0%b8%87%e0%b9%83%e0%b8%99%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/">สารพัด กลโกงในร้านอาหาร ปัญหายอดฮิตที่เจ้าของร้านอาจต้องเจอ</a><a href="https://torpenguin.com/%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b9%80%e0%b8%95%e0%b9%89%e0%b8%b2%e0%b8%ab%e0%b8%b9%e0%b9%89%e0%b8%9b%e0%b8%b9%e0%b8%9b%e0%b8%a5%e0%b8%b2/"><br />

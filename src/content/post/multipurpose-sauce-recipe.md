@@ -1,7 +1,7 @@
 ---
 title: "สูตรซอสผัดอเนกประสงค์ ใช้ได้ครอบจักรวาล พร้อมวิธีการคำนวณต้นทุน"
-category: how-to
-tags: ["cost", "การบริหารจัดการวัตถุดิบ", "cookวงใน", "คำนวณค้นทุน", "สูตรอาหาร"]
+category: operations
+tags: ["recipes", "cost", "การบริหารจัดการวัตถุดิบ", "cookวงใน", "คำนวณค้นทุน", "สูตรอาหาร"]
 excerpt: "ไม่ต้องปรุงรสเพิ่มให้ยุ่งยาก ส []"
 author: torpenguin
 publishedAt: 2023-06-01T06:29:42
@@ -43,13 +43,13 @@ image: "/imported/img-27407e714f0bfd1f.jpg"
 <h3><span><strong>ดูวิธีการทำซอสผัดอเนกประสงค์ได้ในคลิปด้านล่างนี้เลย</strong></span></h3>
 <p><iframe title="แจกสูตร ซอสเงินล้าน !! ใครๆก็ทำได้อร่อยครบปรุงจบในซอสเดียว | Cook วงใน Ep.2" width="500" height="281" src="https://www.youtube.com/embed/L7exPL_2988?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 <p><strong>เชื่อว่า สูตรซอสผัดครอบจักรวาลที่นำมาฝากนี้ จะช่วยให้ร้านอาหารหลายๆ ร้านสามารถควบคุมคุณภาพอาหาร และคุมต้นทุนได้ดียิ่งขึ้น&#8230;หากใครมีคำถามหรือข้อสงสัยเกี่ยวกับตัวซอสอเนกประสงค์ หรือใครอยากรู้เคล็ดลับหลังครัวเรื่องอื่น ๆ สามารถทักทีมงานมาได้เลย</strong></p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
 <p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
 <p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
 <p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
-<p><strong>???????? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%a1%e0%b8%99%e0%b8%b9%e0%b9%80%e0%b8%a2%e0%b8%ad%e0%b8%b0/" target="_blank" rel="noopener">ไขคำตอบ เมนูเยอะ ดีจริงหรือไม่? เพราะอะไรจึงทำให้เสี่ยงขาดทุน</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b8%a7%e0%b8%b1%e0%b8%95%e0%b8%96%e0%b8%b8%e0%b8%94%e0%b8%b4%e0%b8%9a%e0%b8%aa%e0%b8%b9%e0%b8%87/" target="_blank" rel="noopener">ต้นทุนวัตถุดิบสูง ปัญหาใหญ่เจ้าของร้านอาหาร หาทางออกอย่างไร ให้ลูกค้าไม่หนี</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%97%e0%b8%b3%e0%b8%87%e0%b8%9a%e0%b8%81%e0%b8%b3%e0%b9%84%e0%b8%a3%e0%b8%82%e0%b8%b2%e0%b8%94%e0%b8%97%e0%b8%b8%e0%b8%99/" target="_blank" rel="noopener">วิธีง่ายๆ ใน การทำงบกำไรขาดทุน (P&amp;L) สำหรับร้านอาหาร</a></p>

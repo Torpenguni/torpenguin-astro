@@ -1,6 +1,7 @@
 ---
 title: "The Yard Hostel โฮสเทลที่เปลี่ยนทำเลตาย ให้กลายเป็นโฮสเทลที่จองเต็มทุกซีซัน และเป็น “บ้านญาติ” ของคนทั้งโลก"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "The Yard Hostel", "Torpenguin", "ต่อเพนกวิน"]
 excerpt: "The Yard Hostel โฮสเทลที่เปลี่"
 author: torpenguin
@@ -58,7 +59,7 @@ image: "/imported/img-ed4ebfbf3fb8c2e8.png"
 
 <p><img loading="lazy" decoding="async" src="/imported/img-1521815fd81216de.png" alt="The Yard" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-1521815fd81216de.png 1024w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_3-300x300.png 300w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_3-150x150.png 150w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_3-768x768.png 768w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_3-420x420.png 420w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_3-640x640.png 640w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_3-681x681.png 681w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_3.png 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
 <p>The Yard กลายเป็นบ้านที่ทุกคนมาแล้วพร้อมจะเปิดใจ ทุกคนไม่ได้กระอักกระอ่วนในการมาเที่ยวคนเดียว ทุกคนมาที่นี่พร้อมใจที่เปิดในการเรียนรู้ถึงวัฒนธรรม เรียนรู้จากคนใหม่ ๆ The Yard มี Activity กิจกรรมหมุนเวียนอยู่เรื่อย ๆ ให้คนได้มาทำความรู้จักกัน<!-- notionvc: fb3f9b5d-9f88-40ae-acc8-381038e1deff --></p>
-<p>หลายคนเคยมาที่นี่คนเดียว และกลับมาอีกครั้งพร้อมภรรยาพร้อมลูก บางคนพาพ่อแม่มา บางคนมาเจอคนรักที่นี่และกลับมาจัดงานแต่งงานที่นี่ก็มีเหมือนกัน <span aria-label="????">????</span><!-- notionvc: f6e33351-88f5-49a5-b192-33a67b9d748d --></p>
+<p>หลายคนเคยมาที่นี่คนเดียว และกลับมาอีกครั้งพร้อมภรรยาพร้อมลูก บางคนพาพ่อแม่มา บางคนมาเจอคนรักที่นี่และกลับมาจัดงานแต่งงานที่นี่ก็มีเหมือนกัน <span aria-label=""></span><!-- notionvc: f6e33351-88f5-49a5-b192-33a67b9d748d --></p>
 <p>กลายเป็นว่า The yard มันเหมือนบ้านญาติที่ไม่ว่าเราจะไปไหนมา กลับมาบ้านญาติมันจะมีความอบอุ่นเสมอ<!-- notionvc: 9308c624-7cd8-43aa-a41f-625853d35fe5 --></p>
 
 <p><img loading="lazy" decoding="async" src="/imported/img-93dbffaa05d8d0fd.png" alt="The Yard Hostel" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-93dbffaa05d8d0fd.png 1024w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_4-300x300.png 300w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_4-150x150.png 150w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_4-768x768.png 768w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_4-420x420.png 420w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_4-640x640.png 640w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_4-681x681.png 681w, https://torpenguin.com/wp-content/uploads/2025/02/TheYard_20250203_4.png 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
@@ -69,16 +70,16 @@ image: "/imported/img-ed4ebfbf3fb8c2e8.png"
 <p>การที่จะทำธุรกิจโรงแรมโดยเฉพาะโฮสต์เทลและได้ Occupancy ระดับ 90 กว่าเปอร์เซ็นตลอดทั้งปีเรียกว่าเป็นไปได้ยากหรือเรียกว่าเป็นไปไม่ได้ เพราะ Marketing ของ The Yard คือ 0 บาท เขาไม่ได้ทำการตลาดด้วยการใส่เงินเลยด้วยซ้ำ แต่เขาทำการตลาดด้วยความใส่ใจ P หรือ People<!-- notionvc: 5ef6e896-3959-497d-8e9a-d92789bac76f --></p>
 <p>อันนี้คือสิ่งที่เราอยากให้คนทำธุรกิจได้เรียนรู้ เรามักจะมอง Sustainability ในมุม Planet เราจะมองมุมธุรกิจในมุม P Profit แต่ The Yard จะสอนให้เรามองตัว P ตัวนี้ในแง่ ‘People’ และ P People ที่ดีเนี่ยแหละ จะเทิร์นเป็น P Profit ได้ และจะทำให้ P Planet ของเรายั่งยืนได้<!-- notionvc: 10d4797c-8d1a-433a-8dcd-cac2a082bec9 --></p>
 
-<p>หวังว่าเรื่องราวของ The Yard จะเป็นแรงบันดาลใจให้กับทุกคนนะคะ ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะคะ</p>
+<p>หวังว่าเรื่องราวของ The Yard จะเป็นแรงบันดาลใจให้กับทุกคนนะคะ ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/earlybkk/">earlybkk ร้านกาแฟที่ลดขยะตั้งแต่ก่อสร้างยันเสิร์ฟ และการเป็นโรงเรียนแห่งการเรียนรู้ในเรื่องการจัดการสิ่งแวดล้อมขนาดย่อม ๆ</a></li>
 <li><a href="https://torpenguin.com/omakahed/">จากไส้เดือน สู่ เห็ด เรื่องราวของชายผู้เกิดมาจากหนอน สู่ คนบ้าเห็ด และโอมากาเสะในแบบ ‘โอมากาเห็ด’</a></li>

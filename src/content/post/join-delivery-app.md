@@ -1,6 +1,6 @@
 ---
 title: "ทำเดลิเวอรี่ ต้องเตรียมตัวยังไง? 7 สิ่งที่เราต้องพิจารณาให้ดีก่อนเข้าร่วมแอปฯ เดลิเวอรี่"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "ทำเดลิเวอรี่ ต้องเตรียมตัวยังไ"
 author: torpenguin
@@ -57,13 +57,13 @@ image: "/imported/img-5fe66340e92aa7ab.png"
 
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a title="สถิติและข้อมูลร้านอาหารต่าง ๆ ในปี 2024 ที่ผ่านมา จาก LINE MAN WONGNAI" href="https://torpenguin.com/%e0%b8%aa%e0%b8%96%e0%b8%b4%e0%b8%95%e0%b8%b4%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2/" rel="bookmark">สถิติและข้อมูลร้านอาหารต่าง ๆ ในปี 2024 ที่ผ่านมา จาก LINE MAN WONGNAI</a></li>
 <li><a title="3 ข้อควรระวัง เมื่อเรามีทั้งหน้าร้านและเดลิเวอรี่" href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%9e%e0%b8%a3%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b9%80%e0%b8%94%e0%b8%a5%e0%b8%b4%e0%b9%80%e0%b8%a7/" rel="bookmark">3 ข้อควรระวัง เมื่อเรามีทั้งหน้าร้านและเดลิเวอรี่</a></li>

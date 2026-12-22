@@ -1,6 +1,6 @@
 ---
 title: "บ่อดักไขมัน เรื่องเล็กที่ทำร้านเจ๊งแบบเงียบ ๆ ถ้าไม่ดูแลระวังพังทั้งระบบ!"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "บ่อดักไขมัน ร้านอาหาร เรื่องเล"
 author: torpenguin

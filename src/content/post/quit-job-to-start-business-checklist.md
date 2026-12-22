@@ -1,6 +1,6 @@
 ---
 title: "อย่าเพิ่งยื่นใบลาออกงานประจำมาเปิดร้าน! ถ้าคุณยังตอบคำถาม 5 ข้อนี้ไม่ได้"
-category: interviews
+category: start-business
 tags: ["แนวคิด"]
 excerpt: "อย่าเพิ่งยื่นใบลาออกมาเปิดร้าน"
 author: torpenguin
@@ -96,7 +96,7 @@ image: "/imported/img-05c024f166105282.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

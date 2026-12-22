@@ -1,6 +1,6 @@
 ---
 title: "DAMN EXPO 2025 ชง ‘อนาคตใหม่’ ให้ ‘ธุรกิจกลางคืนไทย’ งานเอ็กซ์โปครั้งใหญ่ที่จัดมาเพื่อคนทำร้านอาหารกลางคืนโดยเฉพาะ"
-category: news
+category: events
 tags: ["อีเวนต์", "DAMNEXPO", "DAMNEXPO2025", "Torpenguin", "ต่อเพนกวิน", "บาร์", "ผับ", "ร้านอาหาร", "ร้านอาหารกลางคืน", "ร้านเหล้า", "อีเวนต์ฟรี"]
 excerpt: "งาน DAMN EXPO 2025 (Dining And"
 author: torpenguin
@@ -62,24 +62,24 @@ image: "/imported/img-e0aead2504939a92.png"
 <p>พื้นที่ดนตรีสด เปิดโอกาสให้นักดนตรีและ DJ มาแสดงสดในงาน เพื่อพบเจอเจ้าของร้านอาหารที่ต้องการหาวงดนตรีหรือ DJ ไปแสดงที่ร้าน</p>
 
 <p><em><strong>งาน DAMN EXPO 2025</strong></em></p>
-<p>????วันที่ 19 &#8211; 20 มีนาคม 2568<br />
+<p>วันที่ 19 &#8211; 20 มีนาคม 2568<br />
 ⏰11.00 น. &#8211; 23.00 น.<br />
-???? MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
+ MCC HALL ชั้น 3 THE MALL LIFESTORE BANGKAPI</p>
 
-<p><em><strong><span>????งานนี้เข้าฟรีตลอดทั้งวัน ตั้งแต่เที่ยงวันยันเที่ยงคืน ????</span></strong></em><br />
-ลงทะเบียนได้เลยที่ ???? <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
+<p><em><strong><span>งานนี้เข้าฟรีตลอดทั้งวัน ตั้งแต่เที่ยงวันยันเที่ยงคืน </span></strong></em><br />
+ลงทะเบียนได้เลยที่ <a href="https://bit.ly/DamnExpo2025" target="_blank" rel="noopener">https://bit.ly/DamnExpo2025</a></p>
 
 <p>มาร่วมสร้าง Community และพลิกโฉมวงการ &#8216;ธุรกิจร้านอาหารกลางคืน&#8217; ไปด้วยกัน</p>
 
 <p><img decoding="async" src="/imported/img-2e302ce428ee1fb5.jpg" alt="งาน DAMN EXPO 2025" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-2e302ce428ee1fb5.jpg 1024w, https://torpenguin.com/wp-content/uploads/2025/02/477774932_1174689044016728_8270678533931571368_n-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2025/02/477774932_1174689044016728_8270678533931571368_n-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2025/02/477774932_1174689044016728_8270678533931571368_n-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2025/02/477774932_1174689044016728_8270678533931571368_n-1536x1536.jpg 1536w, https://torpenguin.com/wp-content/uploads/2025/02/477774932_1174689044016728_8270678533931571368_n-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2025/02/477774932_1174689044016728_8270678533931571368_n-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2025/02/477774932_1174689044016728_8270678533931571368_n-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2025/02/477774932_1174689044016728_8270678533931571368_n.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></b></p>
+<p><b><strong>อีเวนต์อื่น ๆ ที่น่าสนใจ</strong></b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-%e0%b8%84%e0%b8%a3%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%97%e0%b8%b5%e0%b9%88-39/">ลงแขก ครั้งที่ 39 กินข้าวร้านเพื่อน 18 ก.พ. นี้ @ร้านล้านเลื่องลาว</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talk-11/">ลงแขก Talk 11 มาแล้ว 26 ก.พ. นี้ ใครกำลังสนใจเรื่องระบบแฟรนไชส์ไม่ควรพลาด</a></li>

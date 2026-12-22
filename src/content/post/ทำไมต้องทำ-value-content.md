@@ -1,6 +1,6 @@
 ---
 title: "ทำไมต้องทำ Value Content ทั้ง ๆ ที่เราทำเพจเพื่อขายของ?"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การตลาดร้านอาหาร", "Torpenguin", "value content", "คอนเทนต์ร้านอาหาร", "ต่อเพนกวิน", "ทำคอนเทนต์"]
 excerpt: "ทำไมต้องทำ Value Content ทั้งๆ"
 author: torpenguin
@@ -27,16 +27,16 @@ image: "/imported/img-4a7dc373a455c773.jpg"
 <p>ถ้านาน ๆ โพสต์ที หรือปล่อยเพจร้าง ต่อให้คอนเทนต์เราดีแค่ไหน ก็ไม่ประโยชน์อะไรเลย เพราะลูกค้าจะหมดความเชื่อมั่นในเราทันที</p>
 
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a title="แชร์ 5 ไอเดีย สร้างไวรัลคอนเทนต์ แจ้งเกิดร้านบนโซเชียลฯ" href="https://torpenguin.com/%e0%b8%aa%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%87%e0%b9%84%e0%b8%a7%e0%b8%a3%e0%b8%b1%e0%b8%a5%e0%b8%84%e0%b8%ad%e0%b8%99%e0%b9%80%e0%b8%97%e0%b8%99%e0%b8%95%e0%b9%8c/" rel="bookmark">แชร์ 5 ไอเดีย สร้างไวรัลคอนเทนต์ แจ้งเกิดร้านบนโซเชียลฯ</a></li>
 <li><a title="คิดแบบ Sushiro ร้านซูชิสายพานที่ใช้ทุกอย่างในร้านเก็บข้อมูลลูกค้า ยันทำคอนเทนต์" href="https://torpenguin.com/sushiro/" rel="bookmark">คิดแบบ Sushiro ร้านซูชิสายพานที่ใช้ทุกอย่างในร้านเก็บข้อมูลลูกค้า ยันทำคอนเทนต์</a></li>

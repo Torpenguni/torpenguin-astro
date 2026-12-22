@@ -1,6 +1,6 @@
 ---
 title: "Brand vs Business ทำคาเฟ่ควรคิดเหมือนธุรกิจหรือแบรนด์?"
-category: feasibility
+category: start-business
 tags: ["systems", "การจัดการ", "เปิดร้านอาหาร", "แนวคิด"]
 excerpt: "ทำคาเฟ่ควรคิดเหมือน ‘ธุรกิจ’ ห"
 author: torpenguin
@@ -190,7 +190,7 @@ image: "/imported/img-4b81b4cd7eab66b4.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

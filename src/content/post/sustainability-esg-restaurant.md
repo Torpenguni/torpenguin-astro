@@ -1,6 +1,7 @@
 ---
 title: "Sustainability ร้านอาหาร ESG 3 สิ่งที่ไม่ใช่แค่เทรนด์ แต่คืออนาคตที่ทุกธุรกิจต้องมี"
-category: interviews
+category: news
+format: trend
 tags: ["แนวคิด", "Sustainability", "การทำธุรกิจ"]
 excerpt: "Sustainability ร้านอาหาร ไม่ใช"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "รู้จัก COGS ต้นทุนก้อนใหญ่ที่สุดของคนทำร้านอาหาร ร้านเจ๊งไม่เจ๊ง ดูกันตรงนี้"
-category: feasibility
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร"]
 excerpt: "COGS คืออะไร ทำความรู้จักต้นทุ"
 author: torpenguin

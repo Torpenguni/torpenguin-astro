@@ -1,6 +1,6 @@
 ---
 title: "5 วิธีคิดแบบ Bernard Arnault ผู้นำ LVMH ที่มี 75 แบรนด์หรูอยู่ในเครือ"
-category: interviews
+category: mindset
 tags: ["แนวคิด", "Bernard Arnault", "LVMH", "Mindset", "การลงทุน", "ต่อเพนกวิน", "ทำธุรกิจ"]
 excerpt: "วิธีคิดแบบผู้นำ LVMH ‘Be"
 author: torpenguin
@@ -32,15 +32,15 @@ image: "/imported/img-abef996a19c62d8f.jpg"
 <p><em><strong><span>#เรียนรู้ทักษะการจัดการจากผู้บริหารที่ประสบความสำเร็จ</span></strong></em></p>
 <p>Arnaul พูดถึง สตีฟ จอบส์ ว่า ไม่ได้มีดีแค่ไอเดีย แต่มีดีด้านการจัดการด้วย เพราะสตีฟ จอบส์ จะตัดต้นทุน และทำในสิ่งที่ควรทำกับบริษัททุกครั้งก่อนเปิดตัวสินค้าใหม่ และตัว Arnaul เอง หลังจากซื้อกิจการ Boussac กำลังจะล้มละลาย แต่มี Christian Dior อยู่ในเครือ เขาก็เลือกขายกิจการสิ่งทอ และปลดพนักงานกว่า 9,500 คนออก เพื่อให้ Boussac ยังไปต่อได้ จนสามารถพลิกกลับมาทำเงินมหาศาลในทุกวันนี้</p>
 
-<p>หวังว่า วิธีคิดแบบผู้นำ อย่าง Bernard Arnault ที่นำมาฝากกันวันนี้ จะทำให้เรามองการลงทุนและการทำธุรกิจอย่างรอบครอบมากขึ้นนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่า วิธีคิดแบบผู้นำ อย่าง Bernard Arnault ที่นำมาฝากกันวันนี้ จะทำให้เรามองการลงทุนและการทำธุรกิจอย่างรอบครอบมากขึ้นนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a title="6 ปรัชญาการทำธุรกิจแบบ Steve Jobs ที่เจ้าของธุรกิจอย่างเราควรนำมาปรับใช้" href="https://torpenguin.com/6-%e0%b8%9b%e0%b8%a3%e0%b8%b1%e0%b8%8a%e0%b8%8d%e0%b8%b2%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%97%e0%b8%b3%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%81%e0%b8%9a%e0%b8%9a-steve-jobs/" rel="bookmark">6 ปรัชญาการทำธุรกิจแบบ Steve Jobs ที่เจ้าของธุรกิจอย่างเราควรนำมาปรับใช้</a></li>
 <li><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%84%e0%b8%99%e0%b8%b4%e0%b8%84%e0%b8%97%e0%b8%b3%e0%b8%98%e0%b8%b8%e0%b8%a3%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%84%e0%b8%99%e0%b8%ab%e0%b8%a5%e0%b8%87/">เทคนิคทำธุรกิจให้คนหลงรัก แบบ Disneyland</a></li>

@@ -1,7 +1,7 @@
 ---
 title: "ยิ่งเล็ก คอนเซปต์ยิ่งต้องชัด กลยุทธ์ทางรอดของ ร้านอาหารเล็ก ๆ ในยุคนี้"
-category: case-studies
-tags: ["กรณีศึกษา", "เปิดร้านอาหาร"]
+category: marketing
+tags: ["marketing", "กรณีศึกษา", "เปิดร้านอาหาร"]
 excerpt: "ยิ่งเล็ก คอนเซปต์ยิ่งต้องชัด ท"
 author: torpenguin
 publishedAt: 2025-09-30T10:00:24
@@ -42,7 +42,7 @@ image: "/imported/img-936010beca322fc7.png"
 <p>
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์กับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ 🤗</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

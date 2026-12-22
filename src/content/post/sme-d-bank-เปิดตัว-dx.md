@@ -39,13 +39,13 @@ image: "/imported/img-b3c7251ddd7002ce.jpeg"
 
 <p>ทั้งนี้ ในงานเปิดตัวแพลตฟอร์ม “DX by SME D Bank” ได้รับเกียรติจากผู้บริหารหน่วยงานพันธมิตรร่วมแสดงความยินดี และร่วมกิจกรรมต่าง ๆ เช่น นางสาวธนัฏฐ์ภร บุญธรธนาทรัพย์ รองผู้อำนวยการฝ่าย รักษาการแทนผู้อำนวยการ ฝ่ายสนับสนุนองค์ความรู้และระบบให้บริการ SMEs สำนักงานส่งเสริมวิสาหกิจขนาดกลางและขนาดย่อม (สสว.) ดร.รัฐศาสตร์ กรสูต รองผู้อำนวยการใหญ่ สำนักงานส่งเสริมเศรษฐกิจดิจิตอล (DEPA) ดร.วรวิทย์ จิรัฐิติเจริญ ผู้อำนวยการกองส่งเสริมผู้ประกอบการและธุรกิจใหม่ กรมส่งเสริมอุตสาหกรรม (ดีพร้อม) นายเอก บูรพวงศ์ กรรมการสถาบันวิสาหกิจขนาดกลางและขนาดย่อมอุตสาหกรรมการผลิต (SMI) นายภัทรศักดิ์ วงษาบุตร Marketing Director บริษัท ซีเนียร์ซอฟท์ ดีเวลลอปเม้น จำกัด นางสาวปรียาภรณ์ ปรางค์จันทร์ Chief Financial Officer บริษัท บิลล์ วัน กรุ๊ป จำกัด (builk) นางสาวสิรพันธ์ สินเจิมสิริ กรรมการ บริษัท ทรีนิตี้ รูทส์ จำกัด (beecy) นางสาววริศรา บุญเทียม Chief Operating Officer บริษัท แอพพ้อยท์เม้นท์ เอนี่แวร์ จำกัด (Aappoint) นายธนพงศ์ วงศ์ชินศรี CEO บริษัท เพนกวินเอ็กซ์ จำกัด นายอภิวัฒน์ หวังมีชัย CEO บริษัท บนกองเงินกองทุน แอคเคาท์ติ้ง จำกัด นายณัฐพล ม่วงทำ เจ้าของเพจ การตลาดวันละตอน และนางสาวอนัญญา โตแสงชัย ผู้บริหาร บริษัท ไฮโรโซไซตี้ จำกัด เป็นต้น</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><strong>???? อ่านข่าวอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านข่าวอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talk-tour-%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b9%83%e0%b8%95%e0%b9%89/">ลงแขก Talk &amp; Tour ภาคใต้ มาแล้ว ภูเก็ต กระบี่ หาดใหญ่ ปัตตานี และจังหวัดใกล้เคียง มาเจอกันครับ</a></p>
 <p><a href="https://torpenguin.com/thailand-restaurant-conference-2024-%e0%b9%80%e0%b8%a5%e0%b9%87%e0%b8%81%e0%b8%9f%e0%b8%b1%e0%b8%94%e0%b9%83%e0%b8%ab%e0%b8%8d%e0%b9%88/">Thailand Restaurant Conference 2024 เล็กฟัดใหญ่ เปิดขายบัตรรอบ Early Bird แล้ว!</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%81%e0%b8%81%e0%b8%87%e0%b9%84%e0%b8%95%e0%b8%9b%e0%b8%a5%e0%b8%b2/">‘แกงไตปลา’ โผล่ติดอันดับ 1 จาก 100 อันดับเมนูยอดแย่ที่สุดในโลก</a></p>

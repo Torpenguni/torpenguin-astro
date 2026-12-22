@@ -50,7 +50,8 @@ const {
 } = Astro.props;
 
 const SITE = 'https://torpenguin.com';
-const canonical = new URL(Astro.url.pathname, Astro.site ?? SITE).href;
+// The server redirects /path/ to /path, so every address we publish has no trailing slash (except the homepage).
+const canonical = new URL(Astro.url.pathname.replace(/(?<=.)\/+$/, ''), Astro.site ?? SITE).href;
 const imageUrl = new URL(image, Astro.site ?? SITE).href;
 
 // Social channels are the main audience — surface them as sameAs everywhere.

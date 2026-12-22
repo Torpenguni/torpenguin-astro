@@ -8,6 +8,7 @@ excerpt: |-
 author: torpenguin
 publishedAt: 2022-07-25T09:59:28
 updatedAt: 2023-10-25T12:43:11
+image: "/imported/img-7d2b0c9cd5f30cee.webp"
 ---
 
 <p>ครั้งแรกกับความร่วมมือกันระหว่าง 2 บริษัทผู้นำด้านนวัตกรรมสัญชาติไทย ในการร่วมเปลี่ยนแปลงหรือ Disrupt อุตสาหกรรมธุรกิจร้านอาหาร กับการเปิดตัว EATLAB AI แพลตฟอร์มผู้ช่วยร้านอาหารอัจฉริยะ เพื่อช่วยเหลือผู้ประกอบการร้านอาหารให้สร้างยอดขาย เพิ่มกำไรในวันที่ต้นทุนอาหารเพิ่มสูงขึ้นในทุกๆ วัน ด้วยเทคโนโลยี AI โดยเปิดให้ใช้งานได้แล้ววันนี้</p>
@@ -18,13 +19,13 @@ updatedAt: 2023-10-25T12:43:11
 <p>คุณชาครีย์อมร ติรชุลีสุนทร ประธานเจ้าหน้าที่บริหาร บริษัท สบาย แอคเซลเลอเรเตอร์ จำกัด ในเครือกลุ่มบริษัท สบาย เทคโนโลยี จำกัด (มหาชน) กล่าวว่า “ SABUY เล็งเห็นถึงเทคโนโลยี AI หรือปัญญาประดิษฐ์ ที่เข้ามาอยู่รอบตัวเรามากขึ้นในทุกแวดวง ซึ่งครั้งนี้เราได้นำเอาระบบ Payment Solutions Platform ของ SABUY เข้ามารวมกับเทคโนโลยี AI เพื่อนำมาใช้ในธุรกิจร้านอาหารเป็นครั้งแรก โดย SABUY จะดูแลในส่วนของช่องทางชำระเงินโดยสามารถชำระเงินได้หลากหลายช่องทาง ได้แก่ QR PromptPay , SABUY Money Wallet，True Money Wallet，Rabbit Line Pay และบัตรเครดิต ด้วยค่าธรรมเนียมสบายกระเป๋า คืนกำไรให้กับร้านค้า</p>
 <p>ซึ่งการร่วมมือกับ Eatlab และ Easy Restaurant ครั้งนี้เป็นเพียงก้าวแรกของการพัฒนาเทคโนโลยีเพื่อผู้ประกอบการร้านอาหาร คาเฟ่ต่างๆ ได้เข้าถึงเทคโนโลยีได้ในราคาสบายๆ เพราะเราเชื่อว่า เทคโนโลยีนี้จะสามารถช่วยให้ผู้ประกอบการดำเนินธุรกิจ และทำแคมเปญต่างๆ ได้อย่างประสบผลสำเร็จมากยิ่งขึ้น ”</p>
 <p>แพลตฟอร์ม EATLAB AI ผู้ช่วยร้านอาหารอัจฉริยะ เปิดตัวให้ใช้งานได้แล้ววันนี้ ลงทะเบียนใช้งานได้ที่ <a tabindex="0" href="https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.eatlab.io%2F%3Ffbclid%3DIwAR004wFfGeDi2OYla7HxZrcaZxTlTwxHy7lJ0Vu_NAzIgrsp3Y-VUE70b4E&amp;h=AT0yyweuBVPFVXoevl1KOJWGgPBUXr0uUMOWN9k0LXnPkzq1sxL4eINql9TOLKVM1EqRkIouPdEVFxI_BleCoOJUubSu1rZpLk6WNhvtCOBIwMp9cdStmPYr99uvXH074zedVJYJ3aMLUNkHlxao&amp;__tn__=-UK*F" target="_blank" rel="nofollow noopener">www.eatlab.io</a></p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
 <p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
 <p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
 <p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
-<p><strong>???????? อ่านข่าวและบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านข่าวและบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong></p>
 <p><a href="https://torpenguin.com/mk-เปลี่ยนชื่อใหม่/">MK เปลี่ยนโลโก้องค์กรใหม่ เป็น ‘M’ ตามวิสัยทัศน์ใหม่</a></p>
 <p><a href="https://torpenguin.com/ตี๋น้อยเอ็กซ์เพรส-ชาบู/">‘ตี๋น้อยเอ็กซ์เพรส’ บุฟเฟต์พรีเมี่ยมแบรนด์ใหม่จาก ‘สุกี้ตี๋น้อย’ เปิดบริการวันที่ 1 พ.ย. 66 นี้</a></p>

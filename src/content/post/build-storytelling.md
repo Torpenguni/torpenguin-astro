@@ -1,6 +1,6 @@
 ---
 title: "3 เทคนิคสร้าง Storytelling ร้านอาหาร ฉบับคนตัวเล็ก"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "เทคนิคสร้าง Storytelling ร้านอ"
 author: torpenguin
@@ -37,13 +37,13 @@ image: "/imported/img-e782c1952168f4c1.png"
 
 <p>หวังว่าเทคนิค <strong>สร้าง Storytelling ร้านอาหาร </strong>ที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%9b%e0%b8%b1%e0%b9%89%e0%b8%99%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b8%a2%e0%b8%b1%e0%b8%87%e0%b9%84%e0%b8%87%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b9%82%e0%b8%94%e0%b8%99%e0%b9%83%e0%b8%88%e0%b8%a5%e0%b8%b9/">ปั้นโปรยังไงให้โดนใจลูกค้า 5 หลักพื้นฐานในการทำ Sale Promotion</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%94%e0%b8%97%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99/">ลดทั้งร้าน ลดล้างสต็อก! ลดราคากันถล่มทลายขนาดนี้ การ Sale บ่อยๆ ธุรกิจได้อะไรบ้าง?</a></li>

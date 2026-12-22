@@ -1,6 +1,7 @@
 ---
 title: "ปี 2026 ใครยังมีเงินซื้อ? คำตอบใหม่ของธุรกิจ เมื่อพฤติกรรมสำคัญกว่า Gen"
-category: how-to
+category: news
+format: trend
 tags: ["marketing", "การตลาด"]
 excerpt: "ปี 2026 กับคำถามที่ว่า “เศรษฐก"
 author: torpenguin
@@ -138,7 +139,7 @@ image: "/imported/img-ce5a9c742ca29938.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

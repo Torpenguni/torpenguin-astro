@@ -1,6 +1,7 @@
 ---
 title: "การเริ่มต้นธุรกิจตอนอายุเยอะไม่เคยสาย เพราะทุกประสบการณ์คือทุนชีวิต"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "ทำธุรกิจหลังลาออก", "ประสบการณ์ชีวิตกับการทำธุรกิจ", "ผู้ประกอบการวัยกลางคน", "วางแผนธุรกิจก่อนลาออก", "เจ้าของธุรกิจรุ่นใหม่", "เริ่มต้นธุรกิจวัย 40"]
 excerpt: "การเริ่มต้นธุรกิจตอนอายุเยอะไม"
 author: torpenguin
@@ -55,7 +56,7 @@ image: "/imported/img-d768782e73fb77e9.webp"
 <p>
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

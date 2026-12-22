@@ -7,7 +7,7 @@ import rehypeNormalizeHeadings from './src/lib/rehype-normalize-headings.mjs';
 import { readdirSync, readFileSync } from 'node:fs';
 
 // Category pages with no posts are noindex, so keep them out of the sitemap too.
-const CATEGORY_SLUGS = ['news', 'case-studies', 'trends', 'interviews', 'how-to', 'feasibility', 'supplier-guides'];
+const CATEGORY_SLUGS = ['start-business', 'operations', 'cost-profit', 'marketing', 'mindset', 'case-studies', 'news', 'events', 'supplier-guides'];
 const usedCategories = new Set(
   readdirSync('./src/content/post')
     .filter((f) => f.endsWith('.md') || f.endsWith('.mdx'))
@@ -39,6 +39,12 @@ export default defineConfig({
 
   integrations: [
     sitemap({
+      // Match the canonical URLs: no trailing slash, except the homepage.
+      serialize: (item) => {
+        const url = new URL(item.url);
+        if (url.pathname !== '/') url.pathname = url.pathname.replace(/\/+$/, '');
+        return { ...item, url: url.href };
+      },
       filter: (page) => {
         const path = new URL(page).pathname;
         if (emptyCategories.some((c) => path === `/${c}/`)) return false;

@@ -1,6 +1,6 @@
 ---
 title: "มีเงินหลัก 10 ก็สร้างคอนเทนต์ด้วย AI แบบมือโปรได้ ในยุคที่ต้นทุนแพง"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "มีเงินหลัก 10 ก็สร้างคอนเทนต์ด"
 author: torpenguin

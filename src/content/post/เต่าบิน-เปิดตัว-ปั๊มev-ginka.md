@@ -17,12 +17,12 @@ image: "/imported/img-c9dee6779c1655e7.jpg"
 <p>โดยจุดเด่นของตู้ชาร์จรถอีวี GINKA คือ การผสมผสานนวัตกรรมการชำระเงินและประสบการณ์ใช้งานที่ทันสมัยระหว่างบุญเติมและเต่าบิน สำหรับการใช้งานจะใช้ หน้าจอแสดงผลแบบสัมผัส มีการแจ้งเตือนผ่าน SMS เมื่อชาร์จเต็ม</p>
 <p>เครดิตภาพ : บุญเติม</p>
 <p>ที่มา : <a href="https://www.brandbuffet.in.th/2023/05/fsmart-plan-to-open-ginka-station-in-the-fourth-quarter-2023/" target="_blank" rel="noopener">Source</a></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong><a href="https://torpenguin.com/%e0%b8%81%e0%b8%8e%e0%b8%ab%e0%b8%a1%e0%b8%b2%e0%b8%a2-pdpa-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">กฎหมาย PDPA ร้านอาหาร ที่ผู้ประกอบการต้องรู้</a><br />
 <a href="https://torpenguin.com/%e0%b8%99%e0%b8%b1%e0%b8%9a%e0%b8%aa%e0%b8%95%e0%b9%8a%e0%b8%ad%e0%b8%81%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">เคล็ดลับ นับสต๊อกร้านอาหาร และจัดการวัตถุดิบ ทำเป็นเห็นกำไร</a><br />
 <a href="https://torpenguin.com/food-waste/" target="_blank" rel="noopener">สร้างเมนูใหม่กำไรเข้าร้าน ด้วยไอเดีย จัดการ Food Waste สไตล์ตะวันตก</a><strong><br />

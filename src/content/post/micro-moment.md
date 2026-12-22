@@ -1,6 +1,6 @@
 ---
 title: "Micro-Moment เสี้ยววินาทีที่ลูกค้าตัดสินใจควักเงินซื้อ สุดยอดโมเมนต์ของคนขาย"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Google", "Micro-Moment", "Torpenguin", "การตลาดร้านอาหาร", "การหาลูกค้า", "ต่อเพนกวิน", "หาลูกค้า", "เทคนิคการตลาดร้านอาหาร"]
 excerpt: "Micro-Moment เสี้ยววินาทีที่ลู"
 author: torpenguin
@@ -71,19 +71,19 @@ image: "/imported/img-c2618e056b099eca.png"
 <div></div>
 </div>
 <div>
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 <div></div>
 </div>
 <div>
 <p><a href="https://www.thinkwithgoogle.com/consumer-insights/consumer-journey/micro-moments-understand-new-consumer-behavior/?fbclid=IwZXh0bgNhZW0CMTAAAR1S40ZQWlvluVyb0svLQcJGfgCPkggzvQUdkKY0g2n_o2FnhfnRCiBvwvY_aem_jCEBVqVuCDBvywNAY81ydQ" target="_blank" rel="noopener">Source</a></p>
 <div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talktour-%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b9%80%e0%b8%ab%e0%b8%99%e0%b8%b7%e0%b8%ad/">ลงแขก Talk&amp;Tour ภาคเหนือ (เชียงราย, เชียงใหม่, ระยอง, ลำปาง) 7-10 ธ.ค. 67</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%aa%e0%b8%b5%e0%b9%81%e0%b8%ab%e0%b9%88%e0%b8%87%e0%b8%9b%e0%b8%b5-2025/">สีแห่งปี 2025 มาแล้ว! กับ 7 สีที่มาแรงแน่ในปีหน้า โดย Creative Thailand</a></li>

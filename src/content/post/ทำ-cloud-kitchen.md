@@ -1,6 +1,6 @@
 ---
 title: "ทำ Cloud Kitchen ต้องรู้อะไรบ้าง?"
-category: feasibility
+category: start-business
 tags: ["systems", "การจัดการ", "เปิดร้านอาหาร", "Cloud Kitchen", "Torpenguin", "ต่อเพนกวิน", "ทำ Cloud Kitchen", "ทำร้านไม่มีหน้าร้าน", "อยากเปิดร้านอาหาร", "เดลิเวอรี", "เริ่มทำร้านอาหาร"]
 excerpt: "ทำ Cloud Kitchen ต้องรู้อะไรบ้"
 author: torpenguin
@@ -74,15 +74,15 @@ image: "/imported/img-d2865c0fb4a9a265.png"
 <li>วางมาตรฐานระบบการทำงาน ต่อให้เราจะเป็นร้านครัวเล็ก ๆ ก็ตาม เพื่อให้โฟลวการทำงานราบรื่น ไม่ติดขัด</li>
 </ul>
 
-<p>การวางแผนธุรกิจเป็นเรื่องที่ต้องทำ แม้ว่าจะไม่มีหน้าร้านก็ตาม หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับมือใหม่และผู้ประกอบการที่กำลังสนใจในการ ทำ Cloud Kitchen ทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>การวางแผนธุรกิจเป็นเรื่องที่ต้องทำ แม้ว่าจะไม่มีหน้าร้านก็ตาม หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับมือใหม่และผู้ประกอบการที่กำลังสนใจในการ ทำ Cloud Kitchen ทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b8%9f%e0%b8%b9%e0%b9%89%e0%b8%94%e0%b8%97%e0%b8%a3%e0%b8%b1%e0%b8%84/">ทำฟู้ดทรัค เริ่มยังไงดี? 7 เรื่องที่ต้องตอบให้ได้ก่อนคิดจะเปิดร้าน Food Truck</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b9%80%e0%b8%a5%e0%b9%83%e0%b8%99%e0%b8%84%e0%b8%ad%e0%b8%a1%e0%b8%a1%e0%b8%b9%e0%b8%99%e0%b8%b4%e0%b8%95%e0%b8%b5%e0%b9%89%e0%b8%a1%e0%b8%ad%e0%b8%a5/">ทำเลในคอมมูนิตี้มอล เลือกยังไง ? สิ่งที่ต้องคิดให้ดีก่อนตัดสินใจเช่าพื้นที่</a></li>

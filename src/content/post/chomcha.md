@@ -1,6 +1,7 @@
 ---
 title: "Chomcha ร้านชาโอมากาเสะที่ตั้งใจให้ลูกค้ารู้สึก ‘เหมือนมาบ้านเพื่อนมากกว่ามาร้านชา’"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Chomcha", "PeopleStory", "Torpenguin", "คาเฟ่", "ต่อเพนกวิน", "ร้านชา"]
 excerpt: "Chomcha ร้านชาโอมากาเสะที่ตั้ง"
 author: torpenguin
@@ -42,7 +43,7 @@ image: "/imported/img-af049faf74df431a.jpg"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 </div>
 <div>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
@@ -50,7 +51,7 @@ image: "/imported/img-af049faf74df431a.jpg"
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/aircraft/">Aircraft คราฟต์โคล่าไทย ที่เกิดจากความหลงใหลในน้ำซ่า</a></li>
 <li><a href="https://torpenguin.com/5-a-m-%e0%b8%84%e0%b8%b2%e0%b9%80%e0%b8%9f%e0%b9%88%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b9%80%e0%b8%95%e0%b9%89%e0%b8%b2%e0%b8%ab%e0%b8%b9%e0%b9%89/">5 a.m. คาเฟ่น้ำเต้าหู้แบบ Specialty กับแนวคิดธุรกิจที่อยากเติบโตไปพร้อมกับย่านปากคลองตลาด</a></li>

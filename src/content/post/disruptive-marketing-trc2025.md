@@ -1,7 +1,7 @@
 ---
 title: "สงครามราคา ร้านอาหาร Disruptive Marketing และกลยุทธ์ร้านอาหารยุคใหม่"
-category: case-studies
-tags: ["กรณีศึกษา"]
+category: marketing
+tags: ["marketing", "กรณีศึกษา"]
 excerpt: "สงครามราคา ร้านอาหาร Disruptiv"
 author: torpenguin
 publishedAt: 2025-09-22T10:00:14

@@ -1,6 +1,6 @@
 ---
 title: "Equipment Manual 1 ในคู่มือร้านอาหาร ที่เจ้าของร้านไม่ควรมองข้าม"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "Equipment Manual", "คู่มือร้านอาหาร"]
 excerpt: "Equipment Manual คู่มืออุปกรณ์"
 author: torpenguin

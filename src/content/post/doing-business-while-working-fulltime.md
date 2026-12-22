@@ -1,6 +1,6 @@
 ---
 title: "ทำธุรกิจควบงานประจำ อีก 1 ทางเลือกของคนอยากเป็นเจ้าของร้าน ควรเริ่มยังไงดี"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร", "แนวคิด"]
 excerpt: "ทำธุรกิจควบงานประจำ ควรเริ่มยั"
 author: torpenguin
@@ -57,7 +57,7 @@ image: "/imported/img-fc0fc6a7957a879d.webp"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

@@ -1,7 +1,7 @@
 ---
 title: "Roux เทคนิคทำแป้งรูส์แบบฉบับฝรั่งเศส เคล็ดลับความอร่อยเข้มข้นที่มีมิติในน้ำซอสและซุป"
-category: how-to
-tags: ["cost", "การบริหารจัดการวัตถุดิบ", "cook วงใน", "Roux", "Torpenguin", "ต่อเพนกวิน", "ทำซอส", "ทำซุป", "ร้านอาหาร", "หลังครัว", "เชฟหมึ", "เทคนิคทำอาหาร", "เทคนิคหลังครัวร้านอาหาร"]
+category: operations
+tags: ["recipes", "การบริหารจัดการวัตถุดิบ", "cook วงใน", "Roux", "Torpenguin", "ต่อเพนกวิน", "ทำซอส", "ทำซุป", "ร้านอาหาร", "หลังครัว", "เชฟหมึ", "เทคนิคทำอาหาร", "เทคนิคหลังครัวร้านอาหาร"]
 excerpt: "Roux เทคนิคทำแป้งรูส์แบบฉบับฝร"
 author: torpenguin
 publishedAt: 2025-01-16T10:00:15
@@ -47,15 +47,15 @@ image: "/imported/img-2bfaa0ec0efb3ba6.png"
 
 <p>นอกจากที่กล่าวมาข้างต้น เรายังสามารถเอาเทคนิคการทำรูส์มาปรับใช้กับเมนูอาหารต่างๆที่มีส่วนผสมของแป้งสาลีและเนย ที่ต้องการให้มีความเข้มข้นได้แทบทุกชนิดอีกด้วย อีกทั้งยังเพิ่มมิติในซอสและน้ำซุปให้มีความอร่อยและเป็นเอกลักษณ์มากยิ่งขึ้นอีกด้วย</p>
 
-<p>นี่ก็คือเทคนิคที่นำมาฝากกันในวันนี้ ฝากติดตาม Cook วงใน และ Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>นี่ก็คือเทคนิคที่นำมาฝากกันในวันนี้ ฝากติดตาม Cook วงใน และ Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p>????อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</p>
+<p>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</p>
 <ul>
 <li><a href="https://torpenguin.com/caramelized/">Caramelized เทคนิคการทำน้ำตาลไหม้ เพิ่มมิติความหอม ให้กลิ่นและรสเฉพาะ ทั้งคาวหวานไม่ซ้ำใคร</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%a3%e0%b8%b9%e0%b8%a5%e0%b8%b2%e0%b8%94-roulade/">รูลาด (Roulade) เทคนิคการทำอาหารด้วยการม้วน เพิ่ม Value เมนูอาหารธรรมดาให้ดูพิเศษขึ้น</a></li>

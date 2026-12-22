@@ -1,7 +1,7 @@
 ---
 title: "รูลาด (Roulade) เทคนิคการทำอาหารด้วยการม้วน เพิ่ม Value เมนูอาหารธรรมดาให้ดูพิเศษขึ้น"
-category: how-to
-tags: ["cost", "การบริหารจัดการวัตถุดิบ", "cook วงใน", "Roulade", "Torpenguin", "ครัวร้านอาหาร", "ต่อเพนกวิน", "ม้วนอาหาร", "รูลาด", "สูตรอาหาร", "เคล็ดลับร้านอาหาร", "เคล็ดลับหลังครัว", "เคล็ดลับหลังครัวร้านอาหาร", "เชฟหมี", "เทคนิคทำอาหาร"]
+category: operations
+tags: ["recipes", "การบริหารจัดการวัตถุดิบ", "cook วงใน", "Roulade", "Torpenguin", "ครัวร้านอาหาร", "ต่อเพนกวิน", "ม้วนอาหาร", "รูลาด", "สูตรอาหาร", "เคล็ดลับร้านอาหาร", "เคล็ดลับหลังครัว", "เคล็ดลับหลังครัวร้านอาหาร", "เชฟหมี", "เทคนิคทำอาหาร"]
 excerpt: "รูลาด Roulade เทคนิคการทำอาหาร"
 author: torpenguin
 publishedAt: 2024-12-26T10:00:39
@@ -31,7 +31,7 @@ image: "/imported/img-71f663a15f2c389b.png"
 <div><em><em><strong><span>#การทำให้สุก (Cooking)</span></strong></em></em></div>
 <div></div>
 <div>วิธีการทำรูลาดให้สุกมีหลากหลายวิธีซึ่งสามารถปรับใช้ได้ตามความชอบหรือลักษณะของอาหารที่ต้องการได้ ดังนี้&nbsp;</p>
-<div><strong>????‍???? การอบ (Baking/Roasting)</strong></div>
+<div><strong>‍ การอบ (Baking/Roasting)</strong></div>
 </div>
 <div></div>
 <div>คือ การนำรูลาด อบในเตาอบ ให้สุกเหลืองทั่วทั้งชิ้น ซึ่งระยะเวลาในการอบขึ้นอยู่กับชนิดของเนื้อสัตว์ที่นำมาห่อ และความหนาของชิ้นเนื้อ</div>
@@ -39,7 +39,7 @@ image: "/imported/img-71f663a15f2c389b.png"
 <div></div>
 <div></div>
 <div>
-<div><strong>????‍???? การย่าง (Grilling)</strong></div>
+<div><strong>‍ การย่าง (Grilling)</strong></div>
 </div>
 <div></div>
 <div>ก่อนที่จะนำรูลาดไปย่าง มักนำไปทำให้สุกด้วยการต้มหรือซูวีก่อน เพื่อให้มั่นใจได้ว่าสุกทั่วทั้งชิ้น เพราะถ้าเรานำไปย่างในทันที อาจทำให้เนื้อสัตว์ด้านนอกสุกเกรียมก่อนที่เนื้อด้านในจะสุกได้</div>
@@ -56,34 +56,34 @@ image: "/imported/img-71f663a15f2c389b.png"
 <div></div>
 <div>
 <div>
-<p>นี่ก็คือเทคนิค รูลาด Roulade ที่นำมาฝากกันในวันนี้ สามารถลองไปปรับใช้กันในร้านดูค่ะ ฝากติดตาม Cook วงใน และ Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>นี่ก็คือเทคนิค รูลาด Roulade ที่นำมาฝากกันในวันนี้ สามารถลองไปปรับใช้กันในร้านดูค่ะ ฝากติดตาม Cook วงใน และ Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 </div>
 
-<p><em><strong>21-22 ม.ค. 68 ที่จะถึงนี้ เชฟหมี #Cookวงใน ของเรา กำลังจะมีคลาสก๋วยเตี๋ยวเรือ สอนสูตร+วิธีทำธุรกิจ! ????</strong></em></p>
+<p><em><strong>21-22 ม.ค. 68 ที่จะถึงนี้ เชฟหมี #Cookวงใน ของเรา กำลังจะมีคลาสก๋วยเตี๋ยวเรือ สอนสูตร+วิธีทำธุรกิจ! </strong></em></p>
 <p><em><strong>คอร์ส Cooking For Business: #ก๋วยเตี๋ยวเรือเพื่อธุรกิจ รุ่น 3</strong></em></p>
-<p><span aria-label="????">????</span> วันที่ 21-22 ม.ค. 68<br />
+<p><span aria-label=""></span> วันที่ 21-22 ม.ค. 68<br />
 <span aria-label="⏰">⏰</span> เวลา 9.00-17.00 น.<br />
-<span aria-label="????">????</span> สถานที่ โรงเรียนสอนทำอาหารครัวเจ๊ง๊อ (สี่พระยา)<br />
+<span aria-label=""></span> สถานที่ โรงเรียนสอนทำอาหารครัวเจ๊ง๊อ (สี่พระยา)<br />
 Map : <a href="https://maps.app.goo.gl/hbK2ahPkGY3LV9C6A" target="_blank" rel="noopener">https://maps.app.goo.gl/hbK2ahPkGY3LV9C6A</a></p>
-<p>สามารถสมัครด้วยตัวเองได้เลยที่ ???? <a href="https://shop.line.me/@rba_official/product/1006767687" target="_blank" rel="noopener">https://shop.line.me/@rba_official/product/1006767687</a><br />
+<p>สามารถสมัครด้วยตัวเองได้เลยที่ <a href="https://shop.line.me/@rba_official/product/1006767687" target="_blank" rel="noopener">https://shop.line.me/@rba_official/product/1006767687</a><br />
 ราคา 8,900.-</p>
 <p>เรียนรู้ตั้งแต่เรื่องของโครงสร้างต้นทุนการทำร้าน ‘ก๋วยเตี๋ยวเรือ’ การวิเคราะห์กลุ่มเป้าหมาย พร้อมการเลือกทำเล สูตรการทำก๋วยเตี๋ยวเรือเพื่อการค้า คำนวณต้นทุนราคาขาย สามารถเปิดร้านได้ทันที ผ่านเนื้อหาอัดแน่นแบบไม่กั๊ก จัดเต็มทุกขั้นตอนตลอด 2 วัน</p>
 <p>โดยเชฟหมี Head Chef &amp; Food Content Creator พิธีกรรายการ Cook วงใน อดีตบรรณาธิการหนังสือ Cookbook และ Food Content Creator</p>
 
-<p><em><strong>???? สิ่งที่คุณจะได้เรียนรู้ในคอร์สนี้</strong></em></p>
-<p>???? การวิเคราะห์ทางด้านการเงินการลงทุนร้านก๋วยเตี๋ยวเรือ (ทั้งสเกลเล็ก-ใหญ่)<br />
+<p><em><strong>สิ่งที่คุณจะได้เรียนรู้ในคอร์สนี้</strong></em></p>
+<p>การวิเคราะห์ทางด้านการเงินการลงทุนร้านก๋วยเตี๋ยวเรือ (ทั้งสเกลเล็ก-ใหญ่)<br />
 – เงินทุนตั้งต้น<br />
 – ระยะเวลาคืนทุน (Payback Period)<br />
 – จุดคุ้มทุน (ROI)<br />
 – ต้นทุนผันแปร ค่าวัตถุดิบทำก๋วยเตี๋ยวเรือ (Variable Costs)<br />
 – ต้นทุนคงที่ ค่าจ้างพนักงาน ค่าเช่าที่ (Fixed Costs)<br />
 – วิเคราะห์ความอ่อนไหวของธุรกิจก๋วยเตี๋ยวเรือ (Sensitivity Analysis)</p>
-<p>????การวางกลุ่มเป้าหมายลูกค้า<br />
-????การเลือกทำเล<br />
-????การวางผังครัวและหน้าร้าน<br />
-????การตั้งราคาขาย พร้อมหลักคำนวณต่อเสิร์ฟ<br />
-????อุปกรณ์ที่ต้องใช้ การจัดซื้อและการเก็บวัตถุดิบ</p>
-<p>???? สูตรการทำก๋วยเตี๋ยวเรือ<br />
+<p>การวางกลุ่มเป้าหมายลูกค้า<br />
+การเลือกทำเล<br />
+การวางผังครัวและหน้าร้าน<br />
+การตั้งราคาขาย พร้อมหลักคำนวณต่อเสิร์ฟ<br />
+อุปกรณ์ที่ต้องใช้ การจัดซื้อและการเก็บวัตถุดิบ</p>
+<p>สูตรการทำก๋วยเตี๋ยวเรือ<br />
 – การล้างวัตถุดิบ เตรียมวัตถุดิบ<br />
 – วิธีทำน้ำซอสหัวเชื้อก๋วยเตี๋ยวเรือ<br />
 – วิธีทำผงปรุงรสหัวเชื้อ<br />
@@ -94,18 +94,18 @@ Map : <a href="https://maps.app.goo.gl/hbK2ahPkGY3LV9C6A" target="_blank" rel="
 – การทำน้ำซุปก๋วยเตี๋ยวเรือ<br />
 – การลวกเส้น, ลวกผัก, ลวกเนื้อสัตว์<br />
 – การจัดชามสำหรับขาย</p>
-<p>สามารถสมัครด้วยตัวเองได้เลยที่ ???? <a href="https://shop.line.me/@rba_official/product/1006767687" target="_blank" rel="noopener">https://shop.line.me/@rba_official/product/1006767687</a></p>
+<p>สามารถสมัครด้วยตัวเองได้เลยที่ <a href="https://shop.line.me/@rba_official/product/1006767687" target="_blank" rel="noopener">https://shop.line.me/@rba_official/product/1006767687</a></p>
 </div>
 
 <p><img loading="lazy" decoding="async" src="/imported/img-5426072a2148e911.jpg" alt="ก๋วยเตี๋ยวเรือ ก๋วยเตี๋ยวน้ำตก" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-5426072a2148e911.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/10/info-course-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/10/info-course-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2024/10/info-course-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/10/info-course-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2024/10/info-course-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/10/info-course-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/10/info-course.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%84%e0%b8%99%e0%b8%b4%e0%b8%84%e0%b8%a2%e0%b9%88%e0%b8%b2%e0%b8%87%e0%b9%81%e0%b8%8b%e0%b8%a5%e0%b8%a1%e0%b8%ad%e0%b8%99/">เทคนิคย่างแซลมอน ฉ่ำแน่น เนื้อไม่แห้ง หนังกรอบ ด้วยเทคนิคการย่างแบบมืออาชีพ</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%81%e0%b8%87%e0%b8%9f%e0%b8%b5/">กงฟี (Confit) เทคนิคฝรั่งเศสที่ทำให้วัตถุดิบนุ่มอร่อยได้ด้วยน้ำมัน</a></li>
