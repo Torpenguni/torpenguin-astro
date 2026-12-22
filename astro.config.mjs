@@ -39,6 +39,12 @@ export default defineConfig({
 
   integrations: [
     sitemap({
+      // Match the canonical URLs: no trailing slash, except the homepage.
+      serialize: (item) => {
+        const url = new URL(item.url);
+        if (url.pathname !== '/') url.pathname = url.pathname.replace(/\/+$/, '');
+        return { ...item, url: url.href };
+      },
       filter: (page) => {
         const path = new URL(page).pathname;
         if (emptyCategories.some((c) => path === `/${c}/`)) return false;
