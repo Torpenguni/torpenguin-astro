@@ -60,6 +60,12 @@ export default defineConfig({
             ],
           },
           {
+            type: 'boolean',
+            name: 'featured',
+            label: 'เรื่องเด่นหน้าแรก',
+            description: 'เปิดเพื่อล็อกเป็นเรื่องเด่น ถ้าเปิดหลายบทความ ระบบใช้บทความที่ใหม่ที่สุด',
+          },
+          {
             type: 'string',
             name: 'format',
             label: 'รูปแบบ (ถ้ามี)',

@@ -10,13 +10,19 @@ import { getAllEntries, getEditorialPosts, getPostsByCategory, tagSlug, type Pos
 import { getLongVideos, youtubeChannelUrl } from '../lib/youtube';
 
 const posts = await getEditorialPosts();
-// Lead slots need a picture, so they take the newest post that has one.
-const feature = posts.find((p) => p.image) ?? posts[0];
+// Every homepage row shows at most one Korea / SEOUL FOOD story, so a run of partner
+// stories does not read as an ad strip. The full set stays on the category pages.
+const isKorea = (p: PostMeta) => /เกาหลี|korea|seoul food/i.test([p.title, ...p.tags].join(' '));
+const oneKorea = (list: PostMeta[]) => {
+  let seen = false;
+  return list.filter((p) => !isKorea(p) || (!seen && (seen = true)));
+};
+
+// Lead story: the newest post marked `featured`, otherwise the newest one with a picture.
+const feature = posts.find((p) => p.featured && p.image) ?? posts.find((p) => p.image) ?? posts[0];
 const featureEntry = (await getAllEntries()).find((e) => e.slug === feature.slug)!;
 const fd = featureEntry.data;
-// Latest row: the newest story from each of 4 different categories, with at most one
-// about Korea / SEOUL FOOD so a run of partner stories does not read as an ad strip.
-const isKorea = (p: PostMeta) => /เกาหลี|korea|seoul food/i.test([p.title, ...p.tags].join(' '));
+// Latest row: the newest story from each of 4 different categories.
 const latest: PostMeta[] = [];
 for (const p of posts) {
   if (latest.length === 4) break;
@@ -28,7 +34,7 @@ for (const p of posts) {
 const take = async (slug: string, n: number) => (await getPostsByCategory(slug)).slice(0, n);
 // These rows are built around a photo, so posts still waiting for their picture are skipped.
 const takeWithImage = async (slug: string, n: number, keep: (p: PostMeta) => boolean = () => true) =>
-  (await getPostsByCategory(slug)).filter((p) => p.image && p.slug !== feature.slug && keep(p)).slice(0, n);
+  oneKorea((await getPostsByCategory(slug)).filter((p) => p.image && p.slug !== feature.slug && !latest.some((l) => l.slug === p.slug) && keep(p))).slice(0, n);
 // The four practical topics, in menu order, two per row.
 const topicRows = await Promise.all(
   ['start-business', 'operations', 'cost-profit', 'marketing'].map(async (slug) => ({
@@ -40,7 +46,7 @@ const caseStudies = await takeWithImage('case-studies', 3, (p) => p.format !== '
 const interviews = await takeWithImage('case-studies', 2, (p) => p.format === 'interview');
 const guides = await take('supplier-guides', 2);
 const shownUp = new Set([feature.slug, ...latest.map((p) => p.slug)]);
-const newsPool = (await getPostsByCategory('news')).filter((p) => p.format !== 'trend' && !shownUp.has(p.slug)).slice(0, 6);
+const newsPool = oneKorea((await getPostsByCategory('news')).filter((p) => p.format !== 'trend' && !shownUp.has(p.slug))).slice(0, 6);
 const newsLead = newsPool.find((p) => p.image) ?? newsPool[0];
 const news = newsLead ? [newsLead, ...newsPool.filter((p) => p !== newsLead)] : [];
 const newsDate = (d: Date) => d.toLocaleDateString('th-TH', { day: 'numeric', month: 'short', year: '2-digit' });
