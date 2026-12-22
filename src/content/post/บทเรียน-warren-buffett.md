@@ -1,6 +1,6 @@
 ---
 title: "บทเรียน Warren Buffett ที่คนทำธุรกิจควรอ่าน"
-category: feasibility
+category: mindset
 tags: ["เปิดร้านอาหาร", "แนวคิด"]
 excerpt: "บทเรียน Warren Buffett ที่คนทำ"
 author: torpenguin

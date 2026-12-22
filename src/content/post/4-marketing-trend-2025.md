@@ -1,6 +1,6 @@
 ---
 title: "เทรนด์การตลาดหลังจากนี้ จะไปทางไหน? 4 เทรนด์สำคัญที่แบรนด์และร้านค้าต้องเข้าใจให้ทัน"
-category: how-to
+category: trends
 tags: ["marketing", "การตลาด"]
 excerpt: "เทรนด์การตลาดหลังจากนี้ จะไปทา"
 author: torpenguin

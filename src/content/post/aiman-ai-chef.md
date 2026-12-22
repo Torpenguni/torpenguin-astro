@@ -1,6 +1,6 @@
 ---
 title: "ร้าน 5 ดาวในดูไบเปิดตัว เชฟ Aiman เชฟ AI คนแรกของโลก"
-category: case-studies
+category: news
 tags: ["ข่าวสาร", "กรณีศึกษา"]
 excerpt: "ร้าน 5 ดาวในดูไบเปิดตัว “เชฟ A"
 author: torpenguin

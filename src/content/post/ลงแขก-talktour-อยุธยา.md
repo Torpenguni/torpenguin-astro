@@ -1,6 +1,6 @@
 ---
 title: "ลงแขก Talk&Tour @อยุธยา 7 ส.ค. 67 นี้"
-category: news
+category: events
 tags: ["อีเวนต์", "Torpenguin", "ต่อเพนกวิน", "ลงแขก", "ลงแขกTalkandTour", "อีเว้น", "อีเวนต์ร้านอาหาร", "อีเว้นฟรี"]
 excerpt: "ลงแขก Talk&Tour อยุธยา มาแ"
 author: torpenguin

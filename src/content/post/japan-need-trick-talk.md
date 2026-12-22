@@ -1,6 +1,6 @@
 ---
 title: "Japan-Need Trick Talk 10 มี.ค.นี้ มาอัพเดทเทรนด์ร้านอาหารญี่ปุ่น 2025 กัน"
-category: news
+category: events
 tags: ["อีเวนต์", "Japan-Need Trick Talk", "Torpenguin", "Tyson", "ความรู้ร้านอาหาร", "งานอีเวนต์ร้านอาหาร", "ต่อเพนกวิน", "ร้านอาหารญี่ปุ่น", "สัมมนาฟรี", "สัมมนาร้านอาหาร", "อาหารญี่ปุ่น"]
 excerpt: "Japan-Need Trick Talk 10 มี.ค."
 author: torpenguin

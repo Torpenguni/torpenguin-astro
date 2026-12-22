@@ -1,6 +1,6 @@
 ---
 title: "ทำสิ่งที่ล้ำหน้าคนอื่นไว้เสมอ เพราะเราจะกลายเป็นผู้นำโดยที่ไม่ต้องคอยป่าวประกาศ"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "ทำสิ่งที่ล้ำหน้าคนอื่นไว้เสมอ"
 author: torpenguin

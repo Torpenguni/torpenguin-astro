@@ -1,6 +1,6 @@
 ---
 title: "วิธีที่ Starbucks รับมือลูกค้านักคอมเพลนแบบแบรนด์ระดับโลก"
-category: how-to
+category: case-studies
 tags: ["team", "การจัดการพนักงาน", "Starbucks", "รับมือลูกค้า"]
 excerpt: "Starbucks รับมือกับลูกค้านักคอ []"
 author: torpenguin

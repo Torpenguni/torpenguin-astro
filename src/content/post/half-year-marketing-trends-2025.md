@@ -1,6 +1,6 @@
 ---
 title: "เทรนด์การตลาดครึ่งปี 2025 นี้ ทำแบบไหนยังได้ใจลูกค้า?"
-category: how-to
+category: trends
 tags: ["marketing", "การตลาด"]
 excerpt: "เทรนด์การตลาดครึ่งปี 2025 นี้"
 author: torpenguin

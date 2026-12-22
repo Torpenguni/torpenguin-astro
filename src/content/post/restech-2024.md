@@ -1,6 +1,6 @@
 ---
 title: "Restech 2024 กลับมาอีกครั้ง! 13 – 15 ก.ย. นี้ ฮอลล์ 6 อิมแพค เมืองทองธานี"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์", "Restech", "Restech 2024", "อีเว้น", "อีเวนต์ร้านอาหาร", "อีเว้นฟรี"]
 excerpt: "กลับมาอีกครั้งในปี 2024 “งานที"
 author: torpenguin

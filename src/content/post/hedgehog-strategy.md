@@ -1,6 +1,6 @@
 ---
 title: "เปลี่ยนธุรกิจที่ Good เป็น Great ต้อง ‘โฟกัสเรื่องเดียว แต่ได้ผลลัพธ์มหาศาล’  เรียนรู้กลยุทธ์เม่น (Hedgehog Strategy) จากหนังสือ Good to Great"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "เปลี่ยนธุรกิจที่ Good เป็น Gre"
 author: torpenguin

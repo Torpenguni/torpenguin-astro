@@ -1,6 +1,6 @@
 ---
 title: "Consumer Profile 2025 เปิด 4 เทรนด์ผู้บริโภคน่าจับตามองในปี 2025 จาก Creative Thailand"
-category: how-to
+category: trends
 tags: ["marketing", "การตลาด", "Consumer Profile", "Consumer Profile 2025", "Torpenguin", "กลุ่มลูกค้า", "ต่อเพนกวิน", "ลูกค้า", "เทรนด์ผู้บริโภค"]
 excerpt: "Consumer Profile 2025 เปิด 4 เ"
 author: torpenguin

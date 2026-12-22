@@ -1,6 +1,6 @@
 ---
 title: "ถอดกลยุทธ์ร้าน Nakatanidou ร้านโมจิที่โชว์สกิลทุบแป้งระดับเทพจนเป็นไวรัลไปรอบโลก"
-category: how-to
+category: case-studies
 tags: ["marketing", "การตลาดร้านอาหาร", "Japan", "Mochi", "Mochigome", "Nakatanidou", "ร้านโมจิ", "โมจิ"]
 excerpt: "Nakatanidou ร้านโมจิที่โชว์สกิ"
 author: torpenguin

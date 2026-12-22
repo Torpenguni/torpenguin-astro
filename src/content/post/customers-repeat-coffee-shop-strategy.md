@@ -1,6 +1,6 @@
 ---
 title: "ลูกค้ากลับมาซ้ำแน่ ถ้าคุณเปิดร้านกาแฟแบบนี้"
-category: feasibility
+category: how-to
 tags: ["marketing", "การตลาด", "เปิดร้านอาหาร"]
 excerpt: "ลูกค้ากลับมาซ้ำแน่ ถ้าคุณเปิดร"
 author: torpenguin

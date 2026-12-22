@@ -1,6 +1,6 @@
 ---
 title: "ปี 2026 ใครยังมีเงินซื้อ? คำตอบใหม่ของธุรกิจ เมื่อพฤติกรรมสำคัญกว่า Gen"
-category: how-to
+category: trends
 tags: ["marketing", "การตลาด"]
 excerpt: "ปี 2026 กับคำถามที่ว่า “เศรษฐก"
 author: torpenguin

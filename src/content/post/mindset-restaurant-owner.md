@@ -1,6 +1,6 @@
 ---
 title: "Mindset แบบไหนที่เจ้าของธุรกิจควรละทิ้งไปได้แล้วในยุคนี้"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "Mindset เจ้าของธุรกิจร้านอาหาร"
 author: torpenguin

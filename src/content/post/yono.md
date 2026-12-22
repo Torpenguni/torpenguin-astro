@@ -1,6 +1,6 @@
 ---
 title: "YONO เทรนด์คนรุ่นใหม่ เน้นประหยัดไม่เน้นติดหรู กระแสใหม่ที่ร้านอาหารไม่ควรมองข้ามในปี 2025"
-category: how-to
+category: trends
 tags: ["marketing", "การตลาด", "Marketing", "Torpenguin", "Trend 2025", "YONO", "ต่อเพนกวิน", "เทรนด์ผู้บริโภค", "เทรนด์ผู้บริโภค 2025"]
 excerpt: "YONO เทรนด์คนรุ่นใหม่ เน้นประห"
 author: torpenguin

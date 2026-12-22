@@ -1,6 +1,6 @@
 ---
 title: "ถ้าแค่ทำงานประจำแล้วยังบ่น อย่าเพิ่งออกมาทำธุรกิจ เพราะทำธุรกิจต้องพร้อมทำทุกอย่าง"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "ถ้าแค่ทำงานประจำแล้วยังบ่น อย่"
 author: torpenguin

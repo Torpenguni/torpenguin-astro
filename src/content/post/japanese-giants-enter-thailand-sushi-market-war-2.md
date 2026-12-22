@@ -1,6 +1,6 @@
 ---
 title: "ตลาดซูชิในไทย ทำไมช่วงนี้ถึงคึกคักจัง?"
-category: case-studies
+category: trends
 tags: ["กรณีศึกษา", "CP-Uoriki", "Hama Sushi ไทย", "Katsu Midori ไทย", "Sushiro ไทย", "ซูชิสายพาน", "ธุรกิจร้านอาหารญี่ปุ่น", "ร้านซูชิญี่ปุ่นในไทย"]
 excerpt: "เมื่อยักษ์ใหญ่จากญี่ปุ่นตบเท้า"
 author: torpenguin

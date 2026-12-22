@@ -1,6 +1,6 @@
 ---
 title: "SME ภาคใต้ มาตรวจสุขภาพธุรกิจ Cost Structure Management กัน"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์", "SMEDBank", "Torpenguin", "ภูเก็ต", "ลงแขก", "ลงแขกTalkandTou"]
 excerpt: "SME ภาคใต้ มาตรวจสุขภาพธุรกิจ"
 author: torpenguin

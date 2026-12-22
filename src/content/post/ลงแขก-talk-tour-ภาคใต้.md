@@ -1,6 +1,6 @@
 ---
 title: "ลงแขก Talk & Tour ภาคใต้ มาแล้ว ภูเก็ต กระบี่ หาดใหญ่ ปัตตานี และจังหวัดใกล้เคียง มาเจอกันครับ"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์", "Makro", "Pepsi", "Torpenguin", "Wongnai", "กระบี่", "ปัตตานี", "ภูเก็ต", "ลงแขก", "ลงแขกTalkandTour", "หาดใหญ่"]
 excerpt: "ลงแขก Talk & Tour ภาคใต้ ม"
 author: torpenguin

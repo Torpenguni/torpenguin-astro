@@ -1,6 +1,6 @@
 ---
 title: "Mandala AI ร่วมมือกับเพจ Torpenguin เปิดตัว Galaxy โซลูชันใหม่ ที่พร้อมจะปฎิวัติการจัดการข้อมูลให้ง่ายขึ้น"
-category: news
+category: events
 tags: ["ข่าวสาร", "Madala AI", "Torpenguin"]
 excerpt: "Mandala AI ร่วมมือกับเพจ Torpe"
 author: torpenguin

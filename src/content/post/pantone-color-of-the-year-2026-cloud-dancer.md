@@ -1,6 +1,6 @@
 ---
 title: "Pantone Color of the Year 2026: Cloud Dancer วิเคราะห์เทรนด์สีขาวกับกลยุทธ์ธุรกิจร้านอาหาร"
-category: news
+category: trends
 tags: ["marketing", "การตลาด", "ข่าวสาร"]
 excerpt: "Pantone Color of the Year 2026"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ลงแขก Talk&Tour @ประจวบคีรีขันธ์ 15 ก.ค. 67 นี้"
-category: news
+category: events
 tags: ["อีเวนต์", "Gasbotเข็มขัดประหยัดแก๊ส", "Makro", "Pepsi", "StreamWash", "Torpenguin", "ประจวบคีรีขันธ์", "ลงแขก", "ลงแขกTalkandTour", "หัวหิน"]
 excerpt: "ลงแขก Talk&Tour มาแล้ว ชาว"
 author: torpenguin

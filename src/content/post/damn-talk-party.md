@@ -1,6 +1,6 @@
 ---
 title: "27 ม.ค. 2568 พบกับงาน DAMN Talk & Party ปาร์ตี้รวมตัวผู้ประกอบการธุรกิจร้านอาหารกลางคืนโดยเฉพาะ"
-category: news
+category: events
 tags: ["อีเวนต์", "DAMN EXPO", "DAMN EXPO 2025", "DAMN Talk & Party", "Event", "Torpenguin", "งานอีเวนต์", "งานอีเวนต์ฟรี", "งานอีเวนต์ร้านอาหาร", "ต่อเพนกวิน"]
 excerpt: "DAMN Talk & Party ปาร์ตี้ร"
 author: torpenguin

@@ -12,6 +12,8 @@ const post = defineCollection({
       'interviews',
       'how-to',
       'feasibility',
+      'mindset',
+      'events',
       'supplier-guides',
     ]),
     tags: z.array(z.string()).default([]),

@@ -1,6 +1,6 @@
 ---
 title: "ทำไมร้านกาแฟเจ๊งเยอะ? 7 ปัญหาที่คนอยากเปิดร้านกาแฟควรรู้"
-category: how-to
+category: feasibility
 tags: ["systems", "การจัดการ", "Torpenguin", "ร้านกาแฟ", "เปิดร้านกาแฟ"]
 excerpt: "ทำไมร้านกาแฟเจ๊งเยอะ? รวมปัญหา"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ปีนี้ร้านคุณ “รอด” หรือแค่ “ยังไม่เจ๊ง”? เช็กสถานะธุรกิจร้านอาหารก่อนข้ามปี"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "ปีนี้ร้านคุณ “รอด” หรือแค่ “ยั"
 author: torpenguin

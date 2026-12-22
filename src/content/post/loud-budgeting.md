@@ -1,6 +1,6 @@
 ---
 title: "Loud budgeting เทรนด์มาแรง 2024 ที่ใคร ๆ ก็อวดกันประหยัด ธุรกิจปรับตัวยังไงดี?"
-category: how-to
+category: trends
 tags: ["marketing", "การตลาด", "Loud budgeting", "Torpenguin", "ต่อเพนกวิน", "ลูกค้า", "เทรนด์ปี 2024", "เทรนด์ผู้บริโภคมาแรง 2024"]
 excerpt: "Loud budgeting เทรนด์มาแรง 202"
 author: torpenguin

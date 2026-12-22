@@ -1,6 +1,6 @@
 ---
 title: "ลูกค้าที่ไม่พอใจคุณมากที่สุด คือแหล่งเรียนรู้ที่ดีที่สุด"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "ลูกค้าที่ไม่พอใจคุณมากที่สุด ค"
 author: torpenguin

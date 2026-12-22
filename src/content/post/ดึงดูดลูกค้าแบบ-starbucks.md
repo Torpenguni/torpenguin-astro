@@ -1,6 +1,6 @@
 ---
 title: "ดึงดูดลูกค้าแบบ Starbucks พาส่อง 5 หลักจิตวิทยาที่ Starbucks ใช้"
-category: how-to
+category: case-studies
 tags: ["marketing", "การตลาด", "Starbucks", "Torpenguin", "การหาลูกค้า", "จิตวิทยา", "ดึงดูดลูกค้า", "ต่อเพนกวิน", "ลูกค้า"]
 excerpt: "ดึงดูดลูกค้าแบบ Starbucks พาส่"
 author: torpenguin

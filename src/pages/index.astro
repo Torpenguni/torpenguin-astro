@@ -5,10 +5,10 @@
 // the same card grid repeated.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { categoryBySlug } from '../data/categories';
-import { getAllEntries, getAllPosts, getPostsByCategory, tagSlug, type PostMeta } from '../lib/content';
+import { getAllEntries, getEditorialPosts, getPostsByCategory, tagSlug, type PostMeta } from '../lib/content';
 import { getLongVideos, youtubeChannelUrl } from '../lib/youtube';
 
-const posts = await getAllPosts();
+const posts = await getEditorialPosts();
 const feature = posts[0];
 const featureEntry = (await getAllEntries()).find((e) => e.slug === feature.slug)!;
 const fd = featureEntry.data;

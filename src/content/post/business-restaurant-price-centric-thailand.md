@@ -1,6 +1,6 @@
 ---
 title: "เมื่อ “ราคา” กลายเป็นศูนย์กลาง เข้าใจภาพรวมธุรกิจร้านอาหารในยุคที่ลูกค้ากระเป๋าแบน"
-category: case-studies
+category: trends
 tags: ["กรณีศึกษา"]
 excerpt: "เมื่อ “ราคา” กลายเป็นศูนย์กลาง"
 author: torpenguin

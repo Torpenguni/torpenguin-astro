@@ -1,6 +1,6 @@
 ---
 title: "ลงแขก Talk&Tour @สมุทรสาคร 5 ส.ค. 67 นี้"
-category: news
+category: events
 tags: ["อีเวนต์", "Torpenguin", "ต่อเพนกวิน", "ลงแขก", "ลงแขก Talk&Tour", "สมุทรสาคร", "อีเว้น", "อีเวนต์ร้านอาหาร", "อีเว้นฟรี"]
 excerpt: "ลงแขก Talk&Tour สมุทรสาคร"
 author: torpenguin

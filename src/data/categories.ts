@@ -1,4 +1,17 @@
-// Torpenguin media — the 6 fixed topic silos.
+// Torpenguin media — the fixed topic silos.
+//
+// One post = one category. Ask in this order and stop at the first "yes":
+//   1. Is it our own event or announcement?                  → events
+//   2. Did it just happen (single piece of news)?            → news
+//   3. Is it a direction built from many events or a year?   → trends
+//   4. Does an owner / insider tell their own story?         → interviews
+//   5. Does it analyse a specific brand?                     → case-studies
+//   6. Does it help decide before putting money down?        → feasibility
+//   7. Can the reader follow it as steps?                    → how-to
+//   8. Is it a way of thinking for owners?                   → mindset
+// When a published post changes category, add its old category to
+// src/data/category-moves.json and run `node scripts/gen-redirects.mjs`.
+//
 // Order is fixed and must not be reordered (matches primary nav).
 // `slug` drives URLs; `label` is the display label (English by default — flip
 // `label` here in one place to switch to Thai). `intent` + `description` are
@@ -11,6 +24,8 @@ export interface Category {
   intent: string;
   /** 2–3 sentence intro that embeds the category keywords (Voice: ทุกคน/พวกเรา). */
   description: string;
+  /** Kept out of the main menu and the homepage "latest" list (footer link only). */
+  secondary?: boolean;
 }
 
 export const categories: Category[] = [
@@ -55,6 +70,21 @@ export const categories: Category[] = [
     intent: 'ควรทำไหม ก่อนลงเงิน',
     description:
       'วิเคราะห์ความเป็นไปได้ก่อนตัดสินใจลงทุน เปิดร้านแบบนี้ใช้เงินเท่าไหร่ คืนทุนกี่ปี คุ้มไหม เรากางตัวเลขและความเสี่ยงให้ดูก่อนที่ทุกคนจะควักเงินจริง',
+  },
+  {
+    slug: 'mindset',
+    label: 'Mindset',
+    intent: 'วิธีคิดของคนทำร้าน',
+    description:
+      'วิธีคิดและมุมมองสำหรับเจ้าของร้านอาหาร ตั้งแต่การตัดสินใจ การเป็นผู้นำ ไปจนถึงการรับมือวันที่ร้านไม่เป็นอย่างที่คิด อ่านเพื่อทบทวนตัวเองก่อนกลับไปลงมือทำต่อ',
+  },
+  {
+    slug: 'events',
+    label: 'กิจกรรม',
+    intent: 'งานและประกาศของ Torpenguin',
+    description:
+      'รวมงานสัมมนา ลงแขก Talk และประกาศความร่วมมือของ Torpenguin ที่ผ่านมา ดูย้อนหลังได้ว่าพวกเราเคยจัดอะไรและไปที่ไหนมาบ้าง',
+    secondary: true,
   },
   {
     slug: 'supplier-guides',

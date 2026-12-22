@@ -1,7 +1,7 @@
 ---
 title: "Brining เทคนิคการทำเนื้อสัตว์ให้นุ่มด้วยน้ำเกลือ"
 category: how-to
-tags: ["cost", "การบริหารจัดการวัตถุดิบ"]
+tags: ["recipes", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "Brining เทคนิคการทำเนื้อสัตว์ใ"
 author: torpenguin
 publishedAt: 2025-02-23T10:00:44

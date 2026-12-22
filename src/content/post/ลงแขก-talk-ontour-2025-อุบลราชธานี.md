@@ -1,6 +1,6 @@
 ---
 title: "ลงแขกทอล์คออนทัวร์ 2025 อุบลราชธานี 13 พ.ค. 2568 นี้"
-category: news
+category: events
 tags: ["อีเวนต์"]
 excerpt: "ลงแขกทอล์คออนทัวร์ 2025 อุบลรา"
 author: torpenguin

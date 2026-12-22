@@ -1,7 +1,7 @@
 ---
 title: |-
   6 ปรัชญาการทำธุรกิจแบบ Steve Jobs ที่เจ้าของธุรกิจอย่างเราควรนำมาปรับใช้
-category: how-to
+category: mindset
 tags: ["marketing", "การตลาด", "แนวคิด"]
 excerpt: |-
   Steve Jobs ผู้ก่อตั้งบริษัท Ap

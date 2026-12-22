@@ -1,6 +1,6 @@
 ---
 title: "ลงแขก Talk 12 & ลงแขก 40 มาแล้ว เจอกัน 31 มี.ค. นี้"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์"]
 excerpt: "ลงแขก Talk 12 & ลงแขก 40 ม"
 author: torpenguin

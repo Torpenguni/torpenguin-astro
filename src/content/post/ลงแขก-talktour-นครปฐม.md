@@ -1,6 +1,6 @@
 ---
 title: "ลงแขก Talk&Tour @นครปฐม 6 ส.ค. 67 นี้"
-category: news
+category: events
 tags: ["อีเวนต์", "Torpenguin", "ต่อเพนกวิน", "นครปฐม", "ลงแขก", "ลงแขก Talk&Tour", "ลงแขก Talk&Tour นครปฐม", "อีเว้น", "อีเวนต์ร้านอาหาร", "อีเว้นฟรี"]
 excerpt: "ลงแขก Talk&Tour นครปฐม มาแ"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "Thailand Restaurant Conference 2024 : เล็กฟัดใหญ่ เปิดขายบัตรวันที่ 5 เมษายนนี้!"
-category: news
+category: events
 tags: ["ข่าวสาร", "ThailandRestaurantConference2024", "Torpenguin", "TRC2024", "งานสัมมนาร้านอาหาร", "ต่อเพนกวิน", "ธุรกิจร้านอาหาร"]
 excerpt: "Thailand Restaurant Conference"
 author: torpenguin

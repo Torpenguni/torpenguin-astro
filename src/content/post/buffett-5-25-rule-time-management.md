@@ -1,6 +1,6 @@
 ---
 title: "กฎ 5/25 เทคนิคบริหารเวลา ฉบับ Warren Buffett เลือกโฟกัสให้ชีวิตไม่หลงทาง"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "กฎ 5/25 เทคนิคบริหารเวลา ฉบับ"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "‘First Place Coffee’ Coffee Truck ที่ยอดโตกว่า 550% ด้วยการปั้นคอมมูนิตี้"
-category: how-to
+category: case-studies
 tags: ["marketing", "การตลาด", "FirstPlaceCoffee", "การตลาดร้านอาหาร", "คาเฟ่", "ร้านกาแฟ", "เปิดคาเฟ่", "เปิดร้านกาแฟ"]
 excerpt: "‘First Place Coffee’ Coffee Tr"
 author: torpenguin

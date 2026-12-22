@@ -1,7 +1,7 @@
 ---
 title: "สร้างแบรนด์ให้อยู่ยาว เริ่มจาก “กลยุทธ์” ก่อน “ดีไซน์” 4P กลยุทธ์สร้างแบรนด์ร้านอาหารให้ยั่งยืน"
-category: feasibility
-tags: ["เปิดร้านอาหาร"]
+category: how-to
+tags: ["marketing", "เปิดร้านอาหาร"]
 excerpt: "สร้างแบรนด์ให้อยู่ยาว เริ่มจาก"
 author: torpenguin
 publishedAt: 2025-10-20T10:00:55

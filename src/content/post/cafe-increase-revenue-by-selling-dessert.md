@@ -1,7 +1,7 @@
 ---
 title: "ร้านกาแฟอยากเพิ่มรายได้ต่อหัว ขายขนมแบบไหนดี? ทำเอง vs ซื้อมาขาย vs ฝากขาย"
-category: feasibility
-tags: ["เปิดร้านอาหาร"]
+category: how-to
+tags: ["cost", "เปิดร้านอาหาร"]
 excerpt: "ร้านกาแฟอยากเพิ่มรายได้ต่อหัว"
 author: torpenguin
 publishedAt: 2025-11-10T10:00:46

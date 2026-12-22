@@ -1,6 +1,6 @@
 ---
 title: "9 การปรับตัวของ ธุรกิจร้านอาหาร ปี 2025"
-category: case-studies
+category: trends
 tags: ["systems", "กรณีศึกษา", "การจัดการ", "เปิดร้านอาหาร"]
 excerpt: "9 การปรับตัวของ ธุรกิจร้านอาหา"
 author: torpenguin

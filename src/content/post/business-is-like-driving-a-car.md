@@ -1,6 +1,6 @@
 ---
 title: "การทำธุรกิจ ก็เหมือนเราขับรถ"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "การทำธุรกิจ ก็เหมือนเราขับรถ &"
 author: torpenguin
