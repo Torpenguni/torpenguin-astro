@@ -4,6 +4,7 @@
 // form (cards, numbered list, list + thumbnail, horizontal cards) instead of
 // the same card grid repeated.
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ShortTitle from '../components/ShortTitle.astro';
 import { categoryBySlug } from '../data/categories';
 import { getAllEntries, getEditorialPosts, getPostsByCategory, tagSlug, type PostMeta } from '../lib/content';
 import { getLongVideos, youtubeChannelUrl } from '../lib/youtube';
@@ -52,7 +53,7 @@ const ecosystem = [
       {latest.map((p) => (
         <a class="latest-item" href={href(p)}>
           <span class="kicker">{catLabel(p.category)}</span>
-          <span class="latest-title">{p.title}</span>
+          <span class="latest-title"><ShortTitle text={p.title} max={58} /></span>
         </a>
       ))}
     </div>
@@ -117,7 +118,7 @@ const ecosystem = [
         <a class="news-lead" href={href(news[0])}>
           {news[0].image ? <img src={news[0].image} alt={news[0].title} loading="lazy" /> : <span class="img-fill"></span>}
           <time class="news-date" datetime={news[0].publishedAt.toISOString()}>{newsDate(news[0].publishedAt)}</time>
-          <span class="news-lead-title">{news[0].title}</span>
+          <span class="news-lead-title"><ShortTitle text={news[0].title} max={90} /></span>
           <span class="news-lead-dek">{news[0].excerpt}</span>
         </a>
         <ol class="news-list">
@@ -125,7 +126,7 @@ const ecosystem = [
             <li>
               <a class="news-row" href={href(p)}>
                 <time class="news-date" datetime={p.publishedAt.toISOString()}>{newsDate(p.publishedAt)}</time>
-                <span class="news-title">{p.title}</span>
+                <span class="news-title"><ShortTitle text={p.title} max={90} /></span>
               </a>
             </li>
           ))}
@@ -262,7 +263,7 @@ const ecosystem = [
   .front { display: grid; grid-template-columns: 3fr 6fr 3fr; gap: 32px; padding-top: 28px; padding-bottom: 0; align-items: start; }
   .front-latest { border-right: 1px solid var(--hairline); padding-right: 24px; min-width: 0; }
   .latest-item { display: block; padding: 12px 0; border-top: 1px solid var(--hairline); }
-  .latest-title { display: block; font-family: var(--font-heading); font-size: 16px; font-weight: 700; line-height: 1.45; color: var(--ink); margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .latest-title { display: block; font-family: var(--font-heading); font-size: 16px; font-weight: 700; line-height: 1.45; color: var(--ink); margin-top: 2px; }
   .latest-item:hover .latest-title { color: var(--accent-ink); }
   .front-lead { min-width: 0; }
   .lead-title { font-family: var(--font-heading); font-size: 34px; line-height: 1.4; font-weight: 700; letter-spacing: -0.01em; margin: 8px 0 14px; }

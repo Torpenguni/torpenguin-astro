@@ -1,4 +1,5 @@
 ---
+import ShortTitle from './ShortTitle.astro';
 import type { PostMeta } from '../lib/content';
 import { categoryBySlug } from '../data/categories';
 
@@ -24,7 +25,7 @@ const dateLabel = new Date(post.publishedAt).toLocaleDateString('th-TH', {
   </a>
   <div class="card-body">
     <a href={`/${post.category}`} class="card-cat">{cat?.label ?? post.category}</a>
-    <h3 class="card-title"><a href={href}>{post.title}</a></h3>
+    <h3 class="card-title"><a href={href}><ShortTitle text={post.title} max={80} /></a></h3>
     {feature && <p class="card-excerpt">{post.excerpt}</p>}
     <div class="card-meta">
       <span>{dateLabel}</span>
