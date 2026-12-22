@@ -1,6 +1,7 @@
 ---
 title: "5 ตัวเลขที่เจ้าของร้านต้องรู้ทุกวัน | บริหารร้านให้รอดด้วยตัวเลข"
 category: cost-profit
+featured: true
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "5 ตัวเลขที่เจ้าของร้านต้องรู้ท"
 author: torpenguin

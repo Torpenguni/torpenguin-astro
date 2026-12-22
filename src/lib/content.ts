@@ -16,6 +16,7 @@ export interface PostMeta {
   updatedAt?: Date;
   readingTime: number;
   isSponsored: boolean;
+  featured: boolean;
   sponsorName?: string;
   image?: string;
 }
@@ -123,6 +124,7 @@ export function toMeta(entry: PostEntry): PostMeta {
     updatedAt: entry.data.updatedAt,
     readingTime: readingTime(entry),
     isSponsored: entry.data.isSponsored,
+    featured: entry.data.featured,
     sponsorName: entry.data.sponsorName,
     image: entry.data.image,
   };
