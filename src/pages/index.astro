@@ -256,13 +256,13 @@ const ecosystem = [
   .more { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 700; color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); }
   .card-title { font-family: var(--font-heading); font-size: 18px; font-weight: 700; line-height: 1.45; color: var(--ink); }
   .meta { font-size: 13px; color: var(--ink-faint); }
-  .img-fill { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--paper-mute); border-radius: 6px; }
+  .img-fill { display: block; width: 100%; aspect-ratio: 16 / 9; background: url('/penguin.png') center / auto 42% no-repeat, var(--paper-mute); border-radius: 6px; }
 
   /* FRONT */
-  .front { display: grid; grid-template-columns: 3fr 6fr 3fr; gap: 32px; padding-top: 28px; padding-bottom: 8px; align-items: start; }
+  .front { display: grid; grid-template-columns: 3fr 6fr 3fr; gap: 32px; padding-top: 28px; padding-bottom: 0; align-items: start; }
   .front-latest { border-right: 1px solid var(--hairline); padding-right: 24px; min-width: 0; }
   .latest-item { display: block; padding: 12px 0; border-top: 1px solid var(--hairline); }
-  .latest-title { display: block; font-family: var(--font-heading); font-size: 16px; font-weight: 700; line-height: 1.45; color: var(--ink); margin-top: 2px; }
+  .latest-title { display: block; font-family: var(--font-heading); font-size: 16px; font-weight: 700; line-height: 1.45; color: var(--ink); margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .latest-item:hover .latest-title { color: var(--accent-ink); }
   .front-lead { min-width: 0; }
   .lead-title { font-family: var(--font-heading); font-size: 34px; line-height: 1.4; font-weight: 700; letter-spacing: -0.01em; margin: 8px 0 14px; }
@@ -293,7 +293,7 @@ const ecosystem = [
   .clip--row .clip-title { margin-top: 0; font-size: 13.5px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
   /* SECTIONS */
-  .sec { margin-top: 56px; }
+  .sec { margin-top: 32px; }
   .sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 2px solid var(--ink); padding-top: 12px; margin-bottom: 18px; }
   .sec-head h2 { font-size: 24px; line-height: 1.3; }
   .sec-head h2 span { font-size: 15px; color: var(--ink-faint); font-weight: 500; }

@@ -40,9 +40,13 @@ for (const [file, { cover }] of Object.entries(pending)) {
   const p = path.join(POSTS, file);
   let src = await readFile(p, 'utf8');
   let left = false;
-  if (cover && !/^image:/m.test(src.split('\n---')[0])) {
+  // Some posts use an in-article picture as a stand-in cover; the real one replaces it.
+  if (cover) {
     const img = await get(cover);
-    if (img) src = src.replace('\n---', () => `\nimage: "${img}"\n---`);
+    if (img) {
+      const [head, ...rest] = src.split('\n---');
+      src = [head.replace(/\nimage:.*/, '') + `\nimage: "${img}"`, ...rest].join('\n---');
+    }
     else left = true;
   }
   for (const [whole, url, alt] of [...src.matchAll(/<!-- pending-image (\S+) \| (.*?) -->/g)]) {
