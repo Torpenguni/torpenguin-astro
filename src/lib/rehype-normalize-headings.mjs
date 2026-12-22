@@ -72,7 +72,7 @@ function tidy(tree, title) {
   const firstEl = tree.children.find((n) => n.type === 'element');
   if (firstEl && HEADING.test(firstEl.tagName) && titleKey) {
     const k = norm(textOf(firstEl));
-    if (k.length >= 6 && (titleKey.includes(k.slice(0, 20)) || k.includes(titleKey.slice(0, 20)) || similar(k, titleKey) >= 0.7)) {
+    if (k.length >= 6 && (titleKey.includes(k) || similar(k, titleKey) >= 0.75)) {
       tree.children.splice(tree.children.indexOf(firstEl), 1);
     }
   }

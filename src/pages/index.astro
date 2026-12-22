@@ -6,6 +6,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ShortTitle from '../components/ShortTitle.astro';
 import { categoryBySlug } from '../data/categories';
+import promo from '../data/promo/home.json';
 import { getAllEntries, getEditorialPosts, getPostsByCategory, tagSlug, type PostMeta } from '../lib/content';
 import { getLongVideos, youtubeChannelUrl } from '../lib/youtube';
 
@@ -52,6 +53,14 @@ const news = newsLead ? [newsLead, ...newsPool.filter((p) => p !== newsLead)] : 
 const newsDate = (d: Date) => d.toLocaleDateString('th-TH', { day: 'numeric', month: 'short', year: '2-digit' });
 
 const videos = await getLongVideos();
+
+// Events and courses under the clips, edited in the CMS (โปรโมตหน้าแรก). An item with a
+// `showUntil` date is dropped by the first build after that day, and hidden in the browser until then.
+interface Promo { kind: string; title: string; image: string; url: string; detail?: string; showUntil?: string; active?: boolean }
+const endOfDay = (d: string) => new Date(`${d.slice(0, 10)}T23:59:59+07:00`).getTime();
+const promos = (promo.items as Promo[])
+  .filter((x) => x.active !== false && (!x.showUntil || endOfDay(x.showUntil) > Date.now()))
+  .slice(0, 2);
 const href = (p: PostMeta) => `/${p.category}/${p.slug}`;
 const catLabel = (slug: string) => categoryBySlug(slug)?.label ?? slug;
 
@@ -115,6 +124,26 @@ const ecosystem = [
             ))}
           </div>
           <a class="more" href={youtubeChannelUrl} target="_blank" rel="noopener noreferrer">ดูช่อง YouTube ↗</a>
+        </div>
+      )}
+      {promos.length > 0 && (
+        <div class="promo">
+          <div class="label">งานและหลักสูตร</div>
+          <div class="promo-list">
+            {promos.map((x) => {
+              const ext = x.url.startsWith('http');
+              return (
+                <a class="promo-item" href={x.url} target={ext ? '_blank' : undefined} rel={ext ? 'noopener noreferrer' : undefined} data-until={x.showUntil ? endOfDay(x.showUntil) : undefined}>
+                  <img src={x.image} alt="" loading="lazy" width="320" height="180" />
+                  <span>
+                    <span class="kicker">{x.kind}</span>
+                    <span class="promo-title">{x.title}</span>
+                    {x.detail && <span class="meta">{x.detail}</span>}
+                  </span>
+                </a>
+              );
+            })}
+          </div>
         </div>
       )}
     </aside>
@@ -265,6 +294,15 @@ const ecosystem = [
   </section>
 </BaseLayout>
 
+<script>
+  document.querySelectorAll<HTMLElement>('.promo-item[data-until]').forEach((el) => {
+    if (Number(el.dataset.until) < Date.now()) el.hidden = true;
+  });
+  document.querySelectorAll<HTMLElement>('.promo').forEach((box) => {
+    if (!box.querySelector('.promo-item:not([hidden])')) box.hidden = true;
+  });
+</script>
+
 <style>
   a { text-decoration: none; border-bottom: none; color: inherit; }
   .label { font-family: var(--font-sans); font-size: 13px; font-weight: 800; letter-spacing: 0.04em; color: var(--ink); margin-bottom: 12px; }
@@ -295,6 +333,13 @@ const ecosystem = [
   .lead-tags { padding: 14px 0; display: flex; gap: 10px; flex-wrap: wrap; }
   .chip { font-size: 14px; font-weight: 700; border: 1px solid var(--hairline-strong); padding: 4px 10px; border-radius: 999px; color: var(--ink); }
   .chip:hover { background: var(--paper-soft); }
+  .promo { border-top: 2px solid var(--ink); padding-top: 14px; }
+  .promo-list { display: grid; gap: 14px; }
+  .promo-item { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 10px; align-items: start; }
+  .promo-item[hidden] { display: none; }
+  .promo-item img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
+  .promo-title { display: block; font-family: var(--font-heading); font-size: 13.5px; font-weight: 700; line-height: 1.45; color: var(--ink); }
+  .promo-item:hover .promo-title { color: var(--accent-ink); }
   .front-side { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
   .take { background: var(--paper-soft); border-radius: 10px; padding: 18px; }
   .take-head { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 800; margin-bottom: 10px; }

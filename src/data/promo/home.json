@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "kind": "งานอีเวนต์",
+      "title": "Cafcon งานธุรกิจคาเฟ่ ตั้งแต่เปิดร้านจนขยายสาขา",
+      "image": "/ecosystem/cafcon.jpg",
+      "url": "https://cafcon.co",
+      "active": true
+    },
+    {
+      "kind": "หลักสูตร",
+      "title": "Restaurant Business Academy หลักสูตรบริหารร้านสำหรับเจ้าของร้าน",
+      "image": "/ecosystem/rba.jpg",
+      "url": "https://restaurantbusinessacademy.co",
+      "active": true
+    }
+  ]
+}
