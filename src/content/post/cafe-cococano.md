@@ -58,7 +58,7 @@ image: "/imported/img-14368f8d5857123a.png"
 <p>คุณโจ้ฝากถึงผู้ประกอบการร้านคาเฟ่ รวมทั้งคนที่ฝันอยากจะเปิดร้านกาแฟว่า ต้องใส่ใจรายละเอียดให้ได้มากที่สุด เพราะเป็นส่วนสำคัญที่จะทำให้เราสามารถเอาชนะคู่แข่งได้ ไม่ว่าจะเป็นการบริการ ตัวสินค้า และการตกแต่งสถานที่</p>
 <p>คุณโจ้ทิ้งท้ายว่า ทุกวันนี้แค่ลูกค้าชอบและชื่นชม ก็ถือเป็นความสุขของการทำธุรกิจแล้ว</p>
 <p><span>ชมคลิปสัมภาษณ์ได้ที่นี่</span></p>
-<p><iframe title="Cafe Cococano  ร้านกาแฟคิดต่างที่ทำให้ร้านโดดเด่นและมีจุดยืนจนลูกค้ากลับมาซื้อซ้ำ | Cafe Start-up" width="500" height="281" src="https://www.youtube.com/embed/FixRlvnKytE?start=50&#038;feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe title="Cafe Cococano  ร้านกาแฟคิดต่างที่ทำให้ร้านโดดเด่นและมีจุดยืนจนลูกค้ากลับมาซื้อซ้ำ | Cafe Start-up" width="500" height="281" src="https://www.youtube-nocookie.com/embed/FixRlvnKytE?start=50&#038;feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />

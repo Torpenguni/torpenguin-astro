@@ -8,7 +8,7 @@ const index = (await getAllPosts()).map((p) => ({
   title: p.title,
   excerpt: p.excerpt,
   url: `/${p.category}/${p.slug}`,
-  cat: categoryBySlug(p.category)?.label ?? p.category,
+  cat: categoryBySlug(p.category)?.menuLabel ?? p.category,
   tags: p.tags,
 }));
 ---

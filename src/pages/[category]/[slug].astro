@@ -95,7 +95,7 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
     <div class="container-narrow">
       <Breadcrumb items={crumbs} />
 
-      <a href={`/${cat.slug}`} class="art-cat">{cat.label}</a>
+      <a href={`/${cat.slug}`} class="art-cat">{cat.menuLabel}</a>
       <h1 class:list={["art-h1", { "art-h1--long": longTitle }]}>{d.title}</h1>
       <p class="art-excerpt">{excerpt}</p>
 

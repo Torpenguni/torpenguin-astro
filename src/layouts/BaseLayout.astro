@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
+import CookieConsent from '../components/CookieConsent.astro';
 import Footer from '../components/Footer.astro';
 import { founder } from '../data/brand';
 
@@ -194,5 +195,6 @@ if (faq.length > 0) {
   <Nav />
   <slot />
   <Footer />
+  <CookieConsent />
 </body>
 </html>

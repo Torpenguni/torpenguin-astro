@@ -67,7 +67,7 @@ image: "/imported/img-b4573d319de98d22.webp"
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
 
 <p>สามารถฟังบทสัมภาษณ์เต็ม ๆ ได้เลยที่</p>
-<p><iframe title="ขายดีทั้งชีวิต ถ้าเข้าใจความคิดลูกค้าแบบเจ๊จง &quot;ร้านหมูทอดเจ๊จง&quot; | Torpenguin" width="500" height="281" src="https://www.youtube.com/embed/crN5qQG2WHE?start=252&#038;feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe title="ขายดีทั้งชีวิต ถ้าเข้าใจความคิดลูกค้าแบบเจ๊จง &quot;ร้านหมูทอดเจ๊จง&quot; | Torpenguin" width="500" height="281" src="https://www.youtube-nocookie.com/embed/crN5qQG2WHE?start=252&#038;feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 <div>
 <div>
 <div>

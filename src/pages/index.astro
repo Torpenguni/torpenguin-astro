@@ -64,7 +64,7 @@ const promos = (promo.items as Promo[])
   .filter((x) => x.active !== false && (!x.showUntil || endOfDay(x.showUntil) > Date.now()))
   .slice(0, 3);
 const href = (p: PostMeta) => `/${p.category}/${p.slug}`;
-const catLabel = (slug: string) => categoryBySlug(slug)?.label ?? slug;
+const catLabel = (slug: string) => categoryBySlug(slug)?.menuLabel ?? slug;
 
 const ecosystem = [
   { t: 'Thailand Restaurant Conference', d: 'งานสัมมนาประจำปีของคนทำร้านอาหาร', href: 'https://www.penguinx.co/events/trc.html', img: '/ecosystem/trc.jpg', logo: '/ecosystem/logos/trc.png' },
@@ -84,7 +84,7 @@ const ecosystem = [
   <section class="container front">
     <article class="front-lead">
       <div>
-      <a class="kicker" href={`/${feature.category}`}>{catLabel(feature.category)} · เรื่องเด่น</a>
+      <a class="kicker" href={`/${feature.category}`}>{catLabel(feature.category)} · Top Story</a>
       <h2 class="lead-title"><a href={href(feature)}><ShortTitle text={feature.title} max={90} /></a></h2>
       <a href={href(feature)} tabindex="-1" aria-hidden="true">
         {feature.image
@@ -116,7 +116,7 @@ const ecosystem = [
       )}
       {videos.length > 0 && (
         <div class="clips">
-          <div class="label">คลิปล่าสุด</div>
+          <div class="label">Latest Videos</div>
           <div class="clip-list">
             {videos.slice(0, 4).map((v, i) => (
               <a class={`clip ${i === 0 ? 'clip--lead' : 'clip--row'}`} href={v.url} target="_blank" rel="noopener noreferrer">
@@ -162,7 +162,7 @@ const ecosystem = [
     </aside>
 
     <div class="front-latest">
-      <div class="label">ล่าสุด</div>
+      <div class="label">Latest</div>
       <div class="latest-row">
         {latest.map((p) => (
           <a class="latest-item" href={href(p)}>
@@ -181,8 +181,8 @@ const ecosystem = [
   {news.length > 0 && (
     <section class="container sec">
       <div class="sec-head">
-        <h2>ข่าววงการร้านอาหาร <span>· เกิดอะไรขึ้น และร้านต้องปรับอะไร</span></h2>
-        <a href="/news">ข่าวทั้งหมด →</a>
+        <h2>Restaurant News <span>· เกิดอะไรขึ้น และร้านต้องปรับอะไร</span></h2>
+        <a href="/news">See all →</a>
       </div>
       <div class="news">
         <a class="news-lead" href={href(news[0])}>
@@ -209,8 +209,8 @@ const ecosystem = [
   {caseStudies.length > 0 && (
     <section class="container sec">
       <div class="sec-head">
-        <h2>เคสธุรกิจ <span>· ถอดบทเรียนจากของจริง</span></h2>
-        <a href="/case-studies">ดูทั้งหมด →</a>
+        <h2>Case Studies <span>· ถอดบทเรียนจากของจริง</span></h2>
+        <a href="/case-studies">See all →</a>
       </div>
       <div class="cards-3">
         {caseStudies.map((p) => (
@@ -245,8 +245,8 @@ const ecosystem = [
     {topicRows.filter((r) => r.posts.length > 0).map(({ cat, posts: rows }) => (
       <div>
         <div class="sec-head">
-          <h2>{cat.label} <span>· {cat.intent}</span></h2>
-          <a href={`/${cat.slug}`}>ดูทั้งหมด →</a>
+          <h2>{cat.menuLabel} <span>· {cat.intent}</span></h2>
+          <a href={`/${cat.slug}`}>See all →</a>
         </div>
         <ul class="thumb-list">
           {rows.map((p) => (
@@ -266,8 +266,8 @@ const ecosystem = [
   {interviews.length > 0 && (
     <section class="container sec">
       <div class="sec-head">
-        <h2>บทสัมภาษณ์ <span>· คุยกับคนตัวจริง</span></h2>
-        <a href="/case-studies">ดูทั้งหมด →</a>
+        <h2>Interviews <span>· คุยกับคนตัวจริง</span></h2>
+        <a href="/case-studies">See all →</a>
       </div>
       <div class="cards-2">
         {interviews.map((p) => (
@@ -284,7 +284,7 @@ const ecosystem = [
   <section class="container sec">
     <div class="px">
       <div class="px-intro">
-        <div class="px-kicker">ในเครือ Penguin X</div>
+        <div class="px-kicker">Penguin X Network</div>
         <h2 class="px-h">นอกจากอ่าน ยังมาเจอกันได้</h2>
         <p>ทีมเดียวกับที่ทำ Torpenguin จัดงานสัมมนา งานแสดงสินค้า และหลักสูตรสำหรับคนทำร้านอาหาร</p>
         <a class="px-cta" href="/partner">

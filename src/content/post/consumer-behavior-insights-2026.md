@@ -147,4 +147,4 @@ image: "/imported/img-ce5a9c742ca29938.webp"
 </div>
 
 
-<p><iframe title="กลุ่มลูกค้าที่มีกำลังซื้อมากที่สุดในปี 2026 คือใครกัน ? | การตลาดกึ่งสำเร็จรูป EP.44" width="500" height="281" src="https://www.youtube.com/embed/6cvxoRiRoGw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><iframe title="กลุ่มลูกค้าที่มีกำลังซื้อมากที่สุดในปี 2026 คือใครกัน ? | การตลาดกึ่งสำเร็จรูป EP.44" width="500" height="281" src="https://www.youtube-nocookie.com/embed/6cvxoRiRoGw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
