@@ -11,22 +11,7 @@ const isActive = (href: string) =>
 const YOUTUBE = 'https://www.youtube.com/@torpenguin';
 const FACEBOOK = 'https://www.facebook.com/torpenguin';
 
-const secondary = [
-  { label: 'About us', href: '/about' },
-  { label: 'Work with us', href: '/partner' },
-  { label: 'Contact', href: '/contact' },
-];
 ---
-
-<div class="topbar">
-  <div class="container topbar-inner">
-    <span>สื่อธุรกิจอาหารและร้านอาหาร<span class="topbar-more"> · ส่วนหนึ่งของ Penguin X</span></span>
-    <span class="topbar-links">
-      <a href="/partner" class="topbar-link">Work with us</a>
-      <a href="/contact" class="topbar-link">Contact</a>
-    </span>
-  </div>
-</div>
 
 <header class="masthead">
   <div class="container">
@@ -73,21 +58,28 @@ const secondary = [
         </a>
       ))}
       <a href="/watch" class={`primary-nav-link ${isActive('/watch') ? 'active' : ''}`}>Videos</a>
+      <a href="/about" class={`primary-nav-link primary-nav-about ${isActive('/about') ? 'active' : ''}`}>About us</a>
     </div>
   </div>
 </nav>
 
 <!-- Mobile drawer -->
-<div class="drawer" data-drawer hidden>
+<div class="drawer" data-drawer hidden role="dialog" aria-modal="true" aria-label="เมนู">
+  <div class="drawer-top">
+    <a href="/" class="logo" aria-label="Torpenguin หน้าแรก">
+      <img src="/penguin.png" class="logo-mark" alt="" width="42" height="42" />
+      <span class="logo-text"><span class="logo-word">torpenguin</span></span>
+    </a>
+    <button class="drawer-close" type="button" aria-label="ปิดเมนู" data-menu-close>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg>
+    </button>
+  </div>
   <nav class="drawer-inner" aria-label="เมนูมือถือ">
     {categories.map((c) => (
       <a href={`/${c.slug}`} class={`drawer-link ${isActive(`/${c.slug}`) ? 'active' : ''}`}>{c.menuLabel}</a>
     ))}
     <a href="/watch" class={`drawer-link ${isActive('/watch') ? 'active' : ''}`}>Videos</a>
-    <div class="drawer-sep"></div>
-    {secondary.map((s) => (
-      <a href={s.href} class="drawer-link drawer-link-soft">{s.label}</a>
-    ))}
+    <a href="/about" class={`drawer-link drawer-about ${isActive('/about') ? 'active' : ''}`}>About us</a>
     <div class="drawer-social">
       <a href={YOUTUBE} target="_blank" rel="noopener noreferrer">YouTube</a>
       <a href={FACEBOOK} target="_blank" rel="noopener noreferrer">Facebook</a>
@@ -98,19 +90,25 @@ const secondary = [
 </div>
 
 <script>
-  const toggle = document.querySelector('[data-menu-toggle]');
-  const drawer = document.querySelector('[data-drawer]');
-  toggle?.addEventListener('click', () => {
-    const open = drawer?.hasAttribute('hidden');
-    if (open) drawer?.removeAttribute('hidden');
-    else drawer?.setAttribute('hidden', '');
-    toggle.setAttribute('aria-expanded', String(!!open));
+  const toggle = document.querySelector<HTMLButtonElement>('[data-menu-toggle]');
+  const drawer = document.querySelector<HTMLElement>('[data-drawer]');
+  const close = document.querySelector<HTMLButtonElement>('[data-menu-close]');
+  const setOpen = (open: boolean) => {
+    if (!drawer || !toggle || drawer.hidden === !open) return;
+    drawer.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
     document.body.style.overflow = open ? 'hidden' : '';
-  });
+    (open ? close : toggle)?.focus();
+  };
+  toggle?.addEventListener('click', () => setOpen(true));
+  close?.addEventListener('click', () => setOpen(false));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+  // Going back in the browser must not land on a page with the menu still open.
+  window.addEventListener('pagehide', () => setOpen(false));
+  window.matchMedia('(min-width: 1061px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
 </script>
 
 <style>
-  .topbar-links { display: flex; gap: 20px; white-space: nowrap; }
   .masthead {
     background: var(--paper);
     padding: 16px 0;
@@ -154,12 +152,7 @@ const secondary = [
 
   .masthead-right { display: flex; align-items: center; gap: 8px; }
   .masthead-tag { font-size: 14px; color: var(--ink-faint); margin-right: 12px; }
-  .topbar { background: var(--ink); color: #fff; font-size: 13px; }
-  .topbar-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 7px; padding-bottom: 7px; }
-  .topbar-link { color: var(--accent); font-weight: 700; text-decoration: none; border-bottom: none; }
-  .topbar-link:hover { color: #fff; }
   @media (max-width: 1000px) { .masthead-tag { display: none; } }
-  @media (max-width: 560px) { .topbar-more { display: none; } }
   .social, .search-btn {
     display: inline-flex;
     align-items: center;
@@ -215,6 +208,7 @@ const secondary = [
     transition: color 0.15s ease;
   }
   .primary-nav-link:first-child { padding-left: 0; }
+  .primary-nav-about { margin-left: auto; padding-right: 0; }
   .primary-nav-link:hover { color: var(--accent-ink); }
   .primary-nav-link.active { color: var(--accent-ink); }
   .primary-nav-link.active::after {
@@ -227,6 +221,7 @@ const secondary = [
     background: var(--accent);
   }
   .primary-nav-link.active:first-child::after { left: 0; }
+  .primary-nav-about.active::after { right: 0; }
   .primary-nav-link--mark { background: var(--accent); color: var(--on-accent); border-radius: 4px; margin: 0 10px; padding-left: 10px !important; padding-right: 10px !important; }
   .primary-nav-link--mark:hover { background: var(--accent-deep); color: var(--on-accent); }
 
@@ -236,32 +231,28 @@ const secondary = [
     inset: 0;
     z-index: 60;
     background: var(--paper);
-    padding: 24px 24px 48px;
+    padding: 0 20px 40px;
     overflow-y: auto;
   }
-  .drawer-inner { display: flex; flex-direction: column; gap: 2px; max-width: 480px; }
+  .drawer[hidden] { display: none; }
+  .drawer-top { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; padding: 16px 0; background: var(--paper); border-bottom: 1px solid var(--hairline); }
+  .drawer-close { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin: -3px -11px -3px 0; background: none; border: none; color: var(--ink); cursor: pointer; }
+  .drawer-close:hover { color: var(--accent-ink); }
+  .drawer-inner { padding-top: 10px;  display: flex; flex-direction: column; gap: 2px; max-width: 480px; }
   .drawer-link {
     font-family: var(--font-sans);
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 700;
+    line-height: 1.4;
     color: var(--ink);
     text-decoration: none;
     border-bottom: none;
-    padding: 14px 0;
+    padding: 9px 0;
   }
   .drawer-link.active { color: var(--accent-ink); }
-  .drawer-link-soft { font-size: 17px; font-weight: 500; color: var(--ink-soft); padding: 10px 0; }
-  .drawer-sep { height: 1px; background: var(--hairline); margin: 16px 0; }
-  .drawer-social { display: flex; gap: 18px; margin-top: 20px; }
-  .drawer-social a {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent-ink);
-    text-decoration: none;
-    border-bottom: none;
-  }
+  .drawer-about { margin-top: 10px; padding-top: 19px; border-top: 1px solid var(--hairline); }
+  .drawer-social { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 18px; }
+  .drawer-social a { font-size: 15px; font-weight: 600; line-height: 36px; color: var(--ink-soft); text-decoration: none; border-bottom: none; }
 
   @media (max-width: 820px) {
     .logo-mark { width: 42px; height: 42px; }
@@ -269,6 +260,9 @@ const secondary = [
     .logo-word { font-size: 22px; line-height: 24px; }
     .logo-sub { font-size: 10.5px; line-height: 14px; }
     .social { display: none; }
+  }
+  /* The full menu needs about 1055px; below that it moves into the drawer. */
+  @media (max-width: 1060px) {
     .hamburger { display: flex; }
     .primary-nav { display: none; }
   }
