@@ -8,6 +8,7 @@ excerpt: |-
 author: torpenguin
 publishedAt: 2022-08-02T05:31:32
 updatedAt: 2026-02-26T15:17:36
+image: "/imported/img-d10916b767f8e46c.webp"
 ---
 
 <p><strong>Hey Coffee จากโปรกอล์ฟสู่โปรคอฟ(ฟี) จุดเปลี่ยนชีวิตคือ “กาแฟ”</strong></p>

@@ -8,6 +8,7 @@ excerpt: |-
 author: torpenguin
 publishedAt: 2026-12-01T14:43:38
 updatedAt: 2026-12-01T14:43:38
+image: "/imported/img-ceac845bcc9149ae.webp"
 ---
 
 <p><span><br />

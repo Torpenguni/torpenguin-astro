@@ -63,7 +63,7 @@ const ecosystem = [
 
     <article class="front-lead">
       <a class="kicker" href={`/${feature.category}`}>{catLabel(feature.category)} · เรื่องเด่น</a>
-      <h2 class="lead-title"><a href={href(feature)}>{feature.title}</a></h2>
+      <h2 class="lead-title"><a href={href(feature)}><ShortTitle text={feature.title} max={90} /></a></h2>
       <a href={href(feature)} tabindex="-1" aria-hidden="true">
         {feature.image
           ? <img class="lead-img" src={feature.image} alt={feature.title} />

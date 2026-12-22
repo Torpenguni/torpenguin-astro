@@ -8,6 +8,7 @@ excerpt: |-
 author: torpenguin
 publishedAt: 2022-08-01T09:12:14
 updatedAt: 2026-02-26T15:17:12
+image: "/imported/img-9741e162a8f41b41.webp"
 ---
 
 <p><strong>Khao-Sō-i ร้านข้าวซอยเมืองเชียงใหม่ที่อยากยกระดับของกิ๋นคนเมืองให้ลือเลื่องไประดับโลก</strong></p>
