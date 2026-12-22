@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { stats, STATS_AS_OF, PARTNER_EMAIL, TOR_EMAIL } from '../data/brand';
+import { stats, STATS_AS_OF, PARTNER_EMAIL, TOR_EMAIL, SPOONASIA_URL } from '../data/brand';
 
 // Facts, services and case results on this page come from penguinx.co.
 // When a figure changes there, change it here too.
@@ -155,6 +155,7 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
       <h2>คำถามที่แบรนด์ถามบ่อย</h2>
       <div>
         {faqs.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+        <p class="pol"><a href={`${SPOONASIA_URL}/penguin-x/`} target="_blank" rel="noopener" lang="en">For foreign brands: read about entering Thailand in English on SpoonAsia ↗</a></p>
         <p class="pol"><a href="/editorial-policy">อ่านนโยบายเนื้อหาและการสนับสนุน</a></p>
       </div>
     </section>

@@ -1,6 +1,6 @@
 ---
 import { INSTAGRAM_URL, LINE_URL } from '../data/brand';
-import { HAS_NEWSLETTER } from '../data/brand';
+import { HAS_NEWSLETTER, SPOONASIA_URL } from '../data/brand';
 import { getActiveCategories } from '../lib/content';
 import NewsletterForm from './NewsletterForm.astro';
 
@@ -25,6 +25,13 @@ const channelLinks = [
   { label: 'Instagram', href: INSTAGRAM_URL, external: true },
   { label: 'LINE @torpenguin', href: LINE_URL, external: true },
   { label: 'RSS', href: '/rss.xml' },
+];
+// Sister sites run by Penguin X.
+const networkLinks = [
+  { label: 'Penguin X', href: 'https://www.penguinx.co' },
+  { label: 'SpoonAsia (English)', href: `${SPOONASIA_URL}/` },
+  { label: 'Cafcon', href: 'https://cafcon.co' },
+  { label: 'Restech', href: 'https://www.restechexpo.com/' },
 ];
 ---
 
@@ -83,6 +90,14 @@ const channelLinks = [
                   {l.label}{l.external ? ' ↗' : ''}
                 </a>
               </li>
+            ))}
+          </ul>
+        </div>
+        <div class="tp-col">
+          <div class="tp-col-title">Penguin X network</div>
+          <ul>
+            {networkLinks.map((l) => (
+              <li><a href={l.href} target="_blank" rel="noopener">{l.label} ↗</a></li>
             ))}
           </ul>
         </div>
@@ -155,7 +170,7 @@ const channelLinks = [
   .tp-logo img { border-radius: 50%; }
   .tp-tagline { font-size: 15px; line-height: 1.7; color: var(--soft); max-width: 380px; }
 
-  .tp-footer-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .tp-footer-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
   .tp-col-title {
     font-family: var(--font-heading);
     font-size: 15px;
@@ -204,7 +219,7 @@ const channelLinks = [
   }
   @media (max-width: 520px) {
     .tp-footer-cols { grid-template-columns: 1fr 1fr; gap: 20px 24px; }
-    /* About and Channels stack beside the longer Topics list instead of leaving a gap. */
-    .tp-col:first-child { grid-row: span 2; }
+    /* About, Channels and the network stack beside the longer Topics list instead of leaving a gap. */
+    .tp-col:first-child { grid-row: span 3; }
   }
 </style>
