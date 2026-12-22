@@ -24,6 +24,8 @@ const redirects = Object.entries(RETIRED).flatMap(([from, to]) => [
   { source: `/${from}`, destination: `/${to}`, type: 301 },
   { source: `/${from}/page/:n`, destination: `/${to}`, type: 301 },
 ]);
+// Contact now lives at the bottom of the About page.
+redirects.push({ source: '/contact', destination: '/about', type: 301 });
 let skipped = 0;
 
 for (const f of files) {
