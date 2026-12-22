@@ -213,14 +213,15 @@ export default defineConfig({
           {
             type: 'object',
             name: 'items',
-            label: 'งาน หลักสูตร หรือโปรโมชัน (หน้าแรกแสดง 2 รายการแรก)',
+            label: 'งาน หลักสูตร หรือโปรโมชัน (หน้าแรกวน 3 รายการแรก อันละ 15 วินาที)',
             list: true,
             ui: { itemProps: (i) => ({ label: i?.title || 'รายการ' }) },
             fields: [
               { type: 'string', name: 'kind', label: 'ประเภท เช่น งานอีเวนต์ หลักสูตร โปรโมชัน', required: true },
               { type: 'string', name: 'title', label: 'ชื่อ', required: true },
               { type: 'string', name: 'detail', label: 'วันที่และสถานที่ (ถ้ามี)' },
-              { type: 'image', name: 'image', label: 'รูป', required: true },
+              { type: 'image', name: 'poster', label: 'โปสเตอร์สำเร็จรูป 1200x800 (ถ้ามี จะแสดงเต็มช่อง)' },
+              { type: 'image', name: 'image', label: 'รูปประกอบ (ใช้เมื่อไม่มีโปสเตอร์)' },
               { type: 'string', name: 'url', label: 'ลิงก์ (บทความในเว็บหรือเว็บอื่น)', required: true },
               { type: 'datetime', name: 'showUntil', label: 'แสดงถึงวันที่ (ซ่อนเองเมื่อเลยกำหนด)' },
               { type: 'boolean', name: 'active', label: 'แสดงบนหน้าแรก' },
