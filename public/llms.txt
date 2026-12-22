@@ -19,3 +19,10 @@ Torpenguin เป็นแบรนด์สื่อธุรกิจอาห
 - [เกี่ยวกับเรา](https://torpenguin.com/about)
 - [ร่วมงานกับเรา](https://torpenguin.com/partner)
 - [ติดต่อ](https://torpenguin.com/contact)
+
+## เว็บในเครือ Penguin X
+
+- [Penguin X](https://www.penguinx.co)
+- [SpoonAsia](https://spoonasia-astro-production.up.railway.app/): ข้อมูลตลาดร้านอาหารไทยเป็นภาษาอังกฤษ สำหรับแบรนด์ต่างชาติ
+- [Cafcon](https://cafcon.co)
+- [Restech](https://www.restechexpo.com/)

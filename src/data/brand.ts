@@ -39,6 +39,8 @@ export const LINE_URL = 'https://line.me/R/ti/p/@torpenguin';
 // Mailboxes the team really reads.
 export const CONTACT_EMAIL = 'info@penguinx.co';
 export const TOR_EMAIL = 'tor@penguinx.co';
+// English-language sister site for foreign brands. Change here when spoonasia.com goes live.
+export const SPOONASIA_URL = 'https://spoonasia-astro-production.up.railway.app';
 export const PARTNER_EMAIL = CONTACT_EMAIL;
 
 // Newsletter signups are stored in the Supabase project "torpenguin"
