@@ -35,6 +35,7 @@ const crumbs = [
 <section class="pillar-head">
   <div class="container">
     <Breadcrumb items={crumbs} />
+    <div class="pillar-en">{category.menuLabel}</div>
     <h1 class="pillar-title">{category.label}</h1>
     <p class="pillar-intent">{category.intent}</p>
 
@@ -68,6 +69,7 @@ const crumbs = [
 </section>
 
 <style>
+  .pillar-en { font-family: var(--font-sans); font-size: 14px; font-weight: 700; color: var(--accent-ink); margin-top: 14px; }
   .pillar-head { padding: 28px 0 32px; border-bottom: 1px solid var(--hairline); }
   .pillar-title {
     font-family: var(--font-heading);

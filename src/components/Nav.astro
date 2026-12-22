@@ -59,10 +59,10 @@ const secondary = [
     <div class="primary-nav-inner">
       {categories.map((c) => (
         <a href={`/${c.slug}`} class={`primary-nav-link ${c.slug === 'supplier-guides' ? 'primary-nav-link--mark' : ''} ${isActive(`/${c.slug}`) ? 'active' : ''}`}>
-          {c.label}
+          {c.menuLabel}
         </a>
       ))}
-      <a href="/watch" class={`primary-nav-link ${isActive('/watch') ? 'active' : ''}`}>วิดีโอ</a>
+      <a href="/watch" class={`primary-nav-link ${isActive('/watch') ? 'active' : ''}`}>Videos</a>
     </div>
   </div>
 </nav>
@@ -71,9 +71,9 @@ const secondary = [
 <div class="drawer" data-drawer hidden>
   <nav class="drawer-inner" aria-label="เมนูมือถือ">
     {categories.map((c) => (
-      <a href={`/${c.slug}`} class={`drawer-link ${isActive(`/${c.slug}`) ? 'active' : ''}`}>{c.label}</a>
+      <a href={`/${c.slug}`} class={`drawer-link ${isActive(`/${c.slug}`) ? 'active' : ''}`}>{c.menuLabel}</a>
     ))}
-    <a href="/watch" class={`drawer-link ${isActive('/watch') ? 'active' : ''}`}>วิดีโอ</a>
+    <a href="/watch" class={`drawer-link ${isActive('/watch') ? 'active' : ''}`}>Videos</a>
     <div class="drawer-sep"></div>
     {secondary.map((s) => (
       <a href={s.href} class="drawer-link drawer-link-soft">{s.label}</a>
