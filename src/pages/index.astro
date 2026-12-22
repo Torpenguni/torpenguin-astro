@@ -4,6 +4,7 @@
 // form (cards, numbered list, list + thumbnail, horizontal cards) instead of
 // the same card grid repeated.
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ShortTitle from '../components/ShortTitle.astro';
 import { categoryBySlug } from '../data/categories';
 import { getAllEntries, getEditorialPosts, getPostsByCategory, tagSlug, type PostMeta } from '../lib/content';
 import { getLongVideos, youtubeChannelUrl } from '../lib/youtube';
@@ -16,10 +17,13 @@ const fd = featureEntry.data;
 const latest = posts.filter((p) => p.slug !== feature.slug).slice(0, 5);
 
 const take = async (slug: string, n: number) => (await getPostsByCategory(slug)).slice(0, n);
-const caseStudies = await take('case-studies', 3);
-const howTo = (await take('how-to', 4)).filter((p) => p.slug !== feature.slug).slice(0, 3);
-const feasibility = await take('feasibility', 3);
-const interviews = await take('interviews', 2);
+// These rows are built around a photo, so posts still waiting for their picture are skipped.
+const takeWithImage = async (slug: string, n: number) =>
+  (await getPostsByCategory(slug)).filter((p) => p.image && p.slug !== feature.slug).slice(0, n);
+const howTo = await takeWithImage('how-to', 3);
+const feasibility = await takeWithImage('feasibility', 3);
+const caseStudies = await takeWithImage('case-studies', 3);
+const interviews = await takeWithImage('interviews', 2);
 const guides = await take('supplier-guides', 2);
 const shownUp = new Set([feature.slug, ...latest.map((p) => p.slug)]);
 const newsPool = (await getPostsByCategory('news')).filter((p) => !shownUp.has(p.slug)).slice(0, 6);
@@ -32,10 +36,10 @@ const href = (p: PostMeta) => `/${p.category}/${p.slug}`;
 const catLabel = (slug: string) => categoryBySlug(slug)?.label ?? slug;
 
 const ecosystem = [
-  { type: 'งานสัมมนา', t: 'Thailand Restaurant Conference', d: 'งานสัมมนาประจำปีของคนทำร้านอาหาร', href: 'https://www.penguinx.co/events/trc.html', img: '/ecosystem/trc.jpg' },
-  { type: 'งานแสดงสินค้า', t: 'Restech', d: 'งานเทคโนโลยีและระบบสำหรับร้านอาหาร', href: 'https://www.penguinx.co/events/restech.html', img: '/ecosystem/restech.jpg' },
-  { type: 'งานแสดงสินค้า', t: 'Cafcon', d: 'งานธุรกิจคาเฟ่ ตั้งแต่เปิดร้านจนขยายสาขา', href: 'https://cafcon.co', img: '/ecosystem/cafcon.jpg' },
-  { type: 'หลักสูตร', t: 'Restaurant Business Academy', d: 'หลักสูตรบริหารร้านสำหรับเจ้าของร้าน', href: 'https://restaurantbusinessacademy.co', img: '/ecosystem/rba.jpg' },
+  { type: 'งานสัมมนา', t: 'Thailand Restaurant Conference', d: 'งานสัมมนาประจำปีของคนทำร้านอาหาร', href: 'https://www.penguinx.co/events/trc.html', img: '/ecosystem/trc.jpg', logo: '/ecosystem/logos/trc.png' },
+  { type: 'งานแสดงสินค้า', t: 'Restech', d: 'งานเทคโนโลยีและระบบสำหรับร้านอาหาร', href: 'https://www.penguinx.co/events/restech.html', img: '/ecosystem/restech.jpg', logo: '/ecosystem/logos/restech.png' },
+  { type: 'งานแสดงสินค้า', t: 'Cafcon', d: 'งานธุรกิจคาเฟ่ ตั้งแต่เปิดร้านจนขยายสาขา', href: 'https://cafcon.co', img: '/ecosystem/cafcon.jpg', logo: '/ecosystem/logos/cafcon.svg' },
+  { type: 'หลักสูตร', t: 'Restaurant Business Academy', d: 'หลักสูตรบริหารร้านสำหรับเจ้าของร้าน', href: 'https://restaurantbusinessacademy.co', img: '/ecosystem/rba.jpg', logo: '/ecosystem/logos/rba.svg' },
 ];
 ---
 
@@ -52,7 +56,7 @@ const ecosystem = [
       {latest.map((p) => (
         <a class="latest-item" href={href(p)}>
           <span class="kicker">{catLabel(p.category)}</span>
-          <span class="latest-title">{p.title}</span>
+          <span class="latest-title"><ShortTitle text={p.title} max={58} /></span>
         </a>
       ))}
     </div>
@@ -117,7 +121,7 @@ const ecosystem = [
         <a class="news-lead" href={href(news[0])}>
           {news[0].image ? <img src={news[0].image} alt={news[0].title} loading="lazy" /> : <span class="img-fill"></span>}
           <time class="news-date" datetime={news[0].publishedAt.toISOString()}>{newsDate(news[0].publishedAt)}</time>
-          <span class="news-lead-title">{news[0].title}</span>
+          <span class="news-lead-title"><ShortTitle text={news[0].title} max={90} /></span>
           <span class="news-lead-dek">{news[0].excerpt}</span>
         </a>
         <ol class="news-list">
@@ -125,7 +129,7 @@ const ecosystem = [
             <li>
               <a class="news-row" href={href(p)}>
                 <time class="news-date" datetime={p.publishedAt.toISOString()}>{newsDate(p.publishedAt)}</time>
-                <span class="news-title">{p.title}</span>
+                <span class="news-title"><ShortTitle text={p.title} max={90} /></span>
               </a>
             </li>
           ))}
@@ -178,9 +182,14 @@ const ecosystem = [
             <h2>How-to <span>· ทำยังไง ลงมือได้จริง</span></h2>
             <a href="/how-to">ดูทั้งหมด →</a>
           </div>
-          <ol class="numbered">
+          <ol class="thumb-list">
             {howTo.map((p, i) => (
-              <li><span class="num">{String(i + 1).padStart(2, '0')}</span><a href={href(p)}>{p.title}</a></li>
+              <li>
+                <a class="thumb-row" href={href(p)}>
+                  <span class="thumb"><img src={p.image} alt="" loading="lazy" /><span class="num">{String(i + 1).padStart(2, '0')}</span></span>
+                  <span class="card-title"><ShortTitle text={p.title} max={80} /></span>
+                </a>
+              </li>
             ))}
           </ol>
         </div>
@@ -191,13 +200,16 @@ const ecosystem = [
             <h2>Feasibility <span>· ควรทำไหม ก่อนลงเงิน</span></h2>
             <a href="/feasibility">ดูทั้งหมด →</a>
           </div>
-          <a class="thumb-row" href={href(feasibility[0])}>
-            {feasibility[0].image ? <img src={feasibility[0].image} alt="" loading="lazy" /> : <span class="img-fill"></span>}
-            <span class="card-title">{feasibility[0].title}</span>
-          </a>
-          {feasibility.slice(1).map((p) => (
-            <a class="text-row" href={href(p)}>{p.title}</a>
-          ))}
+          <ul class="thumb-list">
+            {feasibility.map((p) => (
+              <li>
+                <a class="thumb-row" href={href(p)}>
+                  <span class="thumb"><img src={p.image} alt="" loading="lazy" /></span>
+                  <span class="card-title"><ShortTitle text={p.title} max={80} /></span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       )}
     </section>
@@ -237,6 +249,7 @@ const ecosystem = [
         {ecosystem.map((e) => (
           <a class="px-card" href={e.href} target="_blank" rel="noopener noreferrer">
             <img class="px-bg" src={e.img} alt="" loading="lazy" width="900" height="500" />
+            <img class="px-logo" src={e.logo} alt="" loading="lazy" />
             <span class="px-type">{e.type}</span>
             <span class="px-name">{e.t}</span>
             <span class="px-desc">{e.d}</span>
@@ -255,10 +268,10 @@ const ecosystem = [
   .more { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 700; color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); }
   .card-title { font-family: var(--font-heading); font-size: 18px; font-weight: 700; line-height: 1.45; color: var(--ink); }
   .meta { font-size: 13px; color: var(--ink-faint); }
-  .img-fill { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--paper-mute); border-radius: 6px; }
+  .img-fill { display: block; width: 100%; aspect-ratio: 16 / 9; background: url('/penguin.png') center / auto 42% no-repeat, var(--paper-mute); border-radius: 6px; }
 
   /* FRONT */
-  .front { display: grid; grid-template-columns: 3fr 6fr 3fr; gap: 32px; padding-top: 28px; padding-bottom: 8px; align-items: start; }
+  .front { display: grid; grid-template-columns: 3fr 6fr 3fr; gap: 32px; padding-top: 28px; padding-bottom: 0; align-items: start; }
   .front-latest { border-right: 1px solid var(--hairline); padding-right: 24px; min-width: 0; }
   .latest-item { display: block; padding: 12px 0; border-top: 1px solid var(--hairline); }
   .latest-title { display: block; font-family: var(--font-heading); font-size: 16px; font-weight: 700; line-height: 1.45; color: var(--ink); margin-top: 2px; }
@@ -292,7 +305,7 @@ const ecosystem = [
   .clip--row .clip-title { margin-top: 0; font-size: 13.5px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
   /* SECTIONS */
-  .sec { margin-top: 56px; }
+  .sec { margin-top: 32px; }
   .sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 2px solid var(--ink); padding-top: 12px; margin-bottom: 18px; }
   .sec-head h2 { font-size: 24px; line-height: 1.3; }
   .sec-head h2 span { font-size: 15px; color: var(--ink-faint); font-weight: 500; }
@@ -310,15 +323,13 @@ const ecosystem = [
   .sg-card { background: #fff; border-radius: 10px; padding: 20px; display: flex; align-items: flex-start; }
 
   .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
-  .numbered { list-style: none; margin: 0; padding: 0; }
-  .numbered li { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--hairline); }
-  .numbered .num { font-family: var(--font-brand); font-weight: 800; font-size: 22px; color: var(--accent-ink); line-height: 1.2; }
-  .numbered a { font-family: var(--font-sans); font-size: 17px; font-weight: 700; line-height: 1.5; color: var(--ink); }
-  .numbered a:hover { color: var(--accent-ink); }
-  .thumb-row { display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: start; margin-bottom: 10px; }
-  .thumb-row img, .thumb-row .img-fill { width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
-  .text-row { display: block; padding: 14px 0; border-bottom: 1px solid var(--hairline); font-family: var(--font-sans); font-size: 17px; font-weight: 700; line-height: 1.5; color: var(--ink); }
-  .text-row:hover { color: var(--accent-ink); }
+  .thumb-list { list-style: none; margin: 0; padding: 0; }
+  .thumb-list li { padding: 14px 0; border-bottom: 1px solid var(--hairline); }
+  .thumb-list li:first-child { padding-top: 0; }
+  .thumb-row { display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: start; }
+  .thumb { position: relative; display: block; }
+  .thumb img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+  .thumb .num { position: absolute; left: 6px; top: 6px; padding: 2px 7px; border-radius: 4px; background: var(--accent); color: var(--on-accent); font-family: var(--font-brand); font-weight: 800; font-size: 14px; line-height: 1.3; }
 
   .cards-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
   .h-card { display: grid; grid-template-columns: 240px 1fr; gap: 18px; align-items: start; }
@@ -345,14 +356,15 @@ const ecosystem = [
   .px-cta-t { display: block; font-size: 16px; font-weight: 700; line-height: 1.45; }
   .px-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   /* Event photo behind a black overlay, white text */
-  .px-card { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; min-height: 180px; padding: 18px 44px 18px 18px; background: var(--ink); border-radius: 10px; color: #fff; }
+  .px-card { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; min-height: 230px; padding: 18px 44px 18px 18px; background: var(--ink); border-radius: 10px; color: #fff; }
   .px-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
-  .px-card::after { content: ''; position: absolute; inset: 0; z-index: -1; background: rgba(0, 0, 0, 0.62); transition: background 0.2s ease; }
+  .px-card::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.55) 45%, rgba(0, 0, 0, 0.75)); transition: opacity 0.2s ease; }
   .px-card:hover { color: #fff; }
-  .px-card:hover::after { background: rgba(0, 0, 0, 0.5); }
+  .px-card:hover::after { opacity: 0.88; }
   .px-card:hover .px-bg { transform: scale(1.03); }
   .px-type { font-size: 12px; font-weight: 700; color: #fff; }
-  .px-name { font-family: var(--font-heading); font-size: 18px; font-weight: 700; color: #fff; line-height: 1.3; }
+  .px-name { font-family: var(--font-heading); font-size: 26px; font-weight: 700; color: var(--accent); line-height: 1.25; }
+  .px-logo { align-self: flex-start; height: 48px; width: auto; margin-bottom: auto; }
   .px-desc { font-size: 14px; color: #fff; line-height: 1.5; }
   .px-go { position: absolute; top: 16px; right: 16px; font-size: 16px; color: #fff; }
 
@@ -382,7 +394,6 @@ const ecosystem = [
     .h-card { grid-template-columns: 140px 1fr; }
     .h-card img, .h-card .img-fill { width: 140px; }
     .thumb-row { grid-template-columns: 120px 1fr; }
-    .thumb-row img, .thumb-row .img-fill { width: 120px; }
     .px-grid { grid-template-columns: 1fr; }
     .news-row { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
     .news-title { font-size: 16px; }
