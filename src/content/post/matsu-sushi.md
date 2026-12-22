@@ -1,6 +1,7 @@
 ---
 title: "Matsu Sushi จากซัพพลายเออร์ สู่เจ้าของร้านอาหารญี่ปุ่นในอีสาน"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Matsu Sushi", "Torpenguin", "ขอนแก่น", "ต่อเพนกวิน", "ร้านซูชิ ขอนแก่น", "ร้านซูชิ อุบล", "อาหารญี่ปุ่น", "อุบลราชธานี"]
 excerpt: "Matsu Sushi จากซัพพลายเออร์ สู"
 author: torpenguin

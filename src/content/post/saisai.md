@@ -1,6 +1,7 @@
 ---
 title: "ไสใส บอกเล่าเรื่องราววัตถุดิบท้องถิ่นในไทย ให้เป็นที่รู้จักผ่านน้ำแข็งไส"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "ถอดความสำเร็จ", "เจ้าของร้านอาหาร"]
 excerpt: "ร้านน้ำแข็งไส คงเป็นร้านขนมที่ []"
 author: torpenguin

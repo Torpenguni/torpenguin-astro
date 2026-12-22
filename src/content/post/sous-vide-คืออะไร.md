@@ -1,6 +1,6 @@
 ---
 title: "Sous Vide คืออะไร ? ทำความรู้จักเทคนิคการทำอาหารให้สุกช้า แต่อร่อยนุ่มชุ่มฉ่ำ เพิ่มมูลค่าให้กับเนื้อสัตว์"
-category: how-to
+category: operations
 tags: ["recipes", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "Sous Vide คืออะไร ? ทำความรู้จ"
 author: torpenguin

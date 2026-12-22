@@ -1,6 +1,6 @@
 ---
 title: "5 อุปกรณ์ร้านอาหาร ที่ร้านอาหารเปิดใหม่ต้องมีติดร้าน"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "เตรียมเปิดร้านอาหาร ต้องมีสิ่ง"
 author: torpenguin

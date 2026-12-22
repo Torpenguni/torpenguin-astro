@@ -1,6 +1,6 @@
 ---
 title: "เล่าเรื่องบน TikTok ให้เวิร์ก ถอดสูตรมืออาชีพ หลัก ๆ เขาทำกันยังไง"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "เล่าเรื่องบน TikTok ให้เวิร์ก"
 author: torpenguin

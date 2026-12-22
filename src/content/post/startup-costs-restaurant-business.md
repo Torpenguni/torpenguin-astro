@@ -1,6 +1,6 @@
 ---
 title: "รู้จักเงินทุนร้านตั้งต้น (Start-up Costs) วางงบให้รอดก่อนเปิดร้านอาหาร"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร"]
 excerpt: "รู้จักเงินทุนร้านตั้งต้น (Star"
 author: torpenguin

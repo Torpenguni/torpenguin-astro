@@ -1,6 +1,6 @@
 ---
 title: "สูตรน้ำสต๊อกปลา สะดวกใช้ ทำง่าย แถมเก็บได้นานเป็นเดือน"
-category: how-to
+category: operations
 tags: ["recipes", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "สูตรน้ำสต๊อกปลา ที่ต้องมีติดร้"
 author: torpenguin

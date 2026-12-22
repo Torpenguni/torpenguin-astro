@@ -1,6 +1,7 @@
 ---
 title: "เรียนรู้การทำธุรกิจและวิธีคิดแบบ Chitbeer ทำยังไงให้ลูกค้าเต็มโต๊ะตั้งแต่เที่ยงวัน"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "Chitbeer ทำยังไงให้ลูกค้าเต็มโ"
 author: torpenguin

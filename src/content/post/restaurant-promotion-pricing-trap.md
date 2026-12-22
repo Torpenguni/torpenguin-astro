@@ -1,6 +1,6 @@
 ---
 title: "โปรโมชั่นร้านอาหาร การลดราคา กับดักเจ้าของร้านมือใหม่และมือเก๋า กลยุทธ์ทำโปรฯ แบบมีกำไร"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "โปรโมชั่นร้านอาหาร การลดราคา ก"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ทำไมลูกค้ากินเสร็จแล้วไม่กลับมาอีก? เป็นเพราะรสชาติ หรือเป็นเพราะอะไร"
-category: how-to
+category: marketing
 tags: ["systems", "การจัดการ"]
 excerpt: "ทำไมลูกค้ากินเสร็จแล้วไม่กลับม"
 author: torpenguin

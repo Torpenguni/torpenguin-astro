@@ -1,6 +1,6 @@
 ---
 title: "ทำธุรกิจควบงานประจำ อีก 1 ทางเลือกของคนอยากเป็นเจ้าของร้าน ควรเริ่มยังไงดี"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร", "แนวคิด"]
 excerpt: "ทำธุรกิจควบงานประจำ ควรเริ่มยั"
 author: torpenguin

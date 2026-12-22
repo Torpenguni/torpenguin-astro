@@ -1,6 +1,6 @@
 ---
 title: "มัดรวมเรื่อง ภาษีร้านอาหาร ที่เจ้าของร้านต้องรู้"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี", "Torpenguin", "การบัญชี", "การเงิน", "ภาษี", "ภาษีร้านอาหาร"]
 excerpt: "มัดรวมเรื่อง ภาษีร้านอาหาร ที่ []"
 author: torpenguin

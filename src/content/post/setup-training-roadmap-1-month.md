@@ -1,6 +1,6 @@
 ---
 title: "วาง Training Roadmap ร้านอาหาร 1 เดือน ให้ชัดเจนเหมือนร้านใหญ่ ทำยังไง?"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน"]
 excerpt: "วาง Training Roadmap ร้านอาหาร"
 author: torpenguin

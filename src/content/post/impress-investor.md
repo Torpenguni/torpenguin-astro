@@ -1,6 +1,6 @@
 ---
 title: "อยากให้ธุรกิจเติบโต แต่เงินไม่พอ โมเดลร้านอาหารแบบไหนที่ดึงความสนใจนักลงทุน?"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร"]
 excerpt: "อยากให้ธุรกิจเติบโต แต่เงินไม่"
 author: torpenguin

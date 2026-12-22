@@ -1,6 +1,6 @@
 ---
 title: "ทำร้านอาหารให้น่าเชื่อถือ ด้วยการหลัก Social Proof"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Marketing", "Social Proof", "Torpenguin", "การตลาดร้านอาหาร", "การหาลูกค้า", "ต่อเพนกวิน", "หาลูกค้า"]
 excerpt: "Social Proof หลักการ Marketing []"
 author: torpenguin

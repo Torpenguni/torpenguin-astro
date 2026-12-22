@@ -1,6 +1,6 @@
 ---
 title: "บัญชี การเงิน ภาษี 3 ความรู้พื้นฐานที่ SMEs ต้องรู้ ถ้าไม่เข้าใจ ธุรกิจมีสิทธิ์พัง"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "บัญชี การเงิน ภาษี ความรู้พื้น"
 author: torpenguin

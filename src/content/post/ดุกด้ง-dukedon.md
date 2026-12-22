@@ -1,6 +1,7 @@
 ---
 title: "ใครเห็นก็ว่าบ้า ‘ดุกด้ง' เพิ่มมูลค่าให้เมนูปลาดุกจากหลัก 10 เป็นหลัก 100"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Dukedon", "ดุกด้ง", "เพิ่มมูลค่าปลาดุก"]
 excerpt: "ดุกด้ง (Dukedon) : ห้องทดลองเม"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "Advocate Strategy ยุทธวิธีเปลี่ยนคนรู้จัก เป็นคนรู้ใจ ทำให้ลูกค้าตกหลุมรักแบรนด์"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "business", "restaurant", "Torpenguin", "ความรู้ร้านอาหาร", "ต่อเพนกวิน", "ทำธุรกิจ", "ทำยังไงให้ลูกค้ารัก", "ธุรกิจ", "ร้านอาหาร", "ลูกค้าบอกต่อ", "เทคนิคร้านอาหาร", "เปิดร้านอาหาร"]
 excerpt: "Advocate Strategy ยุทธวิธีเปลี"
 author: torpenguin

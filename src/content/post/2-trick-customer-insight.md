@@ -1,6 +1,6 @@
 ---
 title: "2 วิธีจับพฤติกรรมลูกค้า เพิ่มโอกาสตั้งแต่ยังไม่เริ่มขาย | กลยุทธ์ร้านอาหาร"
-category: how-to
+category: marketing
 tags: ["marketing", "การหาลูกค้า"]
 excerpt: "2 วิธี จับพฤติกรรมลูกค้า เพิ่ม"
 author: torpenguin

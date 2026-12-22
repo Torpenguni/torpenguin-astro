@@ -1,6 +1,6 @@
 ---
 title: "ธุรกิจจบ ถ้าไม่พบ หลัก New S-curve 4 วิธีสำคัญในการหา New S-Curve ของธุรกิจตัวเอง"
-category: how-to
+category: marketing
 tags: ["marketing", "แนวคิด"]
 excerpt: "ธุรกิจจบ ถ้าไม่พบ หลัก New S-c"
 author: torpenguin

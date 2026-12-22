@@ -1,6 +1,6 @@
 ---
 title: "3 สิ่งที่ทุกร้านอาหารควรต้องมี ถ้าอยากให้ร้านตัวเองมีปัญหาน้อยลง"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "3 สิ่งที่ทุกร้านอาหารควรต้องมี"
 author: torpenguin

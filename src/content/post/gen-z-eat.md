@@ -1,6 +1,7 @@
 ---
 title: "Gen Z อยากกินอะไร? เทรนด์อาหารโลกยันเมืองไทย สำหรับธุรกิจสายกิน"
-category: trends
+category: news
+format: trend
 tags: ["marketing", "การตลาด"]
 excerpt: "Gen Z อยากกินอะไร? เทรนด์อาหาร"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "kintaam : ร้านไอศกรีมแซนด์วิชที่มีส่วนผสมหลักเป็นความ Creativity กับเบื้องหลังรสชาติที่ครบรสความสนุกในทุก ๆ คำ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Icecream", "Kintaam", "กินตาม", "กินตามอัธยาศัย", "เชียงใหม่"]
 excerpt: "kintaam : ร้านไอศกรีมแซนด์วิชท"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "มากกว่าแค่ความแปลกใหม่ วิธีปั้นร้านอาหารไทยบ้าน ในแบบ ริมภิรมณ์"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "เจ้าของร้านอาหาร"]
 excerpt: "การทำร้านอาหารนั้น “รสชา []"
 author: torpenguin

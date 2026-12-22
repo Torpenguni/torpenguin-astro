@@ -1,6 +1,6 @@
 ---
 title: "Beer Batter แจกสูตรแป้งทอดกรอบใส่เบียร์ กรอบฟู กรอบทนนาน ไม่อมน้ำมัน"
-category: how-to
+category: operations
 tags: ["recipes", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "แจกสูตรแป้งทอดกรอบ Beer Batter"
 author: torpenguin

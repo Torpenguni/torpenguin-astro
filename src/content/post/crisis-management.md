@@ -1,6 +1,6 @@
 ---
 title: "Crisis Management แผนบริหารจัดการวิกฤต สิ่งที่ทุกธุรกิจควรมี"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "Crisis Management", "Torpenguin", "ต่อเพนกวิน", "แผนบริหารจัดการวิกฤต"]
 excerpt: "Crisis Management แผนบริหารจัด"
 author: torpenguin

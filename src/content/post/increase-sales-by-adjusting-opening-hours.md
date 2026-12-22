@@ -1,6 +1,6 @@
 ---
 title: "แค่ “ขยับเวลาเปิด-ปิดร้าน” ให้ถูกจังหวะ ก็อาจได้ลูกค้าที่ไม่เคยได้มาก่อน"
-category: how-to
+category: marketing
 tags: ["systems", "การจัดการ"]
 excerpt: "แค่ “ขยับเวลาเปิด-ปิดร้าน” ให้"
 author: torpenguin

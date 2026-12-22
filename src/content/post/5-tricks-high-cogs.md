@@ -1,6 +1,6 @@
 ---
 title: "5 เทคนิค รับมือวัตถุดิบแพง วางแผนสำรองให้ร้านอาหารอยู่รอด"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "5 เทคนิค รับมือวัตถุดิบแพง วาง"
 author: torpenguin

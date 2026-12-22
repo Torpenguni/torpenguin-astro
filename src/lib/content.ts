@@ -8,6 +8,7 @@ export interface PostMeta {
   slug: string;
   title: string;
   category: string;
+  format?: 'trend' | 'interview';
   tags: string[];
   excerpt: string;
   author: string;
@@ -114,6 +115,7 @@ export function toMeta(entry: PostEntry): PostMeta {
     slug: entry.slug,
     title: entry.data.title,
     category: entry.data.category,
+    format: entry.data.format,
     tags: entry.data.tags,
     excerpt: excerptOf(entry),
     author: entry.data.author,
@@ -179,10 +181,8 @@ export async function getAllTagSlugs(): Promise<{ slug: string; label: string }[
   return [...map].map(([slug, label]) => ({ slug, label }));
 }
 
-export async function howToCount(tag: string): Promise<number> {
-  return (await getPostsByCategory('how-to')).filter((p) =>
-    p.tags.some((t) => tagSlug(t) === tagSlug(tag)),
-  ).length;
+export async function subTopicCount(tag: string): Promise<number> {
+  return (await getPostsByTag(tagSlug(tag))).length;
 }
 
 export async function getPostsByAuthor(slug: string): Promise<PostMeta[]> {

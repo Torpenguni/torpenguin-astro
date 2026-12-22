@@ -63,7 +63,6 @@ const secondary = [
         </a>
       ))}
       <a href="/watch" class={`primary-nav-link ${isActive('/watch') ? 'active' : ''}`}>วิดีโอ</a>
-      <a href="/about" class={`primary-nav-link ${isActive('/about') ? 'active' : ''}`}>About</a>
     </div>
   </div>
 </nav>
@@ -74,6 +73,7 @@ const secondary = [
     {categories.map((c) => (
       <a href={`/${c.slug}`} class={`drawer-link ${isActive(`/${c.slug}`) ? 'active' : ''}`}>{c.label}</a>
     ))}
+    <a href="/watch" class={`drawer-link ${isActive('/watch') ? 'active' : ''}`}>วิดีโอ</a>
     <div class="drawer-sep"></div>
     {secondary.map((s) => (
       <a href={s.href} class="drawer-link drawer-link-soft">{s.label}</a>
@@ -196,7 +196,7 @@ const secondary = [
     color: var(--ink);
     text-decoration: none;
     border-bottom: none;
-    padding: 14px 18px;
+    padding: 14px 15px;
     white-space: nowrap;
     position: relative;
     transition: color 0.15s ease;
@@ -208,8 +208,8 @@ const secondary = [
     content: '';
     position: absolute;
     bottom: -2px;
-    left: 18px;
-    right: 18px;
+    left: 15px;
+    right: 15px;
     height: 3px;
     background: var(--accent);
   }

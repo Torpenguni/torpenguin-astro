@@ -1,6 +1,6 @@
 ---
 title: "Ticket Average และ Ticket Count คืออะไร เราเพิ่ม 2 สิ่งนี้ได้ยังไง?"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "Ticket Average และ Ticket Coun"
 author: torpenguin

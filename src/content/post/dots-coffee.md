@@ -1,6 +1,7 @@
 ---
 title: "Dots Coffee กับความตั้งใจที่จะเปลี่ยนภาพจำของสังคมที่มีต่อผู้พิการทางสายตา ผ่านธุรกิจกาแฟ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Dots Coffee", "Torpenguin", "คาเฟ่", "ต่อเพนกวิน", "ผู้พิการทางสายตา", "ร้านกาแฟ", "เจ้าของธุรกิจ", "เจ้าของร้านกาแฟ"]
 excerpt: "Dots Coffee กับความตั้งใจที่จะ []"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "เครื่องหมาย SHA คืออะไร? ร้านอาหารจำเป็นต้องสมัครมั้ย?"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "SHA", "Torpenguin", "ต่อเพนกวิน", "มาตรฐานความปลอดภัย", "เครื่องหมาย SHA"]
 excerpt: "เครื่องหมาย SHA คืออะไร และสมั"
 author: torpenguin

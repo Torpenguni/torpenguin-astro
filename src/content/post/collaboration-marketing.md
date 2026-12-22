@@ -1,6 +1,6 @@
 ---
 title: "Collaboration Marketing เปลี่ยนคู่แข่งเป็นคู่ค้า สร้างพันธมิตรธุรกิจอาหาร"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาดร้านอาหาร", "Collaboration Marketing", "การตลาด Collaboration Marketing", "คู่แข่งร้านอาหาร", "พันธมิตรธุรกิจอาหาร"]
 excerpt: "ถ้าจะพูดว่ายุคนี้เป็นยุคแห่งกา"
 author: torpenguin

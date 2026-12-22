@@ -1,6 +1,7 @@
 ---
 title: "สีแห่งปี 2025 Pantone ประกาศให้ ‘สี Mocha Mousse’ เป็น Color of the year ประจำปี 2025 นี้"
-category: trends
+category: news
+format: trend
 tags: ["marketing", "การตลาด", "ข่าวสาร", "Pantone", "Torpenguin", "การตลาดร้านอาหาร", "ต่อเพนกวิน", "สีแห่งปี 2025", "เทรนด์การตลาด", "เทรนด์การตลาด2025", "ไอเดีย"]
 excerpt: "สีแห่งปี 2025 Pantone ประกาศให"
 author: torpenguin

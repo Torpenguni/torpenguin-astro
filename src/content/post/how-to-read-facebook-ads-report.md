@@ -1,6 +1,6 @@
 ---
 title: "วิธีดูค่าโฆษณา Facebook Ads แบบเข้าใจง่าย ฉบับเจ้าของร้าน | 6 Metrics ที่ต้องรู้"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "CTR ต่ำแก้ยังไง", "Facebook Ads Metrics", "ROAS คืออะไร", "ค่าแอด Facebook", "ค่าโฆษณาแพง", "ยิงแอดไม่ปัง", "วิธีอ่าน Report Facebook Ads", "อ่านค่าโฆษณา Facebook"]
 excerpt: "วิธีดูค่าโฆษณา Facebook Ads ให"
 author: torpenguin

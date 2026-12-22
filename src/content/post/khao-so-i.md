@@ -1,7 +1,8 @@
 ---
 title: |-
   เคล็ดลับฉบับ Khao-Sō-i ร้านข้าวซอยเมืองเชียงใหม่ที่อยากยกระดับของกิ๋นคนเมืองให้ลือเลื่องไประดับโลก
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: |-
   Khao-Sō-i ร้านข้าวซอยเมืองเชีย

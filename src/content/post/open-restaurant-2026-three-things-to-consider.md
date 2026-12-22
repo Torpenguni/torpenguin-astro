@@ -1,6 +1,6 @@
 ---
 title: "ถ้าอยากเปิดร้านอาหารปี 2569 ต้องคิด 3 เรื่องนี้ก่อน | กลยุทธ์ร้านอาหารยุคเศรษฐกิจผันผวน"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "ถ้าอยากเปิดร้านอาหารปี 2569 ต้"
 author: torpenguin

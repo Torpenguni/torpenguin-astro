@@ -1,6 +1,6 @@
 ---
 title: "กำไรต่อหน่วย สำคัญไม่น้อยไปกว่าเปอร์เซ็นต์ของต้นทุน ตอนตั้งราคาดูให้ดี"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "กำไรต่อหน่วย สำคัญไม่น้อยไปกว่"
 author: torpenguin

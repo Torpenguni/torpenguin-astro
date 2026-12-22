@@ -1,6 +1,6 @@
 ---
 title: "วิเคราะห์เมนูในร้านอาหาร ด้วย BCG Matrix เมนูไหนควรไปต่อ? เมนูไหนควรตัดออก?"
-category: how-to
+category: cost-profit
 tags: ["systems", "การจัดการ"]
 excerpt: "วิเคราะห์เมนูในร้านอาหาร ด้วย"
 author: torpenguin

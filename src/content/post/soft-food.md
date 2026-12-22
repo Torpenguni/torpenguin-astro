@@ -1,6 +1,7 @@
 ---
 title: "Soft Food : สัมผัสนุ่มของอาหาร 4 ระดับ  กับโจทย์การเปิดร้านในวันที่ไทยกำลังก้าวเข้าสู่สังคมสูงวัย"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Soft Food", "สังคมสูงวัย", "อาหารเพื่อสุขภาพ", "แบ่งระดับความนุ่ม"]
 excerpt: "Soft Food : สัมผัสนุ่มของอาหาร"
 author: torpenguin

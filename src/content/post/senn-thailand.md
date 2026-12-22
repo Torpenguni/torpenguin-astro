@@ -1,6 +1,7 @@
 ---
 title: "SENN ร้านก๋วยเตี๋ยวไซส์ 28 ตร.ม. ทำรายได้หลักล้านได้ยังไง? พาส่องร้านของพี่ธามม์ – ธามม์ ประวัติตรี"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "SENN ร้านก๋วยเตี๋ยวไซส์ 28 ตร."
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "เครื่องหมายการค้าร้านอาหาร สิ่งที่เจ้าของธุรกิจต้องรู้ก่อนพลาด"
-category: how-to
+category: start-business
 tags: ["systems", "เปิดร้านอาหาร"]
 excerpt: "เครื่องหมายการค้าร้านอาหาร สิ่"
 author: torpenguin

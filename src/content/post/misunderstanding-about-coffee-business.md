@@ -1,6 +1,6 @@
 ---
 title: "5 สิ่งที่คนส่วนใหญ่มักเข้าใจผิดเกี่ยวกับธุรกิจร้านกาแฟและคาเฟ่ เข้าใจให้ถูกก่อนเริ่มลงทุน"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "5 สิ่งที่คนส่วนใหญ่มักเข้าใจผิ"
 author: torpenguin

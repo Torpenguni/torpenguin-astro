@@ -1,6 +1,7 @@
 ---
 title: "Fishmonger ร้านฟิชแอนด์ชิพ ที่เชื่อมคนเมือง กับ ประมงท้องถิ่น ผ่านปลาไทย"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "FishandChips", "Fishmonger", "PeopleStory", "Torpenguin", "ความรู้ร้านอาหาร", "ต่อเพนกวิน", "ปลาทอด", "ปลาไทย", "ฟิชแอนด์ชิพ", "ราชเทวี", "ลันตาปลาไทย", "เปิดร้านอาหาร"]
 excerpt: "Fishmonger ร้านฟิชแอนด์ชิพ ที่"
 author: torpenguin

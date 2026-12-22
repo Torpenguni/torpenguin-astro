@@ -1,6 +1,7 @@
 ---
 title: "Bluetamp Cafe ร้านกาแฟที่ไม่จำเป็นต้องขยายสาขา แต่ก็สามารถมีจุดยืนได้ใน Red Ocean ของธุรกิจร้านกาแฟ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "Bluetamp Cafe ร้านกาแฟที่ไม่จำ"
 author: torpenguin

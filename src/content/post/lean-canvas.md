@@ -1,7 +1,7 @@
 ---
 title: |-
   Lean Canvas 4 ข้อคิดจากโมเดลธุรกิจ ที่จะทำให้ธุรกิจหาตัวเองเจอได้เร็วขึ้น
-category: how-to
+category: start-business
 tags: ["systems", "การจัดการ"]
 excerpt: |-
   Lean Canvas 4 ข้อคิดจากโมเดลธุ

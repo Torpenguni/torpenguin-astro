@@ -1,6 +1,7 @@
 ---
 title: "Hard Soft Drink เทรนด์ใหม่ 2025-2026 เมื่อคนรุ่นใหม่ “เลือกดื่ม”"
-category: trends
+category: news
+format: trend
 tags: ["marketing", "การตลาด"]
 excerpt: "Hard Soft Drink เทรนด์ใหม่ปี 2"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "Paradox of Choice เมื่อการมีตัวเลือกมากเกินไป อาจทำให้ลูกค้าไม่เลือกอะไรเลย"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Marketing", "Paradox of Choice", "Torpenguin", "การตลาดร้านอาหาร", "ต่อเพนกวิน", "อยากเปิดร้านอาหาร", "เปิดร้านอาหาร", "เมนู", "เมนูร้านอาหาร"]
 excerpt: "Paradox of Choice เมื่อการมีตั"
 author: torpenguin

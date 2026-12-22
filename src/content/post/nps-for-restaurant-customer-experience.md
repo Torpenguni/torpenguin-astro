@@ -1,6 +1,6 @@
 ---
 title: "NPS คืออะไร ร้านระดับเชนทำ CX เก่ง เพราะวัดทุกอย่าง ด้วย NPS (Net Promoter Score)"
-category: how-to
+category: marketing
 tags: ["systems", "การจัดการ", "Customer Experience", "CX ร้านอาหาร", "Net Promoter Score", "NPS ร้านอาหาร", "การวัด CX", "ตัวชี้วัดร้านอาหาร", "ประสบการณ์ลูกค้า", "ลูกค้าไม่กลับมา"]
 excerpt: "NPS คืออะไร ร้านระดับเชนทำ CX"
 author: torpenguin

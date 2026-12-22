@@ -1,6 +1,6 @@
 ---
 title: "เช็กลิสต์วางงบ Start-up Costs สำหรับมือใหม่ ก่อนเปิดร้านต้องคิดอะไรบ้าง"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร"]
 excerpt: "เช็กลิสต์ Start-up Costs ร้านอ"
 author: torpenguin

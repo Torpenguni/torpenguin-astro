@@ -1,6 +1,6 @@
 ---
 title: "Portion Control ทำยังไง ได้บ้าง? 3 ขั้นตอนเริ่มต้นง่าย ๆ สำหรับคนทำร้านอาหาร"
-category: how-to
+category: operations
 tags: ["systems", "cost", "การจัดการ", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "Portion Control ทำยังไง ได้บ้า"
 author: torpenguin

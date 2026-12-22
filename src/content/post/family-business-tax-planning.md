@@ -1,6 +1,6 @@
 ---
 title: "10 เทคนิควางแผนภาษีธุรกิจครอบครัว คิดให้เป็น เล่นให้ถูก ธุรกิจก็โตได้"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "10 เทคนิควางแผนภาษีธุรกิจครอบค"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "ถอดความสำเร็จ The Bridge Bistro & Office Space เปิดคาเฟ่ชานเมืองให้ดึงดูดลูกค้า"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "The Bridge Bistro & Office Space", "คาเฟ่", "เปิดคาเฟ่", "เปิดร้านอาหาร"]
 excerpt: "The Bridge Bistro & Office []"
 author: torpenguin

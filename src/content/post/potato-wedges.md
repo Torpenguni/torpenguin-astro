@@ -1,6 +1,6 @@
 ---
 title: "Potato Wedges เปลี่ยนเมนูมันฝรั่งธรรมดาให้มีมูลค่าขึ้นด้วยเทคนิคง่าย ๆ สูตรสำหรับคนทำร้านอาหาร"
-category: how-to
+category: operations
 tags: ["recipes", "การบริหารจัดการวัตถุดิบ"]
 excerpt: "Potato Wedges เปลี่ยนเมนูมันฝร"
 author: torpenguin

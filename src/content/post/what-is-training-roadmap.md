@@ -1,6 +1,6 @@
 ---
 title: "Training Roadmap ร้านอาหารคืออะไร ทำไมเจ้าของร้านอาหารถึงต้องมี"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "Training Roadmap ร้านอาหารคือ"
 author: torpenguin

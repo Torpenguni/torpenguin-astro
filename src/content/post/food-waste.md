@@ -1,6 +1,6 @@
 ---
 title: "สร้างเมนูใหม่กำไรเข้าร้าน ด้วยไอเดีย จัดการ Food Waste สไตล์ตะวันตก"
-category: how-to
+category: cost-profit
 tags: ["systems", "การจัดการ", "Food Waste", "Torpenguin", "การจัดการร้านอาหาร", "จัดการ Food Waste สไตล์ตะวันตก", "ร้านอาหาร"]
 excerpt: "ว่าด้วยเรื่องของการ จัดการ Foo []"
 author: torpenguin

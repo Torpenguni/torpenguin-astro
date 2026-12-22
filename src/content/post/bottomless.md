@@ -1,6 +1,7 @@
 ---
 title: "Bottomless ร้านกาแฟ Specialty Coffee ที่เริ่มจากการเป็นร้านเล็ก ๆ ในซอยลึกที่นนทบุรี สู่ 6 สาขาในทำเลสุขุมวิท ทองหล่อ จนถึงห้างสรรพสินค้าชื่อดังในกรุงเทพ ฯ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "Bottomless ร้านกาแฟ Specialty"
 author: torpenguin

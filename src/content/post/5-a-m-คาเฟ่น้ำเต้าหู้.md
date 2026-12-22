@@ -1,6 +1,7 @@
 ---
 title: "5 a.m. คาเฟ่น้ำเต้าหู้แบบ Specialty กับแนวคิดธุรกิจที่อยากเติบโตไปพร้อมกับย่านปากคลองตลาด"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "5a.m.", "คาเฟ่น้ำเต้าหู้", "น้ำเต้าหู้", "ปากคลองตลาด"]
 excerpt: "การตลาดอาจไม่จำเป็นต้องเล่นท่า"
 author: torpenguin

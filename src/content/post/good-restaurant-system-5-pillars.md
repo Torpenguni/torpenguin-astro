@@ -1,6 +1,6 @@
 ---
 title: "‘ระบบที่ดี’ แบบไหนถึงเรียกว่าดี? 5 เสาหลักของ ระบบร้านอาหาร"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "‘ระบบที่ดี’ แบบไหนถึงเรียกว่าด"
 author: torpenguin

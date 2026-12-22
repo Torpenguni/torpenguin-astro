@@ -1,6 +1,6 @@
 ---
 title: "Decoy Pricing การตั้งราคา กลางที่ทำให้ลูกค้าไขว้เขวจนยอมจ่ายแพงกว่าเดิม"
-category: how-to
+category: cost-profit
 tags: ["marketing", "การตลาด"]
 excerpt: "Decoy Pricing การตั้งราคา &#82"
 author: torpenguin

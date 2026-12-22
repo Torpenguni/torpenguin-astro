@@ -1,6 +1,6 @@
 ---
 title: "กำไรขั้นต้น กำไรสุทธิ ต่างกันยังไง? ทำไมร้านอาหารขายดีแต่เงินในกระเป๋าไม่เหลือ"
-category: how-to
+category: cost-profit
 tags: ["cost", "การเงินการบัญชี"]
 excerpt: "กำไรขั้นต้น กำไรสุทธิ ต่างกันย"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "กลยุทธ์ SME 2026 ด้วยคาถา A-B-C-D Framework การตลาดเพื่ออยู่รอดปีหน้า"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "กลยุทธ์ SME 2026 คาถา A-B-C-D"
 author: torpenguin

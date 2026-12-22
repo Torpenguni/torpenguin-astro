@@ -1,6 +1,6 @@
 ---
 title: "Job to be Done ความต้องการแท้จริงที่ลูกค้าไม่เคยบอก กลยุทธ์เข้าใจลูกค้าแบบลึก"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "จ่ายเพื่อให้ชีวิตตัวเองดีขึ้น"
 author: torpenguin

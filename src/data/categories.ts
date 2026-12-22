@@ -1,21 +1,20 @@
 // Torpenguin media — the fixed topic silos.
 //
-// One post = one category. Ask in this order and stop at the first "yes":
-//   1. Is it our own event or announcement?                  → events
-//   2. Did it just happen (single piece of news)?            → news
-//   3. Is it a direction built from many events or a year?   → trends
-//   4. Does an owner / insider tell their own story?         → interviews
-//   5. Does it analyse a specific brand?                     → case-studies
-//   6. Does it help decide before putting money down?        → feasibility
-//   7. Can the reader follow it as steps?                    → how-to
-//   8. Is it a way of thinking for owners?                   → mindset
+// Categories follow the question a restaurant owner arrives with, not the content
+// format. One post = one category. Ask in this order and stop at the first "yes":
+//   1. Is it our own event or announcement?                      → events
+//   2. Is it news, or a direction the market is heading in?      → news (trends: format: trend)
+//   3. Is it one owner's or one brand's story?                   → case-studies (interviews: format: interview)
+//   4. Does it help before opening, buying in or expanding?      → start-business
+//   5. Is it about cost, pricing, cash, tax or profit?           → cost-profit
+//   6. Is it about getting customers to come, buy or return?     → marketing
+//   7. Is it about staff, kitchen, recipes, stock or systems?    → operations
+//   8. Is it a way of thinking for owners?                       → mindset
 // When a published post changes category, add its old category to
 // src/data/category-moves.json and run `node scripts/gen-redirects.mjs`.
 //
-// Order is fixed and must not be reordered (matches primary nav).
-// `slug` drives URLs; `label` is the display label (English by default — flip
-// `label` here in one place to switch to Thai). `intent` + `description` are
-// used on each Pillar page and as the category meta description.
+// Array order = menu order. `slug` drives URLs; `label` is the display label.
+// `intent` + `description` are used on each category page and as its meta description.
 
 export interface Category {
   slug: string;
@@ -30,53 +29,53 @@ export interface Category {
 
 export const categories: Category[] = [
   {
-    slug: 'news',
-    label: 'News',
-    intent: 'สดใหม่ ทันเหตุการณ์',
+    slug: 'start-business',
+    label: 'เริ่มต้นธุรกิจ',
+    intent: 'จะเปิดร้าน ต้องรู้อะไรก่อน',
     description:
-      'ข่าวธุรกิจอาหารและร้านอาหารที่เพิ่งเกิดขึ้น เราคัดเฉพาะเรื่องที่ส่งผลกับคนทำร้านจริง แล้วเล่าให้เข้าใจเร็วในไม่กี่นาที ถ้าเรื่องไหนต้องวิเคราะห์ยาว เราแยกไปไว้ในหมวด Trends',
+      'เรื่องที่ต้องคิดก่อนลงเงินเปิดร้านอาหาร ตั้งแต่เลือกทำเล วางงบลงทุน คำนวณจุดคุ้มทุน ออกแบบร้าน ไปจนถึงซื้อแฟรนไชส์และขยายสาขา อ่านให้ครบก่อนควักเงินจริง',
   },
   {
-    slug: 'case-studies',
-    label: 'Case Studies',
-    intent: 'ถอดบทเรียนจากของจริง',
+    slug: 'operations',
+    label: 'บริหารร้าน',
+    intent: 'คน ครัว ระบบ จัดการยังไงให้ร้านเดิน',
     description:
-      'ถอดเคสแบรนด์และธุรกิจอาหารที่มีอยู่จริง ทำไมบางร้านโต บางร้านเจ๊ง เรามองย้อนกลับไปดูการตัดสินใจที่สำคัญ เพื่อให้ทุกคนหยิบไปใช้กับร้านตัวเองได้',
+      'วิธีบริหารร้านอาหารให้เดินได้ทุกวัน ทั้งหาคนและสอนงาน วางระบบ SOP จัดการสต๊อกและวัตถุดิบ ไปจนถึงสูตรและเทคนิคในครัวที่เอาไปใช้กับร้านได้เลย',
   },
   {
-    slug: 'trends',
-    label: 'Trends',
-    intent: 'ทิศทางที่กำลังมา',
+    slug: 'cost-profit',
+    label: 'ต้นทุนและกำไร',
+    intent: 'ขายดีแล้วทำไมไม่เหลือ',
     description:
-      'เทรนด์ธุรกิจอาหารที่เราสังเคราะห์จากหลายเหตุการณ์รวมกัน ไม่ใช่ข่าวเดี่ยว แต่เป็นภาพใหญ่ที่ช่วยให้ทุกคนมองออกว่าตลาดกำลังเคลื่อนไปทางไหน',
+      'เรื่องเงินของร้านอาหารแบบเข้าใจง่าย ทั้งคุมต้นทุนวัตถุดิบ ตั้งราคาขาย ดูกระแสเงินสด ทำบัญชี และภาษี เพื่อให้ยอดขายที่ได้มาเหลือเป็นกำไรจริง',
   },
   {
-    slug: 'interviews',
-    label: 'Interviews',
-    intent: 'คุยกับคนตัวจริง',
+    slug: 'marketing',
+    label: 'การตลาด',
+    intent: 'ทำยังไงให้คนเข้าร้านและกลับมาอีก',
     description:
-      'บทสัมภาษณ์เจ้าของร้านและคนในวงการอาหาร ทั้งวิธีคิดและเส้นทางกว่าจะมาถึงวันนี้ เราถามในสิ่งที่ทุกคนอยากรู้แต่ไม่ค่อยมีใครถาม',
-  },
-  {
-    slug: 'how-to',
-    label: 'How-to',
-    intent: 'ทำยังไง ลงมือได้จริง',
-    description:
-      'คู่มือลงมือทำสำหรับคนเปิดร้านแล้ว ตั้งแต่คุมต้นทุน เลือกทำเล จัดการคน วางระบบ ไปจนถึงการตลาด เราเขียนแบบที่เอาไปทำตามได้เลย',
-  },
-  {
-    slug: 'feasibility',
-    label: 'Feasibility',
-    intent: 'ควรทำไหม ก่อนลงเงิน',
-    description:
-      'วิเคราะห์ความเป็นไปได้ก่อนตัดสินใจลงทุน เปิดร้านแบบนี้ใช้เงินเท่าไหร่ คืนทุนกี่ปี คุ้มไหม เรากางตัวเลขและความเสี่ยงให้ดูก่อนที่ทุกคนจะควักเงินจริง',
+      'การตลาดร้านอาหารที่เอาไปใช้ได้จริง ตั้งแต่เข้าใจลูกค้า สร้างแบรนด์ ทำคอนเทนต์ จัดโปรโมชัน ขายเดลิเวอรี ไปจนถึงทำให้ลูกค้ากลับมาซ้ำ',
   },
   {
     slug: 'mindset',
-    label: 'Mindset',
+    label: 'แนวคิดเจ้าของร้าน',
     intent: 'วิธีคิดของคนทำร้าน',
     description:
       'วิธีคิดและมุมมองสำหรับเจ้าของร้านอาหาร ตั้งแต่การตัดสินใจ การเป็นผู้นำ ไปจนถึงการรับมือวันที่ร้านไม่เป็นอย่างที่คิด อ่านเพื่อทบทวนตัวเองก่อนกลับไปลงมือทำต่อ',
+  },
+  {
+    slug: 'case-studies',
+    label: 'เคสและสัมภาษณ์',
+    intent: 'คนอื่นเขาทำกันยังไง',
+    description:
+      'ถอดบทเรียนแบรนด์อาหารที่มีอยู่จริง และบทสัมภาษณ์เจ้าของร้านที่เล่าเส้นทางของตัวเอง ทั้งตอนที่โตและตอนที่พลาด เพื่อให้ทุกคนหยิบไปใช้กับร้านตัวเองได้',
+  },
+  {
+    slug: 'news',
+    label: 'ข่าวและเทรนด์',
+    intent: 'เกิดอะไรขึ้น และตลาดกำลังไปทางไหน',
+    description:
+      'ข่าวธุรกิจอาหารและร้านอาหารที่ส่งผลกับคนทำร้านจริง พร้อมเทรนด์ที่เราสังเคราะห์จากหลายเหตุการณ์ ให้ทุกคนมองออกว่าตลาดกำลังเคลื่อนไปทางไหน',
   },
   {
     slug: 'events',

@@ -1,6 +1,6 @@
 ---
 title: "Loyalty CRM ร้านอาหาร ยุคใหม่ ที่ไม่ได้มีแค่การลดแลกแจกแถม 4 มุมคิดที่ต้องเข้าใจ"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Loyalty CRM"]
 excerpt: "Loyalty CRM ร้านอาหาร ยุคใหม่"
 author: torpenguin

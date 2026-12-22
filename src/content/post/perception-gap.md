@@ -1,6 +1,6 @@
 ---
 title: "Perception Gap สิ่งที่ทำร้ายแบรนด์ของเราโดยไม่รู้ตัว"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "Perception Gap สิ่งที่ทำร้ายแบ"
 author: torpenguin

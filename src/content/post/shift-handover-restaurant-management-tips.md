@@ -1,6 +1,6 @@
 ---
 title: "Shift Handover: ส่งเวรยังไงไม่ให้งานเข้า? เคล็ดลับที่ร้านอาหารมือโปรต้องมี"
-category: how-to
+category: operations
 tags: ["systems", "team", "การจัดการ", "การจัดการพนักงาน"]
 excerpt: "Shift Handover ร้านอาหาร : ส่ง"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "เตี๋ยวกะตำ By’Pond ขายถูกได้ ทั้งที่ Food Cost 50% เขาทำได้ยังไง?"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "เตี๋ยวกะตำ By’Pond ขายถูกได้ ท"
 author: torpenguin

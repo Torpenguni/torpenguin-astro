@@ -1,6 +1,6 @@
 ---
 title: "กฎหมาย PDPA ร้านอาหาร ที่ผู้ประกอบการต้องรู้"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "PDPA", "Torpenguin", "กฎหมาย PDPA", "กฎหมายร้านอาหาร", "การจัดการร้านอาหาร", "สิทธิส่วนบุคคล", "เปิดร้านอาหาร"]
 excerpt: "เรียกว่าเป็นอีกหนึ่งกฎหมายที่ห []"
 author: torpenguin

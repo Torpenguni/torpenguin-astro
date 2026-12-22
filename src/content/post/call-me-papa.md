@@ -1,6 +1,7 @@
 ---
 title: "Call Me Papa จากคนต้มเบียร์อยู่หลังบ้าน สู่การส่งออกไกลไปถึงยุโรป"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Call Me Papa", "Craft Beer", "Torpenguin", "ต่อเพนกวิน", "บาร์", "ผู้ประกอบการ", "เจ้าของธุรกิจ", "เจ้าของร้านเบียร์", "เบียร์", "เบียร์คราฟต์"]
 excerpt: "Call Me Papa จากคนต้มเบียร์อยู"
 author: torpenguin

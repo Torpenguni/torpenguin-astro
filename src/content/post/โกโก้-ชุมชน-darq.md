@@ -1,7 +1,8 @@
 ---
 title: |-
   ‘โกโก้' จากชุมชน สู่คาเฟ่คราฟ์ช็อกโกแลต DARQ
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: |-
   โกโก้ จากชุมชน สู่คาเฟ่คราฟ์ช็

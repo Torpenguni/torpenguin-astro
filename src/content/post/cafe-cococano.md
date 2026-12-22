@@ -1,6 +1,7 @@
 ---
 title: "Cafe Cococano ร้านกาแฟคิดต่าง โดดเด่นและมีจุดยืน จนลูกค้ากลับมาซื้อซ้ำ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Cafe Start-up", "Cococano", "เจ้าของร้านอาหาร"]
 excerpt: "ทุกวันนี้เมนูกาแฟมะพร้าว ถือว่"
 author: torpenguin

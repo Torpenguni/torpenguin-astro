@@ -9,15 +9,21 @@ import path from 'node:path';
 
 const DIR = 'src/content/post';
 const RESERVED = new Set([
-  'news', 'case-studies', 'trends', 'interviews', 'how-to', 'feasibility',
-  'mindset', 'events', 'supplier-guides',
+  'start-business', 'operations', 'cost-profit', 'marketing', 'mindset', 'case-studies', 'news',
+  'trends', 'interviews', 'how-to', 'feasibility', // retired categories, redirected below
+  'events', 'supplier-guides',
   'about', 'partner', 'contact', 'privacy', 'terms', 'search', 'watch',
   'tag', 'author', 'admin', 'imported', 'page',
 ]);
 
 const files = (await readdir(DIR)).filter((f) => f.endsWith('.md'));
 const moves = JSON.parse(await readFile('src/data/category-moves.json', 'utf8'));
-const redirects = [];
+// Retired category pages → the category that took over most of their posts.
+const RETIRED = { 'how-to': 'operations', feasibility: 'start-business', interviews: 'case-studies', trends: 'news' };
+const redirects = Object.entries(RETIRED).flatMap(([from, to]) => [
+  { source: `/${from}`, destination: `/${to}`, type: 301 },
+  { source: `/${from}/page/:n`, destination: `/${to}`, type: 301 },
+]);
 let skipped = 0;
 
 for (const f of files) {

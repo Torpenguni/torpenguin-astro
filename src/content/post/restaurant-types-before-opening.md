@@ -1,6 +1,6 @@
 ---
 title: "จะเปิดร้านอาหาร รู้รึยัง? ร้านอาหารมีกี่ประเภท | คู่มือเลือกประเภทร้านให้เหมาะก่อนลงทุน"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "จะเปิดร้านอาหาร รู้รึยัง? ร้าน"
 author: torpenguin

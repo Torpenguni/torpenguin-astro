@@ -1,6 +1,6 @@
 ---
 title: "การตลาดร้านอาหารวันนี้ยังดีพอสำหรับอนาคตหรือไม่? สิ่งที่เจ้าของธุรกิจควรรู้และเลิกยึดติด"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "การตลาดร้านอาหารวันนี้ยังดีพอส"
 author: torpenguin

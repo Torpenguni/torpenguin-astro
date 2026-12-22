@@ -1,6 +1,7 @@
 ---
 title: "เปิดเบื้องหลังการทำธุรกิจ Fine Dining ของ “เริน Rern” ร้านอาหารใต้ย่านเสนานิคม และความยากที่มากกว่าเรื่องของความอร่อย"
-category: interviews
+category: case-studies
+format: interview
 tags: ["กรณีศึกษา", "บทสัมภาษณ์"]
 excerpt: "เปิดเบื้องหลังการทำธุรกิจ Fine"
 author: torpenguin

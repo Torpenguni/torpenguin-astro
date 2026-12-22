@@ -1,6 +1,6 @@
 ---
 title: "เพิ่มรายได้ด้วยการจัด Workshop เติมจุดว้าว เสริมภาพลักษณ์แบรนด์"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาดร้านอาหาร"]
 excerpt: "เพิ่มรายได้ด้วยการจัด Workshop"
 author: torpenguin

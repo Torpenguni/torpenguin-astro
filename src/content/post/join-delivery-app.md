@@ -1,6 +1,6 @@
 ---
 title: "ทำเดลิเวอรี่ ต้องเตรียมตัวยังไง? 7 สิ่งที่เราต้องพิจารณาให้ดีก่อนเข้าร่วมแอปฯ เดลิเวอรี่"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "ทำเดลิเวอรี่ ต้องเตรียมตัวยังไ"
 author: torpenguin

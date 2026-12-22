@@ -1,6 +1,7 @@
 ---
 title: "คนตัวเล็กไม่มีวันชนะ ถ้าเล่นเกมเดียวกับคนตัวใหญ่ 5 บทเรียนการปั้นธุรกิจร้านเบียร์นอกตำรา"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "คนตัวเล็กไม่มีวันชนะ ถ้าเล่นเก"
 author: torpenguin

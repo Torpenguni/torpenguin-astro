@@ -1,6 +1,7 @@
 ---
 title: "Vana Brewing (The Brewing Project) จากโปรเจกต์สานฝันนักต้มเบียร์ สู่แบรนด์เบียร์ ที่ Represent เสน่ห์ไทย ผ่านแพคเกจจิ้ง"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "Vana Brewing (The Brewing Proj"
 author: torpenguin

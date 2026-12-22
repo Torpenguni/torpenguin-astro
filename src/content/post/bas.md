@@ -1,6 +1,7 @@
 ---
 title: "B:A:S Beef Alternative Service จากธุรกิจจักรยานสู่ธุรกิจเนื้อ เพราะวิกฤตมันบังคับให้เราต้องเปลี่ยน"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Beef Alternative Service", "เจ้าของร้านอาหาร"]
 excerpt: "B:A:S Beef Alternative Service"
 author: torpenguin

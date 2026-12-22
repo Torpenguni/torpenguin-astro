@@ -1,6 +1,6 @@
 ---
 title: "ทำความเข้าใจเรื่อง SOP ร้านอาหาร สิ่งสำคัญที่ทุกร้านต้องมี"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ", "SOP", "Torpenguin", "การจัดการร้านอาหาร"]
 excerpt: "ร้านอาหารของคุณเคยเจอปัญหาทำนอ []"
 author: torpenguin

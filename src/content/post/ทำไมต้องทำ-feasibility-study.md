@@ -1,6 +1,6 @@
 ---
 title: "ทำไมต้องทำ Feasibility Study ก่อนลงทุนทำร้านอาหาร? มันช่วยอะไรเราได้บ้าง?"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "ทำไมต้องทำ Feasibility Study ก"
 author: torpenguin

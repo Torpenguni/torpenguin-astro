@@ -1,6 +1,7 @@
 ---
 title: "PRUNG Cafe ปรุงด้วยเสน่ห์ของวัตถุดิบท้องถิ่น บาร์ที่เสิร์ฟทั้งขนมไทยและค็อกเทล ย่านตลิ่งชัน"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "PRUNG Cafe ปรุงด้วยเสน่ห์ของวั"
 author: torpenguin

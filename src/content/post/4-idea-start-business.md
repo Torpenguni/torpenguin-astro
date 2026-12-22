@@ -1,7 +1,7 @@
 ---
 title: |-
   เปิดร้านอะไรดี ? 4 ตัวช่วยหาไอเดียใหม่ในการเริ่มต้นธุรกิจ
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: |-
   เปิดร้านอะไรดี ? เชื่อว่าหลายค

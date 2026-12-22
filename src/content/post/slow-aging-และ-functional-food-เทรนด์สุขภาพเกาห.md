@@ -1,7 +1,8 @@
 ---
 title: |-
   Slow Aging และ Functional Food: เทรนด์สุขภาพเกาหลีที่กำลังมาไทย
-category: trends
+category: news
+format: trend
 tags: ["การตลาดร้านอาหาร", "อีเวนต์"]
 excerpt: |-
   Slow Aging และ Functional Food

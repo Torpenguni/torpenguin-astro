@@ -1,6 +1,6 @@
 ---
 title: "Brand Love Framework เปลี่ยนลูกค้าแค่รู้จักเป็นลูกค้ารักด้วย"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "Brand Love Framework เปลี่ยนลู"
 author: torpenguin

@@ -1,6 +1,7 @@
 ---
 title: "earlybkk ร้านกาแฟที่ลดขยะตั้งแต่ก่อสร้างยันเสิร์ฟ และการเป็นโรงเรียนแห่งการเรียนรู้ในเรื่องการจัดการสิ่งแวดล้อมขนาดย่อม ๆ"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "earlybkk", "Sustainable Business", "กาแฟ", "ร้านกาแฟ", "ร้านคาเฟ่", "อยากเปิดร้านกาแฟ"]
 excerpt: "earlybkk ร้านกาแฟที่ลดขยะตั้งแ"
 author: torpenguin

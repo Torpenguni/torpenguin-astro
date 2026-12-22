@@ -1,6 +1,6 @@
 ---
 title: "Soft Cost คืออะไร? ต้นทุนแฝงที่ทำให้เงินทุนร้านตั้งต้นบานปลายโดยไม่รู้ตัว"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร"]
 excerpt: "Soft Cost ร้านอาหาร คืออะไร? ต"
 author: torpenguin

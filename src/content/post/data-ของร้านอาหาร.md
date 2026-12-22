@@ -1,6 +1,6 @@
 ---
 title: "Data ของร้านอาหาร ที่เราเก็บไว้มันต่อยอดอะไรได้อีกบ้าง? มาเปลี่ยนข้อมูลให้กลายเป็นกำไรและความได้เปรียบ"
-category: how-to
+category: operations
 tags: ["systems", "การจัดการ"]
 excerpt: "Data ของร้านอาหาร ที่เราเก็บไว"
 author: torpenguin

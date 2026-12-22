@@ -1,6 +1,6 @@
 ---
 title: "5 ความเข้าใจผิดในการทำธุรกิจร้านอาหาร ระวัง Passion พาเป็นหนี้ก้อนโต"
-category: how-to
+category: start-business
 tags: ["systems", "การจัดการ"]
 excerpt: "5 ความเข้าใจผิดในการบริหารร้าน"
 author: torpenguin

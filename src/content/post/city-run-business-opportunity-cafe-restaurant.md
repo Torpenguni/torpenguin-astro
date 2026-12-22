@@ -1,6 +1,7 @@
 ---
 title: "โอกาสทางธุรกิจที่มีมากกว่าแค่การเสียเหงื่อ เมื่อ ‘City Run’ กลายเป็นขุมทรัพย์ใหม่ของธุรกิจคาเฟ่ และร้านอาหาร"
-category: trends
+category: news
+format: trend
 tags: ["marketing", "การตลาด", "กรณีศึกษา"]
 excerpt: "โอกาสทางธุรกิจที่มีมากกว่าแค่ก"
 author: torpenguin

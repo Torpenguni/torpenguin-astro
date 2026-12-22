@@ -1,6 +1,6 @@
 ---
 title: "ทำ Branding หรือ ทำ Marketing ถ้าต้องเลือกทำ 1 อย่างควรทำอันไหนก่อน?"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "ถ้าต้องเลือกระหว่างทำ Branding"
 author: torpenguin

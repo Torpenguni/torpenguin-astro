@@ -1,6 +1,6 @@
 ---
 title: "Functional Benefit และ Emotional Benefit เข้าใจเหตุผลที่ลูกค้าเลือกซื้อ แบรนด์ขายได้ดีกว่า"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "Functional Benefit และ Emotion"
 author: torpenguin

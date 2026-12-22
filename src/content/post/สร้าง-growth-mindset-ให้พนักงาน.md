@@ -1,6 +1,6 @@
 ---
 title: "สร้าง Growth Mindset ให้พนักงาน เจ้าของร้านสามารถทำยังไงได้บ้าง?"
-category: how-to
+category: operations
 tags: ["team", "การจัดการพนักงาน", "Growth Mindset", "พนักงาน", "พนักงานร้านอาหาร", "แนวคิด"]
 excerpt: "สร้าง Growth Mindset ให้พนักงา"
 author: torpenguin

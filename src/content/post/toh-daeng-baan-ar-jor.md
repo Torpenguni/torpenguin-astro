@@ -1,6 +1,7 @@
 ---
 title: "โต๊ะแดงบ้านอาจ้อ : โมเดลความยั่งยืนของร้านอาหาร บ้าน ชุมชน สู่วันที่กิจการเติบโตมากขึ้น"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Toh Daeng", "ภูเก็ต", "มิชลินไกด์", "โต๊ะแดง", "โต๊ะแดงบ้านอาจ้อ"]
 excerpt: "ในปี 2022 Torpenguin พาทุกคนไป"
 author: torpenguin

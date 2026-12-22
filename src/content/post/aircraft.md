@@ -1,6 +1,7 @@
 ---
 title: "Aircraft คราฟต์โคล่าไทย ที่เกิดจากความหลงใหลในน้ำซ่า"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Aircraft cola", "PeopleStory", "Torpenguin", "คราฟต์", "คราฟต์โคล่า", "คาเฟ่ศาลาแดง", "คาเฟ่สีลม", "ต่อเพนกวิน"]
 excerpt: "Aircraft คราฟต์โคล่าไทย ที่เกิ"
 author: torpenguin

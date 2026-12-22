@@ -1,6 +1,6 @@
 ---
 title: "Micro-Moment เสี้ยววินาทีที่ลูกค้าตัดสินใจควักเงินซื้อ สุดยอดโมเมนต์ของคนขาย"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Google", "Micro-Moment", "Torpenguin", "การตลาดร้านอาหาร", "การหาลูกค้า", "ต่อเพนกวิน", "หาลูกค้า", "เทคนิคการตลาดร้านอาหาร"]
 excerpt: "Micro-Moment เสี้ยววินาทีที่ลู"
 author: torpenguin

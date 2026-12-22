@@ -1,6 +1,6 @@
 ---
 title: "Working Capital ร้านอาหาร เงินก้อนที่ร้านอาหารเปิดใหม่ขาดไม่ได้มากที่สุด"
-category: feasibility
+category: start-business
 tags: ["cost", "การเงินการบัญชี", "เปิดร้านอาหาร"]
 excerpt: "Working Capital ร้านอาหาร เงิน"
 author: torpenguin

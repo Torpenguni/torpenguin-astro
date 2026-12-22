@@ -1,6 +1,6 @@
 ---
 title: "Recipe Receipt ความสำเร็จในการมัดใจลูกค้าที่มาจากใบเสร็จของมายองเนส Hellmann's"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "Hellmann's", "Marketing", "Recipe Receipt", "Torpenguin", "การตลาดร้านอาหาร", "ต่อเพนกวิน", "เทคนิคการตลาด"]
 excerpt: "Recipe Receipt ความสำเร็จในการ []"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ขายดีแต่ไม่มีเงินเหลือ ? เช็ก 4 รูรั่วตัวร้ายในการบริหารร้านอาหารให้มีกำไร"
-category: how-to
+category: cost-profit
 tags: ["systems", "cost", "การจัดการ", "การเงินการบัญชี"]
 excerpt: "ขายดีจนเหนื่อย แต่เงินในบัญชีห"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "Local Store Marketing เทคนิคเข้าถึงลูกค้าด้วยการสำรวจพฤติกรรม"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด", "การตลาดร้านอาหาร", "Local Store Marketing", "LSM"]
 excerpt: "Local Store Marketing เทคนิคเข"
 author: torpenguin

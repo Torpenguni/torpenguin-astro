@@ -1,6 +1,6 @@
 ---
 title: "Yield คืออะไร สำคัญแค่ไหน เรื่องต้องรู้ก่อนตั้งราคาอาหาร"
-category: how-to
+category: cost-profit
 tags: ["systems", "การจัดการ", "Yield", "Yield คืออะไร", "คำนวณต้นทุน", "ต้นทุนร้านอาหาร", "ต่อเพนกวิน"]
 excerpt: "เชื่อว่าร้านอาหารหลายร้าน โดยเ []"
 author: torpenguin

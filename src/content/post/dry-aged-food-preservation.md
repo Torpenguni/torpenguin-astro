@@ -1,6 +1,6 @@
 ---
 title: "Dry Aged เทคนิคบ่มเนื้อให้หอมนุ่ม เพิ่มคุณค่าด้วยหลักการถนอมอาหาร"
-category: how-to
+category: operations
 tags: ["recipes", "การบริหารจัดการวัตถุดิบ", "Dry Aged", "ดรายเอจ", "วิธีถนอมอาหาร", "วิธีทำให้เนิ้อนุ่ม", "เทคนิคบ่มเนื้อ"]
 excerpt: "Dry Aged คืออะไร คำคุ้นหูที่ได"
 author: torpenguin

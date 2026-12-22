@@ -1,6 +1,6 @@
 ---
 title: "3 เทคนิคสร้าง Storytelling ร้านอาหาร ฉบับคนตัวเล็ก"
-category: how-to
+category: marketing
 tags: ["marketing", "การตลาด"]
 excerpt: "เทคนิคสร้าง Storytelling ร้านอ"
 author: torpenguin

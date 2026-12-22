@@ -1,6 +1,6 @@
 ---
 title: "15 เทคนิคตั้งค่าแอด ให้คุ้มทุกบาททุกสตางค์ | ยิงโฆษณาอย่างไรให้ได้ลูกค้าจริง"
-category: how-to
+category: marketing
 tags: ["marketing", "systems", "การตลาด", "เทคโนโลยีร้านอาหาร"]
 excerpt: "15 เทคนิคตั้งค่าแอด ให้คุ้มทุก"
 author: torpenguin

@@ -1,7 +1,8 @@
 ---
 title: |-
   The Baristro คาเฟ่ Local สู่ Landmark เชียงใหม่ กับความสำเร็จที่เริ่มจาก ‘ความรัก’ และการเข้าใจ ‘ความต้องการ’ ที่แท้จริงของลูกค้า
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: |-
   ในยุคสมัยที่มีร้านกาแฟ คาเฟ่อย

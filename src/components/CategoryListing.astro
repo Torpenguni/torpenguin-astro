@@ -3,8 +3,8 @@ import Breadcrumb from './Breadcrumb.astro';
 import PostGrid from './PostGrid.astro';
 import PostList from './PostList.astro';
 import Pagination from './Pagination.astro';
-import { howToTopics } from '../data/howto';
-import { howToCount, type PostMeta } from '../lib/content';
+import { operationsTopics } from '../data/howto';
+import { subTopicCount, type PostMeta } from '../lib/content';
 import type { Category } from '../data/categories';
 
 interface Props {
@@ -15,10 +15,10 @@ interface Props {
 }
 const { category, posts, currentPage, totalPages } = Astro.props;
 
-// How-to sub-nav, only on the first page.
+// Sub-topic chips on the operations page, only on the first page.
 const subNav =
-  category.slug === 'how-to' && currentPage === 1
-    ? await Promise.all(howToTopics.map(async (t) => ({ ...t, count: await howToCount(t.slug) })))
+  category.slug === 'operations' && currentPage === 1
+    ? await Promise.all(operationsTopics.map(async (t) => ({ ...t, count: await subTopicCount(t.slug) })))
     : [];
 
 // Page 1: the newest 6 as cards, the rest as a compact list. Later pages: list only.
@@ -39,12 +39,12 @@ const crumbs = [
     <p class="pillar-intent">{category.intent}</p>
 
     {subNav.length > 0 && (
-      <nav class="subnav" aria-label="หัวข้อย่อย How-to">
+      <nav class="subnav" aria-label="หัวข้อย่อย">
         {subNav.map((t) =>
           t.count > 0 ? (
-            <a href={`/tag/${t.slug}`} class="subnav-chip">{t.label}<span class="subnav-th">{t.th}</span></a>
+            <a href={`/tag/${t.slug}`} class="subnav-chip">{t.th}</a>
           ) : (
-            <span class="subnav-chip is-disabled">{t.label}<span class="subnav-th">{t.th}</span></span>
+            <span class="subnav-chip is-disabled">{t.th}</span>
           ),
         )}
       </nav>

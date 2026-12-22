@@ -1,6 +1,7 @@
 ---
 title: "Gimme the Farm ร้านอาหารฮาลาลลับ ๆ กับกลยุทธ์ปั้นร้านให้อยู่มากว่า 10 ปี ในทำเลที่ตาย"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "GimmeTheFarm", "กรุงเทพ ฯ", "ร้านลับ", "ร้านอาหารฮาลาล"]
 excerpt: "Gimme the Farm ร้านอาหารฮาลาลล"
 author: torpenguin

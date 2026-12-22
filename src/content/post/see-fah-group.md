@@ -1,6 +1,7 @@
 ---
 title: "SEE FAH Group ถอดบทเรียนการอยู่รอดตลอด 89 ปีที่ผ่านมา"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "SEE FAH"]
 excerpt: "ไม่ว่าอะไรจะเปลี่ยนต้องรักษาแก"
 author: torpenguin

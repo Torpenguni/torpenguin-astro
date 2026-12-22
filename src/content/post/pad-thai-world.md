@@ -1,6 +1,7 @@
 ---
 title: "Pad Thai World ร้านฟาสต์ฟู้ดแบรนด์ไทยในเนเธอร์แลนด์ กับการวางแผนขยาย 20 สาขาทั่วยุโรป"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์", "Pad Thai World", "Torpenguin", "การวางระบบ", "ขยายสาขา", "ต่อเพนกวิน", "ธามม์ ประวัติตรี", "ร้านอาหารไทย", "วางระบบร้านอาหาร", "เปิดร้านอาหารในต่างประเทศ"]
 excerpt: "Pad Thai World ร้านฟาสต์ฟู้ดแบ"
 author: torpenguin

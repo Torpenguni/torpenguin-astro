@@ -1,6 +1,6 @@
 ---
 title: "เปิดร้านอาหารให้รอด ไม่ได้วัดที่ใครลงทุนเยอะ แต่วัดที่ใครอยู่นานกว่า"
-category: feasibility
+category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "เปิดร้านอาหารให้รอด ไม่ได้วัดท"
 author: torpenguin

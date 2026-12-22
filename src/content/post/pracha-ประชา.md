@@ -1,6 +1,7 @@
 ---
 title: "ประชาคาเฟ่ เปลี่ยนโรงพิมพ์ 70 ปี เป็นคาเฟ่สร้างคอมมูนิตี้ ยกระดับชุมชนเก่าตลาดพลู"
-category: interviews
+category: case-studies
+format: interview
 tags: ["บทสัมภาษณ์"]
 excerpt: "ตลาดพลู ย่านชุมชนเก่าแก่ที่เริ"
 author: torpenguin
