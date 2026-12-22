@@ -1,6 +1,6 @@
 ---
 title: "TRIVA x Torpenguin จัดงานเทรนด์เครื่องดื่ม กำไรเนื้อๆ “เพิ่มกำไรให้ร้านอาหาร ด้วยเมนูเครื่องดื่ม”"
-category: news
+category: events
 tags: ["ข่าวสาร"]
 excerpt: "TRIVA x Torpenguin จัดงานเทรนด"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "วิธีคิดธุรกิจหมื่นล้าน 6 Mindset ที่พา SME จากร้านเล็กสู่การเติบโตแบบก้าวกระโดด"
-category: interviews
+category: mindset
 tags: ["แนวคิด", "Mindset SME", "Scaling Business", "กลยุทธ์ SME", "การเติบโตธุรกิจ", "ความสำเร็จธุรกิจ", "วิธีคิดผู้ประกอบการ", "วิธีคิดเจ้าของกิจการ"]
 excerpt: "วิธีคิดธุรกิจหมื่นล้าน 6 Minds"
 author: torpenguin

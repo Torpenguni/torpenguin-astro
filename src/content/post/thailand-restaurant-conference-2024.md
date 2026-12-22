@@ -1,6 +1,6 @@
 ---
 title: "Thailand Restaurant Conference 2024 กำลังจะกลับมาอีกครั้ง รอบนี้จัดเต็มสุด ๆ"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์", "Thailand Restaurant Conference 2024", "Torpenguin", "TRC2024", "งานสัมมนาร้านอาหาร", "ต่อเพนกวิน", "ธุรกิจร้านอาหาร"]
 excerpt: "Thailand Restaurant Conference"
 author: torpenguin

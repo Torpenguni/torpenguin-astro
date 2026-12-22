@@ -1,6 +1,6 @@
 ---
 title: "THAIFEX – HOREC X Torpenguin ยกระดับธุรกิจร้านอาหารและโรงแรม กับเสวนาฟรีที่งาน THAIFEX – HOREC 2025"
-category: news
+category: events
 tags: ["อีเวนต์", "THAIFEX - HOREC", "Torpenguin", "ต่อเพนกวิน", "สัมมนาฟรี", "อีเวนต์ฟรี"]
 excerpt: "THAIFEX – HOREC X Torpen"
 author: torpenguin

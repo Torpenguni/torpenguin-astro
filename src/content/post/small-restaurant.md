@@ -1,7 +1,7 @@
 ---
 title: "ยิ่งเล็ก คอนเซปต์ยิ่งต้องชัด กลยุทธ์ทางรอดของ ร้านอาหารเล็ก ๆ ในยุคนี้"
-category: case-studies
-tags: ["กรณีศึกษา", "เปิดร้านอาหาร"]
+category: how-to
+tags: ["marketing", "กรณีศึกษา", "เปิดร้านอาหาร"]
 excerpt: "ยิ่งเล็ก คอนเซปต์ยิ่งต้องชัด ท"
 author: torpenguin
 publishedAt: 2025-09-30T10:00:24

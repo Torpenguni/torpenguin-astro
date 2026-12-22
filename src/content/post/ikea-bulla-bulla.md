@@ -1,6 +1,6 @@
 ---
 title: "จิตวิทยา IKEA ‘Bulla Bulla' เทคนิคที่ IKEA ใช้กระตุ้นลูกค้าให้อยากซื้อเพราะคิดว่าถูก"
-category: how-to
+category: case-studies
 tags: ["marketing", "การตลาด", "Bulla Bulla", "IKEA", "Marketing", "Torpenguin", "การตลาดร้านอาหาร", "ต่อเพนกวิน", "เทคนิคการตลาดร้านอาหาร"]
 excerpt: "จิตวิทยา IKEA ‘Bulla Bul"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "คนอื่นทำได้ เราก็ต้องทำได้ ประโยคที่อาจพาธุรกิจพังได้"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "คนอื่นทำได้ เราก็ต้องทำได้ ประ"
 author: torpenguin

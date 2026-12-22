@@ -1,6 +1,6 @@
 ---
 title: "ลงแขก Talk&Tour @กาญจนบุรี 8 ก.ค. 67 นี้"
-category: news
+category: events
 tags: ["อีเวนต์", "Gasbotเข็มขัดประหยัดแก๊ส", "Makro", "Pepsi", "StreamWash", "Torpenguin", "กาญจนบุรี", "งานสัมมนาร้านอาหาร", "ลงแขก", "ลงแขกTalkandTour", "สัมมนาธุรกิจร้านอาหาร"]
 excerpt: "ลงแขก Talk&Tour กาญจนบุรี"
 author: torpenguin

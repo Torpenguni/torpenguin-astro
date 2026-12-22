@@ -1,6 +1,6 @@
 ---
 title: "ร้านอาหารไม่ใช่เกมสั้น แต่คือเกมยาว | สร้างระบบร้านอาหารให้ไปต่อได้จริง"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "ร้านอาหารไม่ใช่เกมสั้น แต่คือเ"
 author: torpenguin

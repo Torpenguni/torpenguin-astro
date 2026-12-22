@@ -1,6 +1,6 @@
 ---
 title: "3 Mindset ธุรกิจ จาก 10 ล้าน สู่ พันล้าน ของ เภสัชกร ดร.แสงสุข พิทยานุกุล แห่ง Dentiste’"
-category: interviews
+category: mindset
 tags: ["แนวคิด", "Mindset", "Mindset ธุรกิจ", "ทำธุรกิจ", "เจ้าของธุรกิจ", "เจ้าของร้านอาหาร", "แนวคิดการทำธุรกิจ"]
 excerpt: "3 Mindset ธุรกิจ จาก 10 ล้าน ส"
 author: torpenguin

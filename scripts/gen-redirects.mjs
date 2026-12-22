@@ -10,11 +10,13 @@ import path from 'node:path';
 const DIR = 'src/content/post';
 const RESERVED = new Set([
   'news', 'case-studies', 'trends', 'interviews', 'how-to', 'feasibility',
+  'mindset', 'events', 'supplier-guides',
   'about', 'partner', 'contact', 'privacy', 'terms', 'search', 'watch',
   'tag', 'author', 'admin', 'imported', 'page',
 ]);
 
 const files = (await readdir(DIR)).filter((f) => f.endsWith('.md'));
+const moves = JSON.parse(await readFile('src/data/category-moves.json', 'utf8'));
 const redirects = [];
 let skipped = 0;
 
@@ -24,11 +26,18 @@ for (const f of files) {
   const cat = body.match(/^category:\s*(\S+)/m)?.[1];
   if (!cat) { skipped++; continue; }
 
+  if (/^draft:\s*true/m.test(body)) { skipped++; continue; }
+
   let decoded;
   try { decoded = decodeURIComponent(slug); } catch { decoded = slug; }
   if (RESERVED.has(decoded) || RESERVED.has(slug)) { skipped++; continue; }
 
   redirects.push({ source: `/${decoded}`, destination: `/${cat}/${decoded}`, type: 301 });
+
+  // Posts that moved category keep their old /<category>/<slug> URL working.
+  for (const from of moves[slug] ?? []) {
+    if (from !== cat) redirects.push({ source: `/${from}/${decoded}`, destination: `/${cat}/${decoded}`, type: 301 });
+  }
 }
 
 // serve (serve-handler) config. `trailingSlash:false` keeps canonical URLs tidy.

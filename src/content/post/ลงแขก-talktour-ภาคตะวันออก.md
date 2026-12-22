@@ -1,6 +1,6 @@
 ---
 title: "ลงแขก Talk&Tour ภาคตะวันออก (ชลบุรี, พัทยา, ระยอง, จันทบุรี) 25-28 พ.ย. 67"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์", "จันทบุรี", "ชลบุรี", "พัทยา", "ระยอง", "ลงแขก Talk&Tour", "ลงแขก Talk&Tour ภาคตะวันออก"]
 excerpt: "ลงแขก Talk&Tour ภาคตะวันออ []"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "เปิดขายบัตรแล้ว! “Thailand Restaurant Conference 2024 : เล็กฟัดใหญ่”"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์", "ThailandRestaurantConference2024", "Torpenguin", "TRC2024", "สัมมนาธุรกิจร้านอาหาร"]
 excerpt: "เปิดขายบัตรแล้ว! “Thailand Res"
 author: torpenguin

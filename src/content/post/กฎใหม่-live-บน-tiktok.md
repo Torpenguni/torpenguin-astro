@@ -1,6 +1,6 @@
 ---
 title: "กฎใหม่ LIVE บน TikTok ปี 2025 ที่เจ้าของธุรกิจต้องรู้"
-category: how-to
+category: news
 tags: ["marketing", "การตลาด"]
 excerpt: "อยากขายของบน TikTok แต่กลัวกฏ"
 author: torpenguin

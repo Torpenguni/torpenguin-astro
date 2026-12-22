@@ -1,6 +1,6 @@
 ---
 title: "Thailand Restaurant Conference 2024 เล็กฟัดใหญ่ เปิดขายบัตรรอบ Early Bird แล้ว!"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์"]
 excerpt: "Thailand Restaurant Conference"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "จิตวิทยา Starbucks ทำไมถึงเลือกใช้โต๊ะทรงกลมในร้าน?"
-category: how-to
+category: case-studies
 tags: ["systems", "marketing", "การจัดการ", "การตลาด", "cafe", "Starbucks", "Torpenguin", "จิตวิทยา", "จิตวิทยา Starbucks", "ต่อเพนกวิน", "ร้านกาแฟ", "อยากเปิดร้านกาแฟ", "เปิดคาเฟ่", "เปิดร้านกาแฟ", "แต่งร้าน"]
 excerpt: "จิตวิทยา Starbucks ทำไมถึงเลือ"
 author: torpenguin

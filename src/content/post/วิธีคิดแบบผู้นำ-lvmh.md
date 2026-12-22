@@ -1,6 +1,6 @@
 ---
 title: "5 วิธีคิดแบบ Bernard Arnault ผู้นำ LVMH ที่มี 75 แบรนด์หรูอยู่ในเครือ"
-category: interviews
+category: mindset
 tags: ["แนวคิด", "Bernard Arnault", "LVMH", "Mindset", "การลงทุน", "ต่อเพนกวิน", "ทำธุรกิจ"]
 excerpt: "วิธีคิดแบบผู้นำ LVMH ‘Be"
 author: torpenguin

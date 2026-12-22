@@ -14,6 +14,7 @@ export const howToTopics: HowToTopic[] = [
   { slug: 'team', label: 'Team', th: 'ทีมงาน' },
   { slug: 'systems', label: 'Systems', th: 'ระบบร้าน' },
   { slug: 'menu', label: 'Menu', th: 'เมนู' },
+  { slug: 'recipes', label: 'Recipes', th: 'สูตรและเทคนิคครัว' },
 ];
 
 export const howToTopicBySlug = (slug: string): HowToTopic | undefined =>

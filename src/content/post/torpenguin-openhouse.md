@@ -1,6 +1,6 @@
 ---
 title: "Torpenguin จัดงาน Openhouse สัมมนาอัปเดตเทรนด์ร้านอาหาร 2025 และเปิดตัว Restaurant Business Ecosystem เครือข่ายเชื่อมโยงทุกธุรกิจในอุตสาหกรรมอาหารให้เติบโตไปด้วยกัน"
-category: news
+category: events
 tags: ["ข่าวสาร"]
 excerpt: "Torpenguin Openhouse สัมมนาอัป"
 author: torpenguin

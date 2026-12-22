@@ -1,6 +1,6 @@
 ---
 title: "อย่าเพิ่งยื่นใบลาออกงานประจำมาเปิดร้าน! ถ้าคุณยังตอบคำถาม 5 ข้อนี้ไม่ได้"
-category: interviews
+category: feasibility
 tags: ["แนวคิด"]
 excerpt: "อย่าเพิ่งยื่นใบลาออกมาเปิดร้าน"
 author: torpenguin

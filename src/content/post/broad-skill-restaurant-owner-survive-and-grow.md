@@ -1,6 +1,6 @@
 ---
 title: "ถ้าอยากทำร้านอาหารให้รอดและโต ต้องเป็นคนเก่งกว้าง ไม่ใช่เก่งลึกอย่างเดียว"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "ถ้าอยากทำร้านอาหารให้รอดและโต"
 author: torpenguin

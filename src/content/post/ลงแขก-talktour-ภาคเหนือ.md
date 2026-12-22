@@ -1,6 +1,6 @@
 ---
 title: "ลงแขก Talk&Tour ภาคเหนือ (เชียงราย, เชียงใหม่, ระยอง, ลำปาง) 7-10 ธ.ค. 67"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์", "Torpenguin", "ต่อเพนกวิน", "ภาคเหนือ", "ลงแขก", "ลงแขก on tour", "ลงแขกTalkandTour", "ลำปาง", "เชียงราย", "เชียงใหม่"]
 excerpt: "ลงแขก Talk&Tour ภาคเหนือ ("
 author: torpenguin

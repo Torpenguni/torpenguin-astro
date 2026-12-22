@@ -1,6 +1,6 @@
 ---
 title: "ทำธุรกิจให้ ‘ก้าวไปข้างหน้า' ด้วยการ ‘คิดย้อนกลับ' จากหลัก Reverse Engineering"
-category: interviews
+category: mindset
 tags: ["แนวคิด", "Reverse Engineering", "Torpenguin", "ต่อเพนกวิน", "ทำธุรกิจ", "ธุรกิจ", "เทคนิคร้านอาหาร"]
 excerpt: "Reverse Engineering ทำธุรกิจให"
 author: torpenguin

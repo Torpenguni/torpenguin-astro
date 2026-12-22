@@ -1,6 +1,6 @@
 ---
 title: "Negotiation Skill ทักษะที่เจ้าของธุรกิจต้องมี ไม่ใช่แค่เพื่อลดราคา แต่เพื่อต่อรองอนาคตของกิจการ"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "Negotiation Skill: ทักษะที่เจ้"
 author: torpenguin

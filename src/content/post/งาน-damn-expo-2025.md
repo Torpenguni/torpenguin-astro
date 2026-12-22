@@ -1,6 +1,6 @@
 ---
 title: "DAMN EXPO 2025 ชง ‘อนาคตใหม่’ ให้ ‘ธุรกิจกลางคืนไทย’ งานเอ็กซ์โปครั้งใหญ่ที่จัดมาเพื่อคนทำร้านอาหารกลางคืนโดยเฉพาะ"
-category: news
+category: events
 tags: ["อีเวนต์", "DAMNEXPO", "DAMNEXPO2025", "Torpenguin", "ต่อเพนกวิน", "บาร์", "ผับ", "ร้านอาหาร", "ร้านอาหารกลางคืน", "ร้านเหล้า", "อีเวนต์ฟรี"]
 excerpt: "งาน DAMN EXPO 2025 (Dining And"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ทำธุรกิจให้อยู่ยาว หลังจากนี้ต้องทำให้ GEN Z รักเราให้ได้"
-category: feasibility
+category: how-to
 tags: ["marketing", "การตลาด", "เปิดร้านอาหาร", "Gen Z", "ทำธุรกิจ", "ทำธุรกิจให้อยู่ยาว", "เริ่มทำธุรกิจ"]
 excerpt: "ทำธุรกิจให้อยู่ยาว หลังจากนี้ต"
 author: torpenguin

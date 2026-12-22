@@ -1,6 +1,6 @@
 ---
 title: "Elon Musk ถึงผู้ประกอบการ กับ 3 บทเรียนสำคัญสำหรับที่ได้จากมหาเศรษฐีผู้รักอวกาศคนนี้"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "Elon Musk ถึง ผู้ประกอบการ กับ"
 author: torpenguin

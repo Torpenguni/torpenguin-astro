@@ -1,7 +1,7 @@
 ---
-import { getActiveCategories } from '../lib/content';
+import { getMenuCategories } from '../lib/content';
 
-const categories = await getActiveCategories();
+const categories = await getMenuCategories();
 
 const currentPath = Astro.url.pathname;
 const isActive = (href: string) =>

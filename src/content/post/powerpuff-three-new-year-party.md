@@ -1,6 +1,6 @@
 ---
 title: "งานรวมตัวของ 3 เพจ แห่งวงการคนทำร้านอาหารในงาน ‘Powerpuff Three ‘ New Year Party ปาร์ตี้คนทำร้านอาหารส่งท้ายปี 2567"
-category: news
+category: events
 tags: ["ข่าวสาร", "อีเวนต์", "Powerpuff Three New Year Party", "Torpenguin", "ขายดีไปด้วยกัน", "งานปีใหม่ 2567", "ต่อเพนกวิน", "อีเว้น", "อีเวนต์ร้านอาหาร", "เพื่อนแท้ร้านอาหาร"]
 excerpt: "Powerpuff Three New Year Party"
 author: torpenguin

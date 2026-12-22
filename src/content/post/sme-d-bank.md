@@ -1,6 +1,6 @@
 ---
 title: "SME D Bank จับมือ Torpenguin เสริมแกร่ง SME ร้านอาหาร จัดสัมมนาติดอาวุธการตลาดให้ธุรกิจ"
-category: news
+category: events
 tags: ["ข่าวสาร", "SME D Bank", "Torpenguin"]
 excerpt: "SME D Bank จับมือ Torpenguin ย"
 author: torpenguin

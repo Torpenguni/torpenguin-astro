@@ -1,6 +1,6 @@
 ---
 title: "อนาคตของธุรกิจอาหาร คาดการณ์อนาคตอันใกล้ที่ผู้ประกอบการไทยต้องรับมือ"
-category: how-to
+category: trends
 tags: ["systems", "เทคโนโลยีร้านอาหาร"]
 excerpt: "อนาคตของธุรกิจอาหาร คาดการณ์อน"
 author: torpenguin

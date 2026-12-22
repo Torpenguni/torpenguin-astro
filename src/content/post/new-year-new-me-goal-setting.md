@@ -1,6 +1,6 @@
 ---
 title: "ปีใหม่นี้ฉันจะเป็นคนใหม่ 3 วิธีตั้งเป้าหมายให้ชัดเจน ทำได้จริง ไม่ล้มเลิกกลางทาง"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "ปีใหม่นี้ฉันจะเป็นคนใหม่! 3 วิ"
 author: torpenguin

@@ -1,6 +1,6 @@
 ---
 title: "ธุรกิจที่รอด ไม่ใช่ธุรกิจที่มีเจ้าของเก่งที่สุด แต่คือธุรกิจที่เข้าใจคนอื่นมากที่สุด | Outward Mindset ทักษะสำคัญของเจ้าของธุรกิจยุคใหม่"
-category: interviews
+category: mindset
 tags: ["แนวคิด"]
 excerpt: "ธุรกิจที่รอด ไม่ใช่ธุรกิจที่มี"
 author: torpenguin

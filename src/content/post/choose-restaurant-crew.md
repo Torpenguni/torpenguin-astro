@@ -1,6 +1,6 @@
 ---
 title: "เจ้าของร้านควรเลือกพนักงานจากอะไรในการสัมภาษณ์งาน"
-category: feasibility
+category: how-to
 tags: ["team", "การจัดการพนักงาน", "เปิดร้านอาหาร"]
 excerpt: "เจ้าของร้านควร เลือกพนักงานร้า"
 author: torpenguin

@@ -145,6 +145,18 @@ export async function getActiveCategories(): Promise<Category[]> {
   return categories.filter((c) => used.has(c.slug));
 }
 
+const secondarySlugs = new Set(categories.filter((c) => c.secondary).map((c) => c.slug));
+
+/** Active categories for the main menu (secondary ones are linked from the footer only). */
+export async function getMenuCategories(): Promise<Category[]> {
+  return (await getActiveCategories()).filter((c) => !c.secondary);
+}
+
+/** Editorial posts, newest first: everything except our own event announcements. */
+export async function getEditorialPosts(): Promise<PostMeta[]> {
+  return (await getAllPosts()).filter((p) => !secondarySlugs.has(p.category));
+}
+
 export async function getPostsByCategory(slug: string): Promise<PostMeta[]> {
   return (await getAllEntries()).filter((e) => e.data.category === slug).map(toMeta);
 }

@@ -1,7 +1,7 @@
 ---
 title: "หนึ่งบาทที่ประหยัดได้ คือกำไรที่เพิ่มขึ้น กลยุทธ์ลดต้นทุนร้านอาหาร"
-category: interviews
-tags: ["แนวคิด"]
+category: how-to
+tags: ["cost", "แนวคิด"]
 excerpt: "หนึ่งบาทที่ประหยัดได้ คือหนึ่ง"
 author: torpenguin
 publishedAt: 2026-01-11T10:00:41

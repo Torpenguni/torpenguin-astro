@@ -1,6 +1,6 @@
 ---
 title: "Makro Horeca Academy ร่วมมือ Torpenguin ยกระดับผู้ประกอบการ ‘ชาบู-สุกี้-หม่าล่า’ ในไทย จัดงาน HOTPOT WAR CHALLENGE"
-category: news
+category: events
 tags: ["ข่าวสาร", "Makro", "MakroHorecaAcademy", "MHA", "Torpenguin"]
 excerpt: "Makro Horeca Academy ร่วมมือ T"
 author: torpenguin
