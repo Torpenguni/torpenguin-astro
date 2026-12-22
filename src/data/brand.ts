@@ -33,6 +33,9 @@ export const founder = {
 
 export const BOOK_SHOP_URL = 'https://shop.line.me/@torpenguin';
 export const YOUTUBE_URL = 'https://www.youtube.com/@torpenguin';
+export const FACEBOOK_URL = 'https://www.facebook.com/torpenguin';
+export const INSTAGRAM_URL = 'https://www.instagram.com/torpenguin.tor';
+export const LINE_URL = 'https://line.me/R/ti/p/@torpenguin';
 export const PARTNER_EMAIL = 'partner@torpenguin.com';
 
 // Newsletter signups are stored in the Supabase project "torpenguin"

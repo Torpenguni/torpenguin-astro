@@ -51,7 +51,9 @@ const post = defineCollection({
         url: z.string(),
         label: z.string().optional(),
         gate: z.string().optional(), // short id; set it to ask for an email before the download
-        includes: z.array(z.string()).optional(),
+        ask: z.string().optional(), // headline: the question the tool answers
+        // Paper bill drawn beside the form: rows of label + value, then the line everyone wants to know.
+        bill: z.object({ head: z.string(), rows: z.array(z.tuple([z.string(), z.string()])), total: z.string() }).optional(),
       })
       .optional(),
     // Conflict-of-interest note shown at the top of the article.

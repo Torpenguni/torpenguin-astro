@@ -1,4 +1,5 @@
 ---
+import { INSTAGRAM_URL, LINE_URL } from '../data/brand';
 import { HAS_NEWSLETTER } from '../data/brand';
 import { getActiveCategories } from '../lib/content';
 import NewsletterForm from './NewsletterForm.astro';
@@ -22,6 +23,8 @@ const channelLinks = [
   { label: 'Videos', href: '/watch' },
   { label: 'YouTube', href: YOUTUBE, external: true },
   { label: 'Facebook', href: FACEBOOK, external: true },
+  { label: 'Instagram', href: INSTAGRAM_URL, external: true },
+  { label: 'LINE @torpenguin', href: LINE_URL, external: true },
   { label: 'RSS', href: '/rss.xml' },
 ];
 ---
