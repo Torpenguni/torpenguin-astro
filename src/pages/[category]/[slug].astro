@@ -4,6 +4,8 @@ import Breadcrumb from '../../components/Breadcrumb.astro';
 import PostGrid from '../../components/PostGrid.astro';
 import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
 import ArticleCta from '../../components/ArticleCta.astro';
+import { getCta } from '../../data/article-cta';
+import { YOUTUBE_URL } from '../../data/brand';
 import ContentDisclosure from '../../components/ContentDisclosure.astro';
 import SupplierGuide from '../../components/SupplierGuide.astro';
 import ArticleBrief from '../../components/ArticleBrief.astro';
@@ -68,8 +70,10 @@ const guideLd = d.guide && d.guide.options.length > 0
     }
   : null;
 
-const YOUTUBE = 'https://www.youtube.com/torpenguin';
+const YOUTUBE = YOUTUBE_URL;
 const FACEBOOK = 'https://www.facebook.com/torpenguin';
+// The channel link is left out when the box above it already points to YouTube.
+const showYoutube = d.isSponsored || getCta(d.category).href !== YOUTUBE;
 // Long headlines get a smaller size. Thai vowels and tone marks above or below a letter are not counted.
 const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
 ---
@@ -166,15 +170,12 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
       {!d.isSponsored && <ArticleCta category={d.category} />}
 
       <section class="author-box">
-        <a href={`/author/${author.slug}`} class="author-name">{author.name}</a>
-        <p class="author-bio">{author.bio}</p>
-        <p class="author-lead">ทีมนำโดย <a href={`/author/${author.slug}`}>{founder.name}</a> · {founder.role}</p>
-      </section>
-
-      <section class="follow">
-        <p>ถ้าเรื่องนี้มีประโยชน์ ตามอ่านและดูเรื่องอื่นของพวกเราต่อได้</p>
+        <p class="author-line">
+          <a href={`/author/${author.slug}`} class="author-name">{author.name}</a>
+          <span class="author-lead">นำโดย{founder.name} · {founder.role}</span>
+        </p>
         <div class="follow-links">
-          <a href={YOUTUBE} target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+          {showYoutube && <a href={YOUTUBE} target="_blank" rel="noopener noreferrer">YouTube ↗</a>}
           <a href={FACEBOOK} target="_blank" rel="noopener noreferrer">Facebook ↗</a>
         </div>
       </section>
@@ -308,30 +309,13 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
   .source-box a { color: var(--ink-soft); }
   .source-box a:hover { color: var(--accent-ink); }
 
-  .author-box { margin: 36px 0; padding-top: 24px; border-top: 1px solid var(--hairline); }
-  .author-lead { font-size: 14px; line-height: 1.6; color: var(--ink-faint); margin-top: 8px; }
-  .author-lead a { color: var(--ink-soft); font-weight: 600; }
-  .author-name { font-family: var(--font-heading); font-weight: 700; font-size: 17px; color: var(--ink); text-decoration: none; border-bottom: none; }
+  .author-box { margin: 20px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; }
+  .author-line { margin: 0; line-height: 1.6; }
+  .author-name { font-family: var(--font-heading); font-weight: 700; font-size: 15px; color: var(--ink); text-decoration: none; border-bottom: none; margin-right: 6px; }
   .author-name:hover { color: var(--accent-ink); }
-  .author-bio { font-size: 15px; line-height: 1.8; color: var(--ink-soft); margin-top: 6px; }
-
-  .follow {
-    margin: 36px 0;
-    padding: 24px;
-    background: var(--ink);
-    border-radius: 12px;
-    color: #fff;
-  }
-  .follow p { font-size: 16px; margin-bottom: 14px; }
+  .author-lead { font-size: 14px; color: var(--ink-faint); }
   .follow-links { display: flex; gap: 16px; }
-  .follow-links a {
-    font-family: var(--font-sans);
-    font-weight: 600;
-    font-size: 15px;
-    color: var(--accent-ink);
-    text-decoration: none;
-    border-bottom: none;
-  }
+  .follow-links a { font-family: var(--font-sans); font-weight: 600; font-size: 14px; color: var(--accent-ink); text-decoration: none; border-bottom: none; }
 
   .related { margin-top: 56px; padding: 48px 0 16px; border-top: 1px solid var(--hairline); }
   .related-title { font-family: var(--font-heading); font-size: 24px; font-weight: 800; color: var(--ink); margin-bottom: 28px; }
