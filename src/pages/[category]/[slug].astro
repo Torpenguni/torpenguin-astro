@@ -70,6 +70,8 @@ const guideLd = d.guide && d.guide.options.length > 0
 
 const YOUTUBE = 'https://www.youtube.com/torpenguin';
 const FACEBOOK = 'https://www.facebook.com/torpenguin';
+// Long headlines get a smaller size. Thai vowels and tone marks above or below a letter are not counted.
+const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
 ---
 
 <BaseLayout
@@ -90,7 +92,7 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
       <Breadcrumb items={crumbs} />
 
       <a href={`/${cat.slug}`} class="art-cat">{cat.label}</a>
-      <h1 class="art-h1">{d.title}</h1>
+      <h1 class:list={["art-h1", { "art-h1--long": longTitle }]}>{d.title}</h1>
       <p class="art-excerpt">{excerpt}</p>
 
       <div class="art-meta">
@@ -207,14 +209,15 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   }
   .art-h1 {
     font-family: var(--font-heading);
-    font-size: clamp(30px, 5vw, 46px);
+    font-size: clamp(26px, 4vw, 34px);
     font-weight: 800;
-    line-height: 1.25;
+    line-height: 1.35;
     letter-spacing: -0.01em;
     color: var(--ink);
     margin-bottom: 16px;
   }
-  .art-excerpt { font-size: 20px; line-height: 1.7; color: var(--ink-soft); margin-bottom: 20px; }
+  .art-h1--long { font-size: clamp(23px, 3.4vw, 28px); line-height: 1.4; }
+  .art-excerpt { font-size: 18px; line-height: 1.7; color: var(--ink-soft); margin-bottom: 20px; }
   .art-meta {
     font-family: var(--font-sans);
     font-size: 14px;
@@ -242,15 +245,15 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   }
   .prose :global(img) { max-width: 100%; height: auto; border-radius: 10px; margin: 24px 0; }
   .prose :global(figure) { margin: 24px 0; }
-  .prose :global(h4) { font-family: var(--font-heading); font-size: 22px; font-weight: 700; color: var(--ink); line-height: 1.35; margin: 34px 0 12px; }
-  .prose :global(h5) { font-family: var(--font-heading); font-size: 20px; font-weight: 700; color: var(--ink); line-height: 1.4; margin: 30px 0 10px; }
-  .prose :global(h6) { font-family: var(--font-heading); font-size: 19px; font-weight: 700; color: var(--ink); line-height: 1.4; margin: 28px 0 10px; }
+  .prose :global(h4) { font-family: var(--font-heading); font-size: 20px; font-weight: 700; color: var(--ink); line-height: 1.35; margin: 34px 0 12px; }
+  .prose :global(h5) { font-family: var(--font-heading); font-size: 19px; font-weight: 700; color: var(--ink); line-height: 1.4; margin: 30px 0 10px; }
+  .prose :global(h6) { font-family: var(--font-heading); font-size: 18px; font-weight: 700; color: var(--ink); line-height: 1.4; margin: 28px 0 10px; }
 
   .prose { font-size: 18px; line-height: 1.8; color: var(--ink); }
   .prose :global(p) { margin-bottom: 22px; }
   .prose :global(h2) {
     font-family: var(--font-heading);
-    font-size: 30px;
+    font-size: clamp(22px, 3vw, 26px);
     font-weight: 800;
     line-height: 1.3;
     color: var(--accent-heading);
@@ -258,7 +261,7 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   }
   .prose :global(h3) {
     font-family: var(--font-heading);
-    font-size: 25px;
+    font-size: clamp(20px, 2.6vw, 22px);
     font-weight: 800;
     line-height: 1.3;
     color: var(--accent-heading);
