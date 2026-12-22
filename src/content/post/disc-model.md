@@ -37,19 +37,19 @@ image: "/imported/img-28b8d30fc1f0f23d.jpg"
 
 <div>
 <div>
-<p>และนี่ก็คือ DISC Model 4 ประเภท ในที่ทำงาน หวังว่าบทความนี้จะเป็นแรงบันดาลใจให้กับผู้ประการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>และนี่ก็คือ DISC Model 4 ประเภท ในที่ทำงาน หวังว่าบทความนี้จะเป็นแรงบันดาลใจให้กับผู้ประการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 </div>
 </div>
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/5-%e0%b8%99%e0%b8%b4%e0%b8%aa%e0%b8%b1%e0%b8%a2%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%84%e0%b8%99%e0%b9%80%e0%b8%9b%e0%b9%87%e0%b8%99%e0%b9%80%e0%b8%88%e0%b9%89%e0%b8%b2%e0%b8%82%e0%b8%ad%e0%b8%87/">‘บอส’ แบบนี้ไปพักก่อน… 5 นิสัยที่คนเป็นเจ้าของ อาจทำโดยไม่รู้ตัว รีบแก้ก่อนจะไม่เหลือใคร</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%a7%e0%b8%b4%e0%b8%98%e0%b8%b5%e0%b8%a5%e0%b8%94%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b9%81%e0%b8%a3%e0%b8%87%e0%b8%87%e0%b8%b2%e0%b8%99/">วิธีลดต้นทุนแรงงาน ลดยังไงให้เพิ่มกำไรไม่ลดคุณภาพ</a></li>

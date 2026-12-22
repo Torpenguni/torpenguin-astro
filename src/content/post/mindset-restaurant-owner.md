@@ -103,7 +103,7 @@ image: "/imported/img-4e8c1b4c6a4f2024.webp"
 <p>Mindset ไม่ได้เปลี่ยนโลกในทันที แต่จะเปลี่ยน “วิธีมองโลก” ของคุณ ซึ่งจะเปลี่ยนทุกการตัดสินใจในธุรกิจ</p>
 <p>หวังว่า Mindset เจ้าของธุรกิจร้านอาหาร ที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

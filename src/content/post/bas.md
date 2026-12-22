@@ -72,7 +72,7 @@ image: "/imported/img-04d9d36a1deb570b.jpg"
 <div>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></div>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></div>
 <div>
 <div>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
@@ -80,7 +80,7 @@ image: "/imported/img-04d9d36a1deb570b.jpg"
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/aircraft/">Aircraft คราฟต์โคล่าไทย ที่เกิดจากความหลงใหลในน้ำซ่า</a></li>
 <li><a href="https://torpenguin.com/10010bar/">เพราะ ‘ความแปลก’ คือจุดขายที่ตั้งใจ 10010bar ร้านคราฟต์ไอศกรีมที่เชื่อว่า ไอศกรีมเป็นได้ทุกรสชาติ</a></li>

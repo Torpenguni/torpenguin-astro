@@ -45,16 +45,16 @@ image: "/imported/img-abbc6e25245f1699.png"
 <p>เหมือนอย่างอาฟเตอร์ยำที่ในตอนนี้ได้ก้าวมาเป็นร้านยำเบอร์ต้น ๆ ที่ใครก็ต้องนึกถึงอยากมากินจนห้างแทบแตก</p>
 
 
-<p>และนี่ก็คือเรื่องราวการขยายสาขามากทม. ที่บอกเลยว่าไม่ใช่เรื่องง่าย เบื้องหลังพี่แต๋งทำการบ้านหนักจริง ๆ หวังว่าเรื่องราวของพี่แต๋งจะเป็นแรงบันดาลใจให้กับทุกคนนะคะ ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะคะ</p>
+<p>และนี่ก็คือเรื่องราวการขยายสาขามากทม. ที่บอกเลยว่าไม่ใช่เรื่องง่าย เบื้องหลังพี่แต๋งทำการบ้านหนักจริง ๆ หวังว่าเรื่องราวของพี่แต๋งจะเป็นแรงบันดาลใจให้กับทุกคนนะคะ ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/pad-thai-world/">Pad Thai World ร้านฟาสต์ฟู้ดแบรนด์ไทยในเนเธอร์แลนด์ กับการวางแผนขยาย 20 สาขาทั่วยุโรป</a></li>
 <li><a href="https://torpenguin.com/phed-phed/">Phed Phed อาณาจักรความแซ่บ ร้านอาหารอีสานที่ยืนหยัดในความเป็นตัวเอง อาศัยปากต่อปากจนเปิด 6 สาขาได้ใน 6 ปี</a></li>

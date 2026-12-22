@@ -84,7 +84,7 @@ image: "/imported/img-f1ad373af8a92577.webp"
 <p>ปี 2026 คือปีที่ร้านอาหารต้องเปลี่ยนวิธีคิดใหม่ทั้งหมด ไม่ใช่แค่ &#8220;ขายอาหารอร่อย&#8221; แต่ต้องเข้าใจลูกค้าอย่างลึกซึ้ง มีตัวตนชัดเจน ใช้เทคโนโลยี และสร้างความสัมพันธ์ให้ลูกค้ากลับมาซ้ำ หากร้านยังทำแบบเดิมในวันที่ตลาดไม่เหมือนเดิม รายได้ที่เคยมีอาจไม่กลับมาอีก</p>
 <p><strong>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ</strong></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />

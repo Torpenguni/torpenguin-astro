@@ -51,15 +51,15 @@ image: "/imported/img-8b44dacab5ab79d9.png"
 
 <p>การปรับเปลี่ยน Mindset ของคุณเป็นสิ่งสำคัญที่สุดที่สามารถพาธุรกิจของคุณไปสู่ความสำเร็จระยะยาวได้ ไม่ว่าคุณจะเป็นเจ้าของธุรกิจมือใหม่หรือเจ้าของธุรกิจที่ต้องการขยายให้ใหญ่ขึ้น การมองโลกในมุมของการเรียนรู้จากความล้มเหลว, ความไม่ยอมแพ้, และการมอบหมายงานให้คนอื่นจะทำให้ธุรกิจของคุณเติบโตอย่างรวดเร็วและยั่งยืน<!-- notionvc: 3b8ceb1f-58f3-4cb7-b256-c8fce1d8dc93 --></p>
 
-<p>หวังว่าเรื่องราวของ 3 Mindset ธุรกิจ จาก ดร.แสงสุข พิทยานุกุ จะเป็นแรงบันดาลใจให้กับผู้ประกอบการทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะคะ</p>
+<p>หวังว่าเรื่องราวของ 3 Mindset ธุรกิจ จาก ดร.แสงสุข พิทยานุกุ จะเป็นแรงบันดาลใจให้กับผู้ประกอบการทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%9a%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%94%e0%b8%b5/">ระบบที่ดี คือพื้นฐานธุรกิจที่ยั่งยืน 10 ข้อคิดที่ได้เรียนรู้จากพี่ธามม์ ประวัติตรี ผู้บริหารแบรนด์ระดับโลก</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b8%ad%e0%b8%b0%e0%b9%84%e0%b8%a3%e0%b8%ab%e0%b8%a5%e0%b8%b1%e0%b8%87%e0%b9%80%e0%b8%a5%e0%b8%b4%e0%b8%81%e0%b8%87%e0%b8%b2%e0%b8%99/">CEO ระดับโลกทำอะไรหลังเลิกงาน ? ส่อง 10 สิ่งที่คนประสบความสำเร็จมักทำทุกๆ วันหลังเลิกงาน</a></li>

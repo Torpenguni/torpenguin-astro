@@ -32,20 +32,20 @@ image: "/imported/img-b6791919b771ae8f.png"
 
 <div>
 <div>
-<p>และนี่ก็คือ บทเรียนธุรกิจที่เราเรียนรู้ได้จาก Elon Musk ค่ะ หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์และสร้างแรงบันดาลใจให้กับผู้ประการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>และนี่ก็คือ บทเรียนธุรกิจที่เราเรียนรู้ได้จาก Elon Musk ค่ะ หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์และสร้างแรงบันดาลใจให้กับผู้ประการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 </div>
 </div>
 <p><a href="https://addicted2success.com/entrepreneur-profile/leadership-and-life-on-mars-elon-musk-offers-3-important-lessons-for-entrepreneurs/?fbclid=IwY2xjawJTFMVleHRuA2FlbQIxMAABHViMzuEsRRNFck5xJNc2vo5fTyyUX72_2XOcgGsEWLZQoldwuf89DpjMuw_aem_3i_VL5vSt_3sjkyZN2FfsQ" target="_blank" rel="noopener">Source</a></p>
 <div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 </div>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%84%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%aa%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%87%e0%b8%95%e0%b8%b1%e0%b8%a7%e0%b8%88%e0%b8%b2%e0%b8%81%e0%b8%a8%e0%b8%b9%e0%b8%99%e0%b8%a2%e0%b9%8c/">คนที่สร้างตัวจากศูนย์ ถึงพันล้านกับพระเอกในการ์ตูนญี่ปุ่น พูด 3 สิ่งนี้เหมือนกัน</a></li>

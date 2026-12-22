@@ -25,13 +25,13 @@ image: "/imported/img-b49f9d50b4523b23.jpg"
 <p><span>นอกจากนี้ยังมีอีกระบบหนึ่งที่น่าสนใจ นั่นก็คือ </span><b>ระบบ POS </b><span>ที่ช่วยอำนวยความสะดวกให้กับร้านได้หลายทาง ทั้งใน</span><b>การรับออร์เดอร์</b><span> ที่ไม่ต้องอาศัยการจดมือ ไม่ต้องถือใบออร์เดอร์แยกไปแต่ละครัว และสามารถพิมพ์ใบออร์เดอร์ส่งเข้าครัวได้เลย </span><b>การเช็กยอดขาย</b><span> รู้ว่าเมนูไหนขายดีที่สุด ช่วยเวลาไหนขายได้มาก-น้อยที่สุด เพื่อที่จะทำโปรโมชั่น หรือเชียร์ขายได้ และยังช่วยในการจัดตารางของพนักงานได้อย่างเหมาะสม </span></p>
 <p><span>ไม่เพียงเท่านั้น POS ยังช่วยเจ้าของร้าน </span><b>ตรวจเช็กการทำงานของพนักงาน</b><span> รู้ว่าพนักงานคนไหนทำยอดขายได้เท่าไหร่ การทำงานแต่ละชั่วโมงเป็นอย่างไรบ้าง เพื่อที่จะให้บริหารจัดการพนักงานได้อย่างถูกต้อง และมอบรางวัลได้อย่างเหมาะสม และยังช่วยเรื่อง</span><b>การจัดการสต๊อกวัตถุดิบ</b><span> ได้อีกด้วย ทำให้รู้ว่าวัตถุดิบไหนใกล้หมด เพื่อที่จะได้สั่งซื้อมาให้ทันเวลา</span></p>
 <p><b>จะเห็นได้ว่า ร้านอาหารที่ดีนั้น จะโฟกัสแค่เรื่องความอร่อยอย่างเดียวไม่ได้แล้ว แต่ต้องให้ความสำคัญกับการจัดการ  Front of House ด้วย เชื่อว่า บทความนี้จะช่วยให้ผู้ประกอบการวางแผนจัดการหน้าร้านได้ดียิ่งขึ้น</b></p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
 <p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
 <p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
 <p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
-<p><strong>???????? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%8a%e0%b9%89%e0%b8%b2/" target="_blank" rel="noopener">ออร์เดอร์ล้น ออกอาหารช้า ลูกค้ารอนาน ควรรับมืออย่างไร</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%a7%e0%b8%b2%e0%b8%87%e0%b8%9c%e0%b8%b1%e0%b8%87%e0%b8%84%e0%b8%a3%e0%b8%b1%e0%b8%a7%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">9 เทคนิค วางผังครัวร้านอาหาร ให้ทำงานราบรื่น แถมประหยัดต้นทุน</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%97%e0%b8%b3%e0%b8%87%e0%b8%9a%e0%b8%81%e0%b8%b3%e0%b9%84%e0%b8%a3%e0%b8%82%e0%b8%b2%e0%b8%94%e0%b8%97%e0%b8%b8%e0%b8%99/" target="_blank" rel="noopener">วิธีง่ายๆ ใน การทำงบกำไรขาดทุน (P&amp;L) สำหรับร้านอาหาร</a></p>

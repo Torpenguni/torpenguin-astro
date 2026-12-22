@@ -25,13 +25,13 @@ image: "/imported/img-1abff7b4712f8a92.jpg"
 
 <p><span>#Torprnguin #ต่อเพนกวิน</span></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong></p>
 <p><a href="https://torpenguin.com/kfc-%e0%b8%89%e0%b8%a5%e0%b8%ad%e0%b8%87-40-%e0%b8%9b%e0%b8%b5-%e0%b9%81%e0%b8%88%e0%b8%81%e0%b9%81%e0%b8%ab%e0%b8%a7%e0%b8%99%e0%b8%ad%e0%b8%b1%e0%b8%8d%e0%b8%a1%e0%b8%93%e0%b8%b5%e0%b9%84%e0%b8%81/">KFC ฉลอง 40 ปี แจกแหวนอัญมณีไก่ทอด 11 วงในโลกเท่านั้น</a><br />
 <a title="Swensen’s ต้อนรับตรุษจีน ออกเมนูใหม่ “ไอศครีมเป็ดพะโล้ไหว้เจ้า”" href="https://torpenguin.com/swensens-%e0%b9%84%e0%b8%ad%e0%b8%a8%e0%b8%84%e0%b8%a3%e0%b8%b5%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b9%87%e0%b8%94%e0%b8%9e%e0%b8%b0%e0%b9%82%e0%b8%a5%e0%b9%89%e0%b9%84%e0%b8%ab%e0%b8%a7%e0%b9%89/" rel="bookmark">Swensen’s ต้อนรับตรุษจีน ออกเมนูใหม่ “ไอศครีมเป็ดพะโล้ไหว้เจ้า”</a><br />

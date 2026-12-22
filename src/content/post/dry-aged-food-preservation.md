@@ -37,17 +37,17 @@ image: "/imported/img-4200e750cd6c50d3.jpg"
 <p>เนื้อ Dry Age เป็นเนื้อคุณภาพสูงที่ผ่านกระบวนการบ่มในสภาวะที่ควบคุมอุณหภูมิ ความชื้น และการไหลเวียนของอากาศอย่างแม่นยำ โดยระหว่างการบ่ม น้ำในเนื้อจะค่อยๆ ระเหยออก ทำให้เนื้อมีความเข้มข้นมากขึ้น ทั้งในด้านรสชาติและกลิ่นที่ชัดเจนขึ้นเป็นพิเศษ ขณะเดียวกัน เอนไซม์ธรรมชาติใน<a href="https://torpenguin.com/sous-vide-%e0%b8%84%e0%b8%b7%e0%b8%ad%e0%b8%ad%e0%b8%b0%e0%b9%84%e0%b8%a3/" target="_blank" rel="noopener">เนื้อวัว</a>จะเริ่มย่อยสลายโปรตีน ไขมัน และไกลโคเจนให้กลายเป็นกรดอะมิโน กรดไขมัน และน้ำตาล ซึ่งหนึ่งในนั้นคือกลูตาเมตที่ให้รสอูมามิ ทำให้เนื้อดรายเอจมีรสชาติลึก ซับซ้อน และกลมกล่อมกว่าการใช้เนื้อสดทั่วไป เนื้อที่ผ่านการดรายเอจยังมีเนื้อสัมผัสที่นุ่มละมุน เคี้ยวง่าย ไม่เหนียว ทั้งหมดนี้เเกิดจากการเปลี่ยนแปลงทางเคมีและกายภาพที่เกิดขึ้นระหว่างการบ่ม</p>
 <p>การดรายเอจมี<a href="https://torpenguin.com/%e0%b8%81%e0%b8%a5%e0%b8%a2%e0%b8%b8%e0%b8%97%e0%b8%98%e0%b9%8c%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%95%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%a3%e0%b8%b2%e0%b8%84%e0%b8%b2/" target="_blank" rel="noopener">ต้นทุนสูง</a> เนื่องจากต้องใช้เวลาในการบ่มหลายสัปดาห์ สูญเสียน้ำหนักเนื้อไปมากถึงครึ่งหนึ่ง ทั้งจากการระเหยของความชื้นและการตัดแต่งผิวเนื้อด้านนอกที่แห้งแข็งจนไม่สามารถบริโภคได้ รวมถึงค่าใช้จ่ายในการใช้ตู้แช่เฉพาะจึงทำให้เนื้อดรายเอจมีราคาสูงกว่าเนื้อธรรมดานั่นเอง</p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b><b></b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/food-rotation-labels/" target="_blank" rel="noopener">Food Rotation Labels อุปกรณ์ที่ครัวโรงแรมและร้านอาหารเชนใหญ่ ๆ มักใช้ในการช่วยการบริหารจัดการวัตถุดิบ</a></li>
 <li><a href="https://torpenguin.com/terrine/" target="_blank" rel="noopener">Terrine “เทอร์รีน” เทคนิคการถนอมอาหารแบบดั้งเดิม เพิ่ม Value ในเมนูอาหารด้วยวิธีการทำอาหารสไตล์ฝรั่งเศส</a></li>
 <li><a href="https://torpenguin.com/fifo-fefo/" target="_blank" rel="noopener">FIFO vs FEFO ทั้ง 2 อย่างนี้ต่างกันยังไง? เลือกใช้งานยังไง?</a><br />
-<b></b></li>
+</li>
 <li><a href="https://torpenguin.com/%e0%b8%94%e0%b8%b1%e0%b8%9a%e0%b8%81%e0%b8%a5%e0%b8%b4%e0%b9%88%e0%b8%99%e0%b8%84%e0%b8%b2%e0%b8%a7%e0%b8%9b%e0%b8%a5%e0%b8%b2-%e0%b8%81%e0%b8%b8%e0%b9%89%e0%b8%87-%e0%b8%ab%e0%b8%a1%e0%b8%b6%e0%b8%81/" target="_blank" rel="noopener">ดับกลิ่นคาวปลา กุ้ง หมึก หอย เคล็ดลับทำให้สดใหม่เหมือนพึ่งซื้อ สำหรับร้านอาหาร</a></li>
 <li><a href="https://torpenguin.com/sous-vide-%e0%b8%84%e0%b8%b7%e0%b8%ad%e0%b8%ad%e0%b8%b0%e0%b9%84%e0%b8%a3/" target="_blank" rel="noopener">Sous Vide คืออะไร ? ทำความรู้จักเทคนิคการทำอาหารให้สุกช้า แต่อร่อยนุ่มชุ่มฉ่ำ เพิ่มมูลค่าให้กับเนื้อสัตว์</a></li>
 <li><a href="https://torpenguin.com/%e0%b8%97%e0%b8%ad%e0%b8%94%e0%b8%96%e0%b8%b1%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%a1%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%a2%e0%b9%87%e0%b8%99/" target="_blank" rel="noopener">ทอดถั่วน้ำมันเย็น เคล็ดลับการทอดถั่ว กรอบทน กรอบนาน ประหยัดเวลา สุกทั่วทุกเม็ด ไม่อมน้ำมันด้วย</a></li>

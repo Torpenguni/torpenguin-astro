@@ -55,16 +55,16 @@ image: "/imported/img-2258ec7ab940dce0.png"
 
 <p>แม้กลยุทธ์ของ Shinkanzen อาจไม่ได้พาเราว้าวไปทั้งหมด แต่นี่ก็พิสูจน์แล้วว่าการทำพื้นฐานให้ดีจนมั่นคง จะทำให้เราต่อยอดในขั้นต่อ ๆ ไปได้อย่างเข้มแข็ง และเข้าใกล้ความสำเร็จได้ง่ายขึ้น<!-- notionvc: dd42d103-d7d3-409b-b98e-c47a3565fe31 --></p>
 
-<p>การวางแผน ลงมือทำ และไม่ปล่อยโอกาสไป ถือเป็นการเปิดประตูสู่ความสำเร็จ อีกทั้งยังนำพาความก้าวหน้ามาสู่แบรนด์ได้ หวังว่าเรื่องราวของ Shinkanzen จะเป็นแรงบันดาลใจให้กับทุกคนนะคะ ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะคะ</p>
+<p>การวางแผน ลงมือทำ และไม่ปล่อยโอกาสไป ถือเป็นการเปิดประตูสู่ความสำเร็จ อีกทั้งยังนำพาความก้าวหน้ามาสู่แบรนด์ได้ หวังว่าเรื่องราวของ Shinkanzen จะเป็นแรงบันดาลใจให้กับทุกคนนะคะ ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ</p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/after-yum/">จากพัทยา สู่ กทม. ถอดบทเรียน After Yum ร้านยำที่ไม่เคยหยุดพัฒนา</a></li>
 <li><a href="https://torpenguin.com/earlybkk/">earlybkk ร้านกาแฟที่ลดขยะตั้งแต่ก่อสร้างยันเสิร์ฟ และการเป็นโรงเรียนแห่งการเรียนรู้ในเรื่องการจัดการสิ่งแวดล้อมขนาดย่อม ๆ</a></li>

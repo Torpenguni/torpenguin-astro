@@ -58,12 +58,12 @@ image: "/imported/img-14368f8d5857123a.png"
 <p>คุณโจ้ทิ้งท้ายว่า ทุกวันนี้แค่ลูกค้าชอบและชื่นชม ก็ถือเป็นความสุขของการทำธุรกิจแล้ว</p>
 <p><span>ชมคลิปสัมภาษณ์ได้ที่นี่</span></p>
 <p><iframe title="Cafe Cococano  ร้านกาแฟคิดต่างที่ทำให้ร้านโดดเด่นและมีจุดยืนจนลูกค้ากลับมาซื้อซ้ำ | Cafe Start-up" width="500" height="281" src="https://www.youtube.com/embed/FixRlvnKytE?start=50&#038;feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b9%80%e0%b8%95%e0%b9%89%e0%b8%b2%e0%b8%ab%e0%b8%b9%e0%b9%89%e0%b8%9b%e0%b8%b9%e0%b8%9b%e0%b8%a5%e0%b8%b2/" target="_blank" rel="noopener">น้ำเต้าหู้ปูปลา ร้านน้ำเต้าหู้แนวใหม่ ส่งมอบความสุขในความทรงจำแบบครบเครื่อง</a></p>
 <p><a href="https://torpenguin.com/baan-ar-jor/" target="_blank" rel="noopener">บ้านอาจ้อ ร้าน MICHELIN ที่ไม่ได้มีดีแค่อาหาร แต่ดีต่อชุมชน</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%88%e0%b8%99%e0%b8%a5%e0%b8%b9%e0%b8%81%e0%b8%aa%e0%b8%b2%e0%b8%a7%e0%b8%9b%e0%b9%89%e0%b8%b2%e0%b8%94%e0%b8%b3/" target="_blank" rel="noopener">คุยกับ เจนลูกสาวป้าดำ คาเฟ่ที่มีแบรนด์ดิ้งอยู่ในทุกอณูของร้าน</a></p>

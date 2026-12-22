@@ -30,17 +30,17 @@ image: "/imported/img-5507a7e645f16c24.png"
 <p>เมื่อเราเดาทางออก ไม่ต้องมานั่งลุ้นว่าออกโปรดักซ์ตัวนี้ไปจะถูกใจลูกค้ารึเปล่า ในแง่ของต้นทุนทั้งเวลาและการตลาดเราประหยัดไปได้พอสมควรเลยนะ</p>
 <p>สีแห่งปีจึงไม่ใช่แค่เรื่องของสีอย่างเดียว แต่เป็น ‘เทรนด์ผู้บริโภค’ ที่ผ่านการนำข้อมูลมาวิเคราะห์แล้วนั่นเอง ทีนี้รู้รึยังว่าเพื่อน ๆ ธุรกิจอื่นเขาว้าวอะไรกัน</p>
 
-<p>หวังว่าเรื่องของ สีแห่งปี 2025 Pantone ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าเรื่องของ สีแห่งปี 2025 Pantone ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 <p><a href="https://www.pantone.com/color-of-the-year/2025/media-kit?fbclid=IwY2xjawHHqtZleHRuA2FlbQIxMAABHc-3vkSn874Ru2DIDsSlufxQ5wZY3vsL9oWD2ZagatfKtE1fBfww6q1Dqg_aem_hafs0ZtQkcNOQ31oedHRYw" target="_blank" rel="noopener">Source</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talk-8/">ลงแขก Talk 8 กลับมาแล้ว วันที่ 18 ธ.ค. นี้ คนอยากขยายสาขาไม่ควรพลาด!</a></li>
 <li><a href="https://torpenguin.com/powerpuff-three-new-year-party/">งานรวมตัวของ 3 เพจ แห่งวงการคนทำร้านอาหารในงาน ‘Powerpuff Three ‘ New Year Party ปาร์ตี้คนทำร้านอาหารส่งท้ายปี 2567</a></li>

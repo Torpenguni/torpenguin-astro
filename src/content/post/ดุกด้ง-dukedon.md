@@ -47,13 +47,13 @@ image: "/imported/img-e128fde153ec52d9.jpg"
 <p><span>คุณต้น : มองว่าเป็นเรื่องความรัก ถ้าเกิดเราไม่ได้รักในการทำอาหารจริงๆก็คงเป็นแค่การทำอาหารที่ไม่ได้มีความรู้สึกอะไร แต่ถ้าเกิดเรารักที่จะทำอาหาร อาหารมันก็มีความใส่ใจ และมีความรู้สึกที่เกี่ยวข้อง </span></p>
 <p><img loading="lazy" decoding="async" src="/imported/img-4c1232e58474a4af.jpg" alt="Dukedon" width="1920" height="1280" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-4c1232e58474a4af.jpg 1620w, https://torpenguin.com/wp-content/uploads/2024/05/Clean-food-on-earth-05-300x200.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/05/Clean-food-on-earth-05-1024x683.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/05/Clean-food-on-earth-05-768x512.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/05/Clean-food-on-earth-05-1536x1024.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/05/Clean-food-on-earth-05-630x420.jpg 630w, https://torpenguin.com/wp-content/uploads/2024/05/Clean-food-on-earth-05-640x427.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/05/Clean-food-on-earth-05-681x454.jpg 681w" sizes="(max-width: 1920px) 100vw, 1920px" /></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
+<p><b>อ่านต่อบทสัมภาษณ์อื่น ๆ ที่น่าสนใจ</b></p>
 <p><a href="https://torpenguin.com/fishmonger/">Fishmonger ร้านฟิชแอนด์ชิพ ที่เชื่อมคนเมือง กับ ประมงท้องถิ่น ผ่านปลาไทย</a></p>
 <p><a href="https://torpenguin.com/mother-roaster/">Mother Roaster ร้านกาแฟของป้าพิม มนุษย์วัยเกษียณที่ไม่เคยหยุดฝัน และมีอีก 167 ล้านสิ่งที่อยากทำ </a></p>
 <p><a href="https://torpenguin.com/35-dry-aged-beef/">35 Dry Aged Beef ร้านเนื้อดรายเอจจาก Passion กับแนวคิดธุรกิจเล็กพริกขี้หนู</a></p>

@@ -65,13 +65,13 @@ image: "/imported/img-ab083447292e77c2.png"
 </div>
 <div></div>
 </div>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ<br />
 </strong></p>
 <p><a title="SME D Bank จับมือ Torpenguin เสริมแกร่ง SME ร้านอาหาร จัดสัมมนาติดอาวุธการตลาดให้ธุรกิจ" href="https://torpenguin.com/sme-d-bank/" rel="bookmark">SME D Bank จับมือ Torpenguin เสริมแกร่ง SME ร้านอาหาร จัดสัมมนาติดอาวุธการตลาดให้ธุรกิจ</a></p>
 <p><a href="https://torpenguin.com/mandala-ai-and-torpenguin-launch-new-galaxy-solution/">Mandala AI ร่วมมือกับเพจ Torpenguin เปิดตัว Galaxy โซลูชันใหม่ ที่พร้อมจะปฎิวัติการจัดการข้อมูลให้ง่ายขึ้น</a></p>

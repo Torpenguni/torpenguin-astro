@@ -29,13 +29,13 @@ image: "/imported/img-3c36ebba62f1f093.jpg"
 <p>+<b> ออกกฎให้ชัดเจน</b><span>: หากร้านของคุณเป็นร้านอาหารแบบบุฟเฟ่ต์ ก็ควรกำหนดกฎกติกาในการรับประทานให้ชัดเจน เพื่อให้ลูกค้าไม่ตักอาหารไปมากเกินไป จนกินไม่หมด เพื่อป้องกันไม่ให้เกิดปัญหาเรื่องต้นทุนอาหารในภายหลัง</span></p>
 <p><span>+ </span><b>มอบประสบการณ์ที่ดี</b><span>: แม้ว่าร้านของคุณจะเป็นร้านอาหารแบบบริการตัวเองก็จริง แต่ก็ต้องไม่ลืมสร้างความประทับใจให้ลูกค้า และทำลูกค้ารู้สึกถึงความคุ้มค่าจากการมาใช้บริการในร้านของคุณให้ได้ นอกจากอาหารต้องได้คุณภาพ รสชาติดี มีปริมาณที่เหมาะกับราคาแล้ว ร้านอาหารของคุณก็ต้องมีระบบที่ดีด้วยเช่นเดียวกัน </span></p>
 <p><b>เมื่อรู้ข้อดี ข้อเสียของการบริการตัวเองแล้ว เชื่อว่า ผู้ประกอบการจะสามารถตัดสินใจได้ไม่ยากว่า ร้านของคุณควรให้บริการในรูปแบบไหน และต้องเตรียมตัวอย่างไร หากต้องการเลือกวิธีบริการตัวเอง</b></p>
-<p><span><b>???? ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
+<p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>
 <p><span><a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener"><span>Instargram : torpenguin</span></a></span></p>
 <p><a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : @torpenguin</a></p>
 <p><a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">YouTube: Torpenguin</a></p>
-<p><strong>???????? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%a7%e0%b8%b2%e0%b8%87%e0%b8%9c%e0%b8%b1%e0%b8%87%e0%b8%84%e0%b8%a3%e0%b8%b1%e0%b8%a7%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">9 เทคนิค วางผังครัวร้านอาหาร ให้ทำงานราบรื่น แถมประหยัดต้นทุน</a></p>
 <p><a href="https://torpenguin.com/sop-%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3/" target="_blank" rel="noopener">ทำความเข้าใจเรื่อง SOP ร้านอาหาร สิ่งสำคัญที่ทุกร้านต้องมี</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%a1%e0%b8%99%e0%b8%b9%e0%b9%80%e0%b8%a2%e0%b8%ad%e0%b8%b0/" target="_blank" rel="noopener">ไขคำตอบ เมนูเยอะ ดีจริงหรือไม่? เพราะอะไรจึงทำให้เสี่ยงขาดทุน</a></p>

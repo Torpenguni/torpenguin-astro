@@ -59,12 +59,12 @@ image: "/imported/img-3366f110d29082d7.jpg"
 <p><strong>ติดตามร้านโต๊ะแดง-บ้านอาจ้อ ได้ที่</strong></p>
 <p><a href="https://www.facebook.com/BaanArJor/" target="_blank" rel="noopener"><span>Facebook ร้านโต๊ะแดง &#8211; บ้านอาจ้อ</span></a></p>
 <p><a href="https://www.instagram.com/baanarjor/" target="_blank" rel="noopener">Instagram <span>ร้านโต๊ะแดง &#8211; บ้านอาจ้อ</span></a></p>
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
-<p><strong>???? อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
+<p><strong>อ่านต่อบทความอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a href="https://torpenguin.com/%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b9%80%e0%b8%95%e0%b9%89%e0%b8%b2%e0%b8%ab%e0%b8%b9%e0%b9%89%e0%b8%9b%e0%b8%b9%e0%b8%9b%e0%b8%a5%e0%b8%b2/" target="_blank" rel="noopener">น้ำเต้าหู้ปูปลา ร้านน้ำเต้าหู้แนวใหม่ ส่งมอบความสุขในความทรงจำแบบครบเครื่อง</a></p>
 <p><a href="https://torpenguin.com/%e0%b8%9c%e0%b8%b1%e0%b8%94%e0%b9%84%e0%b8%97%e0%b8%a2%e0%b8%ab%e0%b8%a1%e0%b8%b5%e0%b9%88%e0%b8%81%e0%b8%a3%e0%b8%ad%e0%b8%9a/" target="_blank" rel="noopener">ถอดความสำเร็จ ผัดไทยหมี่กรอบ เจ้าแรกของไทย ร้านแม่ทุมผัดไทยเข่ง</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%88%e0%b8%99%e0%b8%a5%e0%b8%b9%e0%b8%81%e0%b8%aa%e0%b8%b2%e0%b8%a7%e0%b8%9b%e0%b9%89%e0%b8%b2%e0%b8%94%e0%b8%b3/" target="_blank" rel="noopener">คุยกับ เจนลูกสาวป้าดำ คาเฟ่ที่มีแบรนด์ดิ้งอยู่ในทุกอณูของร้าน</a></p>

@@ -23,13 +23,13 @@ image: "/imported/img-d642bd7f5d1b92b3.png"
 
 <p><a href="https://mainichi.jp/english/articles/20231003/p2a/00m/0bu/005000c" target="_blank" rel="noopener">Source1</a> <a href="https://www.straitstimes.com/asia/east-asia/conveyor-belt-sushi-in-japan-goes-digital-for-hygiene-gamifies-the-dining-experience" target="_blank" rel="noopener">Source2</a></p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a title="Recipe Receipt ความสำเร็จในการมัดใจลูกค้าที่มาจากใบเสร็จของมายองเนส Hellmann’s" href="https://torpenguin.com/recipe-receipt/" rel="bookmark">Recipe Receipt ความสำเร็จในการมัดใจลูกค้าที่มาจากใบเสร็จของมายองเนส Hellmann’s</a></li>
 <li><a title="บทเรียน SME ที่ได้จากการบริหาร ‘ศรีจันทร์’ มากว่า 10 ปี ของคุณรวิศ หาญอุตสาหะ" href="https://torpenguin.com/%e0%b8%a8%e0%b8%a3%e0%b8%b5%e0%b8%88%e0%b8%b1%e0%b8%99%e0%b8%97%e0%b8%a3%e0%b9%8c/" rel="bookmark">บทเรียน SME ที่ได้จากการบริหาร ‘ศรีจันทร์’ มากว่า 10 ปี ของคุณรวิศ หาญอุตสาหะ</a></li>

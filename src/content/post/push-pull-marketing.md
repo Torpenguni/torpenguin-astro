@@ -33,16 +33,16 @@ image: "/imported/img-2588ebddfb40b4d3.jpg"
 <p><em><strong>&#8220;จะผลัก หรือ จะดึง ก็ย่อมมีความแตกต่าง&#8221;</strong></em></p>
 <p>ก่อนที่เราจะเลือกใช้กลยุทธ์ไหนนั้น ลองย้อนมาดูที่เป้าหมายของแบรนด์สำหรับสินค้านั้นก่อน จากนั้นก็ค่อย ๆ พิจารณาปัจจัยอื่น ทั้งเรื่องงบที่จะใช้ และรูปแบบของสินค้าว่าเป็นแบบไหน เมื่อเข้าใจอย่างนี้แล้วการเลือกใช้กลยุทธ์ก็ไม่ใช่เรื่องยากอีกต่อไป</p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/%e0%b8%97%e0%b8%b3%e0%b9%84%e0%b8%a1%e0%b8%95%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%97%e0%b8%b3-value-content/">ทำไมต้องทำ Value Content ทั้ง ๆ ที่เราทำเพจเพื่อขายของ?</a></li>
 <li><a href="https://torpenguin.com/%e0%b9%80%e0%b8%97%e0%b8%a3%e0%b8%99%e0%b8%94%e0%b9%8c-tiktok-%e0%b8%84%e0%b8%a3%e0%b8%b6%e0%b9%88%e0%b8%87%e0%b8%9b%e0%b8%b5-2024/">เทรนด์ TikTok ครึ่งปี 2024 นี้ ธุรกิจคว้าโอกาสจากแพลตฟอร์มนี้ยังไงได้บ้าง?</a></li>

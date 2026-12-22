@@ -38,18 +38,18 @@ image: "/imported/img-fe421f91c8347a51.png"
 <p>จากที่ได้ไปพูดคุยกับคุณมะปราง สิ่งที่ชอบกับทีม SYNOVA เลยก็คือการทำธุรกิจแบบ Customer Centric ที่ไม่ได้มองตัวเองเป็นที่ตั้ง เพราะบางครั้งในการทำธุรกิจ สิ่งที่อยากขายกับสิ่งที่ลูกค้าอยากได้อาจไม่ได้ตรงกัน แต่สิ่งที่ SYNOVA พูดอยู่เสมอคือ ต้องการให้ลูกค้าจัดการง่าย ต้องการให้ลูกค้ามีต้นทุนที่ถูกลง ซึ่งสิ่งเหล่านี้คือสิ่งที่ผู้ประกอบการส่วนใหญ่ต้องการอยู่เสมอ</p>
 
 <div>
-<p>ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ???? ในทุก ๆ ช่องทางด้วยนะคะ</p>
+<p>ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ</p>
 </div>
 <div>
 <div>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>????</strong>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทสัมภาษณ์อื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a href="https://torpenguin.com/dots-coffee/">Dots Coffee กับความตั้งใจที่จะเปลี่ยนภาพจำของสังคมที่มีต่อผู้พิการทางสายตา ผ่านธุรกิจกาแฟ</a></li>
 <li><a href="https://torpenguin.com/chomcha/">Chomcha ร้านชาโอมากาเสะที่ตั้งใจให้ลูกค้ารู้สึก ‘เหมือนมาบ้านเพื่อนมากกว่ามาร้านชา’</a></li>

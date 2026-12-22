@@ -68,15 +68,15 @@ image: "/imported/img-2a05273f926af01a.png"
 
 <p>การตั้งราคาสินค้านั้นเป็นสิ่งสำคัญในการทำธุรกิจ แต่สิ่งที่สำคัญยิ่งกว่าคือการมองคู่แข่งและสถานการณ์ของตลาดเป็นยังไง ถ้ารู้จักการปรับใช้กลยุทธ์ราคาได้ตรงประเภทสินค้าและกลุ่มลูกค้าของเรา ผลประโยชน์นั้นก็จะเป็นของเราเช่นกัน</p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ ????</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
 
-<p><strong>???? ติดตามข่าวสารธุรกิจร้านอาหาร<br />
+<p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
 <a href="https://www.tiktok.com/@torpenguin" target="_blank" rel="noopener">TikTok : torpenguin</a><br />
 <a href="https://www.youtube.com/@Torpenguin" target="_blank" rel="noopener">Youtube : Torpenguin</a></p>
 
-<p><b><strong>???? </strong>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
+<p><b>อ่านบทความอื่น ๆ ที่น่าสนใจต่อ</b></p>
 <ul>
 <li><a title="การตั้งราคาขาย 10 แบบ ที่ใช้กันบ่อยที่สุดในโลก" href="https://torpenguin.com/%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%95%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%a3%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%82%e0%b8%b2%e0%b8%a2/" rel="bookmark">การตั้งราคาขาย 10 แบบ ที่ใช้กันบ่อยที่สุดในโลก</a></li>
 <li><a title="รู้จัก COGS ต้นทุนก้อนใหญ่ที่สุดของคนทำร้านอาหาร ร้านเจ๊งไม่เจ๊ง ดูกันตรงนี้" href="https://torpenguin.com/cogs-%e0%b8%84%e0%b8%b7%e0%b8%ad%e0%b8%ad%e0%b8%b0%e0%b9%84%e0%b8%a3/" rel="bookmark">รู้จัก COGS ต้นทุนก้อนใหญ่ที่สุดของคนทำร้านอาหาร ร้านเจ๊งไม่เจ๊ง ดูกันตรงนี้</a></li>
