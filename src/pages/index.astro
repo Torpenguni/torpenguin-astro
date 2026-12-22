@@ -14,7 +14,16 @@ const posts = await getEditorialPosts();
 const feature = posts.find((p) => p.image) ?? posts[0];
 const featureEntry = (await getAllEntries()).find((e) => e.slug === feature.slug)!;
 const fd = featureEntry.data;
-const latest = posts.filter((p) => p.image && p.slug !== feature.slug).slice(0, 4);
+// Latest row: the newest story from each of 4 different categories, with at most one
+// about Korea / SEOUL FOOD so a run of partner stories does not read as an ad strip.
+const isKorea = (p: PostMeta) => /เกาหลี|korea|seoul food/i.test([p.title, ...p.tags].join(' '));
+const latest: PostMeta[] = [];
+for (const p of posts) {
+  if (latest.length === 4) break;
+  if (!p.image || p.slug === feature.slug) continue;
+  if (latest.some((l) => l.category === p.category || (isKorea(l) && isKorea(p)))) continue;
+  latest.push(p);
+}
 
 const take = async (slug: string, n: number) => (await getPostsByCategory(slug)).slice(0, n);
 // These rows are built around a photo, so posts still waiting for their picture are skipped.
