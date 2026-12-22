@@ -1,0 +1,22 @@
+---
+// One-colour channel icons, used in the header, the mobile menu and About.
+import { YOUTUBE_URL, FACEBOOK_URL, INSTAGRAM_URL, LINE_URL } from '../data/brand';
+---
+
+<a href={YOUTUBE_URL} class="social" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6Z"/></svg>
+</a>
+<a href={FACEBOOK_URL} class="social" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.6 4.5-4.6 1.3 0 2.6.2 2.6.2v2.9h-1.5c-1.5 0-1.9.9-1.9 1.8V12h3.3l-.5 3.5h-2.8v8.4A12 12 0 0 0 24 12Z"/></svg>
+</a>
+<a href={INSTAGRAM_URL} class="social" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="2.2" y="2.2" width="19.6" height="19.6" rx="5.6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r="1.4" fill="currentColor" stroke="none"/></svg>
+</a>
+<a href={LINE_URL} class="social" target="_blank" rel="noopener noreferrer" aria-label="LINE @torpenguin">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 1.5C5.6 1.5.5 5.6.5 10.7c0 4.6 4.1 8.4 9.7 9.1.4.1.9.3 1 .6.1.3.1.8 0 1.1l-.2 1c0 .3-.2 1.2 1 .7s6.700-3.900 9.100-6.700c1.700-1.800 2.400-3.700 2.400-5.800C23.500 5.600 18.400 1.500 12 1.500ZM5 7.700h1.500v4.500h2.400v1.400H5V7.700Zm4.700 0h1.500v5.900H9.700V7.700Zm2.500 0h1.400l2.300 3.200V7.700h1.400v5.900h-1.400l-2.300-3.200v3.200h-1.400V7.700Zm6.200 0h3.700v1.300h-2.300v1h2.300v1.300h-2.300v1h2.300v1.300h-3.700V7.700Z"/></svg>
+</a>
+
+<style>
+  .social { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--ink); text-decoration: none; border-bottom: none; transition: opacity 0.15s ease; }
+  .social:hover { color: var(--ink); opacity: 0.55; }
+</style>

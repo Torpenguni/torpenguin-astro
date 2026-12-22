@@ -2,50 +2,48 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { stats, STATS_AS_OF, PARTNER_EMAIL, TOR_EMAIL, SPOONASIA_URL } from '../data/brand';
 
-// Facts, services and case results on this page come from penguinx.co.
+// Facts and services on this page come from penguinx.co.
 // When a figure changes there, change it here too.
 const crumbs = [
   { name: 'หน้าแรก', href: '/' },
   { name: 'ร่วมงานกับเรา', href: '/partner' },
 ];
-const PX = 'https://www.penguinx.co/th';
 
 const logos: [string, string][] = [
   ['pepsi', 'Pepsi'], ['makro', 'Makro'], ['lineman', 'LINE MAN'], ['wongnai', 'Wongnai'], ['line', 'LINE'], ['grab', 'Grab'],
   ['cp', 'CP'], ['betagro', 'Betagro'], ['unilever', 'Unilever'], ['knorr', 'Knorr'], ['ajinomoto', 'Ajinomoto'], ['kcg', 'KCG'],
   ['singha', 'Singha'], ['tyson', 'Tyson'], ['mitr-phol', 'Mitr Phol'], ['go-wholesale', 'GO Wholesale'], ['thaifex-horeca', 'THAIFEX HOREC Asia'], ['impact', 'IMPACT'],
-  ['jagota', 'Jagota'], ['tops-daily', 'Tops daily'], ['lalamove', 'Lalamove'], ['netflix', 'Netflix'], ['bmw', 'BMW'], ['shell', 'Shell'],
+  ['jagota', 'Jagota'], ['tops-daily', 'Tops daily'], ['lalamove', 'Lalamove'], ['ais-academy', 'AIS Academy'], ['ocean', 'Ocean'], ['sunlight', 'Sunlight'],
+  ['magiclean', 'Magiclean'], ['fresher', 'Fresher'], ['sun-valley', 'Sun Valley'], ['double-bear', 'Double Bear'], ['synova', 'Synova'], ['streamwash', 'Streamwash'],
+  ['patana-intercool', 'Patana Intercool'], ['superpos', 'Super POS'], ['seniorsoft', 'SeniorSoft'], ['dezpax', 'Dezpax'], ['bbb', 'BB&B'], ['triva', 'Triva Cafe Vision'],
+  ['kex', 'KEX'], ['netflix', 'Netflix'], ['amazon', 'Amazon'], ['bmw', 'BMW'], ['shell', 'Shell'], ['bridgestone', 'Bridgestone'],
+  ['sc-asset', 'SC Asset'], ['ap', 'AP'], ['origin', 'Origin'], ['knight-frank', 'Knight Frank'],
 ];
 
 const services = [
-  { img: 'story', t: 'Brand Storytelling', d: 'เล่าเรื่องแบรนด์ให้คนทำร้านเชื่อ ผ่านบทความ คลิป และโพสต์ของ Torpenguin', w: 'แบรนด์ที่ขายเข้าร้านอาหาร' },
-  { img: 'exhibit', t: 'Exhibit & Meet', d: 'ออกบูธในงานของเรา พบเจ้าของร้านตัวจริงที่มาหาของเข้าร้าน', w: 'ซัพพลายเออร์และแบรนด์ต่างชาติ' },
-  { img: 'seminar', t: 'Co-host Seminars', d: 'ร่วมจัดสัมมนาให้ความรู้ แล้วได้ความเชื่อใจจากเจ้าของร้านกลับไป', w: 'แบรนด์ ธนาคาร และแพลตฟอร์ม' },
-  { img: 'testing', t: 'Market Testing', d: 'แจกชิมและฟังความเห็นเจ้าของร้าน ก่อนลงทุนจริง', w: 'แบรนด์ต่างชาติและสินค้าใหม่' },
-  { img: 'matching', t: 'Business Matching', d: 'หาตัวแทนจำหน่าย ผู้ซื้อแฟรนไชส์ และนักลงทุนในไทย', w: 'แบรนด์ต่างชาติและเครือร้านที่กำลังขยาย' },
-  { img: 'training', t: 'Team Training', d: 'เทรนทีมขายให้เข้าใจว่าเจ้าของร้านซื้อของอย่างไร', w: 'ทีมขายและเครือร้านอาหาร' },
-  { img: 'franchise', t: 'Franchise Growth', d: 'พาแบรนด์ไปเจอคนที่พร้อมซื้อแฟรนไชส์', w: 'แฟรนไชส์ร้านอาหารและคาเฟ่' },
+  { img: 'story', t: 'Brand Storytelling', d: 'ทำบทความ คลิป และโพสต์ลงช่อง Torpenguin' },
+  { img: 'exhibit', t: 'Exhibit & Meet', d: 'ออกบูธในงานของเรา คุยกับเจ้าของร้านที่เดินมาหาเอง' },
+  { img: 'seminar', t: 'Co-host Seminars', d: 'จัดสัมมนาด้วยกัน เราดูเนื้อหา วิทยากร และชวนคนมาฟัง' },
+  { img: 'testing', t: 'Market Testing', d: 'ให้เจ้าของร้านลองชิม ลองใช้ แล้วเก็บความเห็นมาให้' },
+  { img: 'matching', t: 'Business Matching', d: 'นัดตัวแทนจำหน่าย คนซื้อแฟรนไชส์ หรือนักลงทุนให้เจอกัน' },
+  { img: 'training', t: 'Team Training', d: 'สอนทีมขายว่าเจ้าของร้านคิดอะไรก่อนควักเงินซื้อ' },
+  { img: 'franchise', t: 'Franchise Growth', d: 'หาคนที่อยากซื้อแฟรนไชส์ให้' },
 ];
-
-const cases = [
-  { img: 'case-makro', name: 'Makro', d: 'ร่วมจัดงานเปิดตัวสินค้าให้เจ้าของร้านชาบูและหม้อไฟ 65 คน', r: '45%', rl: 'อัตราปิดการขาย', href: `${PX}/work/makro.html` },
-  { img: 'case-lineman', name: 'LINE MAN Wongnai', d: 'สร้างการรับรู้กับเจ้าของร้านทั่วประเทศ ด้วยคอนเทนต์และกิจกรรมในพื้นที่จริง', href: `${PX}/work/lineman-wongnai.html` },
-  { img: 'case-thaifex', name: 'THAIFEX – HOREC Asia', d: 'ดูแลงานสัมมนาทั้งโปรแกรม ตั้งแต่ธีมงาน วิทยากร จนถึงหน้างาน', href: `${PX}/work/thaifex-horec.html` },
-];
-const pepsi = [['4,000+', 'เจ้าของร้านที่เข้าถึง'], ['32', 'จังหวัด'], ['10M+', 'ครั้งที่คนเห็นออนไลน์'], ['15%+', 'อัตราปิดการขาย']];
 
 const events = [
-  { img: 'trc', t: 'Thailand Restaurant Conference', d: 'งานสัมมนาใหญ่ของเจ้าของร้านและผู้บริหาร' },
-  { img: 'cafcon', t: 'CafCon', d: 'เจ้าของร้านกาแฟ โรงคั่ว และซัพพลายเออร์คาเฟ่' },
-  { img: 'restech', t: 'Restech', d: 'เทคโนโลยีและอุปกรณ์ร้านอาหาร' },
-  { img: 'damn', t: 'DAMN Expo', d: 'บาร์ เครื่องดื่ม และธุรกิจกลางคืน' },
+  { img: 'trc', t: 'TRC', full: 'Thailand Restaurant Conference', d: 'สัมมนาคนทำร้านอาหาร' },
+  { img: 'cafcon', t: 'CafCon', d: 'คนทำคาเฟ่และโรงคั่ว' },
+  { img: 'restech', t: 'Restech', d: 'อุปกรณ์และเทคโนโลยีร้านอาหาร' },
+  { img: 'damn', t: 'DAMN Expo', d: 'บาร์และเครื่องดื่ม' },
 ];
 
+const LK = 10; // photos /partner/lk-1.webp … lk-10.webp
+
 const faqs = [
-  ['ค่าใช้จ่ายเท่าไร', 'ขึ้นอยู่กับบริการ งาน และจำนวนช่องทางที่ใช้ หลังคุยกันครั้งแรก เราส่งข้อเสนอที่บอกขอบเขตงาน เวลา และงบ ให้เทียบก่อนตัดสินใจ'],
-  ['วัดผลอย่างไร', 'เราตกลงตัวชี้วัดกันก่อนเริ่ม เช่น รายชื่อร้านที่สนใจ จำนวนคนแวะบูธ ความเห็นจากการชิม หรือยอดเข้าถึงของคอนเทนต์ แล้วรายงานผลตามนั้นหลังจบงาน'],
-  ['เนื้อหาที่แบรนด์สนับสนุน คนอ่านรู้ไหม', 'รู้ ทุกชิ้นมีป้าย Sponsored ชัดเจน และแบรนด์ซื้ออันดับหรือคำแนะนำในคู่มือเลือกซัพพลายเออร์ไม่ได้'],
-  ['แบรนด์ต่างชาติเริ่มอย่างไร', 'เริ่มจากคุยเรื่องสินค้า ลูกค้าเป้าหมาย และความพร้อมเรื่องผู้นำเข้ากับ อย. จากนั้นเราแนะนำก้าวแรก ซึ่งมักเป็นการทดสอบตลาด ออกบูธ หรือแนะนำพาร์ตเนอร์ในไทย'],
+  ['ราคาเท่าไร', 'แล้วแต่ว่าทำอะไรบ้าง คุยกันรอบแรกก่อน แล้วเราส่งรายละเอียดงาน เวลา และราคาให้ดู'],
+  ['รู้ได้ยังไงว่าได้ผล', 'ตกลงกันก่อนเริ่มว่าจะดูอะไร เช่น มีร้านทิ้งเบอร์ไว้กี่ราย คนแวะบูธกี่คน หรือคลิปมีคนดูเท่าไร จบงานแล้วเราส่งตัวเลขให้'],
+  ['คนอ่านรู้ไหมว่าเป็นโฆษณา', 'รู้ เราติดป้าย Sponsored ทุกชิ้น และไม่รับเงินเพื่อจัดอันดับหรือเขียนเชียร์ในคู่มือเลือกซัพพลายเออร์'],
+  ['แบรนด์ต่างชาติต้องเตรียมอะไร', 'บอกเราว่าขายอะไร มีผู้นำเข้าหรือยัง และขึ้นทะเบียน อย. แล้วหรือยัง ถ้ายังไม่มีก็คุยกันได้ เราช่วยดูว่าควรเริ่มตรงไหน'],
 ];
 
 const brief = ['แบรนด์และสินค้า', 'อยากได้อะไร: ให้คนรู้จัก ให้คนลอง หรือให้เกิดการขาย', 'ร้านแบบไหนที่อยากเข้าถึง', 'งบและช่วงเวลาที่อยากเริ่ม'];
@@ -55,7 +53,7 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
 
 <BaseLayout
   title="ลงโฆษณาและทำแคมเปญกับ Torpenguin | เข้าถึงเจ้าของร้านอาหาร"
-  description="พาแบรนด์ไปเจอเจ้าของร้านอาหารตัวจริง ผ่านคอนเทนต์ อีเวนต์ สัมมนา และคอมมูนิตี้ของ Torpenguin และ Penguin X ดูผลงานและบริการทั้งหมด"
+  description="ใครมีของที่ร้านอาหารต้องใช้ Torpenguin พาไปเจอเจ้าของร้านได้ ทั้งบทความ คลิป บูธ สัมมนา และมื้อ #ลงแขก"
   breadcrumbs={crumbs}
 >
   <section class="hero">
@@ -64,9 +62,9 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
       <img src="/partner/hero.webp" alt="ผู้ฟังเต็มฮอลล์ในงาน Thailand Restaurant Conference" width="1920" height="1000" fetchpriority="high" />
     </picture>
     <div class="container hero-in">
-      <h1><span>พาแบรนด์ไปเจอ</span> <span>เจ้าของร้านอาหารตัวจริง</span></h1>
-      <p>เขาอ่านเรา ดูคลิปเรา และมางานของเราอยู่แล้ว แบรนด์เข้ามาคุยกับเขาได้ทุกจุด</p>
-      <a class="btn" href={mailto}>ส่งโจทย์ให้เรา</a>
+      <h1><span>อยากขายของ</span><span>ให้ร้านอาหาร</span> <span>มาคุยกับเรา</span></h1>
+      <p>เจ้าของร้านดูคลิปเรา อ่านบทความเรา และมาเดินงานที่เราจัด ใครมีของที่ร้านอาหารต้องใช้ เราพาไปเจอเขาได้</p>
+      <a class="btn" href={mailto}>อีเมลหาเรา</a>
     </div>
   </section>
 
@@ -81,78 +79,57 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
 
   <div class="container">
     <section class="blk">
-      <h2>แบรนด์ที่เคยทำงานกับ Penguin&nbsp;X</h2>
-      <p class="sub">Torpenguin เป็นสื่อในเครือ Penguin X ที่ดูแลมาแล้วกว่า 200 แบรนด์</p>
+      <h2>เคยทำงานด้วยกัน</h2>
+      <p class="sub">ส่วนหนึ่งจากกว่า 200 แบรนด์ที่ Penguin&nbsp;X บริษัทแม่ของเรา เคยดูแล</p>
       <ul class="logos">
         {logos.map(([f, n]) => <li><img src={`/partner/logos/${f}.webp`} alt={n} loading="lazy" /></li>)}
       </ul>
     </section>
 
     <section class="blk">
-      <h2>Selected work</h2>
-      <a class="lead-case" href={`${PX}/work/pepsi-co.html`} target="_blank" rel="noopener">
-        <img src="/partner/case-pepsi.webp" alt="บูธ Pepsi มิตรชวนกิน ในงานของ Penguin X" width="1200" height="800" loading="lazy" />
-        <div class="lead-case-txt">
-          <h3>PepsiCo</h3>
-          <p>อยากเข้าถึงร้านอิสระที่โฆษณาทั่วไปไปไม่ถึง เราจึงใช้ทั้งบทความ บูธในงาน และมื้อ #ลงแขก ในต่างจังหวัด</p>
-          <dl>{pepsi.map(([v, l]) => <div><dt>{l}</dt><dd>{v}</dd></div>)}</dl>
-          <span class="more">อ่านเคสนี้ ↗</span>
-        </div>
-      </a>
-      <div class="cases">
-        {cases.map((c) => (
-          <a href={c.href} target="_blank" rel="noopener">
-            <img src={`/partner/${c.img}.webp`} alt={`งานของ ${c.name}`} width="900" height="600" loading="lazy" />
-            <h3>{c.name}</h3>
-            <p>{c.d}</p>
-            {c.r && <p class="res"><b>{c.r}</b> {c.rl}</p>}
-          </a>
+      <h2>What we do</h2>
+      <ul class="strips">
+        {services.map((s) => (
+          <li class="shot">
+            <img src={`/partner/${s.img}.webp`} alt="" width="1000" height="400" loading="lazy" />
+            <div><h3>{s.t}</h3><p>{s.d}</p></div>
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
 
     <section class="blk">
-      <h2>What we do</h2>
-      <div class="svc">
-        {services.map((s) => (
-          <article>
-            <img src={`/partner/${s.img}.webp`} alt="" width="900" height="600" loading="lazy" />
-            <h3>{s.t}</h3>
-            <p>{s.d}</p>
-            <p class="who">เหมาะกับ{s.w}</p>
-          </article>
-        ))}
-      </div>
-    </section>
-  </div>
-
-  <section class="ev">
-    <div class="container">
       <h2>Our events</h2>
-      <p class="sub">งานที่เราจัดเอง แบรนด์ออกบูธ ขึ้นเวที หรือจัดเวิร์กช็อปได้</p>
-      <div class="ev-row">
+      <ul class="events">
         {events.map((e) => (
-          <figure>
-            <img src={`/partner/${e.img}.webp`} alt={`บรรยากาศงาน ${e.t}`} width="800" height="1000" loading="lazy" />
-            <figcaption><b>{e.t}</b>{e.d}</figcaption>
-          </figure>
+          <li class="shot">
+            <img src={`/partner/${e.img}.webp`} alt={`บรรยากาศงาน ${e.full ?? e.t}`} width="800" height="500" loading="lazy" />
+            <div><h3>{e.full ? <abbr title={e.full}>{e.t}</abbr> : e.t}</h3><p>{e.d}</p></div>
+          </li>
         ))}
-      </div>
-    </div>
-  </section>
+      </ul>
+    </section>
 
-  <div class="container">
-    <section class="blk comm">
-      <img src="/partner/longkhaek.webp" alt="เจ้าของร้านถ่ายรูปรวมในมื้อ #ลงแขก" width="1400" height="788" loading="lazy" />
-      <div>
-        <h2>#ลงแขก กินข้าวร้านเพื่อน</h2>
-        <p>มื้อค่ำที่เจ้าของร้านในย่านเดียวกันมานั่งคุยกัน จากคู่แข่งกลายเป็นเพื่อน แบรนด์ร่วมเป็นเจ้าภาพได้</p>
-        <dl><div><dt>ครั้งที่จัดแล้ว</dt><dd>102</dd></div><div><dt>จังหวัด</dt><dd>52</dd></div></dl>
+    <section class="blk" data-gallery>
+      <div class="lk-head">
+        <div>
+          <h2>#ลงแขก กินข้าวร้านเพื่อน</h2>
+          <p class="sub">ชวนเจ้าของร้านมากินข้าวร้านเพื่อน จัดมาแล้ว 102 ครั้ง ใน 52 จังหวัด แบรนด์มาเป็นเจ้าภาพด้วยกันได้</p>
+        </div>
+        <div class="lk-nav">
+          <button type="button" data-prev aria-label="รูปก่อนหน้า">←</button>
+          <button type="button" data-next aria-label="รูปถัดไป">→</button>
+        </div>
+      </div>
+      <div class="lk" data-track tabindex="0" role="group" aria-label="รูปจากมื้อ #ลงแขก เลื่อนดูได้">
+        {Array.from({ length: LK }, (_, i) => (
+          <img src={`/partner/lk-${i + 1}.webp`} alt={`บรรยากาศมื้อ #ลงแขก รูปที่ ${i + 1}`} width="1000" height="640" loading="lazy" draggable="false" />
+        ))}
       </div>
     </section>
 
     <section class="blk faq">
-      <h2>คำถามที่แบรนด์ถามบ่อย</h2>
+      <h2>ถามกันบ่อย</h2>
       <div>
         {faqs.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
         <p class="pol"><a href={`${SPOONASIA_URL}/penguin-x/`} target="_blank" rel="noopener" lang="en">For foreign brands: read about entering Thailand in English on SpoonAsia ↗</a></p>
@@ -163,18 +140,29 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
 
   <section class="cta">
     <div class="container">
-      <div>
-        <h2>เล่าโจทย์ให้เราฟัง</h2>
-        <a class="mail" href={mailto}>{PARTNER_EMAIL}</a>
-        <p>อยากคุยกับต่อเพนกวินโดยตรง <a href={`mailto:${TOR_EMAIL}`}>{TOR_EMAIL}</a></p>
-      </div>
-      <div>
-        <p class="cta-h">บอกเรา 4 เรื่องนี้ จะได้เสนอตรงโจทย์</p>
-        <ol>{brief.map((b) => <li>{b}</li>)}</ol>
-      </div>
+      <h2>มีของอยากขายให้ร้านอาหาร</h2>
+      <p><a class="mail" href={mailto}>{PARTNER_EMAIL}</a> <span>หรือคุยกับต่อ <a href={`mailto:${TOR_EMAIL}`}>{TOR_EMAIL}</a></span></p>
     </div>
   </section>
 </BaseLayout>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((g) => {
+    const track = g.querySelector<HTMLElement>('[data-track]')!;
+    const prev = g.querySelector<HTMLButtonElement>('[data-prev]')!;
+    const next = g.querySelector<HTMLButtonElement>('[data-next]')!;
+    const step = () => (track.children[1] as HTMLElement).offsetLeft - (track.children[0] as HTMLElement).offsetLeft;
+    const sync = () => {
+      prev.disabled = track.scrollLeft < 8;
+      next.disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 8;
+    };
+    prev.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+    next.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+    track.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    sync();
+  });
+</script>
 
 <style>
   h2, h3 { font-family: var(--font-heading); color: var(--ink); }
@@ -186,7 +174,7 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
   dl > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
   dd { margin: 0; font-family: var(--font-heading); font-weight: 700; line-height: 1.15; }
   .sub { font-size: 17px; line-height: 1.7; color: var(--ink-soft); margin: 0 0 24px; }
-  .blk { margin-top: 72px; }
+  .blk { margin-top: 56px; }
 
   .hero { position: relative; background: #0a0a0a; overflow: hidden; }
   .hero img { position: absolute; inset: 0; height: 100%; object-fit: cover; }
@@ -204,48 +192,39 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
   .stats dt { font-size: 15px; line-height: 1.55; color: #fff; }
   .stats p { font-size: 13px; color: rgba(255,255,255,.65); margin: 18px 0 0; }
 
-  .logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: 26px 32px; align-items: center; }
-  .logos li { display: flex; align-items: center; justify-content: center; height: 56px; }
-  .logos img { width: auto; max-width: 100%; max-height: 52px; }
+  .logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px 26px; align-items: center; }
+  .logos li { display: flex; align-items: center; justify-content: center; height: 34px; }
+  .logos img { width: auto; max-width: 100%; max-height: 34px; }
 
-  .lead-case { display: grid; grid-template-columns: 1.35fr 1fr; margin-top: 16px; background: var(--accent); color: var(--ink); text-decoration: none; }
-  .lead-case img { height: 100%; object-fit: cover; }
-  .lead-case-txt { padding: 32px; display: flex; flex-direction: column; }
-  .lead-case h3 { font-size: 30px; margin: 0 0 8px; }
-  .lead-case p { font-size: 16px; line-height: 1.75; margin: 0 0 22px; }
-  .lead-case dl { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px; margin-bottom: 22px; }
-  .lead-case dd { font-size: 36px; }
-  .lead-case dt { font-size: 14px; line-height: 1.5; }
-  .more { margin-top: auto; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
-  .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 24px; margin-top: 28px; }
-  .cases a { color: var(--ink); text-decoration: none; }
-  .cases a:hover h3, .lead-case:hover .more { text-decoration: underline; text-decoration-thickness: 3px; }
-  .cases p, .svc p { font-size: 16px; line-height: 1.7; color: var(--ink-soft); margin: 0; }
-  .cases .res { color: var(--ink); margin-top: 6px; }
-  .res b { font-family: var(--font-heading); font-size: 28px; line-height: 1.2; }
+  /* Photo with the words on it: dark, flat, white text. */
+  .strips, .events { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 8px; }
+  .strips { grid-template-columns: 1fr 1fr; }
+  .strips li:first-child { grid-column: 1 / -1; }
+  .events { grid-template-columns: repeat(4, 1fr); }
+  .shot { position: relative; overflow: hidden; display: flex; align-items: flex-end; background: #0a0a0a; }
+  .strips .shot { height: 124px; align-items: center; }
+  .events .shot { height: 190px; }
+  .shot img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 50% 35%; }
+  .shot::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,10,.92) 25%, rgba(10,10,10,.62) 60%, rgba(10,10,10,.15)); }
+  .events .shot::after { background: linear-gradient(0deg, rgba(10,10,10,.95), rgba(10,10,10,.6) 45%, rgba(10,10,10,.1)); }
+  .shot div { position: relative; z-index: 1; padding: 14px 20px; }
+  .events .shot div { padding: 12px 16px; }
+  .shot h3 { font-size: 21px; line-height: 1.3; margin: 0; color: var(--accent); }
+  .shot p { font-size: 15.5px; line-height: 1.55; margin: 2px 0 0; color: #fff; }
+  .shot abbr { text-decoration: none; }
 
-  .svc { display: grid; grid-template-columns: repeat(12, 1fr); gap: 40px 24px; margin-top: 16px; }
-  .svc article { grid-column: span 4; }
-  .svc article:nth-child(-n+4) { grid-column: span 6; }
-  .svc article:nth-child(-n+4) h3 { font-size: 24px; }
-  .svc article:nth-child(-n+4) img { aspect-ratio: 16 / 9; object-fit: cover; }
-  .svc .who { font-size: 14.5px; color: var(--ink-faint); margin-top: 4px; }
+  .lk-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+  .lk-head .sub { margin-bottom: 16px; }
+  .lk-nav { display: flex; gap: 8px; margin-bottom: 18px; }
+  .lk-nav button { width: 46px; height: 46px; border: none; background: var(--ink); color: #fff; font-size: 20px; line-height: 1; cursor: pointer; }
+  .lk-nav button:hover { background: var(--accent); color: var(--ink); }
+  .lk-nav button:disabled { background: #e6e6e6; color: #8a8a8a; cursor: default; }
+  .lk { position: relative; display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .lk::-webkit-scrollbar { display: none; }
+  .lk img { flex: 0 0 44%; width: 44%; scroll-snap-align: start; }
+  .lk:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
-  .ev { margin-top: 80px; padding: 56px 0; background: #0a0a0a; }
-  .ev h2 { color: var(--accent); }
-  .ev .sub { color: #fff; }
-  .ev-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .ev figure { margin: 0; }
-  .ev figcaption { color: rgba(255,255,255,.8); font-size: 15px; line-height: 1.6; margin-top: 12px; }
-  .ev figcaption b { display: block; font-family: var(--font-heading); font-size: 18px; line-height: 1.35; color: #fff; margin-bottom: 2px; }
-
-  .comm { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: center; }
-  .comm p { font-size: 17px; line-height: 1.8; color: var(--ink-soft); margin: 0 0 20px; }
-  .comm dl { display: flex; gap: 40px; }
-  .comm dd { font-size: 48px; }
-  .comm dt { font-size: 15px; color: var(--ink-soft); }
-
-  .faq { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; margin-bottom: 80px; }
+  .faq { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; margin-bottom: 64px; }
   .faq details { border-top: 1px solid var(--ink); }
   .faq details:last-of-type { border-bottom: 1px solid var(--ink); }
   .faq summary { font-family: var(--font-heading); font-size: 18px; font-weight: 700; line-height: 1.5; padding: 16px 0; cursor: pointer; color: var(--ink); }
@@ -253,37 +232,36 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
   .pol { font-size: 15px; margin-top: 16px; }
   .pol a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
-  .cta { background: var(--accent); margin-bottom: -40px; padding: 56px 0; color: var(--ink); }
-  .cta .container { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; }
-  .mail { display: inline-block; font-family: var(--font-heading); font-size: clamp(28px, 4.6vw, 52px); font-weight: 700; line-height: 1.25; color: var(--ink); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; margin: 4px 0 22px; }
-  .cta p, .cta ol { font-size: 16px; line-height: 1.8; margin: 0; color: var(--ink); }
-  .cta p a { color: var(--ink); font-weight: 700; text-decoration: underline; }
-  .cta .cta-h { font-weight: 700; margin-bottom: 6px; }
-  .cta ol { padding-left: 22px; }
+  .cta { background: var(--accent); margin-bottom: -40px; padding: 26px 0; color: var(--ink); }
+  .cta .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 32px; }
+  .cta h2 { font-size: 24px; margin: 0; }
+  .cta p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 20px; font-size: 16px; line-height: 1.7; margin: 0; color: var(--ink); }
+  .cta a { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  .cta .mail { font-family: var(--font-heading); font-size: 24px; }
 
   @media (max-width: 900px) {
-    .logos { grid-template-columns: repeat(6, 1fr); }
-    .lead-case, .comm, .faq, .cta .container { grid-template-columns: 1fr; gap: 20px; }
-    .lead-case { gap: 0; }
+    .logos { grid-template-columns: repeat(8, 1fr); }
     .stats dl { grid-template-columns: 1fr 1fr; }
-    .faq { gap: 8px; }
+    .events { grid-template-columns: 1fr 1fr; }
+    .faq { grid-template-columns: 1fr; gap: 8px; }
   }
   @media (max-width: 720px) {
-    .blk { margin-top: 56px; }
-    .hero-in { min-height: 480px; padding-bottom: 32px; }
-    .logos { grid-template-columns: repeat(4, 1fr); gap: 18px 20px; }
-    .logos li { height: 44px; }
-    .logos img { max-height: 40px; }
-    .cases { grid-template-columns: 1fr; }
-    .svc { gap: 20px; }
-    .svc article { display: grid; grid-template-columns: 42% 1fr; column-gap: 14px; align-content: start; grid-template-rows: auto auto 1fr; }
-    .svc article img { grid-row: 1 / 4; }
-    .svc article h3, .svc article:nth-child(-n+4) h3 { font-size: 18px; margin-top: 0; }
-    .svc article img, .svc article:nth-child(-n+4) img { aspect-ratio: 1; object-fit: cover; }
-    .svc p { font-size: 15px; line-height: 1.6; }
-    .svc .who { font-size: 13.5px; }
-    .svc article, .svc article:nth-child(-n+4) { grid-column: 1 / -1; }
-    .ev-row { grid-template-columns: 1fr 1fr; gap: 24px 12px; }
-    .lead-case-txt { padding: 24px 20px; }
+    .blk { margin-top: 44px; }
+    .hero-in { min-height: 440px; padding-bottom: 28px; }
+    .logos { grid-template-columns: repeat(6, 1fr); gap: 14px 16px; }
+    .logos li { height: 26px; }
+    .logos img { max-height: 26px; }
+    .strips { grid-template-columns: 1fr; gap: 6px; }
+    .strips .shot { height: 92px; }
+    .events { gap: 6px; }
+    .events .shot { height: 124px; }
+    .shot div { padding: 10px 14px; }
+    .events .shot div { padding: 8px 12px; }
+    .shot h3 { font-size: 18px; }
+    .shot p { font-size: 14.5px; line-height: 1.45; margin-top: 0; }
+    .lk { margin-right: -20px; }
+    .lk img { flex-basis: 84%; width: 84%; }
+    .lk-nav { display: none; }
+    .faq { margin-bottom: 48px; }
   }
 </style>

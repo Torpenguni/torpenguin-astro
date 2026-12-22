@@ -1,6 +1,6 @@
 ---
 import { getMenuCategories } from '../lib/content';
-import { INSTAGRAM_URL, LINE_URL } from '../data/brand';
+import SocialIcons from './SocialIcons.astro';
 
 const categories = await getMenuCategories();
 
@@ -8,8 +8,6 @@ const currentPath = Astro.url.pathname;
 const isActive = (href: string) =>
   currentPath === href || currentPath.startsWith(href + '/');
 
-const YOUTUBE = 'https://www.youtube.com/@torpenguin';
-const FACEBOOK = 'https://www.facebook.com/torpenguin';
 
 ---
 
@@ -26,18 +24,7 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
 
       <div class="masthead-right">
         <span class="masthead-tag">เจาะลึกเรื่องที่คนทำร้านต้องรู้ เล่าจากคนที่ลงมือทำจริง</span>
-        <a href={YOUTUBE} class="social" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6Z"/></svg>
-        </a>
-        <a href={FACEBOOK} class="social" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.6 4.5-4.6 1.3 0 2.6.2 2.6.2v2.9h-1.5c-1.5 0-1.9.9-1.9 1.8V12h3.3l-.5 3.5h-2.8v8.4A12 12 0 0 0 24 12Z"/></svg>
-        </a>
-        <a href={INSTAGRAM_URL} class="social" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="2.2" y="2.2" width="19.6" height="19.6" rx="5.6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r="1.4" fill="currentColor" stroke="none"/></svg>
-        </a>
-        <a href={LINE_URL} class="social" target="_blank" rel="noopener noreferrer" aria-label="LINE @torpenguin">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 1.5C5.6 1.5.5 5.6.5 10.7c0 4.6 4.1 8.4 9.7 9.1.4.1.9.3 1 .6.1.3.1.8 0 1.1l-.2 1c0 .3-.2 1.2 1 .7s6.700-3.900 9.100-6.700c1.700-1.800 2.400-3.700 2.400-5.800C23.500 5.600 18.400 1.500 12 1.500ZM5 7.700h1.500v4.500h2.400v1.400H5V7.700Zm4.700 0h1.500v5.900H9.700V7.700Zm2.500 0h1.400l2.300 3.200V7.700h1.400v5.900h-1.400l-2.300-3.200v3.200h-1.400V7.700Zm6.200 0h3.700v1.300h-2.300v1h2.300v1.300h-2.300v1h2.300v1.300h-3.700V7.700Z"/></svg>
-        </a>
+        <SocialIcons />
         <a href="/search" class="search-btn" aria-label="ค้นหา">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         </a>
@@ -58,6 +45,7 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
         </a>
       ))}
       <a href="/watch" class={`primary-nav-link ${isActive('/watch') ? 'active' : ''}`}>Videos</a>
+      <a href="/partner" class={`primary-nav-link primary-nav-partner ${isActive('/partner') ? 'active' : ''}`}>Work with us</a>
       <a href="/about" class={`primary-nav-link primary-nav-about ${isActive('/about') ? 'active' : ''}`}>About us</a>
     </div>
   </div>
@@ -79,12 +67,10 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
       <a href={`/${c.slug}`} class={`drawer-link ${isActive(`/${c.slug}`) ? 'active' : ''}`}>{c.menuLabel}</a>
     ))}
     <a href="/watch" class={`drawer-link ${isActive('/watch') ? 'active' : ''}`}>Videos</a>
-    <a href="/about" class={`drawer-link drawer-about ${isActive('/about') ? 'active' : ''}`}>About us</a>
+    <a href="/partner" class={`drawer-link drawer-about ${isActive('/partner') ? 'active' : ''}`}>Work with us</a>
+    <a href="/about" class={`drawer-link ${isActive('/about') ? 'active' : ''}`}>About us</a>
     <div class="drawer-social">
-      <a href={YOUTUBE} target="_blank" rel="noopener noreferrer">YouTube</a>
-      <a href={FACEBOOK} target="_blank" rel="noopener noreferrer">Facebook</a>
-      <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a>
-      <a href={LINE_URL} target="_blank" rel="noopener noreferrer">LINE</a>
+      <SocialIcons />
     </div>
   </nav>
 </div>
@@ -105,7 +91,7 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
   // Going back in the browser must not land on a page with the menu still open.
   window.addEventListener('pagehide', () => setOpen(false));
-  window.matchMedia('(min-width: 1061px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
+  window.matchMedia('(min-width: 1125px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
 </script>
 
 <style>
@@ -153,7 +139,7 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   .masthead-right { display: flex; align-items: center; gap: 8px; }
   .masthead-tag { font-size: 14px; color: var(--ink-faint); margin-right: 12px; }
   @media (max-width: 1000px) { .masthead-tag { display: none; } }
-  .social, .search-btn {
+  .search-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -167,7 +153,7 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
     text-decoration: none;
     transition: color 0.15s ease, background 0.15s ease;
   }
-  .social:hover, .search-btn:hover { color: var(--accent-ink); background: var(--paper-soft); }
+  .search-btn:hover { color: var(--accent-ink); background: var(--paper-soft); }
 
   .hamburger {
     display: none;
@@ -208,7 +194,9 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
     transition: color 0.15s ease;
   }
   .primary-nav-link:first-child { padding-left: 0; }
-  .primary-nav-about { margin-left: auto; padding-right: 0; }
+  .primary-nav-partner { margin-left: auto; }
+  .primary-nav-about { padding-right: 0; }
+  @media (max-width: 1240px) { .primary-nav-link { padding-left: 11px; padding-right: 11px; } }
   .primary-nav-link:hover { color: var(--accent-ink); }
   .primary-nav-link.active { color: var(--accent-ink); }
   .primary-nav-link.active::after {
@@ -242,7 +230,7 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   .drawer-link {
     font-family: var(--font-sans);
     font-size: 20px;
-    font-weight: 700;
+    font-weight: 500;
     line-height: 1.4;
     color: var(--ink);
     text-decoration: none;
@@ -251,18 +239,17 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   }
   .drawer-link.active { color: var(--accent-ink); }
   .drawer-about { margin-top: 10px; padding-top: 19px; border-top: 1px solid var(--hairline); }
-  .drawer-social { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 18px; }
-  .drawer-social a { font-size: 15px; font-weight: 600; line-height: 36px; color: var(--ink-soft); text-decoration: none; border-bottom: none; }
+  .drawer-social { display: flex; gap: 10px; margin: 16px 0 0 -11px; }
 
   @media (max-width: 820px) {
     .logo-mark { width: 42px; height: 42px; }
     .logo-text { height: 42px; }
     .logo-word { font-size: 22px; line-height: 24px; }
     .logo-sub { font-size: 10.5px; line-height: 14px; }
-    .social { display: none; }
+    .masthead-right > :global(.social) { display: none; }
   }
-  /* The full menu needs about 1055px; below that it moves into the drawer. */
-  @media (max-width: 1060px) {
+  /* The full menu needs about 1115px; below that it moves into the drawer. */
+  @media (max-width: 1124px) {
     .hamburger { display: flex; }
     .primary-nav { display: none; }
   }
