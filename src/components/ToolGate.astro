@@ -4,32 +4,39 @@
 // records the tool, the visitor's stage and whether they also asked for the newsletter:
 //   tool:<id>|own or plan|news or no-news|<page>
 import { NEWSLETTER } from '../data/brand';
-interface Props { resource: { title: string; description?: string; url: string; label?: string; gate?: string; includes?: string[] } }
+interface Props { resource: { title: string; description?: string; url: string; label?: string; gate?: string; ask?: string; bill?: { head: string; rows: [string, string][]; total: string } } }
 const { resource: r } = Astro.props;
 ---
 
-<aside class="tg" aria-label="เครื่องมือฟรี">
-  <div class="tg-info">
-    <div class="tg-kicker">Free Tool · แจกฟรี</div>
-    <div class="tg-title">{r.title}</div>
-    {r.description && <p class="tg-desc">{r.description}</p>}
-    {r.includes && <ul class="tg-list">{r.includes.map((x) => <li>{x}</li>)}</ul>}
-  </div>
+<aside class="tg" aria-label={r.title}>
+  {r.bill && (
+    <div class="tg-bill"><div class="tg-paper">
+      <div class="tg-bill-head">{r.bill.head}</div>
+      <dl>
+        {r.bill.rows.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
+        <div class="tg-total"><dt>{r.bill.total}</dt><dd>?</dd></div>
+      </dl>
+    </div></div>
+  )}
   <div class="tg-side">
+    <div class="tg-title">{(r.ask ?? r.title).split(' ').map((w) => <><span>{w}</span>{' '}</>)}</div>
+    {r.description && <p class="tg-desc">{r.description}</p>}
     <form data-tool-gate data-endpoint={NEWSLETTER.endpoint} data-key={NEWSLETTER.publishableKey} data-tool={r.gate} novalidate>
       <fieldset class="tg-stage">
-        <legend>ตอนนี้ทุกคนอยู่ช่วงไหน</legend>
-        <label><input type="radio" name="stage" value="own" checked /> <span>มีร้านแล้ว</span></label>
-        <label><input type="radio" name="stage" value="plan" /> <span>กำลังจะเปิดร้าน</span></label>
+        <legend class="tg-hp">ตอนนี้อยู่ช่วงไหน</legend>
+        <label><input type="radio" name="stage" value="own" checked /> มีร้านแล้ว</label>
+        <label><input type="radio" name="stage" value="plan" /> กำลังจะเปิดร้าน</label>
       </fieldset>
-      <input class="tg-email" type="email" name="email" placeholder="อีเมลของคุณ" aria-label="อีเมล" autocomplete="email" required />
+      <div class="tg-row">
+        <input class="tg-email" type="email" name="email" placeholder="อีเมล" aria-label="อีเมล" autocomplete="email" required />
+        <button type="submit">{r.label ?? 'ขอไฟล์'}</button>
+      </div>
       <input class="tg-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
-      <label class="tg-news"><input type="checkbox" name="news" /> <span>ส่งข่าวธุรกิจร้านอาหารให้ด้วย</span></label>
-      <button type="submit">{r.label ?? 'รับไฟล์ฟรี'}</button>
-      <p class="tg-fine">เราใช้อีเมลแจ้งเมื่อไฟล์มีเวอร์ชันใหม่ <a href="/privacy">นโยบายความเป็นส่วนตัว</a></p>
+      <label class="tg-news"><input type="checkbox" name="news" /> ส่งข่าวธุรกิจร้านอาหารให้ด้วย</label>
     </form>
     <p class="tg-msg" role="status" aria-live="polite"></p>
-    <a class="tg-dl" href={r.url} download hidden>ดาวน์โหลดไฟล์ ↓</a>
+    <a class="tg-dl" href={r.url} download hidden>ดาวน์โหลด Excel ↓</a>
+    <p class="tg-fine">{r.title} แจกฟรี เราใช้อีเมลแจ้งเมื่อไฟล์มีเวอร์ชันใหม่ <a href="/privacy">อ่านนโยบาย</a></p>
   </div>
 </aside>
 
@@ -69,32 +76,43 @@ const { resource: r } = Astro.props;
 </script>
 
 <style>
-  .tg { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px 28px; margin: 0 0 36px; padding: 24px; border-radius: 14px; background: var(--ink); color: #fff; border-top: 4px solid var(--accent); }
-  .tg-kicker { font-size: 13px; font-weight: 700; color: var(--accent); }
-  .tg-title { font-family: var(--font-heading); font-size: 23px; font-weight: 700; line-height: 1.35; margin: 4px 0 6px; }
-  .tg-desc { font-size: 15px; line-height: 1.65; color: rgba(255, 255, 255, 0.86); }
-  .tg-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 5px; font-size: 14.5px; line-height: 1.55; }
-  .tg-list li { padding-left: 20px; position: relative; }
-  .tg-list li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
-  .tg form { display: grid; gap: 10px; }
+  /* A paper bill lying on the brand yellow. The bill hangs over the top edge on purpose. */
+  .tg { position: relative; display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 34px; align-items: start; margin: 40px 0 48px; padding: 30px 32px 28px 28px; background: var(--accent); color: var(--ink); }
+  .tg-bill { margin: -52px 0 -4px; transform: rotate(-2.5deg); filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35)) drop-shadow(0 8px 14px rgba(40, 25, 0, 0.3)); }
+  .tg-title span { display: inline-block; }
+  .tg-paper { --z: 8px; padding: 20px 18px 24px; background: #fffdf8;
+    -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--z)) 100%; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--z)) 100%; }
+  .tg-bill-head { font-family: var(--font-heading); font-size: 15px; font-weight: 700; line-height: 1.4; text-align: center; padding-bottom: 10px; border-bottom: 1.5px dashed var(--ink); }
+  .tg-bill dl { margin: 8px 0 0; }
+  .tg-bill dl > div { display: flex; justify-content: space-between; align-items: baseline; padding: 3px 0; font-size: 14.5px; line-height: 1.6; }
+  .tg-bill dd { margin: 0; font-family: var(--font-heading); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .tg-bill .tg-total { margin-top: 8px; padding-top: 6px; border-top: 1.5px dashed var(--ink); font-weight: 700; }
+  .tg-bill .tg-total dd { font-size: 40px; font-weight: 700; line-height: 1; }
+  .tg-title { font-family: var(--font-heading); font-size: 27px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+  .tg-desc { font-size: 15px; line-height: 1.65; margin: 6px 0 14px; }
   .tg form[hidden], .tg-dl[hidden] { display: none; }
-  .tg-stage { border: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .tg-stage legend { font-size: 14px; font-weight: 600; margin-bottom: 6px; padding: 0; }
-  .tg-stage label { display: block; cursor: pointer; }
-  .tg-stage input { position: absolute; opacity: 0; }
-  .tg-stage span { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 6px; text-align: center; font-size: 14px; font-weight: 600; line-height: 1.3; border: 1.5px solid rgba(255, 255, 255, 0.4); border-radius: 8px; }
-  .tg-stage input:checked + span { border-color: var(--accent); color: var(--accent); }
-  .tg-email { width: 100%; min-height: 46px; padding: 0 14px; border: none; border-radius: 8px; font: inherit; font-size: 16px; color: var(--ink); background: #fff; }
+  .tg-stage { border: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 0 22px; }
+  .tg-stage label, .tg-news { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .tg-stage input, .tg-news input { width: 18px; height: 18px; margin: 0; accent-color: var(--ink); flex: none; }
+  .tg-row { display: flex; border: 2px solid var(--ink); background: #fff; }
+  .tg-email { flex: 1; min-width: 0; min-height: 48px; padding: 0 14px; border: none; background: transparent; font: inherit; font-size: 16px; color: var(--ink); }
+  .tg button, .tg-dl { flex: none; min-height: 48px; padding: 0 22px; border: none; background: var(--ink); color: #fff; font-family: var(--font-heading); font-size: 16px; font-weight: 700; cursor: pointer; }
+  .tg button:hover, .tg-dl:hover { color: var(--accent); }
+  .tg button:disabled { opacity: 0.75; }
+  .tg-dl { display: inline-flex; align-items: center; text-decoration: none; margin: 4px 0 10px; }
   .tg-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-  .tg-news { display: flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; min-height: 28px; }
-  .tg-news input { width: 18px; height: 18px; accent-color: var(--accent); flex: none; }
-  .tg button, .tg-dl { display: flex; align-items: center; justify-content: center; min-height: 48px; border: none; border-radius: 8px; background: var(--accent); color: var(--on-accent); font-family: var(--font-sans); font-size: 16px; font-weight: 700; text-decoration: none; cursor: pointer; }
-  .tg button:disabled { opacity: 0.7; }
-  .tg-fine { font-size: 12.5px; line-height: 1.5; color: rgba(255, 255, 255, 0.72); }
-  .tg-fine a { color: #fff; text-decoration: underline; border: none; }
-  .tg-msg { font-size: 14.5px; font-weight: 600; line-height: 1.5; margin: 8px 0; }
+  .tg-news { font-weight: 400; font-size: 14.5px; margin-top: 6px; }
+  .tg-fine { font-size: 12.5px; line-height: 1.55; margin-top: 4px; }
+  .tg-fine a { color: inherit; text-decoration: underline; border: none; }
+  .tg-msg { font-size: 15px; font-weight: 700; line-height: 1.5; margin: 6px 0; }
   .tg-msg:empty { display: none; }
-  .tg-msg[data-state='err'] { color: #ff9b8a; }
-  .tg :focus-visible, .tg-stage input:focus-visible + span { outline: 3px solid #fff; outline-offset: 2px; }
-  @media (max-width: 640px) { .tg { grid-template-columns: minmax(0, 1fr); padding: 18px; } .tg-title { font-size: 20px; } }
+  .tg-msg[data-state='err'] { color: #8f1500; }
+  .tg :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .tg-email:focus-visible { outline-offset: -5px; outline-width: 2px; }
+  @media (max-width: 640px) {
+    .tg { grid-template-columns: minmax(0, 1fr); gap: 18px; margin: 56px -20px 40px; padding: 24px 20px; }
+    .tg-bill { width: 220px; margin: -56px auto 0; }
+    .tg-title { font-size: 24px; }
+    .tg button { padding: 0 18px; }
+  }
 </style>

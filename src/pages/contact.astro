@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
+import { INSTAGRAM_URL, LINE_URL } from '../data/brand';
 
 const crumbs = [
   { name: 'หน้าแรก', href: '/' },
@@ -42,6 +43,8 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
         <span>ตามเราได้ที่</span>
         <a href={YOUTUBE} target="_blank" rel="noopener noreferrer">YouTube ↗</a>
         <a href={FACEBOOK} target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href={LINE_URL} target="_blank" rel="noopener noreferrer">LINE ↗</a>
       </div>
     </div>
   </section>
@@ -57,6 +60,6 @@ const FACEBOOK = 'https://www.facebook.com/torpenguin';
   .c-value { font-family: var(--font-sans); font-size: 20px; font-weight: 700; color: var(--ink); text-decoration: none; border-bottom: none; }
   .c-value:hover { color: var(--accent-ink); }
   .c-note { font-size: 15px; line-height: 1.7; color: var(--ink-soft); margin-top: 6px; }
-  .social-row { display: flex; align-items: center; gap: 16px; margin-top: 32px; font-size: 15px; color: var(--ink-soft); }
+  .social-row { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 32px; font-size: 15px; color: var(--ink-soft); }
   .social-row a { font-weight: 600; color: var(--accent-ink); text-decoration: none; border-bottom: none; }
 </style>
