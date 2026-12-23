@@ -1,5 +1,5 @@
-// รหัสเข้าใช้งานที่ใช้ในชุดทดสอบ — ตรงกับค่าตั้งต้นใน lib/accesscode.js
-// (ถ้าไม่ตั้ง ACCESS_CODE ไว้ใน environment ระบบจะใช้ค่านี้)
+// รหัสเข้าใช้งานที่ใช้ในชุดทดสอบ ค่าตั้งต้นของระบบคือปิดประตู จึงต้องเปิด
+// เซิร์ฟเวอร์ทดสอบด้วย `wrangler pages dev --binding ACCESS_CODE=CPRESTECH2026`
 export const ACCESS_CODE = process.env.ACCESS_CODE || 'CPRESTECH2026';
 
 // ชุดทดสอบเกือบทั้งหมดสนใจเรื่องอื่น ไม่ได้สนใจประตูรหัส จึงหยอดรหัสที่ถูกต้อง
