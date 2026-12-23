@@ -91,6 +91,13 @@ for (const f of files) {
 }
 
 // serve (serve-handler) config. `trailingSlash:false` keeps canonical URLs tidy.
-const config = { trailingSlash: false, redirects };
+// Cloudflare sits in front and keeps pages: 5 minutes, so a new article shows quickly. Built assets never change; images keep a day.
+const cache = (source, value) => ({ source, headers: [{ key: 'Cache-Control', value }] });
+const headers = [
+  cache('**', 'public, max-age=0, s-maxage=300, must-revalidate'),
+  cache('**/*.@(jpg|jpeg|png|webp|gif|svg|ico)', 'public, max-age=86400, s-maxage=604800'),
+  cache('_astro/**', 'public, max-age=31536000, immutable'),
+];
+const config = { trailingSlash: false, redirects, headers };
 await writeFile('public/serve.json', JSON.stringify(config, null, 0) + '\n');
 console.log(`Wrote public/serve.json with ${redirects.length} 301s (skipped ${skipped}).`);
