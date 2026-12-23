@@ -107,7 +107,17 @@ export function excerptOf(entry: PostEntry): string {
       ),
     )
     .find((t) => t.length >= 40);
-  const source = paragraphs[0] ?? mdParagraph ?? plainText(body);
+  // Many posts open by repeating the headline: skip that, and join short paragraphs
+  // until there is enough to describe the article.
+  const norm = (t: string) => t.replace(/[^\p{L}\p{M}\p{N}]+/gu, '');
+  const title = norm(entry.data.title);
+  let lead = '';
+  for (const p of paragraphs) {
+    if (norm(p) === title) continue;
+    lead = lead ? `${lead} ${p}` : p;
+    if (lead.length >= 100) break;
+  }
+  const source = (lead || paragraphs[0]) ?? mdParagraph ?? plainText(body);
   return source ? trimToLength(source) : stored;
 }
 

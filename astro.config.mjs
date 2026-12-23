@@ -4,18 +4,21 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import rehypeRaw from 'rehype-raw';
 import rehypeNormalizeHeadings from './src/lib/rehype-normalize-headings.mjs';
-import { readdirSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 
-// Category pages with no posts are noindex, so keep them out of the sitemap too.
-const CATEGORY_SLUGS = ['start-business', 'operations', 'cost-profit', 'marketing', 'mindset', 'case-studies', 'news', 'events', 'supplier-guides'];
-const usedCategories = new Set(
-  readdirSync('./src/content/post')
-    .filter((f) => f.endsWith('.md') || f.endsWith('.mdx'))
-    .map((f) => readFileSync(`./src/content/post/${f}`, 'utf8'))
-    .filter((src) => !/^draft:\s*true/m.test(src))
-    .map((src) => src.match(/^category:\s*["']?([\w-]+)/m)?.[1]),
-);
-const emptyCategories = CATEGORY_SLUGS.filter((c) => !usedCategories.has(c));
+// The sitemap is written after the pages are built, so it reads each page's own HTML:
+// noindex pages (thin tags, search, empty categories) stay out, and articles get the
+// date they were last changed.
+const headOf = (pageUrl) => {
+  const path = decodeURIComponent(new URL(pageUrl).pathname).replace(/^\/+|\/+$/g, '');
+  const html = readFileSync(join('dist', path, 'index.html'), 'utf8');
+  return html.slice(0, html.indexOf('</head>'));
+};
+const isNoindex = (head) => /<meta name="robots" content="noindex/.test(head);
+const lastChanged = (head) =>
+  (head.match(/property="article:modified_time" content="([^"]+)"/) ??
+    head.match(/property="article:published_time" content="([^"]+)"/))?.[1];
 
 // https://astro.build/config
 export default defineConfig({
@@ -43,14 +46,10 @@ export default defineConfig({
       serialize: (item) => {
         const url = new URL(item.url);
         if (url.pathname !== '/') url.pathname = url.pathname.replace(/\/+$/, '');
-        return { ...item, url: url.href };
+        const lastmod = lastChanged(headOf(item.url));
+        return { ...item, url: url.href, ...(lastmod ? { lastmod } : {}) };
       },
-      filter: (page) => {
-        const path = new URL(page).pathname;
-        if (emptyCategories.some((c) => path === `/${c}/`)) return false;
-        // Newsletter page is noindex until an email service is configured.
-        return true;
-      },
+      filter: (page) => !isNoindex(headOf(page)),
     }),
   ],
 });
