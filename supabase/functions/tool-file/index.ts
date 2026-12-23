@@ -25,7 +25,7 @@ const mail = (title: string, link: string) => `<!doctype html><html lang="th"><b
 Deno.serve(async (req) => {
   const origin = req.headers.get('origin') ?? '';
   const allowed = ORIGINS.includes(origin);
-  const headers = { 'content-type': 'application/json', vary: 'Origin', ...(allowed ? { 'access-control-allow-origin': origin, 'access-control-allow-headers': 'apikey, content-type', 'access-control-allow-methods': 'POST' } : {}) };
+  const headers = { 'content-type': 'application/json', vary: 'Origin', ...(allowed ? { 'access-control-allow-origin': origin, 'access-control-allow-headers': 'apikey, content-type, prefer', 'access-control-allow-methods': 'POST' } : {}) };
   const reply = (b: unknown, status = 200) => new Response(JSON.stringify(b), { status, headers });
   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers });
   if (req.method !== 'POST' || !allowed) return reply({ error: 'forbidden' }, 403);
