@@ -3,6 +3,18 @@ title: "จะเปิดร้านอาหาร รู้รึยัง? 
 category: start-business
 tags: ["เปิดร้านอาหาร"]
 excerpt: "จะเปิดร้านอาหาร รู้รึยัง? ร้าน"
+metaTitle: "ร้านอาหารมีกี่ประเภท เทียบ 8 แบบพร้อมระดับเงินลงทุน"
+metaDescription: "ร้านอาหารแบ่งได้ 8 ประเภท Fast Food, Fast Casual, Casual Dining, Fine Dining, Food Truck, Catering, Cafe และ Delivery เทียบบริการ เมนู และเงินลงทุน"
+keyPoints:
+  - "มี 8 ประเภท: Fast Food, Fast Casual, Casual Dining, Fine Dining, Food Truck, Catering, Cafe & Bistro และ Food Delivery"
+  - "เงินลงทุนต่ำ: Food Truck และ Food Delivery"
+  - "เงินลงทุนต่ำถึงกลาง: Cafe & Bistro ส่วน Fine Dining ลงทุนสูงมาก"
+  - "เลือกจากทุน เวลา และทรัพยากรที่มี ก่อนเลือกจากความชอบ"
+faq:
+  - q: "Fast Food กับ Fast Casual ต่างกันยังไง"
+    a: "Fast Food เน้นเร็ว ราคาไม่สูง และบริการตัวเอง ส่วน Fast Casual ยังเร็วแต่บรรยากาศกับวัตถุดิบดีกว่า และมีพนักงานเสิร์ฟถึงโต๊ะ"
+  - q: "งบน้อยควรเปิดร้านแบบไหน"
+    a: "Food Truck หรือ Food Delivery ใช้เงินลงทุนต่ำกว่าแบบอื่น แต่รถขายอาหารรายได้ไม่สม่ำเสมอและขายไม่ได้ทุกวัน"
 author: torpenguin
 publishedAt: 2026-01-29T10:00:31
 updatedAt: 2026-01-27T17:44:46
