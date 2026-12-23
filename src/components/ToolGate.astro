@@ -4,11 +4,11 @@
 // records the tool, the visitor's stage and whether they also asked for the newsletter:
 //   tool:<id>|own or plan|news or no-news|<page>
 import { NEWSLETTER } from '../data/brand';
-interface Props { resource: { title: string; description?: string; url: string; label?: string; gate?: string; ask?: string; bill?: { head: string; rows: [string, string][]; total: string } } }
-const { resource: r } = Astro.props;
+interface Props { resource: { title: string; description?: string; url: string; label?: string; gate?: string; ask?: string; bill?: { head: string; rows: [string, string][]; total: string } }; variant?: 'article' | 'home' }
+const { resource: r, variant = 'article' } = Astro.props;
 ---
 
-<aside class="tg" aria-label={r.title}>
+<aside class:list={["tg", variant === "home" && "tg--home"]} aria-label={r.title}>
   {r.bill && (
     <div class="tg-bill"><div class="tg-paper">
       <div class="tg-bill-head">{r.bill.head}</div>
@@ -19,8 +19,11 @@ const { resource: r } = Astro.props;
     </div></div>
   )}
   <div class="tg-side">
+    <div>
     <div class="tg-title">{(r.ask ?? r.title).split(' ').map((w) => <><span>{w}</span>{' '}</>)}</div>
     {r.description && <p class="tg-desc">{r.description}</p>}
+    </div>
+    <div>
     <form data-tool-gate data-endpoint={NEWSLETTER.endpoint} data-key={NEWSLETTER.publishableKey} data-tool={r.gate} novalidate>
       <fieldset class="tg-stage">
         <legend class="tg-hp">ตอนนี้อยู่ช่วงไหน</legend>
@@ -37,6 +40,7 @@ const { resource: r } = Astro.props;
     <p class="tg-msg" role="status" aria-live="polite"></p>
     <a class="tg-dl" href={r.url} download hidden>ดาวน์โหลด Excel ↓</a>
     <p class="tg-fine">{r.title} แจกฟรี เราใช้อีเมลแจ้งเมื่อไฟล์มีเวอร์ชันใหม่ <a href="/privacy">อ่านนโยบาย</a></p>
+    </div>
   </div>
 </aside>
 
@@ -109,10 +113,33 @@ const { resource: r } = Astro.props;
   .tg-msg[data-state='err'] { color: #8f1500; }
   .tg :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
   .tg-email:focus-visible { outline-offset: -5px; outline-width: 2px; }
+  /* Homepage band: bill, pitch and form side by side, everything inside the band. */
+  .tg--home { grid-template-columns: 208px minmax(0, 1fr); gap: 32px; align-items: center; margin: 0; padding: 18px 28px; border-radius: 14px; }
+  .tg--home .tg-bill { margin: 0; }
+  .tg--home .tg-paper { padding: 14px 16px 18px; }
+  .tg--home .tg-bill-head { font-size: 14px; padding-bottom: 7px; }
+  .tg--home .tg-bill dl { margin-top: 5px; }
+  .tg--home .tg-bill dl > div { padding: 1px 0; font-size: 13px; }
+  .tg--home .tg-bill .tg-total { margin-top: 5px; padding-top: 5px; }
+  .tg--home .tg-bill .tg-total dd { font-size: 28px; }
+  .tg--home .tg-side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+  .tg--home .tg-title { font-size: 26px; }
+  .tg--home .tg-desc { margin-bottom: 0; }
+  .tg--home .tg-row { border-radius: 999px; overflow: hidden; }
+  .tg--home .tg-email { padding-left: 18px; }
+  .tg--home .tg-email:focus-visible { outline: none; }
+  .tg--home .tg-row:focus-within { box-shadow: 0 0 0 3px #fff; }
+  .tg--home .tg-dl { border-radius: 999px; }
+  @media (max-width: 900px) {
+    .tg--home .tg-side { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  }
   @media (max-width: 640px) {
     .tg { grid-template-columns: minmax(0, 1fr); gap: 18px; margin: 56px -20px 40px; padding: 24px 20px; }
     .tg-bill { width: 220px; margin: -56px auto 0; }
     .tg-title { font-size: 24px; }
     .tg button { padding: 0 18px; }
+    .tg--home { grid-template-columns: minmax(0, 1fr); gap: 16px; margin: 0; padding: 20px; }
+    .tg--home .tg-bill { display: none; }
+    .tg--home .tg-title { font-size: 23px; }
   }
 </style>
