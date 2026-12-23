@@ -24,10 +24,10 @@ export const platforms = [
   {
     stage: 'มีร้านแล้ว',
     name: 'Restaurant Health Check',
-    description: 'บันทึกรายรับและต้นทุนของร้าน แล้วดูว่าสุขภาพธุรกิจเป็นยังไงเมื่อเทียบกับเกณฑ์',
-    status: 'ต้องสมัครสมาชิกก่อนใช้',
+    description: 'ตอบ 10 ข้อใน 5 นาที รู้ว่าร้านแข็งหรืออ่อนด้านไหน ทั้งผู้นำ การเงิน แบรนด์ ระบบ และการขยาย',
+    status: 'สนับสนุนโดย CP ต้องมีรหัสเชิญ',
     cta: 'เช็กสุขภาพร้าน',
-    url: 'https://restaurant-health-check-production.up.railway.app/',
+    url: 'https://www.restauranthealthcheck.com/',
   },
 ];
 
