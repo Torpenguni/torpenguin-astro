@@ -39,7 +39,7 @@ const { resource: r, variant = 'article' } = Astro.props;
     </form>
     <p class="tg-msg" role="status" aria-live="polite"></p>
     <a class="tg-dl" href={r.url} download hidden>ดาวน์โหลด Excel ↓</a>
-    <p class="tg-fine">{r.title} แจกฟรี เราใช้อีเมลแจ้งเมื่อไฟล์มีเวอร์ชันใหม่ <a href="/privacy">อ่านนโยบาย</a></p>
+    {variant !== 'home' && <p class="tg-fine">{r.title} แจกฟรี เราใช้อีเมลแจ้งเมื่อไฟล์มีเวอร์ชันใหม่ <a href="/privacy">อ่านนโยบาย</a></p>}
     </div>
   </div>
 </aside>

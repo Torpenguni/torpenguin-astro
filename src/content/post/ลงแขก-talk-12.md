@@ -32,7 +32,7 @@ Map : https://maps.app.goo.gl/eeNMvYghgGySWZVf6</p>
 
 <p>** เนื่องจากสถานที่จัดงาน &#8220;ลงแขก Talk&#8221; มีพื้นที่ค่อนข้างจำกัด จึงขออนุญาตตัดสิทธิ์ซัพพลายเออร์และผู้ให้บริการทุกประเภทที่เกี่ยวข้องกับร้านอาหาร ขออภัยในความไม่สะดวกมา ณ ที่นี้ด้วยครับ</p>
 
-<p><img loading="lazy" decoding="async" src="/imported/img-7f5dd372dbcb4cf1.jpg" alt="ลงแขก Talk 12" width="960" height="960" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-7f5dd372dbcb4cf1.jpg 960w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2025/03/486617975_1207282977424001_8647243616084999583_n-681x681.jpg 681w" sizes="(max-width: 960px) 100vw, 960px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-7f5dd372dbcb4cf1.jpg" alt="ลงแขก Talk 12" width="960" height="960" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

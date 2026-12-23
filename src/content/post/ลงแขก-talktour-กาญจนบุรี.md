@@ -16,7 +16,7 @@ image: "/imported/img-5ce3de0bc91dc46e.jpg"
 <p><span>สัมมนานี้ลงทะเบียนฟรีไม่มีค่าใช้จ่าย <strong>(รับเพียง 70 ที่นั่งเท่านั้น) </strong></span></p>
 <p>ลงทะเบียนเลยที่ <a href="https://bit.ly/4ceXLBZ" target="_blank" rel="noopener">https://bit.ly/4ceXLBZ</a></p>
 
-<p><img loading="lazy" decoding="async" src="/imported/img-6fa16f0402395dc6.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-6fa16f0402395dc6.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-03-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-03-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-03-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-03-1536x1536.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-03-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-03-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-03-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-03.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-6fa16f0402395dc6.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 <p>มาร่วมกันเปลี่ยนคู่แข่งให้เป็นเครือข่ายกับสัมมนาที่ช่วยเพิ่มศักยภาพการทำร้านอาหาร โดยวิทยากรในวงการธุรกิจร้านอาหารชั้นนำของประเทศ ไม่ว่าจะเป็น</p>
 <ul>
 <li><strong>ต่อเพนกวิน &#8211; ธนพงศ์ วงศ์ชินศรี</strong> เจ้าของเพจ Torpenguin</li>
@@ -26,7 +26,7 @@ image: "/imported/img-5ce3de0bc91dc46e.jpg"
 เจ้าของเพจ ขายดีไปด้วยกัน เพจที่ให้ความรู้ด้านการจัดการธุรกิจร้านอาหารที่มีผู้ติดตามกว่า 350,000 คน</li>
 </ul>
 
-<p><img loading="lazy" decoding="async" src="/imported/img-ba23c31b4f6dcf7b.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-ba23c31b4f6dcf7b.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-06-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-06-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-06-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-06-1536x1536.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-06-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-06-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-06-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/06/Ontour_-06.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-ba23c31b4f6dcf7b.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 
 <p><strong>กาญจนบุรี</strong></p>
 <p><strong>ร้าน The Zeit River Kwai<br />

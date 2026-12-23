@@ -18,7 +18,7 @@ image: "/imported/img-3e9239cf955ba18b.jpg"
 <div>
 
 <p>มาร่วมกันเปลี่ยนคู่แข่งให้เป็นเครือข่ายกับสัมมนาที่ช่วยเพิ่มศักยภาพการทำร้านอาหาร โดยวิทยากรในวงการธุรกิจร้านอาหารชั้นนำของประเทศ ไม่ว่าจะเป็น</p>
-<p><img loading="lazy" decoding="async" src="/imported/img-fe36f9cbfd298c59.jpg" alt="ลงแขก Talk&amp;Tour นครปฐม" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-fe36f9cbfd298c59.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-07-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-07-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-07-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-07-1536x1536.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-07-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-07-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-07-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-07.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-fe36f9cbfd298c59.jpg" alt="ลงแขก Talk&amp;Tour นครปฐม" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 
 <div>
 <ul>
@@ -28,7 +28,7 @@ image: "/imported/img-3e9239cf955ba18b.jpg"
 </ul>
 </div>
 <div>
-<p><img loading="lazy" decoding="async" src="/imported/img-08c3f4aa1847602d.jpg" alt="ลงแขก Talk&amp;Tour นครปฐม" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-08c3f4aa1847602d.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-08-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-08-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-08-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-08-1536x1536.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-08-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-08-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-08-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-08.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-08c3f4aa1847602d.jpg" alt="ลงแขก Talk&amp;Tour นครปฐม" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 <div>
 
 <p><em><strong>ลงแขก Talk&amp;Tour นครปฐม</strong></em></p>
