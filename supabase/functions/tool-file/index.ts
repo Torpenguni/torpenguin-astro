@@ -4,7 +4,7 @@
 // Open to the public, so it only ever sends this fixed message, and it is rate limited.
 import { createClient } from 'npm:@supabase/supabase-js@2.47.10';
 
-const FROM = Deno.env.get('MAIL_FROM') ?? 'Torpenguin <hello@mail.torpenguin.com>';
+const FROM = Deno.env.get('MAIL_FROM') ?? 'Torpenguin <info@torpenguin.com>';
 const ORIGINS = ['https://torpenguin-astro-production.up.railway.app', 'https://torpenguin.com', 'https://www.torpenguin.com'];
 const TOOLS: Record<string, { title: string; path: string }> = {
   'cost-structure': { title: 'ไฟล์คำนวณต้นทุนร้านอาหาร', path: '/downloads/restaurant-cost-structure-template.xlsx' },
