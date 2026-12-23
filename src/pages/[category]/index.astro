@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CategoryListing from '../../components/CategoryListing.astro';
 import { categories, PAGE_SIZE } from '../../data/categories';
-import { getPostsByCategory } from '../../lib/content';
+import { getPostsByCategory, getSupplierStories } from '../../lib/content';
 
 export function getStaticPaths() {
   return categories.map((c) => ({ params: { category: c.slug }, props: { category: c } }));
@@ -10,6 +10,7 @@ export function getStaticPaths() {
 
 const { category } = Astro.props;
 const all = await getPostsByCategory(category.slug);
+const stories = category.slug === 'supplier-guides' ? await getSupplierStories() : [];
 const totalPages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
 const posts = all.slice(0, PAGE_SIZE);
 
@@ -23,7 +24,7 @@ const crumbs = [
   title={`${category.label} | Torpenguin`}
   description={category.description}
   breadcrumbs={crumbs}
-  noindex={all.length === 0}
+  noindex={all.length + stories.length === 0}
 >
   <CategoryListing category={category} posts={posts} currentPage={1} totalPages={totalPages} />
 </BaseLayout>

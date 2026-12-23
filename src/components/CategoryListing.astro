@@ -4,7 +4,7 @@ import PostGrid from './PostGrid.astro';
 import PostList from './PostList.astro';
 import Pagination from './Pagination.astro';
 import { operationsTopics } from '../data/howto';
-import { subTopicCount, type PostMeta } from '../lib/content';
+import { subTopicCount, getSupplierStories, type PostMeta } from '../lib/content';
 import type { Category } from '../data/categories';
 
 interface Props {
@@ -25,6 +25,10 @@ const subNav =
 const CARDS = 6;
 const cards = currentPage === 1 ? posts.slice(0, CARDS) : [];
 const rest = currentPage === 1 ? posts.slice(CARDS) : posts;
+
+// Supplier page: buying guides (ours) and supplier stories (sponsored) are kept in two separate parts.
+const isSupplier = category.slug === 'supplier-guides' && currentPage === 1;
+const stories = isSupplier ? await getSupplierStories() : [];
 
 const crumbs = [
   { name: 'หน้าแรก', href: '/' },
@@ -56,13 +60,29 @@ const crumbs = [
 <section class="pillar-body">
   <div class="container">
     {currentPage > 1 && <p class="pillar-page-note">หน้า {currentPage} จาก {totalPages}</p>}
-    {posts.length === 0 ? (
+    {posts.length === 0 && stories.length > 0 ? null : posts.length === 0 ? (
       <p class="pillar-empty">หมวดนี้กำลังจะมีเรื่องเร็วๆนี้ ระหว่างนี้ตามอ่านหมวดอื่นของพวกเราไปก่อนได้</p>
     ) : (
       <>
+        {isSupplier && (
+          <div class="part-head">
+            <h2>คู่มือเลือกซื้อ</h2>
+            <p>จะซื้อของชิ้นนี้ต้องดูอะไรบ้าง ทีมเราเขียนเอง แบรนด์ซื้อตำแหน่งไม่ได้</p>
+          </div>
+        )}
         {cards.length > 0 && <PostGrid posts={cards} cols={3} />}
         {rest.length > 0 && <div class={cards.length ? 'pillar-list' : ''}><PostList posts={rest} /></div>}
       </>
+    )}
+    {stories.length > 0 && (
+      <div class:list={["part", { "part--first": posts.length === 0 }]} id="suppliers">
+        <div class="part-head">
+          <h2>รู้จักซัพพลายเออร์</h2>
+          <p>ใครขายอะไร เขาทำยังไง จากที่เราไปดูและคุยมา เรื่องที่มีแบรนด์สนับสนุนติดป้าย “สปอนเซอร์” ไว้ทุกเรื่อง</p>
+        </div>
+        <PostGrid posts={stories} cols={4} />
+        <p class="part-foot">ขายของให้ร้านอาหารอยู่ อยากให้เราไปดู <a href="/partner">คุยกับเรา →</a></p>
+      </div>
     )}
     <Pagination base={`/${category.slug}`} current={currentPage} total={totalPages} />
   </div>
@@ -89,6 +109,13 @@ const crumbs = [
   .pillar-body { padding: 20px 0 48px; }
   .pillar-page-note { font-family: var(--font-mono); font-size: 12px; color: var(--ink-faint); margin-bottom: 20px; }
   .pillar-list { margin-top: 32px; }
+  .part { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+  .part--first { margin-top: 12px; padding-top: 0; border-top: none; }
+  .part-head { margin-bottom: 22px; }
+  .part-head h2 { font-family: var(--font-heading); font-size: clamp(24px, 3.4vw, 30px); font-weight: 700; line-height: 1.35; color: var(--ink); margin: 0 0 4px; }
+  .part-head p { font-size: 16px; line-height: 1.6; color: var(--ink-soft); margin: 0; }
+  .part-foot { margin-top: 28px; font-size: 16px; color: var(--ink-soft); }
+  .part-foot a { font-weight: 700; color: var(--accent-ink); }
   .pillar-empty { font-size: 17px; color: var(--ink-soft); padding: 24px 0; }
 
   .subnav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }

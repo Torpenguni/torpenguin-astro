@@ -17,7 +17,7 @@ const date = (d: Date) => d.toLocaleDateString('th-TH', { day: 'numeric', month:
           ? <img class="prow-img" src={p.image} alt={p.title} loading="lazy" width="132" height="92" />
           : <span class="prow-img prow-img--fill"></span>}
         <span class="prow-body">
-          {p.isSponsored && <span class="prow-sp">ได้รับการสนับสนุน</span>}
+          {p.isSponsored && <span class="prow-sp">สปอนเซอร์</span>}
           <span class="prow-title">{p.title}</span>
           <span class="prow-dek">{p.excerpt}</span>
           <span class="prow-meta">{date(p.publishedAt)} · อ่าน {p.readingTime} นาที</span>
