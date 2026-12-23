@@ -21,7 +21,6 @@ const dateLabel = new Date(post.publishedAt).toLocaleDateString('th-TH', {
     {post.image
       ? <img class="card-cover-img" src={post.image} alt={post.title} loading="lazy" />
       : <span class="card-cover-fill"></span>}
-    {post.isSponsored && <span class="card-sponsor">สปอนเซอร์{post.sponsorName ? ` · ${post.sponsorName}` : ''}</span>}
   </a>
   <div class="card-body">
     <a href={`/${post.category}`} class="card-cat">{cat?.menuLabel ?? post.category}</a>
@@ -61,19 +60,6 @@ const dateLabel = new Date(post.publishedAt).toLocaleDateString('th-TH', {
     transition: transform 0.25s ease;
   }
   .card:hover .card-cover-img { transform: scale(1.03); }
-  .card-sponsor {
-    position: absolute;
-    top: 10px;
-    left: 10px;
-    font-family: var(--font-sans);
-    font-size: 12px;
-    font-weight: 700;
-    line-height: 1.4;
-    background: var(--ink);
-    color: #fff;
-    padding: 4px 8px;
-    border-radius: 4px;
-  }
   .card-cat {
     font-family: var(--font-sans);
     font-size: 12px;
