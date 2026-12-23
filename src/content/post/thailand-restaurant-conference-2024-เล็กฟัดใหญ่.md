@@ -13,11 +13,11 @@ image: "/imported/img-dfb307442b3e2631.jpg"
 
 <p>✨ รอบ <strong>‘Early Bird’</strong> ✨<br />
 ราคา 1,500 บาท จากราคาเต็ม 1,900 (จำกัด 900 ใบ เท่านั้น!)</p>
-<p><img loading="lazy" decoding="async" src="/imported/img-3bcc7db1b4e30223.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="800" height="500" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-3bcc7db1b4e30223.jpg 800w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass4-300x188.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass4-768x480.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass4-672x420.jpg 672w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass4-640x400.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass4-681x426.jpg 681w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-3bcc7db1b4e30223.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="800" height="500" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 
 <p><strong><em>’ถอดสูตรวิธีสู้ยิบตาแบบคนตัวเล็ก เรียนรู้กลยุทธ์แบบคนตัวใหญ่’</em></strong></p>
 <p>ชวนชาว SME มาเตรียมความรู้ และ Strategy ให้พร้อม ก่อนใส่นวมขึ้นชกบนสังเวียนจริง ที่เดือดยิ่งกว่าน้ำมันในกระทะ ลุยต่อช่วงครึ่งปีหลัง กับงานสัมมนาครั้งยิ่งใหญ่แห่งปี ที่จัดขึ้นเพื่อคนใน ‘ธุรกิจร้านอาหาร’ โดยเฉพาะ เจอกันตัวเป็น ๆ กับครั้งแรกในรูปแบบออฟไลน์!</p>
-<p><em><strong><img loading="lazy" decoding="async" src="/imported/img-ba9fdb9475a2b507.jpg" alt="Thailand Restaurant Conference 2024 เล็กฟัดใหญ่" width="800" height="500" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-ba9fdb9475a2b507.jpg 800w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass-300x188.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass-768x480.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass-672x420.jpg 672w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass-640x400.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass-681x426.jpg 681w" sizes="(max-width: 800px) 100vw, 800px" /></strong></em></p>
+<p><em><strong><img loading="lazy" decoding="async" src="/imported/img-ba9fdb9475a2b507.jpg" alt="Thailand Restaurant Conference 2024 เล็กฟัดใหญ่" width="800" height="500" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></strong></em></p>
 
 <p><em><strong>ซัดกันมันส์หยอดกับเนื้อหาและความรู้แบบจัดเต็ม</strong></em></p>
 <p>กับ Speaker มากกว่า 20 ชีวิต ทั้งคนตัวใหญ่และคนตัวเล็กในวงการธุรกิจร้านอาหาร ตลอด 2 วันเต็ม! อาทิเช่น</p>
@@ -65,11 +65,11 @@ CEO – <strong>QGEN Consultant</strong></li>
 <strong>Line Certified Thailand</strong></li>
 </ul>
 
-<p><img loading="lazy" decoding="async" src="/imported/img-fda41e7e8617497c.jpg" alt="Thailand Restaurant Conference 2024 เล็กฟัดใหญ่" width="800" height="500" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-fda41e7e8617497c.jpg 800w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-300x188.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-768x480.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-672x420.jpg 672w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-640x400.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass2-681x426.jpg 681w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-fda41e7e8617497c.jpg" alt="Thailand Restaurant Conference 2024 เล็กฟัดใหญ่" width="800" height="500" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 
 <p>พบกับบูธแสดงสินค้าเพื่อผู้ประกอบการธุรกิจร้านอาหารมากกว่า 70 บูธ โปรโมชั่นพิเศษมากมายเฉพาะงาน Thailand Restaurant Conference 2024 เล็กฟัดใหญ่ นี้เท่านั้น</p>
 
-<p><img loading="lazy" decoding="async" src="/imported/img-fcedf2e25453a0fe.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="800" height="500" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-fcedf2e25453a0fe.jpg 800w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass3-300x188.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass3-768x480.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass3-672x420.jpg 672w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass3-640x400.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/04/AW_Eventpass3-681x426.jpg 681w" sizes="(max-width: 800px) 100vw, 800px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-fcedf2e25453a0fe.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="800" height="500" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 
 <p><em><strong>ปักวันเอาไว้เลย</strong></em><br />
  วันที่ 15-16 มิถุนายน 2567<br />

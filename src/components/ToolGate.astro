@@ -1,9 +1,11 @@
 ---
 // Free tool in exchange for an email (Toast "On the Line"-style). The file opens on the page
-// right after the form is sent. Emails go to the same insert-only table as the newsletter; `source`
-// records the tool, the visitor's stage and whether they also asked for the newsletter:
-//   tool:<id>|own or plan|news or no-news|<page>
+// right after the form is sent. Requests go to the insert-only table site_leads (kind "tool",
+// role own/plan, location = province). Everyone who asks for a file also joins the newsletter
+// list; the line beside the button says so before they press it.
 import { NEWSLETTER } from '../data/brand';
+import { provinces } from '../data/provinces';
+const LEADS = NEWSLETTER.endpoint.replace(/[^/]+$/, 'site_leads');
 interface Props { resource: { title: string; description?: string; url: string; label?: string; gate?: string; ask?: string; bill?: { head: string; rows: [string, string][]; total: string } }; variant?: 'article' | 'home' }
 const { resource: r, variant = 'article' } = Astro.props;
 ---
@@ -24,22 +26,30 @@ const { resource: r, variant = 'article' } = Astro.props;
     {r.description && <p class="tg-desc">{r.description}</p>}
     </div>
     <div>
-    <form data-tool-gate data-endpoint={NEWSLETTER.endpoint} data-key={NEWSLETTER.publishableKey} data-tool={r.gate} novalidate>
+    <form data-tool-gate data-leads={LEADS} data-newsletter={NEWSLETTER.endpoint} data-key={NEWSLETTER.publishableKey} data-tool={r.gate} novalidate>
       <fieldset class="tg-stage">
         <legend class="tg-hp">ตอนนี้อยู่ช่วงไหน</legend>
         <label><input type="radio" name="stage" value="own" checked /> มีร้านแล้ว</label>
         <label><input type="radio" name="stage" value="plan" /> กำลังจะเปิดร้าน</label>
       </fieldset>
-      <div class="tg-row">
-        <input class="tg-email" type="email" name="email" placeholder="อีเมล" aria-label="อีเมล" autocomplete="email" required />
-        <button type="submit">{r.label ?? 'ขอไฟล์'}</button>
+      <div class="tg-fields">
+        <input type="text" name="name" placeholder="ชื่อ นามสกุล" aria-label="ชื่อ นามสกุล" autocomplete="name" maxlength="120" required />
+        <input type="email" name="email" placeholder="อีเมล" aria-label="อีเมล" autocomplete="email" maxlength="254" required />
+        <select name="province" aria-label="จังหวัด" required>
+          <option value="">จังหวัด</option>
+          {provinces.map((x) => <option>{x}</option>)}
+          <option>ต่างประเทศ</option>
+        </select>
+        <input type="text" name="business" placeholder="ชื่อธุรกิจ (ถ้ามี)" aria-label="ชื่อธุรกิจ (ถ้ามี)" autocomplete="organization" maxlength="160" />
       </div>
       <input class="tg-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
-      <label class="tg-news"><input type="checkbox" name="news" /> ส่งข่าวธุรกิจร้านอาหารให้ด้วย</label>
+      <div class="tg-end">
+        <p class="tg-policy"><span>กดขอไฟล์ = ยินดีรับข่าวธุรกิจร้านอาหาร</span> <span>ทางอีเมล ยกเลิกได้ทุกเมื่อ</span> <a href="/privacy">นโยบายข้อมูลส่วนตัว</a></p>
+        <button type="submit">{r.label ?? 'ขอไฟล์'}</button>
+      </div>
     </form>
     <p class="tg-msg" role="status" aria-live="polite"></p>
     <a class="tg-dl" href={r.url} download hidden>ดาวน์โหลด Excel ↓</a>
-    <p class="tg-fine">{r.title} แจกฟรี เราใช้อีเมลแจ้งเมื่อไฟล์มีเวอร์ชันใหม่ <a href="/privacy">อ่านนโยบาย</a></p>
     </div>
   </div>
 </aside>
@@ -56,19 +66,29 @@ const { resource: r, variant = 'article' } = Astro.props;
     form.addEventListener('submit', async (ev) => {
       ev.preventDefault();
       const data = new FormData(form);
-      const email = String(data.get('email') ?? '').trim();
+      const val = (k: string) => String(data.get(k) ?? '').trim();
       if (data.get('website')) return;
-      if (!EMAIL.test(email)) { say('อีเมลไม่ถูกต้อง ลองเช็กอีกครั้ง', false); form.querySelector<HTMLInputElement>('.tg-email')!.focus(); return; }
+      const wrong = (k: string, t: string) => { say(t, false); const el = form.elements.namedItem(k) as HTMLElement; el.setAttribute('aria-invalid', 'true'); el.focus(); };
+      form.querySelectorAll('[aria-invalid]').forEach((el) => el.removeAttribute('aria-invalid'));
+      const email = val('email');
+      if (!val('name')) return wrong('name', 'กรอกชื่อ นามสกุล ก่อน');
+      if (!EMAIL.test(email)) return wrong('email', 'อีเมลไม่ถูกต้อง ลองเช็กอีกครั้ง');
+      if (!val('province')) return wrong('province', 'เลือกจังหวัดก่อน');
+      say('', true);
       btn.disabled = true; btn.textContent = 'กำลังส่ง…';
+      const send = (url: string, row: object) => fetch(url, {
+        method: 'POST',
+        headers: { apikey: form.dataset.key!, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+        body: JSON.stringify(row),
+      });
       try {
-        const source = `tool:${form.dataset.tool}|${data.get('stage')}|${data.get('news') ? 'news' : 'no-news'}|${location.pathname}`.slice(0, 100);
-        const res = await fetch(form.dataset.endpoint!, {
-          method: 'POST',
-          headers: { apikey: form.dataset.key!, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
-          body: JSON.stringify({ email, source }),
+        const res = await send(form.dataset.leads!, {
+          site: 'torpenguin', kind: 'tool', email, name: val('name'), company: val('business') || null, location: val('province'),
+          role: val('stage'), message: form.dataset.tool, page: location.pathname.slice(0, 300),
         });
-        // 409 = this email is already on the list; they still get the file.
-        if (!res.ok && res.status !== 409) throw new Error(String(res.status));
+        if (!res.ok) throw new Error(String(res.status));
+        // Already subscribed (409) or a failed sign-up must not hold back the file.
+        await send(form.dataset.newsletter!, { email, source: `tool:${form.dataset.tool}`.slice(0, 100) }).catch(() => {});
         form.hidden = true; link.hidden = false; link.focus();
         say('ไฟล์พร้อมแล้ว เปิดได้ทั้ง Excel และ Google Sheets', true);
       } catch {
@@ -96,23 +116,26 @@ const { resource: r, variant = 'article' } = Astro.props;
   .tg-desc { font-size: 15px; line-height: 1.65; margin: 6px 0 14px; }
   .tg form[hidden], .tg-dl[hidden] { display: none; }
   .tg-stage { border: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 0 22px; }
-  .tg-stage label, .tg-news { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; font-size: 15px; font-weight: 600; cursor: pointer; }
-  .tg-stage input, .tg-news input { width: 18px; height: 18px; margin: 0; accent-color: var(--ink); flex: none; }
-  .tg-row { display: flex; border: 2px solid var(--ink); background: #fff; }
-  .tg-email { flex: 1; min-width: 0; min-height: 48px; padding: 0 14px; border: none; background: transparent; font: inherit; font-size: 16px; color: var(--ink); }
+  .tg-stage label { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .tg-stage input { width: 18px; height: 18px; margin: 0; accent-color: var(--ink); flex: none; }
+  .tg-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .tg-fields input, .tg-fields select { width: 100%; min-width: 0; height: 46px; padding: 0 14px; border: 1.5px solid var(--ink); border-radius: 0; background: #fff; font: inherit; font-size: 16px; color: var(--ink); }
+  .tg-fields select { appearance: none; padding-right: 34px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230a0a0a' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; }
+  .tg-fields select:invalid, .tg-fields ::placeholder { color: #66625a; opacity: 1; }
+  .tg-fields [aria-invalid] { border-color: #8f1500; box-shadow: 0 0 0 1.5px #8f1500; }
+  .tg-end { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-top: 10px; }
+  .tg-policy { margin: 0; font-size: 13.5px; line-height: 1.6; }
+  .tg-policy span, .tg-policy a { display: inline-block; }
+  .tg-policy a { color: inherit; text-decoration: underline; border: none; }
   .tg button, .tg-dl { flex: none; min-height: 48px; padding: 0 22px; border: none; background: var(--ink); color: #fff; font-family: var(--font-heading); font-size: 16px; font-weight: 700; cursor: pointer; }
   .tg button:hover, .tg-dl:hover { color: var(--accent); }
   .tg button:disabled { opacity: 0.75; }
   .tg-dl { display: inline-flex; align-items: center; text-decoration: none; margin: 4px 0 10px; }
   .tg-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-  .tg-news { font-weight: 400; font-size: 14.5px; margin-top: 6px; }
-  .tg-fine { font-size: 12.5px; line-height: 1.55; margin-top: 4px; }
-  .tg-fine a { color: inherit; text-decoration: underline; border: none; }
   .tg-msg { font-size: 15px; font-weight: 700; line-height: 1.5; margin: 6px 0; }
   .tg-msg:empty { display: none; }
   .tg-msg[data-state='err'] { color: #8f1500; }
   .tg :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-  .tg-email:focus-visible { outline-offset: -5px; outline-width: 2px; }
   /* Homepage band: bill, pitch and form side by side, everything inside the band. */
   .tg--home { grid-template-columns: 208px minmax(0, 1fr); gap: 32px; align-items: center; margin: 0; padding: 18px 28px; border-radius: 14px; }
   .tg--home .tg-bill { margin: 0; }
@@ -122,13 +145,11 @@ const { resource: r, variant = 'article' } = Astro.props;
   .tg--home .tg-bill dl > div { padding: 1px 0; font-size: 13px; }
   .tg--home .tg-bill .tg-total { margin-top: 5px; padding-top: 5px; }
   .tg--home .tg-bill .tg-total dd { font-size: 28px; }
-  .tg--home .tg-side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+  .tg--home .tg-side { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: 32px; align-items: center; }
   .tg--home .tg-title { font-size: 26px; }
   .tg--home .tg-desc { margin-bottom: 0; }
-  .tg--home .tg-row { border-radius: 999px; overflow: hidden; }
-  .tg--home .tg-email { padding-left: 18px; }
-  .tg--home .tg-email:focus-visible { outline: none; }
-  .tg--home .tg-row:focus-within { box-shadow: 0 0 0 3px #fff; }
+  .tg--home .tg-fields input, .tg--home .tg-fields select { border-radius: 10px; }
+  .tg--home button { border-radius: 999px; }
   .tg--home .tg-dl { border-radius: 999px; }
   @media (max-width: 900px) {
     .tg--home .tg-side { grid-template-columns: minmax(0, 1fr); gap: 12px; }
@@ -138,6 +159,8 @@ const { resource: r, variant = 'article' } = Astro.props;
     .tg-bill { width: 220px; margin: -56px auto 0; }
     .tg-title { font-size: 24px; }
     .tg button { padding: 0 18px; }
+    .tg-fields { grid-template-columns: minmax(0, 1fr); }
+    .tg-end { flex-direction: column; align-items: stretch; }
     .tg--home { grid-template-columns: minmax(0, 1fr); gap: 16px; margin: 0; padding: 20px; }
     .tg--home .tg-bill { display: none; }
     .tg--home .tg-title { font-size: 23px; }

@@ -20,7 +20,7 @@ image: "/imported/img-f67ae7dd4613c071.jpg"
 
 <p>มาร่วมกันเปลี่ยนคู่แข่งให้เป็นเครือข่ายกับสัมมนาที่ช่วยเพิ่มศักยภาพการทำร้านอาหาร โดยวิทยากรในวงการธุรกิจร้านอาหารชั้นนำของประเทศ ไม่ว่าจะเป็น</p>
 </div>
-<p><img loading="lazy" decoding="async" src="/imported/img-a957abba85aaa89d.jpg" alt="ลงแขก Talk&amp;Tour อยุธยา" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-a957abba85aaa89d.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-1536x1536.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-a957abba85aaa89d.jpg" alt="ลงแขก Talk&amp;Tour อยุธยา" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 <div>
 
 <div>
@@ -32,7 +32,7 @@ image: "/imported/img-f67ae7dd4613c071.jpg"
 </li>
 </ul>
 </div>
-<p><img loading="lazy" decoding="async" src="/imported/img-6f0bd4aaa1e46ee8.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-6f0bd4aaa1e46ee8.jpg 1024w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-11-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-11-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-11-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-11-1536x1536.jpg 1536w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-11-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-11-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-11-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2024/07/Ontour_-11.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-6f0bd4aaa1e46ee8.jpg" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 
 <p><em><strong>ลงแขก Talk&amp;Tour อยุธยา</strong></em></p>
 <p>วันที่ 7 ส.ค. 2567<br />

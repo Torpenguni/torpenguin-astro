@@ -26,7 +26,7 @@ image: "/imported/img-d7ecc13eab9c2d6a.webp"
 <h5><strong>2. ต้นทุนวัตถุดิบรายวัน (Daily Food Cost)</strong></h5>
 <p>ปัญหาใหญ่ที่ทำให้ร้านอาหารขาดทุนคือการคุมต้นทุนไม่อยู่ <b>KPI ร้านอาหาร</b> ตัวนี้จะบอกว่าเราใช้ทรัพยากรคุ้มค่าเพียงใด โดยมีสูตรคำนวณเบื้องต้นคือ:</p>
 <div>
-<div><img decoding="async" src="/imported/img-c1582972ae35f97b.png" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="470" height="81" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-c1582972ae35f97b.png 470w, https://torpenguin.com/wp-content/uploads/2026/02/Screenshot-2026-02-20-at-5.22.17-PM-300x52.png 300w" sizes="(max-width: 470px) 100vw, 470px" /></div>
+<div><img decoding="async" src="/imported/img-c1582972ae35f97b.png" alt="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" width="470" height="81" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></div>
 <div></div>
 </div>
 <p>หากพบว่า Food Cost สูงผิดปกติ เจ้าของร้านต้องรีบตรวจสอบในครัวทันทีว่าเกิดปัญหาอาหารเสีย (Waste) พนักงานตักอาหารหนักมือเกินไป (Over-portion) หรือมีความเสี่ยงในการทุจริตเกิดขึ้นหรือไม่</p>

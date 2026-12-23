@@ -26,6 +26,28 @@ const redirects = Object.entries(RETIRED).flatMap(([from, to]) => [
 ]);
 // Contact now lives at the bottom of the About page.
 redirects.push({ source: '/contact', destination: '/about', type: 301 });
+// Old WordPress category archives → the closest section here (first match wins, most specific first).
+const WP_CATEGORIES = {
+  'article/management': 'operations', 'article/staffmanagement': 'operations', 'article/foodmanagement': 'operations',
+  'article/restauranttechnology': 'operations', 'article/restaurant': 'start-business', 'article/accounting': 'cost-profit',
+  'article/marketing': 'marketing', 'article/restaurantmarketing': 'marketing', 'article/findcustomer': 'marketing',
+  'article/mindset': 'mindset', article: 'start-business', casestudy: 'case-studies', interview: 'case-studies',
+  reviews: 'case-studies', news: 'news', events: 'events', uncategorized: 'news',
+};
+for (const [from, to] of Object.entries(WP_CATEGORIES)) {
+  redirects.push({ source: `/category/${from}`, destination: `/${to}`, type: 301 });
+  redirects.push({ source: `/category/${from}/page/:n`, destination: `/${to}`, type: 301 });
+}
+// Old WordPress pages.
+const WP_PAGES = {
+  'privacy-policy': '/privacy', 'cookie-policy': '/privacy', 'term-buy-ticket': '/terms', services: '/partner', benefits: '/partner',
+  testimonials: '/partner', 'business-ecosystem': '/about', 'event-hub': '/events', 'บทความ-torpenguin': '/', 'search-results': '/search',
+  'author-posts': '/about', portfolio: '/', 'portfolio/:slug': '/', feed: '/rss.xml', 'sitemap_index.xml': '/sitemap-index.xml',
+};
+for (const [from, to] of Object.entries(WP_PAGES)) redirects.push({ source: `/${from}`, destination: to, type: 301 });
+// Old tag pages that have no page here (list made by checking every old tag address).
+const deadTags = JSON.parse(await readFile('src/data/wp-tags.json', 'utf8'));
+for (const [tag, to] of Object.entries(deadTags)) redirects.push({ source: `/tag/${tag}`, destination: to, type: 301 });
 let skipped = 0;
 
 for (const f of files) {

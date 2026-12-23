@@ -19,7 +19,7 @@ image: "/imported/img-fdae0a5881fa9919.png"
 <div>และ ต่อเพนกวิน ธนพงศ์ วงศ์ชินศรี เจ้าของเพจ Torpenguin</div>
 <div></div>
 <div></div>
-<div><img loading="lazy" decoding="async" src="/imported/img-4f5311c3238b1866.png" alt="ลงแขก Talk 6" width="640" height="639" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-4f5311c3238b1866.png 1024w, https://torpenguin.com/wp-content/uploads/2024/10/Screenshot-2024-11-05-at-12.57.59 PM-300x300.png 300w, https://torpenguin.com/wp-content/uploads/2024/10/Screenshot-2024-11-05-at-12.57.59 PM-150x150.png 150w, https://torpenguin.com/wp-content/uploads/2024/10/Screenshot-2024-11-05-at-12.57.59 PM-768x767.png 768w, https://torpenguin.com/wp-content/uploads/2024/10/Screenshot-2024-11-05-at-12.57.59 PM-421x420.png 421w, https://torpenguin.com/wp-content/uploads/2024/10/Screenshot-2024-11-05-at-12.57.59 PM-640x639.png 640w, https://torpenguin.com/wp-content/uploads/2024/10/Screenshot-2024-11-05-at-12.57.59 PM-681x680.png 681w, https://torpenguin.com/wp-content/uploads/2024/10/Screenshot-2024-11-05-at-12.57.59 PM.png 1082w" sizes="(max-width: 640px) 100vw, 640px" /></div>
+<div><img loading="lazy" decoding="async" src="/imported/img-4f5311c3238b1866.png" alt="ลงแขก Talk 6" width="640" height="639" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></div>
 <div>
 
 <p>RBA Light House<br />

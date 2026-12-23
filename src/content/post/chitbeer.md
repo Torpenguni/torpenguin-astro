@@ -33,7 +33,7 @@ image: "/imported/img-91e25574da283a75.png"
 
 <p>พูดมาถึงตรงนี้ จะเห็นได้ว่าวิธีคิดของเขาไม่เหมือนใคร เพราะ <strong>‘ทุกอย่างมันมีต้นทุนเท่ากัน หลาย ๆ แบรนด์ต้องสร้างวิถีให้แตกต่าง ยืนหยัด และลงมือทำให้มากพอ’</strong> พี่ชิตกล่าวไว้<!-- notionvc: e8c32ccb-3adf-4642-8608-527dc21d778a --></p>
 
-<p><img loading="lazy" decoding="async" src="/imported/img-419c78fdbf7cd9ae.png" alt="Chitbeer" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-419c78fdbf7cd9ae.png 1024w, https://torpenguin.com/wp-content/uploads/2025/03/ChitBeer_20250314_1-300x300.png 300w, https://torpenguin.com/wp-content/uploads/2025/03/ChitBeer_20250314_1-150x150.png 150w, https://torpenguin.com/wp-content/uploads/2025/03/ChitBeer_20250314_1-768x768.png 768w, https://torpenguin.com/wp-content/uploads/2025/03/ChitBeer_20250314_1-420x420.png 420w, https://torpenguin.com/wp-content/uploads/2025/03/ChitBeer_20250314_1-640x640.png 640w, https://torpenguin.com/wp-content/uploads/2025/03/ChitBeer_20250314_1-681x681.png 681w, https://torpenguin.com/wp-content/uploads/2025/03/ChitBeer_20250314_1.png 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-419c78fdbf7cd9ae.png" alt="Chitbeer" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 
 <p><strong><span>ก่อนกลับจากร้าน พี่ชิตยังฝาก #ชิตทั้ง5 ไว้ให้ลองไปแกะสูตรที่ร้านเล่น ๆ อีกด้วย</span></strong><!-- notionvc: f677f594-92d3-4e48-8a24-2a450d8d5654 --></p>
 
@@ -91,7 +91,7 @@ image: "/imported/img-91e25574da283a75.png"
 
 <p>มาร่วมสร้าง Community และพลิกโฉมวงการ ‘ธุรกิจแอลกอฮอล์ร้านอาหารกลางคืน’ ไปด้วยกัน</p>
 
-<p><img loading="lazy" decoding="async" src="/imported/img-2612749a64b924eb.jpg" alt="Chitbeer" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" srcset="/imported/img-2612749a64b924eb.jpg 1024w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-300x300.jpg 300w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-150x150.jpg 150w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-768x768.jpg 768w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-1536x1536.jpg 1536w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-420x420.jpg 420w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-640x640.jpg 640w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n-681x681.jpg 681w, https://torpenguin.com/wp-content/uploads/2025/03/481945438_1192703322215300_8321709111288099581_n.jpg 1080w" sizes="(max-width: 640px) 100vw, 640px" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/img-2612749a64b924eb.jpg" alt="Chitbeer" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
