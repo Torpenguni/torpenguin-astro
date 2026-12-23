@@ -26,6 +26,7 @@ image: "/imported/img-09c5245ba86d1dc8.png"
 <p>ดังนั้น สำหรับผู้ประกอบการท่านไหนที่กำลังวางแผนขยายสาขา หรือวางแผนเปลี่ยนธุรกิจของเราเป็นธุรกิจแฟรนไชส์ อย่าลืมศึกษาเรื่องระบบครัวกลางกันด้วยนะครับ เพราะระบบครัวกลางเป็นประโยชน์กับเราอย่างแน่นอน<!-- notionvc: baf6acb8-6a39-4ac7-8337-8c0c084d035a --></p>
 <p>นอกจากครัวกลาง การวางระบบเป็นอีกหนึ่งส่วนสำคัญที่ทำให้เราขยายสาขาได้อย่างมีประสิทธิภาพ สำหรับเพื่อน ๆ ที่ต้องการเรียนรู้การจัดการในร้านอาหาร เพื่อให้การจัดการในร้านเป็นไปได้ง่ายและมีระเบียบมากขึ้น รวมไปถึงสามารถจัดการเรื่องการขยายสาขาได้อย่างมีประสิทธิภาพในอนาคต<!-- notionvc: 96b33f45-42fd-4162-ad27-cfee61b1b75b --></p>
 
+<p><strong>อ่านต่อ:</strong> <a href="/operations/central-kitchen-worth-it">ครัวกลางคุ้มไหม ต้องมีกี่สาขาถึงควรทำ</a></p>
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />

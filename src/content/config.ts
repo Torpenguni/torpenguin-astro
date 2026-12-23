@@ -29,6 +29,8 @@ const post = defineCollection({
     isPillar: z.boolean().default(false),
     featured: z.boolean().default(false), // lead story on the homepage; newest featured post wins
     youtubeUrl: z.string().url().optional(),
+    youtubeTitle: z.string().optional(), // with youtubeDate: lets Google and AI read the clip as a video
+    youtubeDate: z.coerce.date().optional(),
     isSponsored: z.boolean().default(false),
     sponsorName: z.string().optional(),
     image: z.string().optional(),

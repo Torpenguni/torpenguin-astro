@@ -51,6 +51,7 @@ image: "/imported/img-773f9ab6243def9d.png"
 <p><b>สาเหตุที่ทำให้ร้านเจ๊งเยอะ มีอยู่ด้วยกันหลายสาเหตุ หากคุณกำลังเปิดร้านกาแฟอยู่ ลองเช็กตัวเองดูว่า มีข้อไหนที่กำลังผิดพลาด หรือหากคุณกำลังวางแผนจะเปิดร้านกาแฟ ก็สามารถนำข้อผิดพลาดเหล่านี้มาใช้ในการวางแผนธุรกิจได้</b></p>
 
 
+<p><strong>อ่านต่อ:</strong> <a href="/cost-profit/coffee-cost-per-cup">กาแฟ 1 แก้ว ต้นทุนกี่บาท</a></p>
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />

@@ -91,6 +91,8 @@ export default defineConfig({
           { type: 'string', name: 'metaDescription', label: 'SEO Description (override)', ui: { component: 'textarea' } },
           { type: 'image', name: 'image', label: 'รูปหน้าปก' },
           { type: 'string', name: 'youtubeUrl', label: 'ลิงก์ YouTube (ฝังในบทความ)' },
+          { type: 'string', name: 'youtubeTitle', label: 'ชื่อคลิป YouTube' },
+          { type: 'datetime', name: 'youtubeDate', label: 'วันที่ลงคลิป' },
           { type: 'boolean', name: 'isSponsored', label: 'เนื้อหาสนับสนุน' },
           { type: 'string', name: 'sponsorName', label: 'ชื่อผู้สนับสนุน' },
           {

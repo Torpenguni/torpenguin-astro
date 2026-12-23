@@ -40,6 +40,7 @@ image: "/imported/img-3369c2b3f3bb731a.png"
 
 <p>และนี่ก็คือเรื่องของ COGS ต้นทุนวัตถุดิบ ต้นทุนที่เรียกได้ว่าเป็นก้อนใหญ่ที่สุดของคนทำร้านอาหารเลยก็ว่าได้ หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
 
+<p><strong>อ่านต่อ:</strong> <a href="/cost-profit/coffee-cost-per-cup">ตัวอย่างต้นทุนกาแฟ 1 แก้ว แยกทีละเมนู</a></p>
 <p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />
