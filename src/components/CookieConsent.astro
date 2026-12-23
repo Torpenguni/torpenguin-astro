@@ -1,8 +1,9 @@
 ---
 // Cookie consent card. Shown until the visitor answers; the answer is kept for 180 days and
 // can be changed from the "Cookies" button in the footer. Nothing that measures visits loads
-// before "ยอมรับ". Set PUBLIC_GA_ID (GA4, e.g. G-XXXXXXX) to turn measurement on.
-const gaId = import.meta.env.PUBLIC_GA_ID ?? '';
+// before "ยอมรับ". The ID is the GA4 property "Torpenguin Website";
+// PUBLIC_GA_ID overrides it. Only torpenguin.com is measured, not previews or localhost.
+const gaId = import.meta.env.PUBLIC_GA_ID || 'G-ZBSVMBEPP8';
 ---
 
 <section class="ck" data-cookie-consent data-ga={gaId} aria-label="การใช้คุกกี้" hidden>
@@ -29,7 +30,7 @@ const gaId = import.meta.env.PUBLIC_GA_ID ?? '';
   };
   const measure = () => {
     const id = card.dataset.ga;
-    if (!id || document.getElementById('ga4')) return;
+    if (!id || document.getElementById('ga4') || !/^(www\.)?torpenguin\.com$/.test(location.hostname)) return;
     const w = window as unknown as { dataLayer: unknown[]; gtag: (...a: unknown[]) => void };
     w.dataLayer = w.dataLayer || [];
     // gtag.js needs the raw `arguments` object, not an array.
