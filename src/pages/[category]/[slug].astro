@@ -275,7 +275,11 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
     margin: 30px 0 10px;
   }
   .prose :global(ul), .prose :global(ol) { margin: 0 0 24px 24px; }
-  .prose :global(li) { margin-bottom: 0; }
+  .prose :global(li) { margin-bottom: 4px; line-height: 1.65; }
+  .prose :global(li > p) { line-height: 1.65; }
+  /* Some imported posts put every bullet in a list of its own; show those as one list. */
+  .prose :global(ul:has(+ ul)), .prose :global(ol:has(+ ol)) { margin-bottom: 0; }
+  .prose :global(li > br:last-child) { display: none; }
   .prose :global(li > p) { margin: 0; }
   .prose :global(li > p + p) { margin-top: 8px; }
   .prose :global(li > ul), .prose :global(li > ol) { margin: 0 0 0 24px; }
