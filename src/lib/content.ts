@@ -155,7 +155,10 @@ export async function getAllPosts(): Promise<PostMeta[]> {
 
 /** Categories that have at least one published post (empty ones are hidden from menus). */
 export async function getActiveCategories(): Promise<Category[]> {
-  const used = new Set((await getAllEntries()).map((e) => e.data.category));
+  const entries = await getAllEntries();
+  const used = new Set<string>(entries.map((e) => e.data.category));
+  // The supplier page also lists supplier stories filed under other categories.
+  if (entries.some(isSupplierStory)) used.add('supplier-guides');
   return categories.filter((c) => used.has(c.slug));
 }
 
@@ -169,6 +172,13 @@ export async function getMenuCategories(): Promise<Category[]> {
 /** Editorial posts, newest first: everything except our own event announcements. */
 export async function getEditorialPosts(): Promise<PostMeta[]> {
   return (await getAllPosts()).filter((p) => !secondarySlugs.has(p.category));
+}
+
+const isSupplierStory = (e: PostEntry) => e.data.isSponsored && !!e.data.sponsorName;
+
+/** Stories made with a supplier, from every category: the "รู้จักซัพพลายเออร์" part of the supplier page. */
+export async function getSupplierStories(): Promise<PostMeta[]> {
+  return (await getAllEntries()).filter(isSupplierStory).map(toMeta);
 }
 
 export async function getPostsByCategory(slug: string): Promise<PostMeta[]> {

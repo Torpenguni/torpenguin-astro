@@ -40,7 +40,7 @@ const isActive = (href: string) =>
   <div class="container">
     <div class="primary-nav-inner">
       {categories.map((c) => (
-        <a href={`/${c.slug}`} class={`primary-nav-link ${c.slug === 'supplier-guides' ? 'primary-nav-link--mark' : ''} ${isActive(`/${c.slug}`) ? 'active' : ''}`}>
+        <a href={`/${c.slug}`} class={`primary-nav-link ${isActive(`/${c.slug}`) ? 'active' : ''}`}>
           {c.menuLabel}
         </a>
       ))}
@@ -196,7 +196,8 @@ const isActive = (href: string) =>
   .primary-nav-link:first-child { padding-left: 0; }
   .primary-nav-partner { margin-left: auto; }
   .primary-nav-about { padding-right: 0; }
-  @media (max-width: 1240px) { .primary-nav-link { padding-left: 11px; padding-right: 11px; } }
+  .primary-nav-link:not(:first-child):not(.primary-nav-about) { padding-left: 9px; padding-right: 9px; }
+  .primary-nav-about { padding-left: 9px; }
   .primary-nav-link:hover { color: var(--accent-ink); }
   .primary-nav-link.active { color: var(--accent-ink); }
   .primary-nav-link.active::after {
@@ -210,8 +211,6 @@ const isActive = (href: string) =>
   }
   .primary-nav-link.active:first-child::after { left: 0; }
   .primary-nav-about.active::after { right: 0; }
-  .primary-nav-link--mark { background: var(--accent); color: var(--on-accent); border-radius: 4px; margin: 0 10px; padding-left: 10px !important; padding-right: 10px !important; }
-  .primary-nav-link--mark:hover { background: var(--accent-deep); color: var(--on-accent); }
 
   /* Drawer */
   .drawer {
