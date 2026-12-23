@@ -41,6 +41,7 @@ const offers: Record<string, Offer> = {
   'ตั้งราคาอาหาร': file,
   'สูตรตั้งราคาขาย': file,
   'cogs-restaurant': file,
+  'coffee-cost-per-cup': file,
   'gross-profit-vs-net-profit-restaurant-management': file,
   'break-even-point': feasibility,
   'จุดคุ้มทุน': feasibility,

@@ -73,6 +73,21 @@ const guideLd = d.guide && d.guide.options.length > 0
     }
   : null;
 
+// The clip an article is based on, described so search engines can show it as a video.
+const videoId = d.youtubeUrl?.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/)?.[1];
+const videoLd = videoId && d.youtubeTitle && d.youtubeDate
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'VideoObject',
+      name: d.youtubeTitle,
+      description: excerpt,
+      thumbnailUrl: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
+      uploadDate: d.youtubeDate.toISOString(),
+      embedUrl: `https://www.youtube.com/embed/${videoId}`,
+      inLanguage: 'th-TH',
+    }
+  : null;
+
 const YOUTUBE = YOUTUBE_URL;
 const FACEBOOK = 'https://www.facebook.com/torpenguin';
 // The channel link is left out when the box above it already points to YouTube.
@@ -145,7 +160,7 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
 
       <ArticleViews torTake={d.torTake} otherSide={d.otherSide} actions={d.actions} />
 
-      {d.youtubeUrl && <YouTubeEmbed url={d.youtubeUrl} />}
+      {d.youtubeUrl && <YouTubeEmbed url={d.youtubeUrl} title={d.youtubeTitle} />}
 
       {d.faq.length > 0 && (
         <section class="art-faq">
@@ -188,6 +203,7 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
       </section>
     </div>
 
+    {videoLd && <script type="application/ld+json" set:html={JSON.stringify(videoLd)} />}
     {guideLd && <script type="application/ld+json" set:html={JSON.stringify(guideLd)} />}
 
     {related.length > 0 && (
@@ -253,6 +269,8 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
   }
   .prose :global(img) { max-width: 100%; height: auto; border-radius: 10px; margin: 24px 0; }
   .prose :global(figure) { margin: 24px 0; }
+  .prose :global(figure img) { margin: 0; }
+  .prose :global(figcaption) { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
   .prose :global(h4) { font-family: var(--font-heading); font-size: 18px; font-weight: 700; color: var(--ink); line-height: 1.35; margin: 34px 0 12px; }
   .prose :global(h5) { font-family: var(--font-heading); font-size: 17px; font-weight: 700; color: var(--ink); line-height: 1.4; margin: 30px 0 10px; }
   .prose :global(h6) { font-family: var(--font-heading); font-size: 16px; font-weight: 700; color: var(--ink); line-height: 1.4; margin: 28px 0 10px; }
