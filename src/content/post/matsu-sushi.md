@@ -57,7 +57,7 @@ image: "/imported/img-409b7e9029dec1fd.jpg"
 <p><img loading="lazy" decoding="async" src="/imported/img-ceb8606f50bdc621.jpg" alt="Matsu Sushi" width="300" height="200" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 <p>คำนี้เป็นเมนูซูชิกุ้งไจแอนท์ท็อปด้วยฟัวกราส์ โรยด้วยเกล็ดเท็มปุระ ทำให้จะมีความกรุบกรอบ Crunchy มาพร้อมกับรสชาติมันนัวของฟัวกราส์และกุ้ง</p>
 <h5><strong>ไอติมชาร์โคล</strong></h5>
-<p><img loading="lazy" decoding="async" src="https://torpenguin.com/wp-content/uploads/2023/10/matsu_matsu_final-04-300x200.jpg" alt="ไอติมชาร์โคล" width="300" height="200" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
+<p><img loading="lazy" decoding="async" src="/imported/matsu-charcoal-icecream.jpg" alt="ไอติมชาร์โคล" width="300" height="200" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 <p>ไอติมชาร์โคลของที่นี่จะหากินที่อื่นไม่ได้เลย เพราะเป็นไอติมที่ทางร้านทำ และปรับสูตรขึ้นมาเอง  จนปัจจุบันไอติมชาร์โคลของที่นี่ก็ได้กลายเป็น Signature ที่ลูกค้าโทรมาถามว่าไอติมหมดรึยัง ถ้าหมดก็ไม่เข้ามากินเลยก็มี</p>
 <h6><strong>Matsu Sushi</strong></h6>
 <p>เจ้าของ :  โชติกะ สุขสงวน, ปัทมา ไชยสงครา<br />
