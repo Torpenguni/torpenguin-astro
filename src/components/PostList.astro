@@ -17,7 +17,6 @@ const date = (d: Date) => d.toLocaleDateString('th-TH', { day: 'numeric', month:
           ? <img class="prow-img" src={p.image} alt={p.title} loading="lazy" width="132" height="92" />
           : <span class="prow-img prow-img--fill"></span>}
         <span class="prow-body">
-          {p.isSponsored && <span class="prow-sp">สปอนเซอร์</span>}
           <span class="prow-title">{p.title}</span>
           <span class="prow-dek">{p.excerpt}</span>
           <span class="prow-meta">{date(p.publishedAt)} · อ่าน {p.readingTime} นาที</span>
@@ -34,7 +33,6 @@ const date = (d: Date) => d.toLocaleDateString('th-TH', { day: 'numeric', month:
   .prow-img { display: block; width: 132px; height: 92px; object-fit: cover; border-radius: 10px; }
   .prow-img--fill { background: url('/penguin.png') center / auto 50% no-repeat, var(--paper-mute); }
   .prow-body { display: block; min-width: 0; }
-  .prow-sp { display: inline-block; font-size: 12px; font-weight: 700; color: var(--accent-ink); margin-bottom: 4px; }
   .prow-title { display: block; font-family: var(--font-heading); font-size: 20px; font-weight: 700; line-height: 1.4; color: var(--ink); }
   .prow:hover .prow-title { color: var(--accent-ink); }
   .prow-dek { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; margin-top: 4px; font-size: 15px; line-height: 1.6; color: var(--ink-soft); }
