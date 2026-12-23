@@ -151,7 +151,7 @@ if (faq.length > 0) {
   <title>{title}</title>
   <meta name="description" content={description} />
   {noindex
-    ? <meta name="robots" content="noindex, nofollow" />
+    ? <meta name="robots" content="noindex, follow" />
     : <meta name="robots" content="index, follow, max-image-preview:large" />}
   <link rel="canonical" href={canonical} />
   <meta name="theme-color" content="#ffffff" />

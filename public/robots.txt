@@ -37,3 +37,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://torpenguin.com/sitemap-index.xml
+Sitemap: https://torpenguin.com/news-sitemap.xml
