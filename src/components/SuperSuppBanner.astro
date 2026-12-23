@@ -1,0 +1,44 @@
+---
+// Banner for SuperSupp, the branding & marketing agency for food suppliers, in its own look
+// (the brown-to-gold squares from its home page). It keeps its own site on a subdomain;
+// this link and the footer one are how readers and search engines get there from here.
+import { SUPERSUPP_URL } from '../data/brand';
+const shades = ['#6E3A00', '#853C07', '#9B4710', '#AB491A', '#B3521D', '#BB5B22', '#C17430', '#CB8738', '#D09C3F', '#D3A95F', '#CDBD98'];
+const COLS = 14, ROWS = 2;
+const squares = Array.from({ length: COLS * ROWS }, (_, i) => {
+  const c = i % COLS, r = Math.floor(i / COLS);
+  return { c, r, fill: shades[Math.max(0, Math.min(shades.length - 1, Math.round(c * 0.52 - r + 1)))] };
+});
+---
+
+<a class="ss" href={SUPERSUPP_URL} target="_blank" rel="noopener">
+  <svg class="ss-bg" viewBox={`0 0 ${COLS} ${ROWS}`} preserveAspectRatio="xMinYMid slice" shape-rendering="crispEdges" aria-hidden="true">
+    {squares.map((s) => <rect x={s.c} y={s.r} width="1.01" height="1.01" fill={s.fill} />)}
+  </svg>
+  <img class="ss-logo" src="/partner/supersupp-logo.svg" alt="SuperSupp" width="175" height="110" loading="lazy" />
+  <span class="ss-text">
+    <span class="ss-head"><span>ของดีอยู่แล้ว</span> <span>แต่ร้านอาหารยังไม่รู้จัก?</span></span>
+    <span class="ss-desc">SuperSupp รับทำแบรนด์และการตลาด <span>ให้ผู้ผลิตและซัพพลายเออร์</span><span>ที่อยากเจาะตลาดร้านอาหารและโรงแรม</span></span>
+  </span>
+  <span class="ss-btn">ดูบริการ ↗</span>
+</a>
+
+<style>
+  .ss { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: auto minmax(0, 500px) 1fr; gap: 32px; align-items: center; min-height: 146px; padding: 22px 28px; border-radius: 14px; background: #9B4710; color: #fff; }
+  .ss:hover { color: #fff; }
+  .ss-bg { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; }
+  .ss-logo { width: 112px; height: auto; }
+  .ss-text { display: grid; gap: 4px; }
+  .ss-head { font-family: var(--font-heading); font-size: 24px; font-weight: 700; line-height: 1.35; }
+  .ss-head span, .ss-desc span { display: inline-block; }
+  .ss-desc { font-size: 15px; line-height: 1.6; }
+  .ss-btn { justify-self: end; padding: 10px 20px; border-radius: 999px; background: #fff; color: #853C07; font-size: 15px; font-weight: 700; white-space: nowrap; }
+  .ss:hover .ss-btn { background: var(--ink); color: #fff; }
+  @media (max-width: 760px) {
+    .ss { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 20px; }
+    .ss-bg { width: 260%; }
+    .ss-logo { width: 88px; }
+    .ss-head { font-size: 21px; }
+    .ss-btn { justify-self: start; }
+  }
+</style>

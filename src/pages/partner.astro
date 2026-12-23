@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import SuperSuppBanner from '../components/SuperSuppBanner.astro';
 import { stats, STATS_AS_OF, PARTNER_EMAIL, TOR_EMAIL, SPOONASIA_URL } from '../data/brand';
 
 // Facts and services on this page come from penguinx.co.
@@ -127,6 +128,8 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
         ))}
       </div>
     </section>
+
+    <section class="blk"><SuperSuppBanner /></section>
 
     <section class="blk faq">
       <h2>ถามกันบ่อย</h2>
