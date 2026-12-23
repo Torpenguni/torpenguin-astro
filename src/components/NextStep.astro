@@ -1,0 +1,58 @@
+---
+// End of an article about a store's numbers: the reading path, then one offer that fits the article.
+import ToolGate from './ToolGate.astro';
+import { getAllEntries } from '../lib/content';
+import { costPath, getOffer, onCostPath, isSame, costFile, COURSE_URL } from '../data/next-steps';
+
+interface Props { slug: string }
+const { slug } = Astro.props;
+const offer = getOffer(slug)!;
+const all = await getAllEntries();
+const path = onCostPath(slug)
+  ? costPath.flatMap((p) => {
+      const e = all.find((x) => isSame(x.slug, p.slug));
+      return e ? [{ ...p, href: `/${e.data.category}/${e.slug}`, here: isSame(p.slug, slug) }] : [];
+    })
+  : [];
+---
+
+{path.length > 0 && (
+  <nav class="np" aria-label="อ่านเรื่องตัวเลขร้านต่อ">
+    <h2 class="np-title">คิดตัวเลขร้านให้ครบ อ่านต่อตามนี้</h2>
+    <ol>
+      {path.map((p) => (
+        <li>{p.here ? <span aria-current="page">{p.label} (กำลังอ่าน)</span> : <a href={p.href}>{p.label}</a>}</li>
+      ))}
+    </ol>
+  </nav>
+)}
+
+{offer.kind === 'file' ? <ToolGate resource={costFile} /> : (
+  <aside class="ns">
+    <div>
+      <div class="ns-title">{offer.title}</div>
+      <p>{offer.body}</p>
+    </div>
+    <a class="ns-btn" href={offer.href} target="_blank" rel="noopener noreferrer">{offer.label} ↗</a>
+  </aside>
+)}
+<p class="ns-course">อยากเรียนเรื่องตัวเลขร้านแบบลงมือทำ <a href={COURSE_URL} target="_blank" rel="noopener noreferrer">ดูหลักสูตร Restaurant Business Academy ↗</a></p>
+
+<style>
+  .np { margin: 40px 0 44px; padding: 22px 0 0; border-top: 1px solid var(--hairline); }
+  .np-title { font-family: var(--font-heading); font-size: 20px; font-weight: 700; line-height: 1.4; color: var(--ink); margin: 0 0 10px; }
+  .np ol { margin: 0 0 0 22px; padding: 0; }
+  .np li { font-size: 16px; line-height: 1.65; margin-bottom: 4px; color: var(--ink-soft); }
+  .np a { color: var(--accent-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; border-bottom: none; }
+  .ns {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap;
+    padding: 22px 24px; border-radius: 14px; background: var(--accent-soft);
+  }
+  .ns > div { flex: 1 1 280px; }
+  .ns-title { font-family: var(--font-heading); font-size: 19px; font-weight: 700; line-height: 1.4; color: var(--ink); }
+  .ns p { margin: 4px 0 0; font-size: 15px; line-height: 1.6; color: var(--ink-soft); }
+  .ns-btn { padding: 11px 20px; border-radius: 999px; background: var(--ink); color: #fff; font-family: var(--font-sans); font-size: 15px; font-weight: 700; text-decoration: none; border-bottom: none; white-space: nowrap; }
+  .ns-btn:hover { opacity: 0.88; color: #fff; }
+  .ns-course { margin: 14px 0 0; font-size: 15px; line-height: 1.6; color: var(--ink-soft); }
+  .ns-course a { color: var(--accent-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; border-bottom: none; }
+</style>

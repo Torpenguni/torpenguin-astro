@@ -4,6 +4,8 @@ import Breadcrumb from '../../components/Breadcrumb.astro';
 import PostGrid from '../../components/PostGrid.astro';
 import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
 import ArticleCta from '../../components/ArticleCta.astro';
+import NextStep from '../../components/NextStep.astro';
+import { getOffer } from '../../data/next-steps';
 import { getCta } from '../../data/article-cta';
 import { YOUTUBE_URL, INSTAGRAM_URL, LINE_URL } from '../../data/brand';
 import ContentDisclosure from '../../components/ContentDisclosure.astro';
@@ -170,7 +172,7 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
         </section>
       )}
 
-      {!d.isSponsored && <ArticleCta category={d.category} />}
+      {!d.isSponsored && (getOffer(entry.slug) ? <NextStep slug={entry.slug} /> : <ArticleCta category={d.category} />)}
 
       <section class="author-box">
         <p class="author-line">
@@ -283,6 +285,11 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
   .prose :global(li > p) { margin: 0; }
   .prose :global(li > p + p) { margin-top: 8px; }
   .prose :global(li > ul), .prose :global(li > ol) { margin: 0 0 0 24px; }
+  .prose :global(.tw) { overflow-x: auto; margin: 0 0 24px; }
+  .prose :global(.tw table) { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  .prose :global(.tw th), .prose :global(.tw td) { padding: 9px 12px; border-bottom: 1px solid var(--hairline); text-align: left; vertical-align: top; }
+  .prose :global(.tw th) { font-family: var(--font-sans); font-weight: 700; background: var(--accent-soft); }
+  .prose :global(.tw .n) { text-align: right; white-space: nowrap; }
   .prose :global(blockquote) {
     border-left: 3px solid var(--accent);
     padding: 4px 0 4px 20px;

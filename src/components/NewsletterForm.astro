@@ -30,6 +30,7 @@ const { variant = 'footer' } = Astro.props;
 )}
 
 <script>
+  import { track } from '../scripts/track';
   const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
   document.querySelectorAll<HTMLFormElement>('form[data-nl]').forEach((form) => {
     const msg = form.querySelector<HTMLElement>('.nl-msg')!;
@@ -49,6 +50,7 @@ const { variant = 'footer' } = Astro.props;
           body: JSON.stringify({ email, source: `${form.dataset.source}:${location.pathname}`.slice(0, 100) }),
         });
         if (res.ok || res.status === 409) {
+          if (res.ok) track('newsletter_signup', { form: form.dataset.source ?? '' });
           say('สมัครเรียบร้อย ขอบคุณที่ติดตาม', true);
           form.querySelector('.nl-row')?.setAttribute('hidden', '');
         } else {

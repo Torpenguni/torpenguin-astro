@@ -59,6 +59,7 @@ const { resource: r, variant = 'article' } = Astro.props;
 </aside>
 
 <script>
+  import { track } from '../scripts/track';
   const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
   document.querySelectorAll<HTMLFormElement>('form[data-tool-gate]').forEach((form) => {
     const box = form.parentElement!;
@@ -104,6 +105,7 @@ const { resource: r, variant = 'article' } = Astro.props;
           await send(form.dataset.newsletter!, { email, source: `tool:${row.tool}`.slice(0, 100) }).catch(() => {});
         }
         form.hidden = true;
+        track('file_request', { tool: row.tool ?? '', stage: row.stage });
         if (out?.sent) { say(`ส่งไฟล์ไปที่ ${email} แล้ว ถ้าไม่เจอ ลองหาในกล่องอีเมลขยะ`, true); return; }
         link.hidden = false; link.focus();
         say('ไฟล์พร้อมแล้ว เปิดได้ทั้ง Excel และ Google Sheets', true);

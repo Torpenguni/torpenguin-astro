@@ -19,6 +19,7 @@ const gaId = import.meta.env.PUBLIC_GA_ID || 'G-ZBSVMBEPP8';
 </section>
 
 <script>
+  import { track } from '../scripts/track';
   const KEY = 'tp-cookie-consent';
   const KEEP = 180 * 24 * 60 * 60 * 1000;
   const card = document.querySelector<HTMLElement>('[data-cookie-consent]')!;
@@ -59,6 +60,23 @@ const gaId = import.meta.env.PUBLIC_GA_ID || 'G-ZBSVMBEPP8';
       location.reload();
     }
   }));
+  // Clicks that lead to a sale or a conversation. The links stay ordinary links.
+  const CLICKS: [string, (u: URL) => boolean][] = [
+    ['contact_click', (u) => u.protocol === 'mailto:' || u.protocol === 'tel:'],
+    ['line_click', (u) => u.hostname === 'line.me' || u.hostname === 'lin.ee'],
+    ['book_click', (u) => u.hostname === 'shop.line.me' || /(^|\.)(shopee\.co\.th|shp\.ee)$/.test(u.hostname)],
+    ['tool_click', (u) => /(^|\.)(jengnaikradat|restauranthealthcheck)\.com$/.test(u.hostname)],
+    ['course_click', (u) => /(^|\.)restaurantbusinessacademy\.co$/.test(u.hostname)],
+  ];
+  document.addEventListener('click', (ev) => {
+    const a = (ev.target as Element | null)?.closest?.('a[href]') as HTMLAnchorElement | null;
+    if (!a) return;
+    try {
+      const u = new URL(a.href);
+      const hit = CLICKS.find(([, is]) => is(u));
+      if (hit) track(hit[0], { destination: u.protocol === 'mailto:' ? 'email' : u.hostname });
+    } catch { /* not a web address */ }
+  });
   document.querySelectorAll('[data-open-cookies]').forEach((b) => b.addEventListener('click', () => {
     card.hidden = false;
     card.querySelector<HTMLButtonElement>('.ck-no')!.focus();
