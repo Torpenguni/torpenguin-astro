@@ -129,4 +129,5 @@ const relLabel: Record<string, string> = {
     .g-head { display: none; }
     .g-row { grid-template-columns: 1fr; gap: 4px; }
   }
+  @media (max-width: 720px) { .g-row:not(.g-head) > div:nth-child(3)::before { content: 'เช็กยังไง: '; font-weight: 700; color: var(--ink); } }
 </style>
