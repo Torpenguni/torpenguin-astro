@@ -53,7 +53,7 @@ for (const [from, to] of Object.entries(renamed)) {
   const cat = (await readFile(`src/content/post/${to}.md`, 'utf8')).match(/^category:\s*["']?([\w-]+)/m)[1];
   redirects.push({ source: `/${from}`, destination: `/${cat}/${to}`, type: 301 });
 }
-for (const [from, to] of [['การจัดการพนักงาน', 'operations'], ['การตลาดร้านอาหาร', 'marketing'], ['category/staffmanagement', 'operations'], ['จากโปรกอล์ฟสู่โปรคอฟฟี', 'case-studies']]) redirects.push({ source: `/${from}`, destination: `/${to}`, type: 301 });
+for (const [from, to] of [['การจัดการพนักงาน', 'operations'], ['การตลาดร้านอาหาร', 'marketing'], ['category/staffmanagement', 'operations'], ['จากโปรกอล์ฟสู่โปรคอฟฟี', 'case-studies/hey-coffee']]) redirects.push({ source: `/${from}`, destination: `/${to}`, type: 301 });
 // Old tag pages that have no page here (list made by checking every old tag address).
 const deadTags = JSON.parse(await readFile('src/data/wp-tags.json', 'utf8'));
 for (const [tag, to] of Object.entries(deadTags)) redirects.push({ source: `/tag/${tag}`, destination: to, type: 301 });
