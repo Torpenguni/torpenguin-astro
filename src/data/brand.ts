@@ -1,18 +1,16 @@
+import site from './site.json';
+
+// Figures, mailboxes and social links live in site.json so the content team can edit them at /admin.
 // One place for the facts and figures the site shows about Torpenguin and its
 // founder. Update numbers here (with the month they were checked) so every
 // page — About, Partner, author boxes, JSON-LD — stays consistent.
 
-export const STATS_AS_OF = 'ธันวาคม 2569';
+export const STATS_AS_OF = site.statsAsOf;
 
 /** Total followers across all Torpenguin channels, written as Thai text. */
-export const FOLLOWERS_TEXT = '1.95 ล้านคน';
+export const FOLLOWERS_TEXT = site.followersText;
 
-export const stats = [
-  { value: '1.95 ล้าน+', label: 'ผู้ติดตาม Torpenguin รวมทุกช่องทาง' },
-  { value: '10,000+', label: 'คนทำร้านอาหารในคอมมูนิตี้ทั่วประเทศ' },
-  { value: '5,000+', label: 'ผู้ประกอบการที่ผ่านหลักสูตร Restaurant Business Academy' },
-  { value: '4,500', label: 'เจ้าของร้านที่มางาน Thailand Restaurant Conference 2025' },
-];
+export const stats = site.stats;
 
 export const founder = {
   name: 'ต่อเพนกวิน (Torpenguin)',
@@ -24,21 +22,17 @@ export const founder = {
     'ผู้เขียนหนังสือธุรกิจร้านอาหาร 7 เล่ม รวมถึง “เจ๊งในกระดาษ” (No.1 Best Seller, B2S Awards 2025 หนังสือการเงินที่สุดแห่งปี)',
     'วิทยากรมากกว่า 1,000 เวที',
   ],
-  sameAs: [
-    'https://www.youtube.com/@torpenguin',
-    'https://www.facebook.com/torpenguin',
-    'https://www.instagram.com/torpenguin.tor',
-  ],
+  sameAs: [site.youtubeUrl, site.facebookUrl, site.instagramUrl],
 };
 
-export const BOOK_SHOP_URL = 'https://shop.line.me/@torpenguin';
-export const YOUTUBE_URL = 'https://www.youtube.com/@torpenguin';
-export const FACEBOOK_URL = 'https://www.facebook.com/torpenguin';
-export const INSTAGRAM_URL = 'https://www.instagram.com/torpenguin.tor';
-export const LINE_URL = 'https://line.me/R/ti/p/@torpenguin';
+export const BOOK_SHOP_URL = site.bookShopUrl;
+export const YOUTUBE_URL = site.youtubeUrl;
+export const FACEBOOK_URL = site.facebookUrl;
+export const INSTAGRAM_URL = site.instagramUrl;
+export const LINE_URL = site.lineUrl;
 // Mailboxes the team really reads.
-export const CONTACT_EMAIL = 'info@penguinx.co';
-export const TOR_EMAIL = 'tor@penguinx.co';
+export const CONTACT_EMAIL = site.contactEmail;
+export const TOR_EMAIL = site.torEmail;
 // English-language sister site for foreign brands. Change here when spoonasia.com goes live.
 export const SPOONASIA_URL = 'https://spoonasia-astro-production.up.railway.app';
 // Branding & marketing agency for food suppliers. Stays on this subdomain when torpenguin.com moves to this site.
