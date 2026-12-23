@@ -8,7 +8,8 @@ import ShortTitle from '../components/ShortTitle.astro';
 import { categoryBySlug } from '../data/categories';
 import NewsletterForm from '../components/NewsletterForm.astro';
 import ToolGate from '../components/ToolGate.astro';
-import { tools, platforms } from '../data/tools';
+import ToolPlatforms from '../components/ToolPlatforms.astro';
+import { tools } from '../data/tools';
 import promo from '../data/promo/home.json';
 import { getAllEntries, getEditorialPosts, getPostsByCategory, tagSlug, type PostMeta } from '../lib/content';
 import { getLongVideos, youtubeChannelUrl } from '../lib/youtube';
@@ -187,16 +188,7 @@ const ecosystem = [
         <h2>เครื่องมือสำหรับเจ้าของร้าน <span>· คิดตัวเลขก่อนตัดสินใจ</span></h2>
       </div>
       <div class="tools">
-        <div class="pf-row">
-          {platforms.map((x) => (
-            <a class="pf" href={x.url} target="_blank" rel="noopener noreferrer">
-              <span class="pf-stage">{x.stage}</span>
-              <span class="pf-name">{x.name}</span>
-              <span class="pf-desc">{x.description}</span>
-              <span class="pf-foot"><span class="pf-btn">{x.cta} ↗</span><span class="pf-status">{x.status}</span></span>
-            </a>
-          ))}
-        </div>
+        <ToolPlatforms />
         {tools.map((t) => <ToolGate resource={t} variant="home" />)}
       </div>
     </section>
@@ -445,16 +437,6 @@ const ecosystem = [
   /* SECTIONS */
   .sec { margin-top: 32px; }
   .tools { display: grid; gap: 16px; }
-  .pf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .pf { display: flex; flex-direction: column; padding: 20px 24px; border-radius: 14px; background: var(--ink); color: #fff; }
-  .pf:hover { color: #fff; }
-  .pf-stage { font-size: 13px; font-weight: 700; color: var(--accent); }
-  .pf-name { font-family: var(--font-heading); font-size: 24px; font-weight: 700; line-height: 1.35; }
-  .pf-desc { font-size: 15px; line-height: 1.6; color: #D6D6DB; margin: 4px 0 14px; }
-  .pf-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: auto; }
-  .pf-btn { padding: 9px 18px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 15px; font-weight: 700; white-space: nowrap; }
-  .pf:hover .pf-btn { background: #fff; color: var(--ink); }
-  .pf-status { font-size: 13px; color: #A9A9B0; }
   .sub { padding-top: 32px; }
   .sub-card { display: grid; grid-template-columns: 260px minmax(0, 1fr); border-radius: 14px; overflow: hidden; background: var(--ink); }
   .sub-photo { display: block; width: 100%; height: 100%; min-height: 164px; max-height: 190px; object-fit: cover; }
@@ -543,10 +525,7 @@ const ecosystem = [
     .news { grid-template-columns: 1fr; gap: 20px; }
   }
   @media (max-width: 760px) {
-    .pf-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-    .pf { padding: 18px 20px; }
-    .pf-name { font-size: 21px; }
-    .sub-card { grid-template-columns: minmax(0, 1fr); }
+          .sub-card { grid-template-columns: minmax(0, 1fr); }
     .sub-photo { min-height: 0; max-height: none; height: auto; aspect-ratio: 5 / 2; }
     .sub-body { padding: 18px 20px 20px; grid-template-columns: minmax(0, 1fr); gap: 14px; }
     .sub-body h2 { font-size: 22px; }

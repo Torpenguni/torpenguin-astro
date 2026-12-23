@@ -11,26 +11,6 @@ export interface Tool {
   bill?: { head: string; rows: [string, string][]; total: string };
 }
 
-// Our own web apps, linked from the same band. `status` is what a visitor should know before clicking.
-export const platforms = [
-  {
-    stage: 'กำลังจะเปิดร้าน',
-    name: 'เจ๊งในกระดาษ',
-    description: 'ลองคิดเงินลงทุน รายได้ และเวลาคืนทุนให้ครบก่อนเปิดจริง ใช้เวลาราว 30 นาที',
-    status: 'รุ่นทดลอง ถ้ายังไม่มีรหัส สมัครเข้าคิวได้',
-    cta: 'ลองคิดตัวเลข',
-    url: 'https://jeng-nai-kradaat-production.up.railway.app/',
-  },
-  {
-    stage: 'มีร้านแล้ว',
-    name: 'Restaurant Health Check',
-    description: 'ตอบ 10 ข้อใน 5 นาที รู้ว่าร้านแข็งหรืออ่อนด้านไหน ทั้งผู้นำ การเงิน แบรนด์ ระบบ และการขยาย',
-    status: 'สนับสนุนโดย CP ต้องมีรหัสเชิญ',
-    cta: 'เช็กสุขภาพร้าน',
-    url: 'https://www.restauranthealthcheck.com/',
-  },
-];
-
 export const tools: Tool[] = [
   {
     gate: 'cost-structure',
