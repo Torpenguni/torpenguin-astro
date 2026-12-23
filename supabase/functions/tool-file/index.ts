@@ -74,7 +74,7 @@ Deno.serve(async (req) => {
     await db.from('site_leads').update({ sent_at: new Date().toISOString() }).eq('id', lead.id);
     const { error: dup } = await db.from('newsletter_subscribers').insert({ email, source: `tool:${b.tool}` });
     if (dup && dup.code !== '23505') console.error('newsletter', dup);
-    return reply({ sent: true });
+    return reply({ saved: true, sent: true });
   } catch (e) {
     console.error(e);
     return reply({ error: 'server' }, 500);
