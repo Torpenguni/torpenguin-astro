@@ -48,6 +48,24 @@ for (const [from, to] of Object.entries(WP_PAGES)) redirects.push({ source: `/${
 // Old tag pages that have no page here (list made by checking every old tag address).
 const deadTags = JSON.parse(await readFile('src/data/wp-tags.json', 'utf8'));
 for (const [tag, to] of Object.entries(deadTags)) redirects.push({ source: `/tag/${tag}`, destination: to, type: 301 });
+// WordPress cut long Thai tag addresses at 200 encoded characters. Send each cut address to the full one.
+const tagSlug = (t) => t.trim().toLowerCase().replace(/[/\\\s]+/g, '-').replace(/[^\p{L}\p{M}\p{N}-]+/gu, '').replace(/-+/g, '-').replace(/^-|-$/g, '');
+const tagSlugs = new Set();
+for (const f of (await import('node:fs')).readdirSync('src/content/post')) {
+  const src = await readFile(`src/content/post/${f}`, 'utf8');
+  const m = src.match(/^tags:\s*(\[.*\])\s*$/m);
+  if (m && !/^draft:\s*true/m.test(src)) for (const t of JSON.parse(m[1])) tagSlugs.add(tagSlug(t));
+}
+const cutTags = new Set();
+for (const t of tagSlugs) {
+  if (encodeURIComponent(t).length <= 200) continue;
+  let short = t;
+  while (encodeURIComponent(short).length > 200) short = short.slice(0, -1);
+  short = short.replace(/-+$/, '');
+  if (tagSlugs.has(short) || cutTags.has(short)) continue;
+  cutTags.add(short);
+  redirects.push({ source: `/tag/${short}`, destination: `/tag/${t}`, type: 301 });
+}
 let skipped = 0;
 
 for (const f of files) {

@@ -16,7 +16,7 @@ export const tools: Tool[] = [
     gate: 'cost-structure',
     title: 'ไฟล์คำนวณต้นทุนร้านอาหาร',
     ask: 'ขายดี แล้วเงินหายไปไหน',
-    description: 'กรอกรายได้กับต้นทุนของเดือนนี้ ไฟล์คิดเป็น % ให้ทุกหมวด แล้วขึ้นสีบอกว่าตรงไหนปกติ ตรงไหนต้องรีบแก้',
+    description: 'กรอกรายได้กับต้นทุนเดือนนี้ ไฟล์ขึ้นสีบอกเองว่าหมวดไหนต้องรีบแก้',
     url: '/downloads/restaurant-cost-structure-template.xlsx',
     label: 'ขอไฟล์ฟรี',
     bill: {

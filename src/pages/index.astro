@@ -182,19 +182,6 @@ const ecosystem = [
     </div>
   </section>
 
-  {/* TOOLS — our web apps by stage, then the free file in exchange for an email; add more in data/tools.ts */}
-  {tools.length > 0 && (
-    <section class="container sec" id="tools">
-      <div class="sec-head">
-        <h2>เครื่องมือสำหรับเจ้าของร้าน <span>· คิดตัวเลขก่อนตัดสินใจ</span></h2>
-      </div>
-      <div class="tools">
-        <ToolPlatforms />
-        {tools.map((t) => <ToolGate resource={t} variant="home" />)}
-      </div>
-    </section>
-  )}
-
   {/* NEWS — dated list: one lead item with "why it matters", then a running list */}
   {news.length > 0 && (
     <section class="container sec">
@@ -219,6 +206,19 @@ const ecosystem = [
             </li>
           ))}
         </ol>
+      </div>
+    </section>
+  )}
+
+  {/* TOOLS — our web apps by stage, then the free file in exchange for an email; add more in data/tools.ts */}
+  {tools.length > 0 && (
+    <section class="container sec" id="tools">
+      <div class="sec-head">
+        <h2>เครื่องมือสำหรับเจ้าของร้าน <span>· คิดตัวเลขก่อนตัดสินใจ</span></h2>
+      </div>
+      <div class="tools">
+        <ToolPlatforms />
+        {tools.map((t) => <ToolGate resource={t} variant="home" />)}
       </div>
     </section>
   )}

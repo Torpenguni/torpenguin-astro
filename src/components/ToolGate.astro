@@ -26,7 +26,8 @@ const { resource: r, variant = 'article' } = Astro.props;
     {r.description && <p class="tg-desc">{r.description}</p>}
     </div>
     <div>
-    <form data-tool-gate data-leads={LEADS} data-newsletter={NEWSLETTER.endpoint} data-key={NEWSLETTER.publishableKey} data-tool={r.gate} novalidate>
+    {variant === 'home' && <button type="button" class="tg-open" aria-expanded="false">{r.label ?? 'ขอไฟล์'}</button>}
+    <form data-tool-gate data-leads={LEADS} data-newsletter={NEWSLETTER.endpoint} data-key={NEWSLETTER.publishableKey} data-tool={r.gate} hidden={variant === 'home'} novalidate>
       <fieldset class="tg-stage">
         <legend class="tg-hp">ตอนนี้อยู่ช่วงไหน</legend>
         <label><input type="radio" name="stage" value="own" checked /> มีร้านแล้ว</label>
@@ -61,6 +62,12 @@ const { resource: r, variant = 'article' } = Astro.props;
     const msg = box.querySelector<HTMLElement>('.tg-msg')!;
     const link = box.querySelector<HTMLAnchorElement>('.tg-dl')!;
     const btn = form.querySelector<HTMLButtonElement>('button')!;
+    // Homepage: the band stays short until someone asks for the file.
+    const open = box.querySelector<HTMLButtonElement>('.tg-open');
+    open?.addEventListener('click', () => {
+      open.hidden = true; form.hidden = false; form.closest('.tg')!.classList.add('is-open');
+      form.querySelector<HTMLInputElement>('[name=name]')!.focus();
+    });
     const label = btn.textContent;
     const say = (t: string, ok: boolean) => { msg.textContent = t; msg.dataset.state = ok ? 'ok' : 'err'; };
     form.addEventListener('submit', async (ev) => {
@@ -114,7 +121,7 @@ const { resource: r, variant = 'article' } = Astro.props;
   .tg-bill .tg-total dd { font-size: 40px; font-weight: 700; line-height: 1; }
   .tg-title { font-family: var(--font-heading); font-size: 27px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
   .tg-desc { font-size: 15px; line-height: 1.65; margin: 6px 0 14px; }
-  .tg form[hidden], .tg-dl[hidden] { display: none; }
+  .tg form[hidden], .tg-dl[hidden], .tg-open[hidden] { display: none; }
   .tg-stage { border: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 0 22px; }
   .tg-stage label { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; font-size: 15px; font-weight: 600; cursor: pointer; }
   .tg-stage input { width: 18px; height: 18px; margin: 0; accent-color: var(--ink); flex: none; }
@@ -137,22 +144,25 @@ const { resource: r, variant = 'article' } = Astro.props;
   .tg-msg[data-state='err'] { color: #8f1500; }
   .tg :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
   /* Homepage band: bill, pitch and form side by side, everything inside the band. */
-  .tg--home { grid-template-columns: 208px minmax(0, 1fr); gap: 32px; align-items: center; margin: 0; padding: 18px 28px; border-radius: 14px; }
-  .tg--home .tg-bill { margin: 0; }
+  .tg--home { grid-template-columns: 190px minmax(0, 1fr); gap: 28px; align-items: center; min-height: 118px; margin: 0; padding: 16px 28px; border-radius: 14px; overflow: hidden; }
+  /* Closed: the bill is cut off by the band's bottom edge. Open: the whole bill shows. */
+  .tg--home .tg-bill { margin: 0; align-self: start; height: 0; }
+  .tg--home.is-open .tg-bill { height: auto; }
   .tg--home .tg-paper { padding: 14px 16px 18px; }
   .tg--home .tg-bill-head { font-size: 14px; padding-bottom: 7px; }
   .tg--home .tg-bill dl { margin-top: 5px; }
   .tg--home .tg-bill dl > div { padding: 1px 0; font-size: 13px; }
   .tg--home .tg-bill .tg-total { margin-top: 5px; padding-top: 5px; }
   .tg--home .tg-bill .tg-total dd { font-size: 28px; }
-  .tg--home .tg-side { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: 32px; align-items: center; }
-  .tg--home .tg-title { font-size: 26px; }
+  .tg--home .tg-side { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 28px; align-items: center; }
+  .tg--home.is-open .tg-side { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); }
+  .tg--home .tg-title { font-size: 24px; }
   .tg--home .tg-desc { margin-bottom: 0; }
   .tg--home .tg-fields input, .tg--home .tg-fields select { border-radius: 10px; }
   .tg--home button { border-radius: 999px; }
   .tg--home .tg-dl { border-radius: 999px; }
   @media (max-width: 900px) {
-    .tg--home .tg-side { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .tg--home.is-open .tg-side { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   }
   @media (max-width: 640px) {
     .tg { grid-template-columns: minmax(0, 1fr); gap: 18px; margin: 56px -20px 40px; padding: 24px 20px; }
@@ -161,8 +171,11 @@ const { resource: r, variant = 'article' } = Astro.props;
     .tg button { padding: 0 18px; }
     .tg-fields { grid-template-columns: minmax(0, 1fr); }
     .tg-end { flex-direction: column; align-items: stretch; }
-    .tg--home { grid-template-columns: minmax(0, 1fr); gap: 16px; margin: 0; padding: 20px; }
+    .tg--home { grid-template-columns: minmax(0, 1fr); gap: 12px; min-height: 0; margin: 0; padding: 14px 16px; }
+    .tg--home .tg-side { gap: 12px; }
+    .tg--home:not(.is-open) .tg-desc { display: none; }
+    .tg--home .tg-open { min-height: 42px; padding: 0 16px; font-size: 15px; }
     .tg--home .tg-bill { display: none; }
-    .tg--home .tg-title { font-size: 23px; }
+    .tg--home .tg-title { font-size: 19px; }
   }
 </style>
