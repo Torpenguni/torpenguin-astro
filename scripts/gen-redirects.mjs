@@ -45,7 +45,7 @@ const WP_PAGES = {
   'author-posts': '/about', portfolio: '/', 'portfolio/:slug': '/', feed: '/rss.xml',
   'event-calendar': '/events', 'event-calendar/:slug': '/events', 'event-calendar/:a/:b': '/events', 'event-calendar/:a/:b/:c': '/events', 'sitemap_index.xml': '/sitemap-index.xml',
 };
-for (const id of ['cc32d9ddbcaa6e35', '2c3658d4d38a20e0', '5053144919222c1f', '7e16ae8a61ad0b6e', '00ae8e9711004fa8', '676d2278d6b26dca', '8a6137f6b4aea1e5']) WP_PAGES[`author/${id}`] = '/author/torpenguin';
+for (const id of ['cc32d9ddbcaa6e35', '2c3658d4d38a20e0', '5053144919222c1f', '7e16ae8a61ad0b6e', '00ae8e9711004fa8', '676d2278d6b26dca', '8a6137f6b4aea1e5']) { WP_PAGES[`author/${id}`] = '/author/torpenguin'; WP_PAGES[`author/${id}/page/:n`] = '/author/torpenguin'; }
 for (const [from, to] of Object.entries(WP_PAGES)) redirects.push({ source: `/${from}`, destination: to, type: 301 });
 // Articles whose address changed on the old site. WordPress forwarded the old address by itself; articles still link to it.
 const renamed = JSON.parse(await readFile('src/data/wp-renamed.json', 'utf8'));
@@ -53,7 +53,7 @@ for (const [from, to] of Object.entries(renamed)) {
   const cat = (await readFile(`src/content/post/${to}.md`, 'utf8')).match(/^category:\s*["']?([\w-]+)/m)[1];
   redirects.push({ source: `/${from}`, destination: `/${cat}/${to}`, type: 301 });
 }
-for (const [from, to] of [['การจัดการพนักงาน', 'operations'], ['การตลาดร้านอาหาร', 'marketing'], ['category/staffmanagement', 'operations'], ['จากโปรกอล์ฟสู่โปรคอฟฟี', 'case-studies/hey-coffee']]) redirects.push({ source: `/${from}`, destination: `/${to}`, type: 301 });
+for (const [from, to] of [['การจัดการพนักงาน', 'operations'], ['การตลาดร้านอาหาร', 'marketing'], ['ห้องน้ำร้านอุอาหาร', 'start-business/ห้องน้ำร้านอาหาร'], ['tag/กาแฟรถเข็น', 'start-business'], ['category/staffmanagement', 'operations'], ['จากโปรกอล์ฟสู่โปรคอฟฟี', 'case-studies/hey-coffee']]) redirects.push({ source: `/${from}`, destination: `/${to}`, type: 301 });
 // Old tag pages that have no page here (list made by checking every old tag address).
 const deadTags = JSON.parse(await readFile('src/data/wp-tags.json', 'utf8'));
 for (const [tag, to] of Object.entries(deadTags)) redirects.push({ source: `/tag/${tag}`, destination: to, type: 301 });
@@ -103,6 +103,8 @@ const cache = (source, value) => ({ source, headers: [{ key: 'Cache-Control', va
 const headers = [
   cache('**', 'public, max-age=0, s-maxage=300, must-revalidate'),
   cache('**/*.@(jpg|jpeg|png|webp|gif|svg|ico)', 'public, max-age=86400, s-maxage=604800'),
+  // Crawlers must always get the current list of pages.
+  cache('**/*.@(xml|txt)', 'no-store'),
   cache('_astro/**', 'public, max-age=31536000, immutable'),
 ];
 const config = { trailingSlash: false, redirects, headers };

@@ -3,7 +3,7 @@ import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import CookieConsent from '../components/CookieConsent.astro';
 import Footer from '../components/Footer.astro';
-import { founder } from '../data/brand';
+import { founder, YOUTUBE_URL, FACEBOOK_URL, INSTAGRAM_URL, LINE_URL } from '../data/brand';
 
 interface Crumb {
   name: string;
@@ -25,6 +25,10 @@ interface Props {
   modifiedDate?: string;
   /** Author name — only used for articles. */
   author?: string;
+  /** Author page path — only used for articles. */
+  authorPath?: string;
+  /** Topic tags — only used for articles. */
+  keywords?: string[];
   /** Section/category label — only used for articles. */
   section?: string;
   /** Breadcrumb trail — emits visible markup elsewhere; here it drives JSON-LD. */
@@ -44,6 +48,8 @@ const {
   publishedDate,
   modifiedDate,
   author = 'Torpenguin',
+  authorPath,
+  keywords = [],
   section,
   breadcrumbs = [],
   faq = [],
@@ -57,18 +63,27 @@ const imageUrl = new URL(image, Astro.site ?? SITE).href;
 
 // Social channels are the main audience — surface them as sameAs everywhere.
 const SAME_AS = [
-  'https://www.youtube.com/@torpenguin',
-  'https://www.facebook.com/torpenguin',
+  YOUTUBE_URL,
+  FACEBOOK_URL,
+  INSTAGRAM_URL,
+  LINE_URL,
 ];
 
+// Every page names the same organization by @id, so search and AI engines join the pages into one brand.
+const ORG_ID = `${SITE}/#organization`;
 const organization = {
   '@type': 'Organization',
+  '@id': ORG_ID,
   name: 'Torpenguin',
+  alternateName: 'ต่อเพนกวิน',
+  description: 'สื่อธุรกิจอาหารและร้านอาหารของไทย สำหรับเจ้าของร้านและคนที่กำลังจะเปิดร้าน',
   url: SITE,
   logo: new URL('/penguin.png', SITE).href,
   sameAs: SAME_AS,
+  parentOrganization: { '@type': 'Organization', name: 'Penguin X', legalName: 'บริษัท เพนกวิน เอ็กซ์ จำกัด', url: 'https://www.penguinx.co' },
   founder: {
     '@type': 'Person',
+    '@id': `${SITE}/#founder`,
     name: founder.name,
     jobTitle: founder.role,
     sameAs: founder.sameAs,
@@ -81,12 +96,14 @@ const jsonLd: Record<string, unknown>[] = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
+    '@id': `${SITE}/#website`,
     name: 'Torpenguin',
+    alternateName: 'ต่อเพนกวิน',
     url: SITE,
     inLanguage: 'th-TH',
     description:
       'สื่อธุรกิจอาหารและร้านอาหาร เจาะลึกเรื่องที่คนทำร้านต้องรู้',
-    publisher: { '@type': 'Organization', name: 'Torpenguin', url: SITE },
+    publisher: { '@id': ORG_ID },
     potentialAction: {
       '@type': 'SearchAction',
       target: {
@@ -109,8 +126,11 @@ if (type === 'article') {
     image: imageUrl,
     inLanguage: 'th-TH',
     // Posts are written by the Torpenguin team (an organization), led by the founder.
-    author: { ...organization, name: author },
-    publisher: organization,
+    author: { '@type': 'Organization', name: author, url: new URL(authorPath ?? '/about', SITE).href, parentOrganization: { '@id': ORG_ID } },
+    publisher: { '@id': ORG_ID, '@type': 'Organization', name: 'Torpenguin', logo: { '@type': 'ImageObject', url: organization.logo } },
+    isPartOf: { '@id': `${SITE}/#website` },
+    isAccessibleForFree: true,
+    ...(keywords.length > 0 ? { keywords } : {}),
     ...(publishedDate ? { datePublished: publishedDate } : {}),
     ...(modifiedDate ? { dateModified: modifiedDate } : {}),
     ...(section ? { articleSection: section } : {}),
