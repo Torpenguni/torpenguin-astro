@@ -20,7 +20,7 @@ const show = d.isSponsored || isGuide || !!d.disclosure;
         {commercial.length > 0 && <> ในตัวเลือกด้านล่างมี {commercial.length} เจ้าที่มีความสัมพันธ์ทางธุรกิจกับ Penguin X ซึ่งเรากำกับป้ายไว้แล้ว</>}
       </p>
     ) : null}
-    {d.disclosure && <p><strong>แจ้งผลประโยชน์:</strong> {d.disclosure}</p>}
+    {d.disclosure && <p><strong>แจ้งผลประโยชน์:</strong>{' '}{d.disclosure}</p>}
     <a href="/editorial-policy">นโยบายเนื้อหาและการสนับสนุน →</a>
   </aside>
 )}
