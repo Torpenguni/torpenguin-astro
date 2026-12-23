@@ -7,6 +7,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ShortTitle from '../components/ShortTitle.astro';
 import { categoryBySlug } from '../data/categories';
 import NewsletterForm from '../components/NewsletterForm.astro';
+import ToolGate from '../components/ToolGate.astro';
+import ToolPlatforms from '../components/ToolPlatforms.astro';
+import { tools } from '../data/tools';
 import promo from '../data/promo/home.json';
 import { getAllEntries, getEditorialPosts, getPostsByCategory, tagSlug, type PostMeta } from '../lib/content';
 import { getLongVideos, youtubeChannelUrl } from '../lib/youtube';
@@ -177,6 +180,19 @@ const ecosystem = [
       </div>
     </div>
   </section>
+
+  {/* TOOLS — our web apps by stage, then the free file in exchange for an email; add more in data/tools.ts */}
+  {tools.length > 0 && (
+    <section class="container sec" id="tools">
+      <div class="sec-head">
+        <h2>เครื่องมือสำหรับเจ้าของร้าน <span>· คิดตัวเลขก่อนตัดสินใจ</span></h2>
+      </div>
+      <div class="tools">
+        <ToolPlatforms />
+        {tools.map((t) => <ToolGate resource={t} variant="home" />)}
+      </div>
+    </section>
+  )}
 
   {/* NEWS — dated list: one lead item with "why it matters", then a running list */}
   {news.length > 0 && (
@@ -420,6 +436,7 @@ const ecosystem = [
 
   /* SECTIONS */
   .sec { margin-top: 32px; }
+  .tools { display: grid; gap: 16px; }
   .sub { padding-top: 32px; }
   .sub-card { display: grid; grid-template-columns: 260px minmax(0, 1fr); border-radius: 14px; overflow: hidden; background: var(--ink); }
   .sub-photo { display: block; width: 100%; height: 100%; min-height: 164px; max-height: 190px; object-fit: cover; }
@@ -508,7 +525,7 @@ const ecosystem = [
     .news { grid-template-columns: 1fr; gap: 20px; }
   }
   @media (max-width: 760px) {
-    .sub-card { grid-template-columns: minmax(0, 1fr); }
+          .sub-card { grid-template-columns: minmax(0, 1fr); }
     .sub-photo { min-height: 0; max-height: none; height: auto; aspect-ratio: 5 / 2; }
     .sub-body { padding: 18px 20px 20px; grid-template-columns: minmax(0, 1fr); gap: 14px; }
     .sub-body h2 { font-size: 22px; }
