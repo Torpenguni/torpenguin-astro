@@ -42,7 +42,8 @@ for (const [from, to] of Object.entries(WP_CATEGORIES)) {
 const WP_PAGES = {
   'privacy-policy': '/privacy', 'cookie-policy': '/privacy', 'term-buy-ticket': '/terms', services: '/partner', benefits: '/partner',
   testimonials: '/partner', 'business-ecosystem': '/about', 'event-hub': '/events', 'บทความ-torpenguin': '/', 'search-results': '/search',
-  'author-posts': '/about', portfolio: '/', 'portfolio/:slug': '/', feed: '/rss.xml', 'sitemap_index.xml': '/sitemap-index.xml',
+  'author-posts': '/about', portfolio: '/', 'portfolio/:slug': '/', feed: '/rss.xml',
+  'event-calendar': '/events', 'event-calendar/:slug': '/events', 'event-calendar/:a/:b': '/events', 'event-calendar/:a/:b/:c': '/events', 'sitemap_index.xml': '/sitemap-index.xml',
 };
 for (const [from, to] of Object.entries(WP_PAGES)) redirects.push({ source: `/${from}`, destination: to, type: 301 });
 // Old tag pages that have no page here (list made by checking every old tag address).
