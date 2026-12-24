@@ -2,7 +2,7 @@
 import type { Editor } from '@tiptap/core';
 import { postSchema } from '../lib/post-schema.mjs';
 import { categories } from '../data/categories';
-import { call, row, siteContent, upload, bangkokNow, ApiError, type Member, type Row, type SitePost } from './api';
+import { call, row, siteContent, upload, bangkokNow, version, versions, ApiError, type Member, type Row, type SitePost } from './api';
 import { createEditor, getHtml, losesContent, toHtml } from './body';
 import { ask, h, job, toast } from './ui';
 
@@ -14,6 +14,9 @@ const LABEL: Record<string, string> = { title: 'หัวข้อ', category: '
 export const onTheWay = (r: Row, s?: SitePost) => r.status === 'live' && (s ? s.hash !== r.live_hash && s.hash === r.prev_hash : !r.prev_hash && Date.now() - +new Date(r.live_at ?? 0) < 3600e3);
 /** Does the back office hold something newer than the site? */
 export const isOpen = (r: Row | undefined, s?: SitePost): r is Row => !!r && (r.status !== 'live' || onTheWay(r, s));
+/** What to tell someone who just published. `instant` is false when the publishing job could not be started. */
+export const sentText = (instant: boolean, done: string) => (instant ? done : 'เข้าคิวแล้ว แต่ระบบเริ่มส่งเองไม่ได้ อาจช้าเป็นชั่วโมง แจ้งแอดมินให้เช็กรหัส GitHub');
+let restoring: { slug: string; data: Record<string, any>; body: string; from: string } | null = null;
 
 export async function articleView(ctx: Ctx, slug: string | null): Promise<{ el: HTMLElement; leave: () => boolean; destroy: () => void }> {
   const site = slug ? ctx.posts.find((p) => p.slug === slug) : undefined;
@@ -25,6 +28,9 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<{ el: 
   let baseHash: string | undefined; // sent only when starting from the site's version
   if (isOpen(saved, site)) { saved = await row(saved.id); data = saved.data; body = saved.body; }
   else if (site) { const c = await siteContent(site.key); data = c.data; body = c.body; baseHash = c.hash; }
+  // An old version was picked from the history: put it in the editor, unsaved, on top of what is there now.
+  const old_ = restoring?.slug === slug ? restoring : null; restoring = null;
+  if (old_) { data = { ...old_.data }; if (site?.draft) data.draft = true; else delete data.draft; body = old_.body; }
   const wasLive = !!site || !!saved?.live_hash;
   const moved = !!(saved && site && saved.status !== 'live' && saved.base_hash !== site.hash && saved.prev_hash !== site.hash);
   let slugValue = slug ?? '';
@@ -40,7 +46,8 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<{ el: 
     clearTimeout(backupTimer);
     backupTimer = window.setTimeout(() => store.set({ at: Date.now(), version: saved?.version ?? 0, base: baseHash ?? null, data, body: currentBody(), slug: slugValue }), 1200);
   };
-  const old = store.get();
+  const old = old_ ? null : store.get();
+  if (old_) { dirty = true; state.textContent = `ฉบับ ${old_.from} ยังไม่ได้บันทึก`; }
   if (old && old.version === (saved?.version ?? 0) && old.base === (baseHash ?? null) && (old.data?.title || old.body)) {
     const use = await ask('มีงานที่ยังไม่ได้บันทึกค้างอยู่', { text: `เขียนค้างไว้ในเครื่องนี้เมื่อ ${new Date(old.at).toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short' })}`, ok: 'เขียนต่อจากที่ค้าง', cancel: 'ไม่ใช้' });
     if (use) { data = old.data; body = old.body; slugValue = old.slug || slugValue; dirty = true; state.textContent = 'ยังไม่ได้บันทึก'; } else store.clear();
@@ -49,7 +56,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<{ el: 
   // ---- text ----
   let editor: Editor | null = null;
   let code: HTMLTextAreaElement | null = null;
-  let textChanged = dirty && !!old;
+  let textChanged = dirty && !!old && !old_;
   const currentBody = () => (code ? code.value : textChanged && editor ? getHtml(editor) : body);
   const holder = h('div.write-body');
   const bar = h('div.bar', { role: 'toolbar', 'aria-label': 'จัดรูปแบบ' });
@@ -188,20 +195,31 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<{ el: 
       ok: later ? 'ตั้งเวลา' : 'เผยแพร่',
     });
     if (!yes) { if (back) data.draft = true; return; }
-    const { post } = await call<{ post: Row }>('publish', { ...payload(), ...(later ? { publish_at: at.toISOString() } : {}) });
-    keep(post); await ctx.reload(); toast(later ? 'ตั้งเวลาแล้ว' : 'ส่งแล้ว บทความจะขึ้นเว็บเองในไม่กี่นาที'); ctx.go('#/');
+    const { post, instant } = await call<{ post: Row; instant: boolean }>('publish', { ...payload(), ...(later ? { publish_at: at.toISOString() } : {}) });
+    keep(post); await ctx.reload(); toast(later ? 'ตั้งเวลาแล้ว' : sentText(instant, 'ส่งแล้ว บทความจะขึ้นเว็บในราว 5 นาที'), !later && !instant); ctx.go('#/');
   };
   const hide = async () => {
     const yes = await ask('ซ่อนบทความนี้จากเว็บ', { text: 'คนที่เปิดลิงก์นี้จะไม่เจอหน้า และ Google จะค่อยๆ ลบออกจากผลค้นหา เอากลับขึ้นมาทีหลังได้', ok: 'ซ่อนบทความ', danger: true });
     if (!yes) return;
-    const { post } = await call<{ post: Row }>('publish', { ...payload(), data: { ...data, draft: true } });
-    keep(post); await ctx.reload(); toast('ส่งแล้ว บทความจะหายจากเว็บในไม่กี่นาที'); ctx.go('#/');
+    const { post, instant } = await call<{ post: Row; instant: boolean }>('publish', { ...payload(), data: { ...data, draft: true } });
+    keep(post); await ctx.reload(); toast(sentText(instant, 'ส่งแล้ว บทความจะหายจากเว็บในราว 5 นาที'), !instant); ctx.go('#/');
   };
   const discard = async () => {
     const yes = await ask(wasLive ? 'ทิ้งฉบับที่แก้ไว้' : 'ลบฉบับร่างนี้', { text: wasLive ? 'บทความบนเว็บไม่เปลี่ยน แต่ส่วนที่แก้ไว้จะหายไป กู้คืนไม่ได้' : 'ฉบับร่างจะหายไป กู้คืนไม่ได้', ok: wasLive ? 'ทิ้งฉบับแก้' : 'ลบ', danger: true });
     if (!yes) return;
     await call('discard', { id: saved!.id, version: saved!.version });
     dirty = false; store.clear(); await ctx.reload(); ctx.go('#/');
+  };
+
+  const history_ = async () => {
+    const list = (await versions(slug!)).filter((v) => v.hash !== site?.hash);
+    if (!list.length) { toast('ยังไม่มีฉบับเก่า ระบบเริ่มเก็บเมื่อเผยแพร่จากหลังบ้านครั้งแรก'); return; }
+    const name = (v: (typeof list)[number]) => (v.at ? `${new Date(v.at).toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short' })} โดย ${v.who}` : 'ก่อนเริ่มใช้หลังบ้าน');
+    const pick = await ask('ย้อนกลับฉบับเก่า', { text: 'ฉบับที่เลือกจะเปิดขึ้นมาให้ดูก่อน เว็บจะเปลี่ยนเมื่อกดอัปเดตขึ้นเว็บ ส่วนที่แก้ค้างอยู่ในหน้านี้จะถูกแทนที่', fields: [{ name: 'id', label: 'ฉบับ', options: list.map((v) => [String(v.id), name(v)]) }], ok: 'เปิดฉบับนี้' });
+    if (!pick) return;
+    const v = list.find((x) => String(x.id) === pick.id)!;
+    restoring = { slug: slug!, ...(await version(v.id)), from: name(v) };
+    dirty = false; store.clear(); ctx.go(`#/post/${encodeURIComponent(slug!)}`);
   };
 
   const actions = h('div.actions');
@@ -213,6 +231,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<{ el: 
     ]);
     more.replaceChildren(...[
       live && h('a.link', { href: site!.url, target: '_blank', rel: 'noopener' }, 'ดูหน้านี้บนเว็บ'),
+      slug && wasLive && h('button.link', { type: 'button', onclick: job(history_) }, 'ฉบับเก่า'),
       saved && ['draft', 'failed'].includes(saved.status) && h('button.link', { type: 'button', onclick: job(discard) }, wasLive ? 'ทิ้งฉบับที่แก้ไว้' : 'ลบฉบับร่าง'),
       live && ctx.me.role === 'admin' && h('button.link.red', { type: 'button', onclick: job(hide) }, 'ซ่อนจากเว็บ'),
     ].filter(Boolean) as Node[]);

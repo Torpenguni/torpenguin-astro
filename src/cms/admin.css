@@ -111,8 +111,16 @@ dialog h2 { font-size: 21px; line-height: 1.4; margin-bottom: 10px; } .ask-text 
 .ask-text p + * { margin-top: 12px; } .missing { padding-left: 20px; color: #92400e; }
 .toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 6px; font-size: 15px; line-height: 1.5; z-index: 50; max-width: calc(100vw - 32px); } .toast.bad { background: #991b1b; }
 
+.poster { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 24px; padding: 20px 0; border-bottom: 1px solid #d4d4d8; }
+.poster-pic img, .poster-pic .cover-empty { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 6px; background: #f4f4f5; display: grid; place-items: center; font-size: 14px; color: var(--ink-faint); margin: 0; }
+.poster-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-bottom: 12px; } .poster-head .chip { margin-right: auto; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; } .poster .check { margin: 0; }
+.people { margin-top: 30px; } .people h2 { font-size: 20px; line-height: 1.4; } .people .list-head { margin-bottom: 8px; } .people .none { padding: 12px 0; }
+.scroll { overflow-x: auto; } .people table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.5; } .people th, .people td { text-align: left; padding: 8px 14px 8px 0; border-bottom: 1px solid #e4e4e7; white-space: nowrap; }
+
 @media (max-width: 960px) { .cols { grid-template-columns: minmax(0, 1fr); gap: 28px; } .main { max-width: none; } }
 @media (max-width: 640px) {
+  .poster { grid-template-columns: 1fr; gap: 12px; } .list-head { flex-wrap: wrap; } .brand span { display: none; } .head nav { gap: 14px; min-width: 0; overflow-x: auto; scrollbar-width: none; } .head nav a { font-size: 14px; white-space: nowrap; } .head-in > .link { font-size: 13px; flex: none; }
   .head-in { gap: 12px; padding: 0 16px; } .brand b, .me { display: none; } .head nav { margin-left: 4px; } .head-in > .link { margin-left: auto; }
   .page { padding: 20px 16px 70px; } .filters { grid-template-columns: 1fr; } .tabs button { flex: 1; padding: 0 6px; }
   .item { flex-wrap: wrap; } .item-main { flex-basis: calc(100% - 100px); } .person .item-main { flex-basis: 60%; } .item > .chip { margin-left: 98px; } .person > .chip { margin-left: 0; }

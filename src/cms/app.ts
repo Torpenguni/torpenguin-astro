@@ -2,6 +2,8 @@
 import { categories } from '../data/categories';
 import { call, db, members, rows, sitePosts, type Member, type Row, type SitePost } from './api';
 import { articleView, isOpen, onTheWay, type Ctx } from './article';
+import { promoView } from './promo';
+import { peopleView } from './people';
 import { ask, h, job, toast } from './ui';
 
 const root = document.getElementById('app')!;
@@ -68,7 +70,7 @@ function shell(tab: string, body: Node) {
   root.replaceChildren(
     h('header.head', {}, h('div.head-in', {},
       h('a.brand', { href: '#/' }, h('img', { src: '/penguin.png', alt: '', width: 32, height: 32 }), h('b', {}, 'torpenguin'), h('span', {}, 'หลังบ้าน')),
-      h('nav', {}, h('a', { href: '#/', 'aria-current': tab === 'posts' ? 'page' : null }, 'บทความ'), me!.role === 'admin' && h('a', { href: '#/team', 'aria-current': tab === 'team' ? 'page' : null }, 'ทีม')),
+      h('nav', {}, h('a', { href: '#/', 'aria-current': tab === 'posts' ? 'page' : null }, 'บทความ'), h('a', { href: '#/promo', 'aria-current': tab === 'promo' ? 'page' : null }, 'โปสเตอร์'), me!.role === 'admin' && h('a', { href: '#/people', 'aria-current': tab === 'people' ? 'page' : null }, 'รายชื่อ'), me!.role === 'admin' && h('a', { href: '#/team', 'aria-current': tab === 'team' ? 'page' : null }, 'ทีม')),
       h('span.me', {}, me!.name), h('button.link', { type: 'button', onclick: job(async () => { if (view && !view.leave() && !(await sure())) return; view?.destroy(); view = null; me = null; await db.auth.signOut({ scope: 'local' }); loginScreen(); }) }, 'ออกจากระบบ'))),
     h('main.page', {}, body));
 }
@@ -76,7 +78,7 @@ const sure = () => ask('ยังไม่ได้บันทึก', { text: 
 
 interface Item { slug: string; title: string; category: string; date: string; image?: string; state: [string, string]; tab: string; by?: string; sort: string }
 function items(): Item[] {
-  const bySlug = new Map(list.map((r) => [r.slug, r]));
+  const bySlug = new Map(list.filter((r) => !r.slug.startsWith('@')).map((r) => [r.slug, r]));
   const site = new Map(posts.map((p) => [p.slug, p]));
   const make = (slug: string): Item | null => {
     const s = site.get(slug), r = bySlug.get(slug);
@@ -87,6 +89,7 @@ function items(): Item[] {
       tab = 'work';
       if (r!.status === 'failed') state = ['ขึ้นเว็บไม่สำเร็จ', 'bad'];
       else if (onTheWay(r!, s)) state = ['กำลังขึ้นเว็บ', 'wait'];
+      else if (r!.status === 'queued' && Date.now() - Math.max(+new Date(r!.publish_at!), +new Date(r!.updated_at)) > 30 * 60e3) state = ['รอนานผิดปกติ', 'bad'];
       else if (r!.status === 'queued') state = +new Date(r!.publish_at!) > Date.now() ? [`ตั้งเวลา ${new Date(r!.publish_at!).toLocaleString('th-TH', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}`, 'wait'] : ['รอขึ้นเว็บ', 'wait'];
       else state = s ? ['มีฉบับแก้ค้างอยู่', 'draft'] : ['ฉบับร่าง', 'draft'];
     }
@@ -133,7 +136,7 @@ const showLink = (token: string, name: string) => {
 };
 async function teamView() {
   const team = await members();
-  const ROLES: [string, string][] = [['editor', 'Editor: เขียน แก้ และเผยแพร่บทความ'], ['admin', 'แอดมิน: ทำได้ทุกอย่าง รวมจัดการทีมและซ่อนบทความ']];
+  const ROLES: [string, string][] = [['editor', 'Editor: เขียน แก้ เผยแพร่บทความ และเปลี่ยนโปสเตอร์หน้าแรก'], ['admin', 'แอดมิน: ทำได้ทุกอย่าง รวมจัดการทีม ดูรายชื่อ และซ่อนบทความ']];
   const again = async () => { await teamView(); };
   shell('team', h('div', {},
     h('div.list-head', {}, h('h1', {}, 'ทีม'), h('button.primary', { type: 'button', onclick: job(async () => {
@@ -172,7 +175,13 @@ async function route() {
       const v = await articleView(ctx(), slug ? decodeURIComponent(slug) : null);
       if (mine !== turn) { v.destroy(); return; }
       view = v; shell('posts', v.el);
-    } else if (hash === '#/team' && me.role === 'admin') await teamView();
+    } else if (hash === '#/promo') {
+      shell('promo', h('p.none', {}, 'กำลังโหลด')); await reload();
+      const v = await promoView(ctx());
+      if (mine !== turn) { v.destroy(); return; }
+      view = v; shell('promo', v.el);
+    } else if (hash === '#/people' && me.role === 'admin') { shell('people', h('p.none', {}, 'กำลังโหลด')); const el = await peopleView(); if (mine === turn) shell('people', el); }
+    else if (hash === '#/team' && me.role === 'admin') await teamView();
     else { await reload(); if (mine === turn) listView(); }
   } catch (e) { if (mine === turn) shell('posts', h('div.none', {}, h('p', {}, (e as Error).message), h('a.link', { href: '#/' }, 'กลับหน้ารายการ'))); }
   scrollTo(0, 0);
