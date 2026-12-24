@@ -17,7 +17,7 @@ image: "/imported/img-18d3b92e9e3b7b4e.png"
 <figure aria-describedby="caption-attachment-9284"><img loading="lazy" decoding="async" src="/imported/img-51818c096fb14856.jpg" alt="Shake Shack x เชฟแพม" width="640" height="800" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /><figcaption>รูปจาก Shake Shack Thailand</figcaption></figure>
 <p>รอบนี้เปิดตัว 4 เมนูพิเศษด้วยกัน ไม่ว่าจะเป็น เบอร์เกอร์หมูแจ่วบาร์บีคิว ที่เป็นเมนูหมูแรกในโลกของ Shake Shack ด้วย, เบอร์เกอร์เนื้อฉ่ำพริกไทยดำ, มันทอดซอสซี๊ดโรยหมูกระจก, ข้าวเหนียวมะม่วงมิลค์เชค</p>
 <p>ซึ่งทั้ง 4 เมนูเริ่มขายแล้ววันนี้ &#8211; 6 ก.ค. เท่านั้น เป็นอีกมูฟของ Global Brand ที่ผสมเข้ากับ Local ได้เจ๋งเลย<!-- notionvc: b5b1d5f7-c111-4918-88d1-71ef8688f152 --> <!-- notionvc: ad9aa258-4324-45c0-99e7-a47fe89e408d --></p>
-<p>และรายได้ส่วนหนึ่งจากเมนูคอลแลบครั้งนี้จะนำไปสมทบในโครงการ POTONG’s WFW Scholarship (Women For Women) เพื่อสนับสนุนเชฟหญิงรุ่นใหม่ของไทย ทั้งในด้านการเรียนรู้ การฝึกปฏิบัติจริง และโอกาสในครัวระดับอาชีพ ด้วยครับ<!-- notionvc: bc2ef735-b585-4651-968c-30fc43b6365c --></p>
+<p>และรายได้ส่วนหนึ่งจากเมนูคอลแลบครั้งนี้จะนำไปสมทบในโครงการ POTONG’s WFW Scholarship (Women For Women) เพื่อสนับสนุนเชฟหญิงรุ่นใหม่ของไทย ทั้งในด้านการเรียนรู้ การฝึกปฏิบัติจริง และโอกาสในครัวระดับอาชีพ ด้วย<!-- notionvc: bc2ef735-b585-4651-968c-30fc43b6365c --></p>
 
 <figure aria-describedby="caption-attachment-9285"><img loading="lazy" decoding="async" src="/imported/img-243d31867178b0ba.jpg" alt="Shake Shack x เชฟแพม" width="640" height="427" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /><figcaption>รูปจาก Shake Shack Thailand</figcaption></figure>
 

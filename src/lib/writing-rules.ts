@@ -3,9 +3,9 @@
 export interface Slip { kind: 'end' | 'open'; from: number; to: number; word: string }
 
 // Not "เจ้า": a short ending never follows a vowel that is written before its consonant.
-const ENDINGS = /(?:นะ\s?)?(?:ครับผม|ครับ|ค่ะ|(?<![เแโใไ])(?:คะ|จ้า|จ้ะ|จ๊ะ|ฮะ)(?![\p{L}\p{M}\p{N}]))/gu;
-/** "จ้า" is also how strong a light or a colour is. */
-const BRIGHT = /(?:แสง|แดด|สี|สว่าง|เจิด)$/;
+const ENDINGS = /(?:นะ\s?)?(?:ครับผม|ครับ(?:บ+(?![\p{L}\p{M}]))?|ค่ะ|(?<=นะ\s?)คะ(?!แนน|น้า)|(?<![เแโใไ])(?:คะ|จ้า|จ้ะ|จ๊ะ|ฮะ)(?![\p{L}\p{M}\p{N}]))/gu;
+/** "จ้า" is also how strong a light, a colour or a taste is (แสงขาวจ้า, จัดจ้าน cut short). */
+const BRIGHT = /(?:แสง|แดด|สี|ไฟ|สว่าง|เจิด|จัด)\S{0,8}$/;
 const OPENERS = ['กระผม', 'ผม', 'ดิฉัน', 'ฉัน', 'ข้าพเจ้า', 'พวกเรา', 'ทางเรา', 'เรา'];
 /** Hair, and a router. */
 const NOT_A_PERSON = /^(?:ผม(?:เผ้า|ร่วง|หงอก|ยาว|สั้น|เปีย|ที่(?:ร่วง|หล่น|ตก))|เราเตอร์)/;
@@ -38,7 +38,7 @@ export function slips(text: string): Slip[] {
   const inside = quoted(text);
   const out: Slip[] = [];
   for (const m of text.matchAll(ENDINGS)) {
-    if (inside[m.index!] || (m[0] === 'จ้า' && BRIGHT.test(text.slice(0, m.index)))) continue;
+    if (inside[m.index!] || (m[0].endsWith('จ้า') && BRIGHT.test(text.slice(0, m.index)))) continue;
     out.push({ kind: 'end', from: m.index!, to: m.index! + m[0].length, word: m[0] });
   }
   let start = 0;
@@ -51,9 +51,14 @@ export function slips(text: string): Slip[] {
   return out.sort((a, b) => a.from - b.from);
 }
 
-/** The range to delete for an ending: with the space before it when another space or nothing follows. */
-export function cut(text: string, s: Slip): { from: number; to: number } {
+/** Words that carry the sentence on, so nothing is needed between them and what came before. */
+const GOES_ON = /^(?:ว่า|ที่|เพราะ|ในการ|สำหรับ|หาก|ตาม|จึง|โดย|ก่อน|คือ|ทุกคน|ทุกท่าน)/;
+/** The range to replace for an ending, and what to put there: a space when the next word starts a new clause. */
+export function cut(text: string, s: Slip): { from: number; to: number; put: string } {
   const gap = (c: string | undefined) => c === undefined || /[\s\ufffc]/.test(c);
-  return s.from > 0 && text[s.from - 1] === ' ' && gap(text[s.to]) ? { from: s.from - 1, to: s.to } : { from: s.from, to: s.to };
+  const spaced = s.from > 0 && text[s.from - 1] === ' ';
+  if (spaced && gap(text[s.to])) return { from: s.from - 1, to: s.to, put: '' };
+  const rest = text.slice(s.to);
+  return { from: s.from, to: s.to, put: !spaced && s.from > 0 && /^\p{L}/u.test(rest) && !GOES_ON.test(rest) ? ' ' : '' };
 }
-export const withoutEndings = (text: string) => slips(text).filter((s) => s.kind === 'end').reverse().reduce((t, s) => { const c = cut(text, s); return t.slice(0, c.from) + t.slice(c.to); }, text);
+export const withoutEndings = (text: string) => slips(text).filter((s) => s.kind === 'end').reverse().reduce((t, s) => { const c = cut(text, s); return t.slice(0, c.from) + c.put + t.slice(c.to); }, text);

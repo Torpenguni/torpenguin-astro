@@ -27,7 +27,7 @@ image: "/imported/img-233fa05c4ebc1885.jpg"
 <p>อย่างไรก็ตาม ธุรกิจอายุนับพันปี น้ำหนักของกาลเวลาก็ย่อมมากตาม Hasegawa ยอมรับว่าอายุของกิจการทำให้คนในครอบครัวรู้สึกกดดัน แต่ตราบใดที่ตระกูลยังไม่สิ้นสุด Ichiwa ก็จะยังดำรงอยู่ต่อไป</p>
 <p>“เพราะเราเกลียดความคิดที่จะปล่อยมันทิ้งไป” &#8211; Hasegawa</p>
 
-<p>หวังว่า Study Case ธุรกิจร้านอาหารในต่างประเทศที่นำมาฝากกันในวันนี้จะเป็นประโยชน์และเป็นไอเดียในการทำธุรกิจของผู้ประกอบการได้นะครับ ไว้พบกันใหม่ในบทความหน้าครับ </p>
+<p>หวังว่า Study Case ธุรกิจร้านอาหารในต่างประเทศที่นำมาฝากกันในวันนี้จะเป็นประโยชน์และเป็นไอเดียในการทำธุรกิจของผู้ประกอบการได้ ไว้พบกันใหม่ในบทความหน้า </p>
 <p><a href="https://www.nytimes.com/.../busi.../japan-old-companies.html" target="_blank" rel="noopener">Source1</a></p>
 <p><a href="https://www.businessinsider.in/.../articleshow/82524187.cms" target="_blank" rel="noopener">Source2</a></p>
 <p><a href="https://brandinside.asia/ichiwa-1000-year-old-mochi-shop/" target="_blank" rel="noopener">Source3</a></p>

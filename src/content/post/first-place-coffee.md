@@ -32,7 +32,7 @@ image: "/imported/img-9035f7f04d46d81a.jpg"
 <p>”พลังงานรอบตัวดี ๆ ของตัวพนักงาน จะถูกส่งต่อไปถึงลูกค้า”</p>
 <p>เมื่อเกิดเรื่องราวขึ้น ก็จะเกิดการบอกต่อ ๆ กัน นั่นจึงทำให้พวกเขาได้ทั้งลูกค้าใหม่ และลูกค้าเก่าก็ยังคงกลับมาอยู่เสมอ</p>
 
-<p>หวังว่าเรื่องราวที่นำมาฝากกันในวันนี้จะมีประโยชน์สำหรับผู้ประกอบการทุกคนนะคะ ไว้พบกันในบทความหน้าค่ะ</p>
+<p>หวังว่าเรื่องราวที่นำมาฝากกันในวันนี้จะมีประโยชน์สำหรับผู้ประกอบการทุกคน ไว้พบกันในบทความหน้า</p>
 <p><a href="https://www.businessinsider.com/how-former-finance-trader-launched-successful-mobile-coffee-truck-2024-2" target="_blank" rel="noopener">Source1</a></p>
 <p><a href="https://www.instagram.com/firstplacecoffee/" target="_blank" rel="noopener">Source2</a></p>
 

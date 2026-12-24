@@ -58,7 +58,7 @@ image: "/imported/img-8ac444127194421f.png"
 <p><em><strong><span>15. อยากทำ Real Time ตัวเราก็ต้อง Real Time ด้วยเหมือนกัน </span></strong></em></p>
 <p>ไม่ใช่ว่าโพสต์แล้วคือจบ อยู่วัดผล ดู Feedback ด้วย</p>
 
-<p>และนี่ก็คือ Key Takeaway เกี่ยวกับการ ทำ Real Time คอนเทนต์ แอดมินหวังว่าบทความนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ </p>
+<p>และนี่ก็คือ Key Takeaway เกี่ยวกับการ ทำ Real Time คอนเทนต์ แอดมินหวังว่าบทความนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่าน ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย แล้วพบกันใหม่ในบทความหน้า </p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

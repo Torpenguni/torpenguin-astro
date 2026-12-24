@@ -48,7 +48,7 @@ image: "/imported/img-b3a3a7013fac2d45.webp"
 <p>เนื้อหาส่วนหนึ่งจากหนังสือ : หนังสือวิชาธุรกิจ ที่ชีวิตจริงเป็นคนสอน<!-- notionvc: b9105275-2986-457b-8638-738afdc2c847 --></p>
 <p>สนใจสั่งซื้อหนังสือได้ที่ <a href="https://shop.line.me/@106fcylw/collection/159587" target="_blank" rel="noopener">RBA Official</a><!-- notionvc: 3faa34ab-9a8a-45b9-b4c4-74d1cd82b9d3 --></p>
 
-<p>หวังว่า<a href="https://torpenguin.com/category/article/mindset/">แนวคิด</a>ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊🐧</p>
+<p>หวังว่า<a href="https://torpenguin.com/category/article/mindset/">แนวคิด</a>ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่าน ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย แล้วพบกันใหม่ในบทความหน้า 😊🐧</p>
 
 <p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener noreferrer">Facebook : Torpenguin</a><br />

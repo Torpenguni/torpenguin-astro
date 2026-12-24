@@ -24,7 +24,7 @@ image: "/imported/img-738725e807eea5b9.jpg"
 <li>แชร์ไป IG Story ได้ง่าย</li>
 <li>มีปุ่มแชร์ไป Twitter โดยเฉพาะ (อันนี้กวนมาก 55555)</li>
 </ul>
-<p>นี่เลยครับ โหลดได้ทั้ง ios และ Android เห็นหลาย ๆ เพจ เริ่มเข้าไปเล่นกันแล้ว ลองเล่นกันแล้วเป็นยังไงมาเล่าสู่กันฟังครับ</p>
+<p>นี่เลย โหลดได้ทั้ง ios และ Android เห็นหลาย ๆ เพจ เริ่มเข้าไปเล่นกันแล้ว ลองเล่นกันแล้วเป็นยังไงมาเล่าสู่กันฟัง</p>
 <p><a href="https://apps.apple.com/us/app/threads-an-instagram-app/id6446901002" target="_blank" rel="noopener">IOS</a><br />
 <a href="https://play.google.com/store/apps/details?id=com.instagram.barcelona&amp;pli=1&amp;fbclid=IwAR1hzw_kL-ncqwSSasfrRZjyL4UHzhW99bLl74FvBDqoTO99WqQBsw-Rg-c" target="_blank" rel="noopener">Androiod</a></p>
 <p>#Torpenguin #ต่อเพนกวิน</p>

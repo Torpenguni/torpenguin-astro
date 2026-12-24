@@ -44,9 +44,9 @@ image: "/imported/img-b1e0eb062c4a5e67.webp"
 <p>Collaboration คือเครื่องมือการเติบโตที่ทรงพลัง</p>
 </li>
 </ul>
-<p>นี่คือบทเรียนที่เจ้าของธุรกิจอาหารและ SME ไทยสามารถนำไปปรับใช้ เพื่อสร้าง <strong>จุดขายที่ยั่งยืน</strong> ได้เลยค่ะ</p>
+<p>นี่คือบทเรียนที่เจ้าของธุรกิจอาหารและ SME ไทยสามารถนำไปปรับใช้ เพื่อสร้าง <strong>จุดขายที่ยั่งยืน</strong> ได้เลย</p>
 <p>
-<p>หวังว่า<a href="https://torpenguin.com/category/interview/">บทสัมภาษณ์</a> และเรื่องราวของ <strong>Guss </strong>ที่นำมาฝากกันในวันนี้ จะมอบแรงบันดาลใจให้กับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
+<p>หวังว่า<a href="https://torpenguin.com/category/interview/">บทสัมภาษณ์</a> และเรื่องราวของ <strong>Guss </strong>ที่นำมาฝากกันในวันนี้ จะมอบแรงบันดาลใจให้กับผู้ประกอบการทุกท่าน ฝากติดตาม Torpenguin ในทุกช่องทาง แล้วพบกันใหม่ในบทความหน้า 😊</p>
 
 <p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
