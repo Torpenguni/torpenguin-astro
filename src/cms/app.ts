@@ -25,7 +25,19 @@ function loginScreen(email = '') {
   h('label.field', {}, h('span', {}, 'อีเมล'), h('input', { type: 'email', name: 'email', value: email, autocomplete: 'username', required: true })),
   passwordField('password', 'รหัสผ่าน', 'current-password'),
   h('button.primary', { type: 'submit' }, 'เข้าสู่ระบบ'));
-  screen(h('h1', {}, 'หลังบ้าน Torpenguin'), form, h('p.hint', {}, 'ลืมรหัสผ่าน ให้แอดมินส่งลิงก์ตั้งรหัสใหม่ให้'));
+  screen(h('h1', {}, 'หลังบ้าน Torpenguin'), form, h('p.hint', {}, h('button.link', { type: 'button', onclick: () => forgotScreen(String(new FormData(form).get('email') ?? '')) }, 'ลืมรหัสผ่าน')));
+}
+
+function forgotScreen(email = '') {
+  const back = () => h('p.hint', {}, h('button.link', { type: 'button', onclick: () => loginScreen(email) }, '← กลับไปเข้าสู่ระบบ'));
+  const form = h<HTMLFormElement>('form', { onsubmit: job(async () => {
+    email = String(new FormData(form).get('email')).trim();
+    await call('forgot', { email });
+    screen(h('h1', {}, 'เช็กอีเมล'), h('p', {}, `ถ้า ${email} อยู่ในทีม จะได้ลิงก์ยืนยันตัวตนในไม่กี่นาที กดลิงก์นั้นเพื่อตั้งรหัสใหม่ ลิงก์ใช้ได้ 1 ชั่วโมง`), h('p', {}, 'ไม่เจอเมล ให้ดูในกล่องสแปมด้วย'), back());
+  }) },
+  h('label.field', {}, h('span', {}, 'อีเมล'), h('input', { type: 'email', name: 'email', value: email, autocomplete: 'username', required: true })),
+  h('button.primary', { type: 'submit' }, 'ส่งลิงก์ยืนยันตัวตน'));
+  screen(h('h1', {}, 'ลืมรหัสผ่าน'), h('p', {}, 'เราจะส่งลิงก์ไปที่อีเมล เพื่อยืนยันว่าเป็นคุณก่อนตั้งรหัสใหม่'), form, back());
 }
 
 async function inviteScreen(token: string) {
@@ -125,8 +137,10 @@ async function teamView() {
   const again = async () => { await teamView(); };
   shell('team', h('div', {},
     h('div.list-head', {}, h('h1', {}, 'ทีม'), h('button.primary', { type: 'button', onclick: job(async () => {
-      const v = await ask('เพิ่มคนในทีม', { fields: [{ name: 'name', label: 'ชื่อ' }, { name: 'email', label: 'อีเมล', type: 'email' }, { name: 'role', label: 'สิทธิ์', options: ROLES, value: 'editor' }], ok: 'สร้างลิงก์เชิญ' });
-      if (v) showLink((await call('invite', v)).token, v.name);
+      const v = await ask('เพิ่มคนในทีม', { fields: [{ name: 'name', label: 'ชื่อ' }, { name: 'email', label: 'อีเมล', type: 'email' }, { name: 'role', label: 'สิทธิ์', options: ROLES, value: 'editor' }], ok: 'เชิญเข้าทีม' });
+      if (!v) return;
+      const { token, sent } = await call('invite', v);
+      if (sent) toast(`ส่งอีเมลเชิญไปที่ ${v.email} แล้ว`); else showLink(token, v.name);
     }) }, 'เพิ่มคน')),
     h('div.items', {}, team.map((m) => h(`div.item.person${m.active ? '' : '.off'}`, {},
       h('span.item-main', {}, h('b', {}, m.name), h('small', {}, m.email)),

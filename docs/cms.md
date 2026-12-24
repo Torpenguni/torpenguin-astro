@@ -20,6 +20,10 @@
 
 สร้าง GitHub fine-grained token เฉพาะ repo นี้ สิทธิ์ Actions: Read and write แล้วใส่เป็น secret ชื่อ `GH_DISPATCH_TOKEN` ใน Supabase → Edge Functions → Secrets
 
+## อีเมล (ลืมรหัสผ่าน และเชิญคนเข้าทีม)
+
+ส่งผ่าน Resend ต้องมี secret `RESEND_API_KEY` ใน Supabase และผู้ส่ง (`MAIL_FROM` ค่าเริ่มต้น `Torpenguin <info@torpenguin.com>`) ต้องอยู่บนโดเมนที่ยืนยันใน Resend แล้ว ระหว่างที่ยังไม่มี แอดมินคัดลอกลิงก์ส่งให้เองได้จากหน้าทีม
+
 ## สิทธิ์
 
 - **Editor** เขียน แก้ เผยแพร่ ตั้งเวลา
