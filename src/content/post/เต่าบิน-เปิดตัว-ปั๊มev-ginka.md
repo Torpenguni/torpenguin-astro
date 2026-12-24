@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2023-05-23T06:15:23
 updatedAt: 2023-05-30T06:48:21
 image: "/imported/img-c9dee6779c1655e7.jpg"
+sources:
+  - label: "brandbuffet.in.th"
+    url: "https://www.brandbuffet.in.th/2023/05/fsmart-plan-to-open-ginka-station-in-the-fourth-quarter-2023/"
 ---
 
 <h1>ธรรมดาไม่ใช่เต่าบิน&#8230;</h1>
@@ -16,7 +19,6 @@ image: "/imported/img-c9dee6779c1655e7.jpg"
 <p>โดยการลงทุนสำหรับปั๊มEV GINKA ทั้ง 2 รูปแบบ จะเปิดเป็นโมเดลแฟรนไชส์ที่ให้นักลงทุนที่สนใจได้มาลงทุน</p>
 <p>โดยจุดเด่นของตู้ชาร์จรถอีวี GINKA คือ การผสมผสานนวัตกรรมการชำระเงินและประสบการณ์ใช้งานที่ทันสมัยระหว่างบุญเติมและเต่าบิน สำหรับการใช้งานจะใช้ หน้าจอแสดงผลแบบสัมผัส มีการแจ้งเตือนผ่าน SMS เมื่อชาร์จเต็ม</p>
 <p>เครดิตภาพ : บุญเติม</p>
-<p>ที่มา : <a href="https://www.brandbuffet.in.th/2023/05/fsmart-plan-to-open-ginka-station-in-the-fourth-quarter-2023/" target="_blank" rel="noopener">Source</a></p>
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />
 <a href="https://www.instagram.com/torpenguin/?hl=en" target="_blank" rel="noopener">Instargram : torpenguin</a><br />

@@ -8,6 +8,9 @@ author: torpenguin
 publishedAt: 2025-11-25T12:36:06
 updatedAt: 2025-11-25T12:36:06
 image: "/imported/img-125db905b5a130bc.webp"
+sources:
+  - label: "tcdc.or.th"
+    url: "https://www.tcdc.or.th/th/all/service/resource-center/e-book/35030-Trend-2026"
 ---
 
 <p>สิบปีก่อนกับวันนี้ ลองถามตัวเองว่า เรายังกินอาหารร้านเดิมอยู่หรือไม่ ยังซื้อเสื้อผ้าแบบเดิม ยังไปเที่ยวที่เดิมหรือไม่</p>
@@ -254,7 +257,6 @@ image: "/imported/img-125db905b5a130bc.webp"
 </table>
 <!-- #tablepress-12 from cache -->
 
-<p>Source: <a tabindex="0" href="https://www.tcdc.or.th/th/all/service/resource-center/e-book/35030-Trend-2026?fbclid=IwY2xjawOJDzVleHRuA2FlbQIxMABicmlkETFhVEY5cmJkTVV6MmhDeUYxc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHngTAPcWEJ4R7wPffU-XA9JyYH2QVif1WXggOSKjR9uA2MrH9KqzJKoaY4UP_aem_LOo_LsacuDopBqw379YQBQ" rel="noopener noreferrer" target="_blank"><span>tcdc.or.th</span></a><!-- notionvc: 38fa2fa2-ebcf-4dee-a0d7-34c482b7d8c6 --></p>
 
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้ จะเป็นประโยชน์สำหรับผู้ประกอบการและคนที่อยากเปิดร้านอาหารทุกท่าน ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย แล้วพบกันใหม่ในบทความหน้า</p>
 

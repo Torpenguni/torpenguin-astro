@@ -8,6 +8,9 @@ author: torpenguin
 publishedAt: 2024-10-08T10:00:41
 updatedAt: 2025-06-18T12:00:31
 image: "/imported/img-fc728f8c39a54f84.png"
+sources:
+  - label: "creativethailand.org"
+    url: "https://www.creativethailand.org/article-read?article_id=34581"
 ---
 
 <p><strong>Consumer Profile 2025 เปิด 4 เทรนด์ผู้บริโภคน่าจับตามองในปี 2025 จาก Creative Thailand</strong></p>
@@ -35,7 +38,6 @@ image: "/imported/img-fc728f8c39a54f84.png"
 
 <p>และนี่ก็คือ 4 Consumer Profile 2025 ที่ผู้ประกอบการควรศึกษาไว้เพื่อเตรียมตัวสำหรับปีหน้า หวังว่าบทความนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่าน ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย แล้วพบกันใหม่ในบทความหน้า </p>
 
-<p><a href="https://www.creativethailand.org/article-read?article_id=34581" target="_blank" rel="noopener">Source</a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

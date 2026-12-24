@@ -7,6 +7,13 @@ author: torpenguin
 publishedAt: 2025-04-04T10:00:14
 updatedAt: 2025-06-18T12:00:22
 image: "/imported/img-b6791919b771ae8f.png"
+sources:
+  - label: "addicted2success.com"
+    url: "https://addicted2success.com/entrepreneur-profile/leadership-and-life-on-mars-elon-musk-offers-3-important-lessons-for-entrepreneurs/"
+keyPoints:
+  - "ตั้งเป้าหมายเพื่ออนาคต"
+  - "ก้ามข้ามปัญหา"
+  - "ทำให้ลูกทีมรู้ว่าเรากำลังทำงานเพื่อที่จะทำให้ชีวิตของพวกเขาดีขึ้น"
 ---
 
 <p><strong>Elon Musk ถึง ผู้ประกอบการ กับ 3 บทเรียนสำคัญสำหรับที่ได้จากมหาเศรษฐีผู้รักอวกาศคนนี้</strong></p>
@@ -36,7 +43,6 @@ image: "/imported/img-b6791919b771ae8f.png"
 
 </div>
 </div>
-<p><a href="https://addicted2success.com/entrepreneur-profile/leadership-and-life-on-mars-elon-musk-offers-3-important-lessons-for-entrepreneurs/?fbclid=IwY2xjawJTFMVleHRuA2FlbQIxMAABHViMzuEsRRNFck5xJNc2vo5fTyyUX72_2XOcgGsEWLZQoldwuf89DpjMuw_aem_3i_VL5vSt_3sjkyZN2FfsQ" target="_blank" rel="noopener">Source</a></p>
 <div>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />

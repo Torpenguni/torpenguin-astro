@@ -8,6 +8,9 @@ author: torpenguin
 publishedAt: 2025-01-11T10:00:33
 updatedAt: 2025-01-10T14:19:22
 image: "/imported/img-aeef227e7dde83e4.jpg"
+sources:
+  - label: "YouTube"
+    url: "https://youtu.be/S84hJsxcyMc"
 ---
 
 <p><strong>earlybkk ร้านกาแฟที่ลดขยะตั้งแต่ก่อสร้างยันเสิร์ฟ และการเป็นโรงเรียนแห่งการเรียนรู้ในเรื่องการจัดการสิ่งแวดล้อมขนาดย่อม ๆ</strong><!-- notionvc: 8cf61d48-a6e0-4f4c-ac3c-b15cf98f08d3 --></p>
@@ -103,7 +106,6 @@ image: "/imported/img-aeef227e7dde83e4.jpg"
 
 <p>และนี่ก็คือเรื่องราวของ earlybkk หวังว่าเรื่องราวของคุณกิ๊ฟจะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย</p>
 
-<p><a href="https://youtu.be/S84hJsxcyMc?si=A3udLnSys5d44Uhu" target="_blank" rel="noopener">Source</a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

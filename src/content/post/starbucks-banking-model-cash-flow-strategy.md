@@ -7,6 +7,10 @@ author: torpenguin
 publishedAt: 2026-02-18T10:00:54
 updatedAt: 2026-02-17T16:25:24
 image: "/imported/img-dc2f08e1e8056885.webp"
+keyPoints:
+  - "Negative Working Capital: การขยายธุรกิจด้วยเงินของลูกค้า"
+  - "Breakage Revenue: กำไรมหาศาลที่ไม่มีต้นทุนสินค้า"
+  - "การสร้าง Ecosystem ผ่าน Pain of Paying และ Retention Flywheel"
 ---
 
 <h4>กลยุทธ์การเงิน Starbucks: เมื่อธุรกิจไม่ได้โตเพราะกำไรจากเครื่องดื่ม แต่เพราะทำตัวเป็น ‘ธนาคาร’</h4>

@@ -7,6 +7,13 @@ author: torpenguin
 publishedAt: 2025-11-24T17:26:36
 updatedAt: 2025-11-24T17:26:36
 image: "/imported/img-40610acb9e2ee83a.webp"
+keyPoints:
+  - "CTR (Click Through Rate) วัดว่าแอดน่าสนใจจริงไหม"
+  - "CPC (Cost per Click) ต้นทุนต่อคลิกที่บอกความคุ้มค่า"
+  - "CPM (Cost per 1,000 Impressions) วัดระดับการแข่งขันในตลาด"
+  - "Pageview / Add to Cart ตรวจสอบคุณภาพ Landing Page"
+  - "Conversion Rate & ROAS วัดผลลัพธ์จริง ไม่ใช่ความรู้สึก"
+  - "Frequency ความถี่ที่คนเห็นแอด"
 ---
 
 <h4>วิธีดูค่าโฆษณา Facebook Ads ให้คุ้มทุกบาท ด้วย 6 Metrics ที่คนยิงแอดต้องรู้</h4>

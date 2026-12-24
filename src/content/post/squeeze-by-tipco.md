@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2023-11-10T10:51:01
 updatedAt: 2023-11-10T10:58:25
 image: "/imported/img-ff0b9114429f4c43.jpg"
+sources:
+  - label: "Facebook"
+    url: "https://www.facebook.com/photo/?fbid=674998954741089&set=a.516263420614644"
 ---
 
 <div>Squeeze by Tipco บอกลากันไปอีก 1 เจ้า</div>
@@ -25,7 +28,6 @@ image: "/imported/img-ff0b9114429f4c43.jpg"
 <div></div>
 <div>สำหรับแฟน ๆ สามารถแวะไปบอกลากันได้ในแฟนเพจเลย</div>
 <div></div>
-<div><a href="https://www.facebook.com/photo/?fbid=674998954741089&amp;set=a.516263420614644" target="_blank" rel="noopener">Source</a></div>
 <div></div>
 <div>
 <p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />

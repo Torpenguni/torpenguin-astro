@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2024-04-29T14:00:21
 updatedAt: 2024-04-29T13:53:31
 image: "/imported/img-d78679c5bc74d703.jpg"
+sources:
+  - label: "forbesthailand.com"
+    url: "https://forbesthailand.com/news/marketing/ptg-subway-thailand"
 ---
 
 <p><em><strong>PTG เตรียมลงทุนใน Subway เพิ่ม ปักหมุดขยาย 500 สาขา ภายใน 10 ปี</strong></em></p>
@@ -18,7 +21,6 @@ image: "/imported/img-d78679c5bc74d703.jpg"
 
 <p>ในปัจจุบัน Subway มีสาขาอยู่ในไทยทั้งสิ้น 148 สาขาด้วยกัน ในกรุงเทพฯและปริมณฑล 140 สาขา และต่างจังหวัด 8 สาขา</p>
 
-<p><a href="https://forbesthailand.com/news/marketing/ptg-subway-thailand?fbclid=IwZXh0bgNhZW0CMTAAAR3nZQ7KL6pIEnpEjMwR2qC-Ndbis2GPiJ8kWPowAXcNed30fyIEe4Nth14_aem_Aae_rkkrQLit_k0I7F3_q8NhEiEe9E0JC61NSd2cWMKPhfC6ciGhOSCxZb4I5nrHq02dN_9v-dG3FRgWFn2yr2Xd" target="_blank" rel="noopener">Source</a></p>
 
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />

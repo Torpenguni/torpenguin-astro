@@ -7,6 +7,10 @@ author: torpenguin
 publishedAt: 2025-01-09T10:00:16
 updatedAt: 2025-06-18T12:00:26
 image: "/imported/img-5f908c8f52af07d4.png"
+keyPoints:
+  - "การทำคาราเมล แบบ Dry Method"
+  - "การทำคาราเมล แบบ Wet Method"
+  - "การทำคาราเมล จากนมข้นหวาน"
 ---
 
 <p><strong>Caramelized เทคนิคการทำน้ำตาลไหม้ เพิ่มมิติความหอม ให้กลิ่นและรสเฉพาะ ทั้งคาวหวานไม่ซ้ำใคร</strong></p>

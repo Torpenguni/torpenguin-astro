@@ -7,6 +7,11 @@ author: torpenguin
 publishedAt: 2023-07-05T01:13:54
 updatedAt: 2023-07-05T05:52:22
 image: "/imported/img-b5d227e42bd63751.jpeg"
+sources:
+  - label: "reuters.com"
+    url: "https://www.reuters.com/business/healthcare-pharmaceuticals/whos-cancer-research-agency-say-aspartame-sweetener-possible-carcinogen-sources-2023-06-29/"
+  - label: "thairath.co.th"
+    url: "https://www.thairath.co.th/news/foreign/2705833"
 ---
 
 <p>(News) อนามัยโลก จ่อประกาศ &#8221; แอสปาร์แตม &#8221; สารทดแทนความหวาน เป็นหนึ่งในสารก่อมะเร็งร้าย</p>
@@ -15,8 +20,6 @@ image: "/imported/img-b5d227e42bd63751.jpeg"
 <p>หลังมีการเผยแพร่ผลงานวิจัยเกี่ยวกับโรคมะเร็ง และประเมินอันตรายของสารให้รสหวานทดแทนน้ำตาล โดยองค์ IARC ขององค์การอนามัยโลก ซึ่งยังไม่ได้มีการระบุที่ชัดเจนสำหรับปริมาณการบริโภคสารแอสปาร์แตมที่ปลอดภัยต่อผู้บริโภค</p>
 <p>ทั้งนี้คาดว่าเตรียมประกาศผลการศึกษาในวันเดียวกับที่องค์การอนามัยโลกจะประกาศบรรจุแอสปาร์แตมเป็นสารที่อาจก่อให้เกิดมะเร็ง จะเกิดขึ้นวันที่ <span>14 ก.ค.</span>นี้</p>
 <p>ส่วนเรื่องของการขายสินค้าที่มี สารแอสปาร์แตม ยังไม่มีรายงานเรื่องของการสั่งห้าม และคงต้องรอติดตามท่าทีกันต่อไปในอนาคต</p>
-<p><a href="https://www.reuters.com/business/healthcare-pharmaceuticals/whos-cancer-research-agency-say-aspartame-sweetener-possible-carcinogen-sources-2023-06-29/?fbclid=IwAR22Wb2L-dpU1X69NnLVMASeyh5oIEMgNlYzRUHoTQGNofpZIMUsu8NKpDM" target="_blank" rel="noopener">Source</a></p>
-<p><a href="https://www.thairath.co.th/news/foreign/2705833" target="_blank" rel="noopener">Source</a></p>
 <p>#ต่อเพนกวิน #torpenguin</p>
 <p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>

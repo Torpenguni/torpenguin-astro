@@ -7,6 +7,12 @@ author: torpenguin
 publishedAt: 2026-02-10T14:37:41
 updatedAt: 2026-02-10T14:37:41
 image: "/imported/img-073c9077dce9d470.webp"
+keyPoints:
+  - "The Visual Trap ใช้ประโยชน์จากโควต้าอ่านหนังสือไม่เกิน 7 บรรทัด"
+  - "The Heavy Cutlery จิตวิทยา ‘จานและช้อน’"
+  - "The Hidden Condiments ยุทธการ ‘ซ่อนเครื่องปรุง’"
+  - "The 120 BPM Rule เพลงเร็ว = กินเร็วขึ้น"
+  - "The Pain of Paying ตัดสัญลักษณ์ “บาท” ออกจากเมนู"
 ---
 
 <div>

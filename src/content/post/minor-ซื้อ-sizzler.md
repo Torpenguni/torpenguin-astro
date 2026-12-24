@@ -7,14 +7,17 @@ author: torpenguin
 publishedAt: 2023-06-27T07:29:48
 updatedAt: 2023-06-27T07:29:48
 image: "/imported/img-e1ca9ac688c74d66.jpg"
+sources:
+  - label: "Facebook"
+    url: "https://www.facebook.com/SizzlerThai"
+  - label: "weblink.set.or.th"
+    url: "https://weblink.set.or.th/dat/news/202306/0128NWS270620230825390186T.pdf"
 ---
 
 <p>Minor เข้าซื้อ Sizzler ประกาศซื้อแบรนด์ร้านอาหาร Sizzler กว่า 546 ล้าน พร้อมผลักดันไปสู่ตลาดโลก</p>
 <p>หลังจากที่ซื้อสิทธิ์มาเปิดในประเทศไทยนานกว่า 31 ปี ล่าสุด บริษัท ไมเนอร์ อินเตอร์เนชั่นแนล จํากัด (มหาชน) หรือ MINT ได้เข้าทําสัญญาเพื่อซื้อหุ้นบริษัท Singco Trading Pte. Ltd. หรือที่รู้จักกันในนาม “ Sizzler ” สัดส่วน 100% ด้วยมูลค่า 546 ล้านบาท</p>
 <p>ทำให้กลายเป็นเจ้าของแฟรนไชส์แบรนด์ “ Sizzler ” ทั่วโลก ยกเว้นในประเทศสหรัฐอเมริกา เปอร์โตริโก และกัวเตมาลา</p>
 <p>โดยการซื้อในครั้งนี้ทางไมเนอร์ต้องการที่จะผลักดันทำให้ แบรนด์ “ Sizzler เกิดการเติบโตที่มากขึ้นกว่าเดิม และสามารถขยายสาขาไปทั่วโลก</p>
-<p><a href="https://www.facebook.com/SizzlerThai" target="_blank" rel="noopener">Source</a><br />
-<a href="https://weblink.set.or.th/dat/news/202306/0128NWS270620230825390186T.pdf?fbclid=IwAR2sAom_VOFrbgv4PkxLuaiXdSwclZOmLUzXMinGZDdqNES1jkzefeyJkBg" target="_blank" rel="noopener">Source</a></p>
 <p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>

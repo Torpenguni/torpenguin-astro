@@ -7,6 +7,11 @@ author: torpenguin
 publishedAt: 2024-08-06T14:00:16
 updatedAt: 2024-08-06T13:57:32
 image: "/imported/img-cca2bba2bb32fccf.jpg"
+sources:
+  - label: "matichon.co.th"
+    url: "https://www.matichon.co.th/economy/news_4719962"
+  - label: "Facebook"
+    url: "https://www.facebook.com/profile.php?id=61561015811493"
 ---
 
 <p><strong>CHAIXI Plus+ โปรดักซ์ใหม่ในพอร์ตของ ชายสี่ ที่หวังเข้ามาเจาะ &#8216;ตลาดบน&#8217; ที่มีกำลังซื้อสูงในตัวเมือง</strong></p>
@@ -24,7 +29,6 @@ image: "/imported/img-cca2bba2bb32fccf.jpg"
 <p>สำหรับรูปแบบร้านโฉมใหม่ ทั้งร้านอาหารแบบเต็มรูปแบบและแบบ Kiosk มีแผนเจาะพื้นที่คอมมูนิตี้มอลล์ <a href="https://torpenguin.com/ask-before-rent-gas-station/">ปั๊มน้ำมัน</a> และร้านสะดวกซื้อ นำร่องสาขาแรกที่ PTT Station Flagship วิภาวดี 62 เมื่อวันที่ 4 สิงหาคมที่ผ่านมา และในเร็ว ๆ นี้เตรียมจะเปิดสาขาที่ 2 ในย่านประชาอุทิศ</p>
 </div>
 <div></div>
-<div><a href="https://www.matichon.co.th/economy/news_4719962" target="_blank" rel="noopener">Source1</a> <a href="https://www.facebook.com/profile.php?id=61561015811493" target="_blank" rel="noopener">Source2</a></div>
 <div>
 
 

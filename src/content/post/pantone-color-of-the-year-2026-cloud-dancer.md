@@ -8,6 +8,9 @@ author: torpenguin
 publishedAt: 2026-01-13T10:00:05
 updatedAt: 2026-01-12T14:02:07
 image: "/imported/img-54afcf3c32c1f671.webp"
+sources:
+  - label: "pantone.com"
+    url: "https://www.pantone.com/color-of-the-year/2026"
 ---
 
 <h5><strong>ทำไมต้องเป็น “สีขาว” ในปี 2026</strong></h5>
@@ -157,7 +160,6 @@ image: "/imported/img-54afcf3c32c1f671.webp"
 
 <p>หวังว่าเรื่องของ สีแห่งปี 2026 จาก Pantone ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่าน ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย แล้วพบกันใหม่ในบทความหน้า</p>
 
-<p><a href="https://www.pantone.com/color-of-the-year/2026" target="_blank" rel="noopener">Source</a></p>
 
 
 <p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />

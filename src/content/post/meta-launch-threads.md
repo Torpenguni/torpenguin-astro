@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2023-07-04T05:27:13
 updatedAt: 2023-07-04T05:33:48
 image: "/imported/img-284b049c598cbd59.jpg"
+sources:
+  - label: "bloomberg.com"
+    url: "https://www.bloomberg.com/news/articles/2023-07-03/instagram-launch-of-twitter-rival-threads-expected-on-thursday"
 ---
 
 <p>ฝั่ง Meta เตรียมเปิดตัวของเล่นใหม่ &#8216; Threads &#8216; เตรียมเปิดให้ดาวน์โหลด วันที่ 6 กรกฎาคม นี้</p>
@@ -15,7 +18,6 @@ image: "/imported/img-284b049c598cbd59.jpg"
 <p>เรียกได้ว่าพี่มาร์คของเราเลือกช่วงเวลาเปิดตัว &#8216; Threads &#8216; ได้เหมาะเจาะเลยที่เดียว เพราะเป็นช่วงที่ชาว Twitter สับสนงุนงงกกับการเปลี่ยนไปเปลี่ยนมาของนโยบายต่าง ๆ ของ Twitter</p>
 <p>อย่างเช่นล่าสุดเลยเรื่องของการจำกัดการมองเห็นที่อีลอน มัสก์ ประกาศเมื่อไม่นานมานี้ หรือแม้แต่เรื่องการเก็บค่าใช้จ่ายเพื่อแลกกับสัญลักษณ์ยืนยันตัวตน</p>
 <p>&#8216; Threads &#8216; จะมีบทบาทสำคัญมากน้อยแค่ไหน และร้านอาหารอย่างเราจะสามารถใช้ประโยชน์อะไรจากเจ้าของเล่นใหม่ชิ้นนี้ได้มากน้อยแค่ไหน คงต้องรอติดตามกันต่อไป</p>
-<p><a href="https://www.bloomberg.com/news/articles/2023-07-03/instagram-launch-of-twitter-rival-threads-expected-on-thursday" target="_blank" rel="noopener">Source</a></p>
 
 <p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>

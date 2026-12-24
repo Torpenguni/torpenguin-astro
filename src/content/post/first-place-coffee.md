@@ -7,6 +7,11 @@ author: torpenguin
 publishedAt: 2024-05-23T10:00:24
 updatedAt: 2025-06-18T12:01:06
 image: "/imported/img-9035f7f04d46d81a.jpg"
+sources:
+  - label: "businessinsider.com"
+    url: "https://www.businessinsider.com/how-former-finance-trader-launched-successful-mobile-coffee-truck-2024-2"
+  - label: "instagram.com"
+    url: "https://www.instagram.com/firstplacecoffee/"
 ---
 
 <p>‘First Place Coffee’ Coffee Truck ที่ยอดขายโตขึ้นกว่า 550% ด้วยการปั้นคอมมูนิตี้ กับ 3 สิ่งที่ใช้มาตลอด 6 ปี ในการทำธุรกิจตั้งแต่ตอนเริ่มทำ</p>
@@ -33,8 +38,6 @@ image: "/imported/img-9035f7f04d46d81a.jpg"
 <p>เมื่อเกิดเรื่องราวขึ้น ก็จะเกิดการบอกต่อ ๆ กัน นั่นจึงทำให้พวกเขาได้ทั้งลูกค้าใหม่ และลูกค้าเก่าก็ยังคงกลับมาอยู่เสมอ</p>
 
 <p>หวังว่าเรื่องราวที่นำมาฝากกันในวันนี้จะมีประโยชน์สำหรับผู้ประกอบการทุกคน ไว้พบกันในบทความหน้า</p>
-<p><a href="https://www.businessinsider.com/how-former-finance-trader-launched-successful-mobile-coffee-truck-2024-2" target="_blank" rel="noopener">Source1</a></p>
-<p><a href="https://www.instagram.com/firstplacecoffee/" target="_blank" rel="noopener">Source2</a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

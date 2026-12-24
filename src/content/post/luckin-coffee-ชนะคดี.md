@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2025-03-15T10:00:09
 updatedAt: 2025-03-26T18:20:29
 image: "/imported/img-5bc71245f5e2afb7.png"
+sources:
+  - label: "jeenthainews.com"
+    url: "https://www.jeenthainews.com/china-news/136974_20250312"
 ---
 
 <p><strong>Luckin Coffee ชนะคดี เครื่องหมายการค้าในไทยแล้ว</strong></p>
@@ -30,7 +33,6 @@ image: "/imported/img-5bc71245f5e2afb7.png"
 <p>ทำให้ในปี 2023 Luckin Coffee มีสาขามากกว่า 10,000 แห่งทั่วประเทศจีน แซงหน้า Starbucks ซึ่งมีประมาณ 6,500 สาขาในจีน</p>
 <p>หลังจากความสำเร็จในประเทศจีน Luckin Coffee มีแผนที่จะขยายตลาดไปยังสหรัฐอเมริกาในปีหน้า โดยมุ่งเน้นการนำเสนอเครื่องดื่มราคาย่อมเยาเพื่อแข่งขันกับแบรนด์ใหญ่ ๆ อย่าง Starbucks ต่อไป</p>
 
-<p><a href="https://www.jeenthainews.com/china-news/136974_20250312?fbclid=IwY2xjawJAmptleHRuA2FlbQIxMAABHcKEjZ3AFuJjRZGMb8RxmrNWfRKqSlPns8tcIbwTHtyGKxc2YV-__HHHWQ_aem_VYlwoo3jPdrxQN4EOyf7YQ" target="_blank" rel="noopener">Source</a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

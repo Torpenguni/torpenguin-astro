@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2024-02-08T16:08:52
 updatedAt: 2024-02-08T16:08:52
 image: "/imported/img-da4a3fda80d1b13e.png"
+sources:
+  - label: "Facebook"
+    url: "https://www.facebook.com/kfcth/posts/pfbid0fBY76xauqZJJFWrezYyK92Dqw3YHNbQejRRTvwzwf986t1XsQZyAQPaABNL3G3PVl"
 ---
 
 <p>KFC ฉลอง 40 ปี แจกแหวนอัญมณีไก่ทอด ที่มีแค่ 11 วงในโลกเท่านั้น</p>
@@ -15,7 +18,6 @@ image: "/imported/img-da4a3fda80d1b13e.png"
 <p>ซึ่ง KFC ได้เปิดกิจกรรมให้คู่รักสายหวานแชร์เรื่องราวความรักที่เกิดขึ้นที่ KFC เรื่องราวของคู่ไหนถูกใจและถูกต้องก็รับแหวนเพชรสุดพิเศษไปเลย</p>
 <p>คนมีคู่สามารถร่วมสนุกกันได้ที่เพจเฟสบุ๊คของทาง KFC ส่วนคนโสดแบบเราก็เฝ้าดูเขารักกันไปก่อน</p>
 <p>ถือว่าเป็นต้นแบบในการสร้าง Value และสร้างความสัมพันธ์ที่ดีระหว่างแบรนด์และลูกค้า รวมไปถึงการปั้นกิจกรรมร่วมสนุกเพื่อตอบแทนลูกค้าที่เจ๋งอีกหนึ่งตัวเลย</p>
-<p><a href="https://www.facebook.com/kfcth/posts/pfbid0fBY76xauqZJJFWrezYyK92Dqw3YHNbQejRRTvwzwf986t1XsQZyAQPaABNL3G3PVl" target="_blank" rel="noopener">Source</a></p>
 
 <p>#Torpenguin #ต่อเพนกวิน #KFC #แหวนไก่ทอดKFC</p>
 

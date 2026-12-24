@@ -7,6 +7,14 @@ author: torpenguin
 publishedAt: 2025-10-19T10:00:57
 updatedAt: 2025-10-17T15:39:22
 image: "/imported/img-efb92dd8375b3d6b.png"
+keyPoints:
+  - "Over-Design แต่ Under-Profit – ทุ่มเปลือก แต่ละเลยไส้ใน"
+  - "Not Special Enough – เมนูธรรมดา ไม่มีจุดจำ"
+  - "Delivery is an Add-on, Not a Strategy – มอง Delivery เป็นแค่ช่องทางเสริม"
+  - "No Operating System เจ้าของต้องอยู่ติดร้านตลอดเวลา = ขาดอิสรภาพทางการเงิน"
+  - "Ignoring the Employee Value Proposition – ละเลยคุณค่าของคนทำงาน"
+  - "One-Time Viral – การตลาดแบบหวังถูกหวย"
+  - "No Data, No Future – ตาบอดข้อมูล ไม่รู้ว่ากำไรมาจากไหน"
 ---
 
 <h4>7 ข้อผิดพลาดของร้านเล็กที่ต้องเลี่ยง ถ้าไม่อยากเจ๊งก่อนครบรอบปี</h4>

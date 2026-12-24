@@ -7,6 +7,10 @@ author: torpenguin
 publishedAt: 2025-12-18T10:00:31
 updatedAt: 2025-12-16T13:39:47
 image: "/imported/img-1482b1f50a048e47.webp"
+keyPoints:
+  - "AI สายสร้างภาพใหม่ (Creative AI)"
+  - "AI สาย Fix หน้า และเทรนสินค้าเฉพาะตัว"
+  - "AI สายแก้ไขและแต่งภาพ"
 ---
 
 <p>

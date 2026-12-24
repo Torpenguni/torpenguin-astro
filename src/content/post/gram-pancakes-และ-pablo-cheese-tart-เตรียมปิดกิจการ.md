@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2024-02-09T13:50:46
 updatedAt: 2024-02-09T13:50:46
 image: "/imported/img-1abff7b4712f8a92.jpg"
+sources:
+  - label: "sentangsedtee.com"
+    url: "https://www.sentangsedtee.com/today-news/article_269653"
 ---
 
 <p>GRAM Pancakes และ PABLO Cheese tart เตรียมปิดกิจการ</p>
@@ -21,7 +24,6 @@ image: "/imported/img-1abff7b4712f8a92.jpg"
 
 <p><span>จากการที่ปิดสาขาหลักที่โอซาก้าทำให้ความนิยมของแบรนด์ลดลงเรื่อย ๆ ด้วยเหตุผลหลาย ๆ อย่างทำให้เขาได้ตัดสินใจยุติการประกอบกิจการในปีนี้ </span></p>
 
-<p><a href="https://www.sentangsedtee.com/today-news/article_269653?fbclid=IwAR2m3l9WxWJsN9jTiqpgUpI7x5VS5zV8F5H-lUvRs8pttFYsCa_ZYwLCrsI" target="_blank" rel="noopener"><span>Source</span></a></p>
 
 <p><span>#Torprnguin #ต่อเพนกวิน</span></p>
 

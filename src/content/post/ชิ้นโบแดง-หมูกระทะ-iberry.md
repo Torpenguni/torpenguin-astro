@@ -7,13 +7,15 @@ author: torpenguin
 publishedAt: 2023-05-26T07:04:30
 updatedAt: 2023-05-30T06:47:35
 image: "/imported/img-39bf9d781518a1b6.jpg"
+sources:
+  - label: "brandbuffet.in.th"
+    url: "https://www.brandbuffet.in.th/2023/05/chinbodang-thai-charcoal-bbq-will-open-on-12-june-2023/"
 ---
 
 <h2>‘ชิ้นโบแดง’ ได้ฤกษ์เปิดร้านแล้ว ! 12 มิถุนายนนี้ ที่เอ็มควอเทียร์</h2>
 <p>พร้อมเปิดแล้วสำหรับ ‘ชิ้นโบแดง’ ร้านหมูกระทะ น้องใหม่ในเครือ iberry group ที่มีร้านอาหารกว่า 100 สาขา ปักหมุดวันเปิดร้าน 12 มิถุนายนนี้ สาขาแรกชั้น 6 เอ็มควอเทียร์ ที่มาพร้อมคอนเซ็ปต์ Thai Charcoal BBQ Masterpiece (Moo-Kata)</p>
 <p>โดยนำเสนอการปิ้งย่างที่เป็นเสน่ห์แบบไทย พร้อมเชิดชูหมูกระทะให้ก้องกังวาลไกลไปทั่วหล้า” ที่มีทั้งความสวย ความปราณีต มีคุณภาพ และการบริการ ของหมูกระทะให้อยู่ใน Setting ที่สวยงามให้เทียบเท่ากับการปิ้งย่างของประเทศอื่น ๆ เพราะเห็นว่า หมูกะทะเป็นหนึ่งในวัฒนธรรมการกินอย่างหนึ่งของคนไทยที่เป็นการรวมตัวกันอย่างมีความสุข จึงอยากจะนำมาเล่าใหม่ในรูปแบบของเราเอง</p>
 <p>โดย ‘ชิ้นโบแดง’ พร้อมยกระดับหมูกระทะให้พรีเมียม ด้วยการย่างบนเตาถ่าน มาพร้อมกระทะสีทองแดง อุปกรณ์ท่อดูดควัน เซ็ตเมนูหมูกระทะและน้ำจิ้ม ที่เสิร์ฟในรูปแบบ a la carte พร้อมเปิดสาขาแรกแล้วที่ชั้น 6 เอ็มควอเทียร์ ใครอยากไปลองหมูกระทะร้านใหม่จาก iberry Group อย่าพลาดกัน</p>
-<p><a href="https://www.brandbuffet.in.th/2023/05/chinbodang-thai-charcoal-bbq-will-open-on-12-june-2023/" target="_blank" rel="nofollow noopener noreferrer ugc">Source</a></p>
 <p>
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

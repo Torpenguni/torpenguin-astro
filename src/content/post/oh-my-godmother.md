@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2023-10-18T14:41:37
 updatedAt: 2023-10-18T14:41:37
 image: "/imported/img-36b0e4c85423e23d.jpg"
+sources:
+  - label: "Facebook"
+    url: "https://www.facebook.com/photo/?fbid=10160883871049650&set=a.398098514649"
 ---
 
 <p>’Oh My Godmother’ Patisserie &amp; Restaurant ลูกสาวลูกครึ่งเกาหลี อิตาเลี่ยน ฝรั่งเศส คนใหม่ในเครือ iberry Group ของพี่ปลา &#8211; อัจฉรา บุรารักษ์ ตัวแม่ตัวคลอดบุตรแห่งวงการสร้างแบรนด์ร้านอาหาร เตรียมเปิดให้บริการ 1 ธันวาคมนี้ ที่ The Emsphere ถนนสุขุมวิท และในเร็ว ๆ นี้ ที่ Marché Thonglor</p>
@@ -15,7 +18,6 @@ image: "/imported/img-36b0e4c85423e23d.jpg"
 <p>นอกจากจะนำขนมเค้กและเครื่องดื่มที่อร่อยมาก ๆ เชฟ Narae ยังได้คิดค้นสูตรเค้กใหม่มากมายให้กับโปรเจคนี้ อีกทั้งในฝั่งอาหารคาว ยังได้ เชฟชาลี และทีมเชฟจาก iberry Group มาร่วมกันสร้างสรรค์เมนูต่าง ๆ ทั้ง Pasta / Pizza / Sandwich / Gratin &amp; Doria ให้ออกมาตรงตามภาพที่คิดไว้</p>
 <p>&#8220;หากเปรียบเทียบ ว่า Fran’s คือลูกชายชาวฝรั่ง Oh my Godmother ก็คือลูกสาว ลูกครึ่งเกาหลี อิตาเลี่ยน ฝรั่งเศส ที่ปลาอยากแนะนำให้ทุกคนได้รู้จัก และตกหลุมรักไปกับปลาค่ะ&#8221;</p>
 <p>อาณาจักร iberry Group มีแบรนด์ชื่อดังและเป็นเอกลักษณ์อยู่มากมาย ที่เรารู้จักกันเป็นอย่างดี ไม่ว่าจะเป็น กับข้าว&#8217; กับปลา, รส&#8217;นิยม , เบิร์นบุษบา, โรงสีโภชนา, ร้านฟ้าปลาทาน, เจริญแกง, รวมมิตร clound kitchen, iBERRISTA, Ăn Cơm Ăn Cá อันเกิม-อันก๋า, FRAN’S และที่เป็นที่ฮือฮาตั้งแต่ยังไม่เปิดร้าน อย่าง ร้านหมูกระทะ Chin Bo Dang</p>
-<p><a href="https://www.facebook.com/photo/?fbid=10160883871049650&amp;set=a.398098514649" target="_blank" rel="noopener">Source </a></p>
 <p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>

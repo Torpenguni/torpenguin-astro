@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2024-08-24T15:08:53
 updatedAt: 2024-08-24T15:08:53
 image: "/imported/img-23cdd08d4276fb0f.jpg"
+sources:
+  - label: "Facebook"
+    url: "https://www.facebook.com/FoodRepublicThailand/posts/pfbid02Aetxp62qkzArm5SMfSpL5fNL9CUynpJaAaLUC6h3L5icJPy1eotUu4gv2Hnpgst6l"
 ---
 
 <p><strong>Food Republic ปิดสาขาสุดท้ายในไทย 22 พฤศจิกายน นี้</strong></p>
@@ -18,7 +21,6 @@ image: "/imported/img-23cdd08d4276fb0f.jpg"
 <p>ต่อมาได้ขยายสาขาไปยังห้างสรรพสินค้าชื่อดังต่าง ๆ ไม่ว่าจะเป็น เมกา บางนา, สยามเซ็นเตอร์, ไอคอนสยาม, สยาม พรีเมียม เอาท์เล็ต และเดอะ ปาร์ค</p>
 <p>โดยเริ่มค่อย ๆ ปิดตัวลงไปทีละแห่ง ตั้งแต่ปี 64 เป็นต้นมา ที่ไอคอนสยาม ตามด้วย สาขาสยามเซ็นเตอร์, สยาม พรีเมียม เอาท์เล็ต, เมกา บางนา, เดอะ ปาร์ค และสาขาเซ็นทรัล พระราม 9 ตามลำดับ</p>
 
-<p><a href="https://www.facebook.com/FoodRepublicThailand/posts/pfbid02Aetxp62qkzArm5SMfSpL5fNL9CUynpJaAaLUC6h3L5icJPy1eotUu4gv2Hnpgst6l" target="_blank" rel="noopener">Source</a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

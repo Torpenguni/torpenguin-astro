@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2024-11-28T15:45:44
 updatedAt: 2024-11-28T15:45:44
 image: "/imported/img-6f89e1f334b1ddb6.png"
+sources:
+  - label: "guide.michelin.com"
+    url: "https://guide.michelin.com/th/th/article/michelin-guide-ceremony/michelin-guide-thailand-2025"
 ---
 
 <p><strong>SORN ศรณ์ สร้างประวัติศาสตร์ คว้า ‘สามดาวมิชลิน’ มาครองเป็นร้านแรกในไทย </strong><!-- notionvc: 03b419bf-757f-48e9-a97b-1817e0c6c4be --></p>
@@ -63,7 +66,6 @@ image: "/imported/img-6f89e1f334b1ddb6.png"
 <p>ขอแสดงความยินดีกับทุกร้าน </p>
 </div>
 
-<p><a href="https://guide.michelin.com/th/th/article/michelin-guide-ceremony/michelin-guide-thailand-2025?fbclid=IwZXh0bgNhZW0CMTAAAR0FfZp8AMHop3xEwNHOdUv1Ewjve0e34rT2U7QVLX6GXGeVOOkSJ7SCDKk_aem_5hWX7fzfwp7aFkOKiKvEwg" target="_blank" rel="noopener">Source</a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

@@ -7,6 +7,15 @@ author: torpenguin
 publishedAt: 2024-06-25T10:00:13
 updatedAt: 2025-06-18T12:01:05
 image: "/imported/img-71941b1679b1ee6a.jpg"
+sources:
+  - label: "brightside.me"
+    url: "https://brightside.me/articles/9-psychological-tricks-starbucks-uses-now-you-know-about-them-too-748910/"
+keyPoints:
+  - "ใช้เฟอร์นิเจอร์กำหนดพฤติกรรมลูกค้า"
+  - "เล่นกับแสงภายในร้าน"
+  - "กลิ่นช่วยสร้างบรรยากาศ"
+  - "Vibe ที่ไม่เหมือนใคร"
+  - "ใช้ Scarcity Effect"
 ---
 
 <div><strong>ดึงดูดลูกค้าแบบ Starbucks พาส่อง 5 หลักจิตวิทยาที่ Starbucks ใช้</strong></div>
@@ -22,7 +31,7 @@ image: "/imported/img-71941b1679b1ee6a.jpg"
 
 <p>
 </div>
-<div><em><strong><span>1.ใช้เฟอร์นิเจอร์กำหนดพฤติกรรมลูกค้า</span></strong></em></div>
+<h2>1.ใช้เฟอร์นิเจอร์กำหนดพฤติกรรมลูกค้า</h2>
 <div></div>
 <div>เฟอร์นิเจอร์ทำได้ขนาดนั้นเลยหรอ ใช่ เฟอร์นิเจอร์ส่งผลกับเราอย่างคาดไม่ถึงเลยทีเดียว อย่างเช่นในบางทำเลที่มีคนหนาแน่น อย่างเช่นในตัวเมือง Starbucks จะเลือกใช้เก้าอี้สูง หรือแบบ stool ที่มีความแข็งและนั่งไม่ได้สบาย แทนการใช้โซฟา ซึ่งหมายความว่า หลังจากลูกค้าดื่มกาแฟไปแล้ว 30 นาทีหรือน้อยกว่านั้นจะรู้สึกอยากจะลุกอย่างแน่นอน</div>
 <div>
@@ -37,7 +46,7 @@ image: "/imported/img-71941b1679b1ee6a.jpg"
 
 <p>
 </div>
-<div><em><strong><span>2. เล่นกับแสงภายในร้าน</span></strong></em></div>
+<h2>2. เล่นกับแสงภายในร้าน</h2>
 <div></div>
 <div>มนุษย์เราตอบสนองต่อสิ่งที่สว่างได้ดีเป็นพิเศษ นั่นทำให้จิตวิทยาที่เกี่ยวข้องแสงสว่างถูกนำมาใช้ในเชิงธุรกิจอยู่หลายๆ ครั้ง</div>
 <div>
@@ -48,7 +57,7 @@ image: "/imported/img-71941b1679b1ee6a.jpg"
 
 <p>
 </div>
-<div><em><strong><span>3. กลิ่นช่วยสร้างบรรยากาศ</span></strong></em></div>
+<h2>3. กลิ่นช่วยสร้างบรรยากาศ</h2>
 <div></div>
 <div>ถ้าได้เข้าไปร้านคุณจะรู้เลยว่า กลิ่นในร้าน Starbucks ไม่เหมือนกับกลิ่นร้านกาแฟทั่วไปเลย และใช่ ไม่ใช่ความบังเอิญเพราะ Starbucks เขาตั้งใจให้เป็นแบบนั้น</div>
 <div>
@@ -59,7 +68,7 @@ image: "/imported/img-71941b1679b1ee6a.jpg"
 
 <p>
 </div>
-<div><span><em><strong>4. Vibe ที่ไม่เหมือนใคร</strong></em></span></div>
+<h2>4. Vibe ที่ไม่เหมือนใคร</h2>
 <div></div>
 <div>ในวงการการตลาด มีคำว่า &#8216;Starbucks effect&#8217; อยู่ ซึ่งก็คือการที่บริษัทสร้างภาพลักษณ์ให้ลูกค้ารู้สึก &#8216;พรีเมียม&#8217; ที่ไม่ใช่แค่เพราะการออกแบบร้าน หรือการนำเสนอเท่านั้น แต่ยังรวมถึงการบริการลูกค้าด้วย</div>
 <div>
@@ -70,7 +79,7 @@ image: "/imported/img-71941b1679b1ee6a.jpg"
 
 <p>
 </div>
-<div><span><em><strong>5. ใช้ Scarcity Effect</strong></em></span></div>
+<h2>5. ใช้ Scarcity Effect</h2>
 <div></div>
 <div>การกลัวที่จะเสียโอกาสหรือพลาดอะไรบางอย่างไป หรือก็คืออาการ FOMO นั่นเอง บ่อยครั้งที่ Starbucks มักจะเปิดตัวเมนูพิเศษออกมาแค่ช่วงเวลาหนึ่งเท่านั่น การมีระยะเวลาจำกัดหรือมีจำนวนจำกัด จะทำให้สินค้าดูมีมูลค่ามากยิ่งขึ้น เป็นการเล่นกับจิตวิทยา Scarcity Effect ที่ถือว่าได้ผลไม่น้อยทีเดียว</div>
 <div>
@@ -82,7 +91,6 @@ image: "/imported/img-71941b1679b1ee6a.jpg"
 
 <p>
 </div>
-<div><a href="https://brightside.me/articles/9-psychological-tricks-starbucks-uses-now-you-know-about-them-too-748910/?fbclid=IwZXh0bgNhZW0CMTAAAR2Ce_KEnxolsAAd5IAfDzlCgWJD8Rhi9ZS97JnNytlePIBHtgUEjUmq5jU_aem_ARXikjAAJBTqL6A4ghuOleeKVGuSfIHcpZ2fFE8zMLQTlHfOWVEOr6TtKEgzQwJXDNGBGmGK8Qe3HxhM_zdSHK_P" target="_blank" rel="noopener">source</a></div>
 <div></div>
 <div>
 
