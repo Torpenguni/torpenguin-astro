@@ -1,29 +1,14 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import Breadcrumb from '../../components/Breadcrumb.astro';
-import PostGrid from '../../components/PostGrid.astro';
-import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
-import ArticleCta from '../../components/ArticleCta.astro';
-import NextStep from '../../components/NextStep.astro';
-import { getOffer } from '../../data/next-steps';
-import { getCta } from '../../data/article-cta';
-import { YOUTUBE_URL, INSTAGRAM_URL, LINE_URL } from '../../data/brand';
-import ContentDisclosure from '../../components/ContentDisclosure.astro';
-import SupplierGuide from '../../components/SupplierGuide.astro';
-import ArticleBrief from '../../components/ArticleBrief.astro';
-import ArticleViews from '../../components/ArticleViews.astro';
-import ResourceBox from '../../components/ResourceBox.astro';
-import ToolGate from '../../components/ToolGate.astro';
-import { founder } from '../../data/brand';
+import ArticleBody from '../../components/ArticleBody.astro';
+import { tagLabel } from '../../lib/article-labels';
 import { categoryBySlug } from '../../data/categories';
-import { howToTopicBySlug } from '../../data/howto';
 import {
   getAllEntries,
   getRelated,
   getAuthor,
   readingTime,
   excerptOf,
-  tagSlug,
   type PostEntry,
 } from '../../lib/content';
 
@@ -45,14 +30,8 @@ const { Content } = await entry.render();
 const rt = readingTime(entry);
 const excerpt = excerptOf(entry);
 
-// Thai label for sub-topic tags (cost → ต้นทุน); other tags shown as-is.
-const tagLabel = (t: string) => howToTopicBySlug(t)?.th ?? t;
-
 const published = d.publishedAt;
 const updated = d.updatedAt ?? null;
-const fmt = (date: Date) =>
-  date.toLocaleDateString('th-TH', { day: 'numeric', month: 'long', year: 'numeric' });
-
 const crumbs = [
   { name: 'หน้าแรก', href: '/' },
   { name: cat.label, href: `/${cat.slug}` },
@@ -87,13 +66,6 @@ const videoLd = videoId && d.youtubeTitle && d.youtubeDate
       inLanguage: 'th-TH',
     }
   : null;
-
-const YOUTUBE = YOUTUBE_URL;
-const FACEBOOK = 'https://www.facebook.com/torpenguin';
-// The channel link is left out when the box above it already points to YouTube.
-const showYoutube = d.isSponsored || getCta(d.category).href !== YOUTUBE;
-// Long headlines get a smaller size. Thai vowels and tone marks above or below a letter are not counted.
-const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
 ---
 
 <BaseLayout
@@ -111,267 +83,10 @@ const longTitle = d.title.replace(/\p{Mn}/gu, '').length > 80;
   breadcrumbs={crumbs}
   faq={d.faq}
 >
-  <article class="article">
-    <div class="container-narrow">
-      <Breadcrumb items={crumbs} />
+  <ArticleBody slug={entry.slug} data={d} excerpt={excerpt} rt={rt} related={related} crumbs={crumbs}>
+    <Content />
+  </ArticleBody>
+  {videoLd && <script type="application/ld+json" set:html={JSON.stringify(videoLd)} />}
+  {guideLd && <script type="application/ld+json" set:html={JSON.stringify(guideLd)} />}
 
-      <a href={`/${cat.slug}`} class="art-cat">{cat.menuLabel}</a>
-      <h1 class:list={["art-h1", { "art-h1--long": longTitle }]}>{d.title}</h1>
-      <p class="art-excerpt">{excerpt}</p>
-
-      <div class="art-meta">
-        <span>โดย {author.name}</span>
-        <span class="dot">·</span>
-        <span>{fmt(published)}</span>
-        <span class="dot">·</span>
-        <span>อ่าน {rt} นาที</span>
-        {updated && <><span class="dot">·</span><span>อัปเดต {fmt(updated)}</span></>}
-        {d.guide?.lastReviewed && <><span class="dot">·</span><span>ตรวจข้อมูลล่าสุด {fmt(d.guide.lastReviewed)}</span></>}
-      </div>
-
-      <ContentDisclosure data={d} />
-
-      {d.tags.length > 0 && (
-        <div class="art-tags">
-          {d.tags.map((t) => (
-            <a href={`/tag/${tagSlug(t)}`} class="art-tag">{tagLabel(t)}</a>
-          ))}
-        </div>
-      )}
-    </div>
-
-    <div class="container-narrow">
-      {d.image
-        ? <img class="art-cover-img" src={d.image} alt={d.title} />
-        : <div class="art-cover" aria-hidden="true"></div>}
-    </div>
-
-    <div class="container-narrow">
-      <ArticleBrief whyItMatters={d.whyItMatters} keyPoints={d.keyPoints} />
-
-      {d.resource && (d.resource.gate ? <ToolGate resource={d.resource} /> : <ResourceBox resource={d.resource} />)}
-
-      {/* Supplier Guides answer first: criteria, questions, options — then the discussion. */}
-      {d.guide && <SupplierGuide guide={d.guide} />}
-
-      <div class="prose">
-        <Content />
-      </div>
-
-      <ArticleViews torTake={d.torTake} otherSide={d.otherSide} actions={d.actions} />
-
-      {d.youtubeUrl && <YouTubeEmbed url={d.youtubeUrl} title={d.youtubeTitle} />}
-
-      {d.faq.length > 0 && (
-        <section class="art-faq">
-          <h2 class="art-h2">คำถามที่พบบ่อย</h2>
-          <dl>
-            {d.faq.map((f) => (
-              <div class="faq-item">
-                <dt>{f.q}</dt>
-                <dd>{f.a}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      )}
-
-      {d.sources.length > 0 && (
-        <section class="source-box">
-          <div class="source-title">แหล่งที่มา</div>
-          <ol>
-            {d.sources.map((s) => (
-              <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a></li>
-            ))}
-          </ol>
-        </section>
-      )}
-
-      {!d.isSponsored && (getOffer(entry.slug) ? <NextStep slug={entry.slug} /> : <ArticleCta category={d.category} />)}
-
-      <section class="author-box">
-        <p class="author-line">
-          <a href={`/author/${author.slug}`} class="author-name">{author.name}</a>
-          <span class="author-lead">นำโดย{founder.name} · {founder.role}</span>
-        </p>
-        <div class="follow-links">
-          {showYoutube && <a href={YOUTUBE} target="_blank" rel="noopener noreferrer">YouTube ↗</a>}
-          <a href={FACEBOOK} target="_blank" rel="noopener noreferrer">Facebook ↗</a>
-          <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-          <a href={LINE_URL} target="_blank" rel="noopener noreferrer">LINE ↗</a>
-        </div>
-      </section>
-    </div>
-
-    {videoLd && <script type="application/ld+json" set:html={JSON.stringify(videoLd)} />}
-    {guideLd && <script type="application/ld+json" set:html={JSON.stringify(guideLd)} />}
-
-    {related.length > 0 && (
-      <section class="related">
-        <div class="container">
-          <h2 class="related-title">บทความที่เกี่ยวข้อง</h2>
-          <PostGrid posts={related} cols={4} />
-        </div>
-      </section>
-    )}
-  </article>
 </BaseLayout>
-
-<style>
-  .article { padding-top: 24px; }
-  .art-cat {
-    display: inline-block;
-    font-family: var(--font-sans);
-    font-size: 13px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
-    color: var(--accent-ink);
-    text-decoration: none;
-    border-bottom: none;
-    margin: 14px 0 10px;
-  }
-  .art-h1 {
-    font-family: var(--font-heading);
-    font-size: clamp(25px, 4vw, 28px);
-    font-weight: 800;
-    line-height: 1.35;
-    letter-spacing: -0.01em;
-    color: var(--ink);
-    margin-bottom: 16px;
-  }
-  .art-h1--long { font-size: clamp(23px, 3.4vw, 26px); line-height: 1.4; }
-  .art-excerpt { font-size: 16px; line-height: 1.7; color: var(--ink-soft); margin-bottom: 20px; }
-  .art-meta {
-    font-family: var(--font-sans);
-    font-size: 14px;
-    color: var(--ink-faint);
-    display: flex; flex-wrap: wrap; gap: 8px;
-    padding-bottom: 24px;
-    border-bottom: 1px solid var(--hairline);
-  }
-  .art-meta .dot { color: var(--ink-mute); }
-
-  .art-cover {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border-radius: 12px;
-    background: url('/penguin.png') center / auto 42% no-repeat, linear-gradient(135deg, var(--paper-mute) 0%, var(--accent-soft) 100%);
-    margin: 28px 0;
-  }
-  .art-cover-img {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    border-radius: 12px;
-    margin: 28px 0;
-    display: block;
-  }
-  .prose :global(img) { max-width: 100%; height: auto; border-radius: 10px; margin: 24px 0; }
-  .prose :global(figure) { margin: 24px 0; }
-  .prose :global(figure img) { margin: 0; }
-  .prose :global(figcaption) { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
-  .prose :global(h4) { font-family: var(--font-heading); font-size: 18px; font-weight: 700; color: var(--ink); line-height: 1.35; margin: 34px 0 12px; }
-  .prose :global(h5) { font-family: var(--font-heading); font-size: 17px; font-weight: 700; color: var(--ink); line-height: 1.4; margin: 30px 0 10px; }
-  .prose :global(h6) { font-family: var(--font-heading); font-size: 16px; font-weight: 700; color: var(--ink); line-height: 1.4; margin: 28px 0 10px; }
-
-  /* Body text matches readthecloud.com: 16px on a 30.4px line, H2 24px, on every screen size. */
-  .prose { font-size: 16px; line-height: 1.9; color: var(--ink); }
-  .prose :global(p) { line-height: 1.9; margin-bottom: 18px; }
-  .prose :global(h2) {
-    font-family: var(--font-heading);
-    font-size: clamp(22px, 3vw, 24px);
-    font-weight: 700;
-    line-height: 1.4;
-    color: var(--accent-heading);
-    margin: 38px 0 12px;
-  }
-  .prose :global(h3) {
-    font-family: var(--font-heading);
-    font-size: 20px;
-    font-weight: 700;
-    line-height: 1.4;
-    color: var(--accent-heading);
-    margin: 30px 0 10px;
-  }
-  .prose :global(ul), .prose :global(ol) { margin: 0 0 24px 24px; }
-  .prose :global(li) { margin-bottom: 4px; line-height: 1.65; }
-  .prose :global(li > p) { line-height: 1.65; }
-  /* Some imported posts put every bullet in a list of its own; show those as one list. */
-  .prose :global(ul:has(+ ul)), .prose :global(ol:has(+ ol)) { margin-bottom: 0; }
-  .prose :global(li > br:last-child) { display: none; }
-  .prose :global(li > p) { margin: 0; }
-  .prose :global(li > p + p) { margin-top: 8px; }
-  .prose :global(li > ul), .prose :global(li > ol) { margin: 0 0 0 24px; }
-  .prose :global(.tw) { overflow-x: auto; margin: 0 0 24px; }
-  .prose :global(.tw table) { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
-  .prose :global(.tw th), .prose :global(.tw td) { padding: 9px 12px; border-bottom: 1px solid var(--hairline); text-align: left; vertical-align: top; }
-  .prose :global(.tw th) { font-family: var(--font-sans); font-weight: 700; background: var(--accent-soft); }
-  .prose :global(.tw .n) { text-align: right; white-space: nowrap; }
-  .prose :global(blockquote) {
-    border-left: 3px solid var(--accent);
-    padding: 4px 0 4px 20px;
-    margin: 28px 0;
-    color: var(--ink-soft);
-  }
-  .prose :global(a) { color: var(--accent-ink); text-decoration: underline; border-bottom: none; }
-
-  .art-h2 {
-    font-family: var(--font-heading);
-    font-size: 24px;
-    font-weight: 700;
-    color: var(--ink);
-    margin: 40px 0 16px;
-  }
-  .art-faq dl { margin: 0; }
-  .faq-item { padding: 18px 0; border-bottom: 1px solid var(--hairline); }
-  .faq-item dt { font-weight: 700; font-size: 16px; color: var(--ink); margin-bottom: 8px; }
-  .faq-item dd { margin: 0; font-size: 16px; line-height: 1.8; color: var(--ink-soft); }
-
-  .source-box {
-    margin: 40px 0;
-    padding: 22px 24px;
-    background: var(--paper-soft);
-    border-radius: 12px;
-  }
-  .source-title {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--ink-faint);
-    margin-bottom: 12px;
-  }
-  .source-box ol { margin: 0; padding-left: 20px; }
-  .source-box li { font-size: 14px; line-height: 1.7; color: var(--ink-soft); margin-bottom: 6px; }
-  .source-box a { color: var(--ink-soft); }
-  .source-box a:hover { color: var(--accent-ink); }
-
-  .author-box { margin: 20px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; }
-  .author-line { margin: 0; line-height: 1.6; }
-  .author-name { font-family: var(--font-heading); font-weight: 700; font-size: 15px; color: var(--ink); text-decoration: none; border-bottom: none; margin-right: 6px; }
-  .author-name:hover { color: var(--accent-ink); }
-  .author-lead { font-size: 14px; color: var(--ink-faint); }
-  .follow-links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
-  .follow-links a { font-family: var(--font-sans); font-weight: 600; font-size: 14px; color: var(--accent-ink); text-decoration: none; border-bottom: none; }
-
-  .related { margin-top: 56px; padding: 48px 0 16px; border-top: 1px solid var(--hairline); }
-  .related-title { font-family: var(--font-heading); font-size: 24px; font-weight: 800; color: var(--ink); margin-bottom: 28px; }
-
-
-  /* Tag chips (filed under) — link to /tag archive pages for SEO + discovery */
-  .art-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-  .art-tag {
-    font-family: var(--font-sans);
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--accent-ink);
-    background: transparent;
-    border: 1.5px solid var(--accent-ink);
-    border-radius: 6px;
-    padding: 5px 12px;
-    text-decoration: none;
-    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-  }
-  .art-tag:hover { background: var(--accent); border-color: var(--accent-ink); color: var(--on-accent); }
-</style>

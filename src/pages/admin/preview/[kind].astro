@@ -1,0 +1,30 @@
+---
+// Empty article pages for "ดูตัวอย่าง" in the back office: the real page, with sample text in every part.
+// The browser fills one in with the article being written (src/cms/preview.ts). One page per category,
+// and one more for sponsored articles, because both change what the page shows.
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ArticleBody from '../../../components/ArticleBody.astro';
+import { categories } from '../../../data/categories';
+import { postSchema } from '../../../lib/post-schema.mjs';
+import { getRelated, type PostEntry } from '../../../lib/content';
+
+export const getStaticPaths = () => categories.flatMap((cat) => [false, true].map((sponsored) => ({
+  params: { kind: sponsored ? `${cat.slug}-sponsored` : cat.slug }, props: { cat, sponsored },
+})));
+
+const { cat, sponsored } = Astro.props;
+const x = 'ตัวอย่าง';
+const data = postSchema.parse({
+  title: x, category: cat.slug, tags: [x], excerpt: x, publishedAt: '2026-01-01', updatedAt: '2026-01-01',
+  whyItMatters: x, keyPoints: [x], torTake: x, otherSide: x, actions: [x], faq: [{ q: x, a: x }], sources: [{ label: x, url: '/' }],
+  youtubeUrl: 'https://www.youtube.com/watch?v=00000000000', youtubeTitle: x,
+  image: '/penguin.png', isSponsored: sponsored, sponsorName: x, disclosure: x,
+}) as PostEntry['data'];
+// One more than the page shows, in case the article being written is itself among them.
+const related = await getRelated({ slug: '', data } as PostEntry, 5);
+const crumbs = [{ name: 'หน้าแรก', href: '/' }, { name: cat.label, href: `/${cat.slug}` }, { name: x, href: `/${cat.slug}` }];
+---
+
+<BaseLayout title="ตัวอย่างบทความ | Torpenguin" description="ตัวอย่างบทความ" noindex>
+  <ArticleBody slug="" data={data} excerpt={x} rt={1} related={related} crumbs={crumbs} />
+</BaseLayout>

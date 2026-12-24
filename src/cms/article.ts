@@ -5,7 +5,7 @@ import { categories } from '../data/categories';
 import { call, row, siteContent, upload, bangkokNow, version, versions, ApiError, type Member, type Row, type SitePost } from './api';
 import { createEditor, getHtml, losesContent, toHtml } from './body';
 import { ask, h, job, toast } from './ui';
-import { preview } from './preview';
+import type { Draft } from './preview';
 
 export interface Ctx { me: Member; posts: SitePost[]; rows: Row[]; reload: () => Promise<void>; go: (hash: string) => void; at: (hash: string) => void }
 /** A screen that can hold unsaved work. `flush` saves it when that needs no decision from the writer; false = ask them. */
@@ -19,6 +19,8 @@ export const onTheWay = (r: Row, s?: SitePost) => r.status === 'live' && (s ? s.
 export const isOpen = (r: Row | undefined, s?: SitePost): r is Row => !!r && (r.status !== 'live' || onTheWay(r, s));
 /** What to tell someone who just published. `instant` is false when the publishing job could not be started. */
 export const sentText = (instant: boolean, done: string) => (instant ? done : 'เข้าคิวแล้ว แต่ระบบเริ่มส่งเองไม่ได้ อาจช้าเป็นชั่วโมง แจ้งแอดมินให้เช็กรหัส GitHub');
+// Loaded when first used: it brings the site's own text clean-up with it.
+const preview = async (d: Draft, next?: string) => (await import('./preview').catch(() => { throw new Error('เปิดตัวอย่างไม่ได้ บันทึกงานก่อน แล้วรีเฟรชหน้านี้'); })).preview(d, next);
 const thaiTime = (at: string) => new Date(at).toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Bangkok' });
 let restoring: { slug: string; data: Record<string, any>; body: string; from: string } | null = null;
 
@@ -241,6 +243,9 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   });
   const freshen = h<HTMLInputElement>('input', { type: 'checkbox' });
 
+  /** What the preview shows: the article exactly as it would be sent now. */
+  const draft = (): Draft => ({ data: { ...data, ...(wasLive && freshen.checked ? { updatedAt: bangkokNow() } : {}) }, body: currentBody(), slug: slugValue, liveUrl: site && !site.draft ? site.url : undefined });
+
   const publish = async () => {
     const lack = needs.filter((n) => !n.advised && !n.done());
     if (lack.length) { show(lack[0].at()); throw new Error(`ยังขาด: ${lack.map((n) => n.label).join(', ')}`); }
@@ -252,6 +257,10 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     const inBangkok = (s: string) => new Date(`${s.slice(0, 16)}:00+07:00`);
     const planned = !wasLive && data.publishedAt && +inBangkok(data.publishedAt) > Date.now() ? data.publishedAt.slice(0, 16) : '';
     const missing = [!data.image && 'ยังไม่มีรูปปก', editor && /<img(?![^>]*alt="[^"]+")/.test(b) && 'มีรูปที่ยังไม่ได้เขียนบอกว่าคือรูปอะไร'].filter(Boolean) as string[];
+    // Everyone sees the whole page once before it goes out. If the preview itself fails, that is said, not hidden.
+    let seen = true;
+    try { seen = await preview(draft(), 'ไปต่อ'); } catch (e) { missing.unshift(`ดูตัวอย่างไม่ได้: ${(e as Error).message}`); }
+    if (!seen) return;
     const name = back ? 'เอากลับขึ้นเว็บ' : wasLive ? 'อัปเดตขึ้นเว็บ' : 'เผยแพร่';
     const when = !wasLive && h('label.field', {}, h('span', {}, 'ตั้งเวลา (ไม่บังคับ)'),
       h('input', { type: 'datetime-local', name: 'when', value: planned, min: bangkokNow().slice(0, 16), oninput: (e: Event) => { const i = e.target as HTMLInputElement; i.form!.querySelector('[type=submit]')!.textContent = i.value ? 'ตั้งเวลา' : name; } }), h('small', {}, 'เว้นว่างไว้ = ขึ้นเว็บเลย'));
@@ -300,7 +309,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   const paint = () => {
     const live = site && !site.draft;
     actions.replaceChildren(...[
-      h('button.plain', { type: 'button', onclick: () => preview({ data, body: code ? toHtml(code.value) : getHtml(editor!) }) }, 'ดูตัวอย่าง'),
+      h('button.plain', { type: 'button', onclick: job(() => preview(draft())) }, 'ดูตัวอย่าง'),
       h('button.plain', { type: 'button', onclick: job(save) }, 'บันทึกร่าง'),
       h('button.primary', { type: 'button', onclick: job(publish) }, data.draft && wasLive ? 'เอากลับขึ้นเว็บ' : wasLive ? 'อัปเดตขึ้นเว็บ' : 'เผยแพร่'),
     ]);
