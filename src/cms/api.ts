@@ -30,6 +30,8 @@ const MESSAGES: Record<string, string> = {
   incomplete: 'กรอกข้อมูลไม่ครบ',
   bad_link: 'ลิงก์นี้หมดอายุหรือใช้ไปแล้ว ขอลิงก์ใหม่จากแอดมิน',
   weak_password: 'รหัสผ่านต้องยาว 10 ตัวขึ้นไป และเดายาก',
+  mail_off: 'ระบบยังส่งอีเมลไม่ได้ ให้แอดมินส่งลิงก์ตั้งรหัสใหม่ให้',
+  too_many: 'ขอหลายครั้งเกินไป รอ 1 ชั่วโมงแล้วลองใหม่',
   not_self: 'แก้สิทธิ์ของตัวเองไม่ได้',
 };
 export class ApiError extends Error { constructor(public code: string) { super(MESSAGES[code] ?? 'ระบบขัดข้อง ลองใหม่อีกครั้ง'); } }

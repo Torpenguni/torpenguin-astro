@@ -2,8 +2,10 @@
 //   - members: save, publish, unpublish and discard articles
 //   - admins: invite people, make a new-password link, change a role, switch an account off
 //   - anyone holding a one-time link: set a password
+//   - anyone: ask for a new-password link; it is emailed, and only to an address already in the team
 //   - the "cms-publish" GitHub workflow: collect queued articles, report the result
 // The workflow proves who it is with GitHub's own signed token, so no shared secret is stored.
+// Secret RESEND_API_KEY (and MAIL_FROM, a sender on a domain verified in Resend) turns on email.
 // Optional secret GH_DISPATCH_TOKEN (fine-grained, this repo only, Actions: read and write) starts the
 // workflow the moment someone publishes, instead of waiting for its timer.
 import { createClient } from 'npm:@supabase/supabase-js@2.47.10';
@@ -18,6 +20,10 @@ const RESERVED = [...CATEGORIES, 'trends', 'interviews', 'how-to', 'feasibility'
 const EMAIL = /^[^@\s,;<>"]+@[^@\s,;<>"]+\.[^@\s,;<>"]+$/;
 const UNSAFE = /<\s*(script|style|object|embed|form|base|meta|link)\b|<[^>]*\son\w+\s*=|(?:href|src)\s*=\s*["']?\s*(?:javascript|data|vbscript):/i;
 const MIN_PASSWORD = 10;
+const SITE = 'https://torpenguin.com';
+const MAIL_KEY = Deno.env.get('RESEND_API_KEY');
+const MAIL_FROM = Deno.env.get('MAIL_FROM') ?? 'Torpenguin <info@torpenguin.com>';
+const FORGOT_PER_EMAIL = 3, FORGOT_ALL = 20; // per hour
 
 const db = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, { auth: { persistSession: false } });
 const jwks = createRemoteJWKSet(new URL('https://token.actions.githubusercontent.com/.well-known/jwks'));
@@ -49,11 +55,27 @@ async function workflow(req: Request) {
   throw new Stop('workflow_only', 403);
 }
 
-async function invite(by: Member, email: string, name: string, role: string) {
+async function invite(by: Member | null, email: string, name: string, role: string, hours = 24 * 7) {
   const token = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(32)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   ok(await db.from('cms_invites').update({ used_at: new Date().toISOString() }).eq('email', email).is('used_at', null)); // only the newest link works
-  ok(await db.from('cms_invites').insert({ token_hash: await hash(token), email, name, role, created_by: by.user_id }));
+  ok(await db.from('cms_invites').insert({ token_hash: await hash(token), email, name, role, created_by: by?.user_id ?? null, expires_at: new Date(Date.now() + hours * 3600e3).toISOString() }));
   return token;
+}
+
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+async function sendLink(to: string, name: string, token: string, kind: 'invite' | 'reset') {
+  if (!MAIL_KEY) return false;
+  const link = `${SITE}/admin#invite=${token}`;
+  const c = kind === 'invite'
+    ? { subject: 'เข้าใช้หลังบ้าน Torpenguin', lead: 'คุณได้รับสิทธิ์เข้าหลังบ้านเว็บ Torpenguin กดปุ่มเพื่อยืนยันอีเมลและตั้งรหัสผ่าน', button: 'ยืนยันอีเมลและตั้งรหัสผ่าน', foot: 'ลิงก์ใช้ได้ครั้งเดียว ภายใน 7 วัน ถ้าไม่ได้ทำงานกับ Torpenguin ไม่ต้องทำอะไร' }
+    : { subject: 'ตั้งรหัสผ่านใหม่ หลังบ้าน Torpenguin', lead: 'มีการขอตั้งรหัสผ่านใหม่ของบัญชีนี้ กดปุ่มเพื่อยืนยันว่าเป็นคุณ แล้วตั้งรหัสใหม่', button: 'ยืนยันและตั้งรหัสใหม่', foot: 'ลิงก์ใช้ได้ครั้งเดียว ภายใน 1 ชั่วโมง ถ้าไม่ได้เป็นคนขอ ไม่ต้องทำอะไร รหัสเดิมยังใช้ได้' };
+  const html = `<!doctype html><html lang="th"><body style="margin:0;background:#f4f4f5;padding:24px 12px;font-family:'IBM Plex Sans Thai',Sarabun,Tahoma,sans-serif;color:#0a0a0a"><table role="presentation" width="100%" style="max-width:500px;margin:auto;background:#fff;border-radius:10px"><tr><td style="padding:28px"><p style="margin:0 0 18px;font-weight:700;font-size:18px">torpenguin</p><p style="margin:0 0 8px;font-size:16px;line-height:1.7">สวัสดี ${esc(name)}</p><p style="margin:0 0 22px;font-size:16px;line-height:1.7">${c.lead}</p><a href="${link}" style="display:inline-block;background:#E9A714;color:#0a0a0a;font-weight:700;font-size:16px;text-decoration:none;border-radius:6px;padding:12px 22px">${c.button}</a><p style="margin:24px 0 0;font-size:13px;line-height:1.7;color:#5c5c63">${c.foot}</p></td></tr></table></body></html>`;
+  const r = await fetch('https://api.resend.com/emails', {
+    method: 'POST', headers: { authorization: `Bearer ${MAIL_KEY}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ from: MAIL_FROM, to: [to], subject: c.subject, html, text: `สวัสดี ${name}\n\n${c.lead}\n${link}\n\n${c.foot}` }),
+  }).catch((e) => { console.error('resend', String(e)); return null; });
+  if (r && !r.ok) console.error('resend', r.status, await r.text());
+  return !!r?.ok;
 }
 
 function article(b: Row) {
@@ -131,7 +153,7 @@ const actions: Record<string, (req: Request, b: Row) => Promise<unknown>> = {
     if (ok(await db.from('cms_members').select('user_id').eq('email', email).maybeSingle())) throw new Stop('already_member', 409);
     const token = await invite(m, email, name, b.role);
     await log(m.name, 'invite', `${email} (${b.role})`);
-    return { token };
+    return { token, sent: await sendLink(email, name, token, 'invite') };
   },
 
   async reset(req, b) {
@@ -159,6 +181,24 @@ const actions: Record<string, (req: Request, b: Row) => Promise<unknown>> = {
     }
     await log(m.name, 'member', `${t.email} ${JSON.stringify(patch)}`);
     return { member: t };
+  },
+
+  // Forgot password. The answer is the same whether or not the address is in the team.
+  async forgot(_req, b) {
+    if (!MAIL_KEY) throw new Stop('mail_off');
+    const email = str(b.email, 254).toLowerCase();
+    if (!EMAIL.test(email)) throw new Stop('incomplete');
+    const since = new Date(Date.now() - 3600e3).toISOString();
+    const recent = ok(await db.from('cms_log').select('detail').eq('action', 'forgot').gt('at', since).limit(FORGOT_ALL)) as Row[];
+    if (recent.length >= FORGOT_ALL || recent.filter((r) => r.detail === email).length >= FORGOT_PER_EMAIL) throw new Stop('too_many', 429);
+    await log('login page', 'forgot', email);
+    const work = (async () => {
+      const t = ok(await db.from('cms_members').select('*').eq('email', email).maybeSingle()) as Member | null;
+      if (t?.active) await sendLink(t.email, t.name, await invite(null, t.email, t.name, t.role, 1), 'reset');
+    })().catch((e) => console.error('forgot', e));
+    // Answer first, send after: the time taken does not tell whether the address exists.
+    (globalThis as Row).EdgeRuntime?.waitUntil(work);
+    return {};
   },
 
   // Holder of a one-time link: look at it, then set a password with it.
