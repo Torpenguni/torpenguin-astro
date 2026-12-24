@@ -2,10 +2,11 @@ name: Publish articles from admin
 
 # Articles published at torpenguin.com/admin wait in the database. This collects them, builds the whole
 # site to prove nothing breaks, then commits. A commit to main makes Railway redeploy.
-# The timer is GitHub's: it can run late when GitHub is busy.
+# It is started by the database function "cms" the moment someone publishes, and by the database's own
+# timer for scheduled articles. GitHub's timer below is only a last resort: it can run hours late.
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -51,7 +52,8 @@ jobs:
         run: |
           git config user.name "torpenguin-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/content/post src/data/category-moves.json public/articles/cms public/serve.json 2>/dev/null || git add src/content/post src/data/category-moves.json public/serve.json
+          mkdir -p public/articles/cms
+          git add src/content/post src/data/category-moves.json src/data/promo public/articles/cms public/serve.json
           git diff --cached --quiet && exit 0
           git commit -qm "Publish articles from admin"
           for i in 1 2 3; do git push && exit 0; git pull --rebase -q; done

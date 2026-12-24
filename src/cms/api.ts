@@ -32,6 +32,7 @@ const MESSAGES: Record<string, string> = {
   weak_password: 'รหัสผ่านต้องยาว 10 ตัวขึ้นไป และเดายาก',
   mail_off: 'ระบบยังส่งอีเมลไม่ได้ ให้แอดมินส่งลิงก์ตั้งรหัสใหม่ให้',
   too_many: 'ขอหลายครั้งเกินไป รอ 1 ชั่วโมงแล้วลองใหม่',
+  promo_incomplete: 'ใส่ประเภท ชื่อ และลิงก์ (ขึ้นต้นด้วย https:// หรือ /) ให้ครบทุกรายการ',
   not_self: 'แก้สิทธิ์ของตัวเองไม่ได้',
 };
 export class ApiError extends Error { constructor(public code: string) { super(MESSAGES[code] ?? 'ระบบขัดข้อง ลองใหม่อีกครั้ง'); } }
@@ -48,26 +49,53 @@ export async function call<T = any>(action: string, body: Record<string, unknown
   return j;
 }
 
+/** The connection dropped (as opposed to an answer we did not like). Screens offer to try again and do so by themselves. */
+export class Offline extends Error { constructor() { super('ต่ออินเทอร์เน็ตไม่ได้ กำลังลองใหม่ให้'); } }
+/** Reading is safe to repeat, so a short drop in the connection is tried again before anyone sees it. */
+const again = async <T>(read: () => PromiseLike<T>, dropped: (r: T) => boolean = () => false): Promise<T> => {
+  for (let n = 0; ; n++) {
+    try { const r = await read(); if (!dropped(r)) return r; } catch { /* no connection */ }
+    if (n === 2) throw new Offline();
+    await new Promise((r) => setTimeout(r, 800 * (n + 1)));
+  }
+};
+/** supabase-js reports a lost connection as an error with status 0. */
+const lost = (r: { error: unknown; status: number }) => !!r.error && r.status === 0;
+
 const siteJson = async (path: string) => {
-  const r = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' });
+  const r = await again(() => fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' }));
   if (!r.ok) throw new Error('โหลดบทความจากเว็บไม่ได้ ลองใหม่อีกครั้ง');
   return r.json();
 };
 export const sitePosts = (): Promise<SitePost[]> => siteJson('/admin/posts.json');
 export const siteContent = (key: string): Promise<{ slug: string; hash: string; data: Record<string, any>; body: string }> => siteJson(`/admin/content/${key}.json`);
 
+export const sitePromo = (): Promise<{ hash: string; data: { items: Record<string, any>[] } }> => siteJson('/admin/promo.json');
+export interface Version { id: number; slug: string; hash: string; who: string | null; at: string | null }
+export async function versions(slug: string): Promise<Version[]> {
+  const { data, error } = await db.from('cms_versions').select('id,slug,hash,who,at').eq('slug', slug).order('id', { ascending: false }).limit(50);
+  if (error) throw new Error('โหลดประวัติไม่ได้');
+  return data as Version[];
+}
+export async function version(id: number): Promise<{ data: Record<string, any>; body: string }> {
+  const { data, error } = await db.from('cms_versions').select('data,body').eq('id', id).single();
+  if (error) throw new Error('เปิดฉบับนี้ไม่ได้');
+  return data;
+}
+
 export async function rows(): Promise<Row[]> {
-  const { data, error } = await db.from('cms_posts').select('id,slug,data,status,version,base_hash,live_hash,prev_hash,publish_at,error,updated_by_name,updated_at,live_at').order('updated_at', { ascending: false }).limit(1000);
+  const { data, error } = await again(() => db.from('cms_posts').select('id,slug,data,status,version,base_hash,live_hash,prev_hash,publish_at,error,updated_by_name,updated_at,live_at').order('updated_at', { ascending: false }).limit(1000), lost);
   if (error) throw new Error('โหลดรายการไม่ได้ ลองใหม่อีกครั้ง');
   return data as Row[];
 }
 export async function row(id: string): Promise<Row> {
-  const { data, error } = await db.from('cms_posts').select('*').eq('id', id).single();
+  const { data, error } = await again(() => db.from('cms_posts').select('*').eq('id', id).single(), lost);
   if (error) throw new ApiError('gone');
   return data as Row;
 }
+export const myself = (id: string) => again(() => db.from('cms_members').select('*').eq('user_id', id).maybeSingle(), lost);
 export async function members(): Promise<Member[]> {
-  const { data, error } = await db.from('cms_members').select('*').order('created_at');
+  const { data, error } = await again(() => db.from('cms_members').select('*').order('created_at'), lost);
   if (error) throw new Error('โหลดรายชื่อทีมไม่ได้');
   return data as Member[];
 }

@@ -1,14 +1,17 @@
 // torpenguin.com/admin: log in, list of articles, writing screen, team.
 import { categories } from '../data/categories';
-import { call, db, members, rows, sitePosts, type Member, type Row, type SitePost } from './api';
-import { articleView, isOpen, onTheWay, type Ctx } from './article';
+import { call, db, members, myself, Offline, rows, sitePosts, type Member, type Row, type SitePost } from './api';
+import { articleView, isOpen, onTheWay, type Ctx, type View } from './article';
+import { promoView } from './promo';
+import { peopleView } from './people';
+import { helpView } from './help';
 import { ask, h, job, toast } from './ui';
 
 const root = document.getElementById('app')!;
 let me: Member | null = null;
 let posts: SitePost[] = [];
 let list: Row[] = [];
-let view: { leave: () => boolean; destroy: () => void } | null = null;
+let view: Omit<View, 'el'> | null = null;
 let current = '';
 let filter = { q: '', cat: '', tab: 'all', show: 40 };
 
@@ -62,21 +65,21 @@ async function inviteScreen(token: string) {
 
 const reload = async () => { [posts, list] = await Promise.all([sitePosts(), rows()]); };
 const go = (hash: string) => { if (location.hash === hash) route(); else location.hash = hash; };
-const ctx = (): Ctx => ({ me: me!, posts, rows: list, reload, go });
+const ctx = (): Ctx => ({ me: me!, posts, rows: list, reload, go, at: (hash) => { current = hash; } });
 
 function shell(tab: string, body: Node) {
   root.replaceChildren(
     h('header.head', {}, h('div.head-in', {},
       h('a.brand', { href: '#/' }, h('img', { src: '/penguin.png', alt: '', width: 32, height: 32 }), h('b', {}, 'torpenguin'), h('span', {}, 'หลังบ้าน')),
-      h('nav', {}, h('a', { href: '#/', 'aria-current': tab === 'posts' ? 'page' : null }, 'บทความ'), me!.role === 'admin' && h('a', { href: '#/team', 'aria-current': tab === 'team' ? 'page' : null }, 'ทีม')),
-      h('span.me', {}, me!.name), h('button.link', { type: 'button', onclick: job(async () => { if (view && !view.leave() && !(await sure())) return; view?.destroy(); view = null; me = null; await db.auth.signOut({ scope: 'local' }); loginScreen(); }) }, 'ออกจากระบบ'))),
+      h('nav', {}, h('a', { href: '#/', 'aria-current': tab === 'posts' ? 'page' : null }, 'บทความ'), h('a', { href: '#/promo', 'aria-current': tab === 'promo' ? 'page' : null }, 'โปสเตอร์'), me!.role === 'admin' && h('a', { href: '#/people', 'aria-current': tab === 'people' ? 'page' : null }, 'รายชื่อ'), me!.role === 'admin' && h('a', { href: '#/team', 'aria-current': tab === 'team' ? 'page' : null }, 'ทีม'), h('a', { href: '#/help', 'aria-current': tab === 'help' ? 'page' : null }, 'วิธีใช้')),
+      h('span.me', {}, me!.name), h('button.link', { type: 'button', onclick: job(async () => { if (view && !view.leave() && !(await view.flush?.()) && !(await sure())) return; view?.destroy(); view = null; me = null; await db.auth.signOut({ scope: 'local' }); loginScreen(); }) }, 'ออกจากระบบ'))),
     h('main.page', {}, body));
 }
 const sure = () => ask('ยังไม่ได้บันทึก', { text: 'ถ้าออกตอนนี้ ส่วนที่แก้จะค้างอยู่ในเครื่องนี้เท่านั้น', ok: 'ออกโดยไม่บันทึก', cancel: 'กลับไปบันทึก' });
 
 interface Item { slug: string; title: string; category: string; date: string; image?: string; state: [string, string]; tab: string; by?: string; sort: string }
 function items(): Item[] {
-  const bySlug = new Map(list.map((r) => [r.slug, r]));
+  const bySlug = new Map(list.filter((r) => !r.slug.startsWith('@')).map((r) => [r.slug, r]));
   const site = new Map(posts.map((p) => [p.slug, p]));
   const make = (slug: string): Item | null => {
     const s = site.get(slug), r = bySlug.get(slug);
@@ -87,6 +90,7 @@ function items(): Item[] {
       tab = 'work';
       if (r!.status === 'failed') state = ['ขึ้นเว็บไม่สำเร็จ', 'bad'];
       else if (onTheWay(r!, s)) state = ['กำลังขึ้นเว็บ', 'wait'];
+      else if (r!.status === 'queued' && Date.now() - Math.max(+new Date(r!.publish_at!), +new Date(r!.updated_at)) > 30 * 60e3) state = ['รอนานผิดปกติ', 'bad'];
       else if (r!.status === 'queued') state = +new Date(r!.publish_at!) > Date.now() ? [`ตั้งเวลา ${new Date(r!.publish_at!).toLocaleString('th-TH', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}`, 'wait'] : ['รอขึ้นเว็บ', 'wait'];
       else state = s ? ['มีฉบับแก้ค้างอยู่', 'draft'] : ['ฉบับร่าง', 'draft'];
     }
@@ -122,8 +126,23 @@ function listView() {
     h('div.filters', {}, h('div.tabs', {}, tabs),
       h('input', { type: 'search', value: filter.q, placeholder: 'ค้นหาหัวข้อ', 'aria-label': 'ค้นหาหัวข้อ', oninput: (e: Event) => { filter.q = (e.target as HTMLInputElement).value; filter.show = 40; draw(); } }),
       h('select', { 'aria-label': 'หมวด', onchange: (e: Event) => { filter.cat = (e.target as HTMLSelectElement).value; filter.show = 40; draw(); } }, h('option', { value: '' }, 'ทุกหมวด'), categories.map((c) => h('option', { value: c.slug, selected: filter.cat === c.slug }, c.label)))),
-    count, box));
+    setupNote(), count, box));
   draw();
+}
+
+/** Tells admins, in the list, what still has to be set up for publishing and e-mail to work. */
+let health: { publish: 'ok' | 'missing' | 'refused' | 'unknown'; mail: boolean } | null = null;
+function setupNote() {
+  const box = h('div');
+  const draw = () => {
+    if (!health) return;
+    const bad = health.publish === 'missing' || health.publish === 'refused';
+    if (bad) box.append(h('div.warn.setup', {}, h('p', {}, h('b', {}, health.publish === 'missing' ? 'บทความยังขึ้นเว็บทันทีไม่ได้ ' : 'รหัส GitHub ใช้ไม่ได้หรือหมดอายุ '), 'กดเผยแพร่แล้วอาจต้องรอหลายชั่วโมง ต้องใส่รหัส GitHub ชื่อ GH_DISPATCH_TOKEN ก่อน'),
+      h('div.row', {}, h('a.button.plain.small', { href: 'https://github.com/settings/personal-access-tokens/new?name=torpenguin-admin-publish&target_name=Torpenguni&expires_in=365&actions=write', target: '_blank', rel: 'noopener' }, '1. สร้างรหัสใน GitHub'), h('a.button.plain.small', { href: 'https://supabase.com/dashboard/project/pqxbieixljqfqjhycmxw/functions/secrets', target: '_blank', rel: 'noopener' }, '2. วางรหัสใน Supabase'))));
+    if (!health.mail) box.append(h('p.setup-small', {}, 'ระบบยังส่งอีเมลไม่ได้ ถ้ามีคนลืมรหัสผ่านหรือเข้าทีมใหม่ ให้คัดลอกลิงก์จากหน้าทีมส่งให้'));
+  };
+  if (me!.role === 'admin') { if (health) draw(); else call('health').then((r) => { health = r; draw(); }).catch(() => { /* only a hint: the list works without it */ }); }
+  return box;
 }
 
 const showLink = (token: string, name: string) => {
@@ -133,7 +152,7 @@ const showLink = (token: string, name: string) => {
 };
 async function teamView() {
   const team = await members();
-  const ROLES: [string, string][] = [['editor', 'Editor: เขียน แก้ และเผยแพร่บทความ'], ['admin', 'แอดมิน: ทำได้ทุกอย่าง รวมจัดการทีมและซ่อนบทความ']];
+  const ROLES: [string, string][] = [['editor', 'Editor: เขียน แก้ เผยแพร่บทความ และเปลี่ยนโปสเตอร์หน้าแรก'], ['admin', 'แอดมิน: ทำได้ทุกอย่าง รวมจัดการทีม ดูรายชื่อ และซ่อนบทความ']];
   const again = async () => { await teamView(); };
   shell('team', h('div', {},
     h('div.list-head', {}, h('h1', {}, 'ทีม'), h('button.primary', { type: 'button', onclick: job(async () => {
@@ -152,6 +171,8 @@ async function teamView() {
 }
 
 let turn = 0;
+/** After a lost connection: try again by itself, unless they have moved on. */
+const whenBack = (mine: number) => { setTimeout(() => { if (mine === turn) { if (document.hidden) whenBack(mine); else route(); } }, 5000); };
 async function route() {
   const hash = location.hash || '#/';
   const token = hash.match(/^#invite=([\w-]+)$/)?.[1];
@@ -159,7 +180,7 @@ async function route() {
   if (!me) return start();
   if (view && !view.leave() && hash !== current) {
     history.replaceState(null, '', current); // stay until they decide
-    if (!(await sure())) return;
+    if (!(await view.flush?.()) && !(await sure())) return;
     history.replaceState(null, '', hash);
   }
   const mine = ++turn;
@@ -172,16 +193,31 @@ async function route() {
       const v = await articleView(ctx(), slug ? decodeURIComponent(slug) : null);
       if (mine !== turn) { v.destroy(); return; }
       view = v; shell('posts', v.el);
-    } else if (hash === '#/team' && me.role === 'admin') await teamView();
+    } else if (hash === '#/promo') {
+      shell('promo', h('p.none', {}, 'กำลังโหลด')); await reload();
+      const v = await promoView(ctx());
+      if (mine !== turn) { v.destroy(); return; }
+      view = v; shell('promo', v.el);
+    } else if (hash === '#/people' && me.role === 'admin') { shell('people', h('p.none', {}, 'กำลังโหลด')); const el = await peopleView(); if (mine === turn) shell('people', el); }
+    else if (hash === '#/help') shell('help', helpView());
+    else if (hash === '#/team' && me.role === 'admin') await teamView();
     else { await reload(); if (mine === turn) listView(); }
-  } catch (e) { if (mine === turn) shell('posts', h('div.none', {}, h('p', {}, (e as Error).message), h('a.link', { href: '#/' }, 'กลับหน้ารายการ'))); }
+  } catch (e) {
+    if (mine !== turn) return;
+    shell('posts', h('div.none', {}, h('p', {}, (e as Error).message), h('div.row', {}, h('button.primary', { type: 'button', onclick: () => route() }, 'ลองใหม่'), hash !== '#/' && h('a.link', { href: '#/' }, 'กลับหน้ารายการ'))));
+    if (e instanceof Offline) whenBack(mine);
+  }
   scrollTo(0, 0);
 }
 
 async function start() {
-  const { data } = await db.auth.getSession();
+  const noLine = () => { screen(h('p', {}, 'ต่ออินเทอร์เน็ตไม่ได้ กำลังลองใหม่ให้'), h('button.primary', { type: 'button', onclick: () => location.reload() }, 'ลองใหม่')); setTimeout(() => { if (!me) start(); }, 5000); };
+  const { data, error: noSession } = await db.auth.getSession();
+  // Renewing the login failed for lack of a connection: they are still logged in, so do not ask for the password.
+  if (!data.session && noSession?.name === 'AuthRetryableFetchError') return noLine();
   if (!data.session) return loginScreen();
-  const { data: m, error } = await db.from('cms_members').select('*').eq('user_id', data.session.user.id).maybeSingle();
+  const { data: m, error } = await myself(data.session.user.id).catch((error) => ({ data: null, error }));
+  if (error instanceof Offline) return noLine();
   if (error) { screen(h('p', {}, 'ต่อระบบไม่ได้'), h('button.primary', { type: 'button', onclick: () => location.reload() }, 'ลองใหม่')); return; }
   if (!m?.active) { await db.auth.signOut({ scope: 'local' }); loginScreen(); toast('บัญชีนี้ไม่มีสิทธิ์เข้าหลังบ้าน', true); return; }
   me = m as Member;

@@ -52,7 +52,20 @@ async function localImages(text) {
   return text;
 }
 
+const PROMO = 'src/data/promo/home.json';
+/** The homepage posters: one JSON file. The database function has already checked every field. */
+async function applyPromo(post) {
+  const now = await readFile(PROMO, 'utf8');
+  if (hashOf(now) !== post.base_hash) throw new Error('conflict');
+  const { items } = JSON.parse(await localImages(JSON.stringify(post.data)));
+  if (!Array.isArray(items) || items.some((x) => !x.title || !x.kind || !/^(https:\/\/|\/(?!\/))/.test(x.url))) throw new Error('ข้อมูลโปสเตอร์ไม่ครบ');
+  const text = `${JSON.stringify({ items }, null, 2)}\n`;
+  await writeFile(PROMO, text);
+  return { hash: hashOf(text), before: { hash: hashOf(now), data: JSON.parse(now), body: '' }, after: { data: { items }, body: '' } };
+}
+
 export async function apply(post) {
+  if (post.slug === '@promo') return applyPromo(post);
   // Match the file name exactly; Thai names can be stored in more than one Unicode form.
   const known = readdirSync(DIR).find((f) => f.normalize('NFC') === `${post.slug}.md`.normalize('NFC'));
   const file = `${DIR}/${known ?? `${post.slug}.md`}`;
@@ -81,7 +94,7 @@ export async function apply(post) {
       await writeFile(path, `${JSON.stringify(moves, null, 1)}\n`);
     }
   }
-  return hashOf(text);
+  return { hash: hashOf(text), before: now === null ? undefined : { hash: nowHash, ...parsePost(now) }, after: { data, body } };
 }
 
 const [cmd, arg, reason] = process.argv.slice(2);
@@ -90,7 +103,7 @@ if (cmd === 'fetch') {
   const results = [];
   for (const p of posts) {
     try {
-      results.push({ id: p.id, version: p.version, slug: p.slug, ok: true, hash: await apply(p) });
+      results.push({ id: p.id, version: p.version, slug: p.slug, who: p.updated_by_name, ok: true, ...(await apply(p)) });
       console.log(`✓ ${p.slug} (${p.updated_by_name})`);
     } catch (e) {
       results.push({ id: p.id, version: p.version, slug: p.slug, ok: false, error: e.message });
