@@ -1,6 +1,6 @@
 ---
 import { INSTAGRAM_URL, LINE_URL } from '../data/brand';
-import { HAS_NEWSLETTER, SPOONASIA_URL, SUPERSUPP_URL } from '../data/brand';
+import { HAS_NEWSLETTER, SPOONASIA_LIVE, SPOONASIA_URL, SUPERSUPP_URL } from '../data/brand';
 import { getActiveCategories } from '../lib/content';
 import NewsletterForm from './NewsletterForm.astro';
 
@@ -23,12 +23,11 @@ const channelLinks = [
   { label: 'Facebook', href: FACEBOOK, external: true },
   { label: 'Instagram', href: INSTAGRAM_URL, external: true },
   { label: 'LINE @torpenguin', href: LINE_URL, external: true },
-  { label: 'RSS', href: '/rss.xml' },
 ];
 // Sister sites run by Penguin X.
 const networkLinks = [
   { label: 'Penguin X', href: 'https://www.penguinx.co' },
-  { label: 'SpoonAsia (English)', href: `${SPOONASIA_URL}/` },
+  SPOONASIA_LIVE ? { label: 'SpoonAsia (English)', href: `${SPOONASIA_URL}/` } : { label: 'SpoonAsia (coming soon)' },
   { label: 'SuperSupp', href: SUPERSUPP_URL },
   { label: 'Cafcon', href: 'https://cafcon.co' },
   { label: 'Restech', href: 'https://www.restechexpo.com/' },
@@ -97,7 +96,7 @@ const networkLinks = [
           <div class="tp-col-title">Penguin X network</div>
           <ul>
             {networkLinks.map((l) => (
-              <li><a href={l.href} target="_blank" rel="noopener">{l.label} ↗</a></li>
+              <li>{l.href ? <a href={l.href} target="_blank" rel="noopener">{l.label} ↗</a> : <span class="tp-soon">{l.label}</span>}</li>
             ))}
           </ul>
         </div>
@@ -188,6 +187,7 @@ const networkLinks = [
     transition: color 0.15s ease;
   }
   .tp-col a:hover { color: var(--accent); }
+  .tp-soon { font-size: 14px; color: #8e8e95; }
 
   .tp-footer :global(.nl-fine) { color: var(--soft); }
   .tp-footer :global(.nl-follow-note) { color: var(--soft); }

@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SuperSuppBanner from '../components/SuperSuppBanner.astro';
-import { stats, STATS_AS_OF, PARTNER_EMAIL, TOR_EMAIL, SPOONASIA_URL } from '../data/brand';
+import { stats, STATS_AS_OF, PARTNER_EMAIL, TOR_EMAIL, SPOONASIA_LIVE, SPOONASIA_URL } from '../data/brand';
 
 // Facts and services on this page come from penguinx.co.
 // When a figure changes there, change it here too.
@@ -134,7 +134,7 @@ const mailTo = (address: string) => `mailto:${address}?subject=${encodeURICompon
       <h2>ถามกันบ่อย</h2>
       <div>
         {faqs.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
-        <p class="pol"><a href={`${SPOONASIA_URL}/penguin-x/`} target="_blank" rel="noopener" lang="en">For foreign brands: read about entering Thailand in English on SpoonAsia ↗</a></p>
+        {SPOONASIA_LIVE && <p class="pol"><a href={`${SPOONASIA_URL}/penguin-x/`} target="_blank" rel="noopener" lang="en">For foreign brands: read about entering Thailand in English on SpoonAsia ↗</a></p>}
         <p class="pol"><a href="/editorial-policy">อ่านนโยบายเนื้อหาและการสนับสนุน</a></p>
       </div>
     </section>

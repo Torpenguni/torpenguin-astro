@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { categories } from '../data/categories';
-import { FOLLOWERS_TEXT, founder } from '../data/brand';
+import { FOLLOWERS_TEXT, founder, SPOONASIA_LIVE, SPOONASIA_URL } from '../data/brand';
 import { getAllEntries, getPostsByCategory, excerptOf } from '../lib/content';
 import topGuides from '../data/top-guides.json';
 
@@ -52,8 +52,7 @@ ${link('แผนผังเว็บไซต์', '/sitemap-index.xml')}
 ## เว็บในเครือ Penguin X
 
 - [Penguin X](https://www.penguinx.co)
-- [SuperSupp](https://supersupp.torpenguin.com/): วางแผนกลยุทธ์แบรนด์ดิ้งและการตลาดให้ธุรกิจอาหาร
-- [SpoonAsia](https://spoonasia-astro-production.up.railway.app/): ข้อมูลตลาดร้านอาหารไทยเป็นภาษาอังกฤษ สำหรับแบรนด์ต่างชาติ
+- [SuperSupp](https://supersupp.torpenguin.com/): วางแผนกลยุทธ์แบรนด์ดิ้งและการตลาดให้ธุรกิจอาหาร${SPOONASIA_LIVE ? `\n- [SpoonAsia](${SPOONASIA_URL}/): ข้อมูลตลาดร้านอาหารไทยเป็นภาษาอังกฤษ สำหรับแบรนด์ต่างชาติ` : ''}
 - [Cafcon](https://cafcon.co)
 - [Restech](https://www.restechexpo.com/)
 `;
