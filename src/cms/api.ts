@@ -67,6 +67,12 @@ const siteJson = async (path: string) => {
   if (!r.ok) throw new Error('โหลดบทความจากเว็บไม่ได้ ลองใหม่อีกครั้ง');
   return r.json();
 };
+/** A page of the site, as text. */
+export const page = async (path: string): Promise<string> => {
+  const r = await again(() => fetch(path, { cache: 'no-cache' }));
+  if (!r.ok) throw new Error('เปิดตัวอย่างไม่ได้ ลองใหม่อีกครั้ง');
+  return r.text();
+};
 export const sitePosts = (): Promise<SitePost[]> => siteJson('/admin/posts.json');
 export const siteContent = (key: string): Promise<{ slug: string; hash: string; data: Record<string, any>; body: string }> => siteJson(`/admin/content/${key}.json`);
 
