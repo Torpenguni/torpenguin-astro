@@ -6,6 +6,7 @@ import { call, row, siteContent, upload, bangkokNow, version, versions, ApiError
 import { createEditor, getHtml, losesContent, toHtml } from './body';
 import { ask, h, job, toast } from './ui';
 import type { Draft } from './preview';
+import { rulesBox } from './rules';
 
 export interface Ctx { me: Member; posts: SitePost[]; rows: Row[]; reload: () => Promise<void>; go: (hash: string) => void; at: (hash: string) => void }
 /** A screen that can hold unsaved work. `flush` saves it when that needs no decision from the writer; false = ask them. */
@@ -54,7 +55,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   const inTurn = <T,>(fn: () => Promise<T>): Promise<T> => { const p = chain.catch(() => {}).then(fn); chain = p; return p; };
   const state = h('span.state', { 'aria-live': 'polite' });
   const touch = () => {
-    dirty = true; edits++; state.textContent = 'ยังไม่ได้บันทึก'; checks();
+    dirty = true; edits++; state.textContent = 'ยังไม่ได้บันทึก'; checks(); rules.soon();
     clearTimeout(autoTimer); if (canAuto()) autoTimer = window.setTimeout(auto, 2500);
     clearTimeout(backupTimer);
     backupTimer = window.setTimeout(() => store.set({ at: Date.now(), version: saved?.version ?? 0, base: baseHash ?? null, data, body: currentBody(), slug: slugValue }), 1200);
@@ -130,15 +131,18 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
 
   // ---- details ----
   /** The parts an article needs. The first four are required; the picture is only advised. */
-  const needs: { label: string; done: () => boolean; at: () => HTMLElement | null; advised?: boolean }[] = [
+  const needs: { label: string; done: () => boolean; at: () => HTMLElement | null; advised?: string }[] = [
     { label: 'หัวข้อ', done: () => !!data.title, at: () => title },
     { label: 'เนื้อหา', done: () => (code ? !!code.value.trim() : !!editor && !editor.isEmpty), at: () => code ?? holder.querySelector<HTMLElement>('.prose') },
     { label: 'หมวด', done: () => !!data.category, at: () => side.querySelector('[data-key=category]') },
     { label: 'เกริ่น', done: () => !!data.excerpt, at: () => side.querySelector('[data-key=excerpt]') },
-    { label: 'รูปปก', done: () => !!data.image, at: () => cover.querySelector('button'), advised: true },
+    { label: 'รูปปก', done: () => !!data.image, at: () => cover.querySelector('button'), advised: 'ควรมี' },
+    // Hundreds of older articles break the style: there it is advice, so a typo can still be fixed quickly.
+    { label: 'กฎการเขียน', done: () => !rules.count(), at: () => rules.first(), advised: wasLive ? 'ควรแก้' : undefined },
   ];
   const show = (el: HTMLElement | null) => { el?.scrollIntoView({ block: 'center' }); el?.focus({ preventScroll: true }); };
   const checkBox = h('div.checks');
+  const rules = rulesBox({ editor: () => editor, code: () => code, fields: () => [title, ...side.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[data-prose]')] }, () => checks());
   let checkKey = '';
   const checks = () => {
     const done = needs.map((n) => n.done());
@@ -148,18 +152,19 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     checkBox.classList.toggle('all', !left);
     checkBox.hidden = wasLive && done.every(Boolean); // nothing to say about a complete article that is already live
     checkBox.replaceChildren(h('b', {}, left ? `เหลืออีก ${left} อย่างก่อนเผยแพร่` : 'พร้อมเผยแพร่'),
-      h('ul', {}, needs.map((n, i) => h(`li${done[i] ? '.done' : ''}`, {}, done[i] ? n.label : h('button.link', { type: 'button', onclick: () => show(n.at()) }, n.label, n.advised && ' (ควรมี)')))));
+      h('ul', {}, needs.map((n, i) => h(`li${done[i] ? '.done' : ''}`, {}, done[i] ? n.label : h('button.link', { type: 'button', onclick: () => show(n.at()) }, n.label, n.advised && ` (${n.advised})`)))));
   };
   const set = (key: string, v: any) => { if (v === '' || v === undefined || v === false || (Array.isArray(v) && !v.length)) delete data[key]; else data[key] = v; touch(); };
+  const NOT_PROSE = ['youtubeUrl', 'youtubeTitle', 'sponsorName', 'disclosure'];
   const text = (key: string, label: string, o: { rows?: number; help?: string; count?: [number, number]; type?: string; placeholder?: string } = {}) => {
     const counter = o.count && h('small.count');
     const paint = (v: string) => { if (!counter) return; const n = [...v].length; counter.textContent = `${n} ตัวอักษร (ควรอยู่ที่ ${o.count![0]}–${o.count![1]})`; counter.classList.toggle('off', n > 0 && (n < o.count![0] || n > o.count![1])); };
     const oninput = (e: Event) => { const v = (e.target as HTMLInputElement).value; paint(v); set(key, v.trim() ? v : ''); };
-    const input = o.rows ? h<HTMLTextAreaElement>('textarea', { 'data-key': key, rows: o.rows, value: data[key] ?? '', placeholder: o.placeholder, oninput }) : h<HTMLInputElement>('input', { type: o.type ?? 'text', value: data[key] ?? '', placeholder: o.placeholder, oninput });
+    const input = o.rows ? h<HTMLTextAreaElement>('textarea', { 'data-key': key, 'data-prose': !NOT_PROSE.includes(key), rows: o.rows, value: data[key] ?? '', placeholder: o.placeholder, oninput }) : h<HTMLInputElement>('input', { 'data-prose': !NOT_PROSE.includes(key), type: o.type ?? 'text', value: data[key] ?? '', placeholder: o.placeholder, oninput });
     paint(data[key] ?? '');
     return h('label.field', {}, h('span', {}, label), input, counter, o.help && h('small', {}, o.help));
   };
-  const lines = (key: string, label: string, help: string) => h('label.field', {}, h('span', {}, label), h('textarea', { rows: 4, value: (data[key] ?? []).join('\n'), oninput: (e: Event) => set(key, (e.target as HTMLTextAreaElement).value.split('\n').map((s) => s.trim()).filter(Boolean)) }), h('small', {}, help));
+  const lines = (key: string, label: string, help: string) => h('label.field', {}, h('span', {}, label), h('textarea', { 'data-prose': true, rows: 4, value: (data[key] ?? []).join('\n'), oninput: (e: Event) => set(key, (e.target as HTMLTextAreaElement).value.split('\n').map((s) => s.trim()).filter(Boolean)) }), h('small', {}, help));
   const check = (key: string, label: string, help?: string) => h('label.check', {}, h('input', { type: 'checkbox', checked: !!data[key], onchange: (e: Event) => set(key, (e.target as HTMLInputElement).checked) }), h('span', {}, label, help && h('small', {}, help)));
   const choose = (key: string, label: string, options: [string, string][], onchange?: () => void) => h('label.field', {}, h('span', {}, label), h('select', { 'data-key': key, onchange: (e: Event) => { set(key, (e.target as HTMLSelectElement).value); onchange?.(); } }, options.map(([v, l]) => h('option', { value: v, selected: (data[key] ?? '') === v }, l))));
   const pairs = (key: string, a: [string, string], b: [string, string], add: string) => {
@@ -167,8 +172,8 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     const list: Record<string, string>[] = structuredClone(data[key] ?? []);
     const push = () => set(key, list.filter((x) => x[a[0]]?.trim() || x[b[0]]?.trim()).map((x) => ({ ...x })));
     const draw = () => box.replaceChildren(...list.map((x, i) => h('div.pair', {},
-      h('input', { value: x[a[0]] ?? '', placeholder: a[1], 'aria-label': `${a[1]} ${i + 1}`, oninput: (e: Event) => { x[a[0]] = (e.target as HTMLInputElement).value; push(); } }),
-      h('textarea', { rows: 2, value: x[b[0]] ?? '', placeholder: b[1], 'aria-label': `${b[1]} ${i + 1}`, oninput: (e: Event) => { x[b[0]] = (e.target as HTMLTextAreaElement).value; push(); } }),
+      h('input', { 'data-prose': key === 'faq', value: x[a[0]] ?? '', placeholder: a[1], 'aria-label': `${a[1]} ${i + 1}`, oninput: (e: Event) => { x[a[0]] = (e.target as HTMLInputElement).value; push(); } }),
+      h('textarea', { 'data-prose': key === 'faq', rows: 2, value: x[b[0]] ?? '', placeholder: b[1], 'aria-label': `${b[1]} ${i + 1}`, oninput: (e: Event) => { x[b[0]] = (e.target as HTMLTextAreaElement).value; push(); } }),
       h('button.link', { type: 'button', onclick: () => { list.splice(i, 1); push(); draw(); } }, 'ลบข้อนี้'))),
       h('button.plain.small', { type: 'button', onclick: () => { list.push({ [a[0]]: '', [b[0]]: '' }); draw(); (box.querySelector('.pair:last-of-type input') as HTMLElement)?.focus(); } }, add));
     draw();
@@ -247,8 +252,10 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   const draft = (): Draft => ({ data: { ...data, ...(wasLive && freshen.checked ? { updatedAt: bangkokNow() } : {}) }, body: currentBody(), slug: slugValue, liveUrl: site && !site.draft ? site.url : undefined });
 
   const publish = async () => {
+    rules.look();
     const lack = needs.filter((n) => !n.advised && !n.done());
-    if (lack.length) { show(lack[0].at()); throw new Error(`ยังขาด: ${lack.map((n) => n.label).join(', ')}`); }
+    if (lack.length) { show(lack[0].at()); const parts = lack.filter((n) => n.label !== 'กฎการเขียน').map((n) => n.label);
+      throw new Error([parts.length > 0 && `ยังขาด: ${parts.join(', ')}`, rules.count() > 0 && `แก้ตามกฎการเขียนอีก ${rules.count()} จุด`].filter(Boolean).join(' และ')); }
     ready();
     const b = currentBody();
     const back = data.draft;
@@ -256,7 +263,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     if (!result.success) { const i = result.error.issues[0]; throw new Error(`ข้อมูลช่อง "${LABEL[String(i.path[0])] ?? i.path[0]}" ยังไม่ถูกต้อง`); }
     const inBangkok = (s: string) => new Date(`${s.slice(0, 16)}:00+07:00`);
     const planned = !wasLive && data.publishedAt && +inBangkok(data.publishedAt) > Date.now() ? data.publishedAt.slice(0, 16) : '';
-    const missing = [!data.image && 'ยังไม่มีรูปปก', editor && /<img(?![^>]*alt="[^"]+")/.test(b) && 'มีรูปที่ยังไม่ได้เขียนบอกว่าคือรูปอะไร'].filter(Boolean) as string[];
+    const missing = [rules.count() > 0 && `ยังผิดกฎการเขียน ${rules.count()} จุด`, !data.image && 'ยังไม่มีรูปปก', editor && /<img(?![^>]*alt="[^"]+")/.test(b) && 'มีรูปที่ยังไม่ได้เขียนบอกว่าคือรูปอะไร'].filter(Boolean) as string[];
     // Everyone sees the whole page once before it goes out. If the preview itself fails, that is said, not hidden.
     let seen = true;
     try { seen = await preview(draft(), 'ไปต่อ'); } catch (e) { missing.unshift(`ดูตัวอย่างไม่ได้: ${(e as Error).message}`); }
@@ -348,7 +355,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
       h('div.main', {}, title, bar, holder),
       side));
   side.append(...[
-        checkBox, more,
+        checkBox, rules.el, more,
           choose('category', 'หมวด', [['', 'เลือกหมวด'], ...categories.map((c) => [c.slug, `${c.label} (${c.menuLabel})`] as [string, string])], noteMove), moveNote,
           text('excerpt', 'เกริ่น', { rows: 4, count: [60, 155], help: 'แสดงใต้หัวข้อ บนการ์ด และใน Google' }),
           h('button.link.pull', { type: 'button', onclick: firstLines }, 'ดึงจากย่อหน้าแรก'),
@@ -370,7 +377,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
           choose('format', 'รูปแบบ', [['', 'บทความทั่วไป'], ['interview', 'บทสัมภาษณ์'], ['trend', 'เทรนด์']]), choose('author', 'ผู้เขียน', [['torpenguin', 'ทีม Torpenguin'], ['desk', 'กองบรรณาธิการ']])),
         (data.guide || data.resource) && h('p.note', {}, 'บทความนี้มีตารางเลือกซัพพลายเออร์หรือกล่องแจกไฟล์ ซึ่งแก้จากหน้านี้ไม่ได้ ข้อมูลเดิมยังอยู่ครบเมื่อบันทึก')),
   ].filter(Boolean) as Node[]);
-  paint(); checks();
+  paint(); checks(); rules.look();
   if (dirty && !old_) touch(); // text recovered from this computer: save it like any other change
   requestAnimationFrame(grow);
   noteMove();
@@ -383,5 +390,5 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     if (!canAuto()) return false;
     clearTimeout(autoTimer); await auto(); return !dirty;
   };
-  return { el, leave: () => !dirty, flush, destroy: () => { closed = true; editor?.destroy(); clearTimeout(backupTimer); clearTimeout(autoTimer); removeEventListener('beforeunload', onUnload); removeEventListener('keydown', onKey); } };
+  return { el, leave: () => !dirty, flush, destroy: () => { closed = true; rules.stop(); editor?.destroy(); clearTimeout(backupTimer); clearTimeout(autoTimer); removeEventListener('beforeunload', onUnload); removeEventListener('keydown', onKey); } };
 }
