@@ -30,7 +30,7 @@ image: "/imported/img-b3dd3544f006276c.webp"
 
 <p><a href="https://nypost.com/2025/07/10/lifestyle/ai-chef-takes-charge-at-five-star-restaurant-as-new-tech-creeps-into-fine-dining/?fbclid=IwY2xjawMh-btleHRuA2FlbQIxMABicmlkETFCdVVETWV0U3YzblY2a25GAR5XUf85f3Nf8sqwVBIMeyTfGiWDx1YuGesm6JD3znQup1IPFHoDKk6zN49HZQ_aem_kwI36F0OY8TsC0B7pypnDg" target="_blank" rel="noopener">Source</a></p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่าน ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย แล้วพบกันใหม่ในบทความหน้า 😊</p>
 
 <p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

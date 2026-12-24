@@ -29,7 +29,7 @@ image: "/imported/img-d78679c5bc74d703.jpg"
 
 <p><strong>อ่านข่าวอื่น ๆ ที่น่าสนใจ</strong></p>
 <p><a title="SME D Bank เปิดตัว ‘DX’ แพลตฟอร์มอัพสกิลเอสเอ็มอีไทย" href="https://torpenguin.com/sme-d-bank-%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%95%e0%b8%b1%e0%b8%a7-dx/" rel="bookmark">SME D Bank เปิดตัว ‘DX’ แพลตฟอร์มอัพสกิลเอสเอ็มอีไทย</a></p>
-<p><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talk-tour-%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b9%83%e0%b8%95%e0%b9%89/">ลงแขก Talk &amp; Tour ภาคใต้ มาแล้ว ภูเก็ต กระบี่ หาดใหญ่ ปัตตานี และจังหวัดใกล้เคียง มาเจอกันครับ</a></p>
+<p><a href="https://torpenguin.com/%e0%b8%a5%e0%b8%87%e0%b9%81%e0%b8%82%e0%b8%81-talk-tour-%e0%b8%a0%e0%b8%b2%e0%b8%84%e0%b9%83%e0%b8%95%e0%b9%89/">ลงแขก Talk &amp; Tour ภาคใต้ มาแล้ว ภูเก็ต กระบี่ หาดใหญ่ ปัตตานี และจังหวัดใกล้เคียง มาเจอกัน</a></p>
 <p><a href="https://torpenguin.com/thailand-restaurant-conference-2024-%e0%b9%80%e0%b8%a5%e0%b9%87%e0%b8%81%e0%b8%9f%e0%b8%b1%e0%b8%94%e0%b9%83%e0%b8%ab%e0%b8%8d%e0%b9%88/">Thailand Restaurant Conference 2024 เล็กฟัดใหญ่ เปิดขายบัตรรอบ Early Bird แล้ว!</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%82%e0%b8%ad%e0%b9%89%e0%b8%81%e0%b8%b0%e0%b8%88%e0%b8%b9%e0%b9%8b-%e0%b9%80%e0%b8%95%e0%b8%a3%e0%b8%b5%e0%b8%a2%e0%b8%a1%e0%b9%80%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%95%e0%b8%a5%e0%b8%b2%e0%b8%94/">โอ้กะจู๋ เตรียมเข้าตลาดหลักทรัพย์ แล้ว</a></p>
 <p><a href="https://torpenguin.com/%e0%b9%80%e0%b8%82%e0%b8%b5%e0%b8%a2%e0%b8%87-%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b9%82%e0%b8%ad%e0%b8%8b%e0%b8%b2%e0%b8%81%e0%b9%89%e0%b8%b2/">‘เขียง’ แบรนด์สตรีทฟู้ดไทย เตรียมบุกตลาดญี่ปุ่น ประเดิมสาขาแรกในโอซาก้า</a></p>

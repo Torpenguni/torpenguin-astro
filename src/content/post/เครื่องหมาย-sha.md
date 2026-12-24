@@ -27,7 +27,7 @@ image: "/imported/img-5ecf2d65e472750f.jpg"
 <p>1. สุขลักษณะอาคารและอุปกรณ์เครื่องใช้ที่มีอยู่ในอาคาร<br />
 2. การจัดอุปกรณ์ทำความสะอาดเพื่อป้องกันการแพร่กระจายเชื้อโรค<br />
 3. การป้องกันสำหรับเจ้าหน้าที่ผู้ปฏิบัติงาน ทั้งนี้ มีรายละเอียดของมาตรฐานเฉพาะประเภทกิจการเพิ่มเติม โดยผู้ที่ผ่านเกณฑ์มาตรฐานจะได้รับตราสัญลักษณ์ SHA ต่อไป</p>
-<p>หากผู้ประกอบการร้านจำหน่ายอาหารหรือเครื่องดื่มจะเข้ารับการตรวจประเมินความพร้อมมาตรฐานความปลอดภัยด้านสุขอนามัย SHA สามารถลงทะเบียนผ่านทางเว็บไซต์ <a href="http://thailandsha.com" target="_blank" rel="noopener">thailandsha.com</a> หรือสามารอ่านคู่มือเพิ่มเติมได้ที่คู่มือการลงทะเบียน Amazing Thailand Safety and Health Administration (SHA) ได้เลยครับ</p>
+<p>หากผู้ประกอบการร้านจำหน่ายอาหารหรือเครื่องดื่มจะเข้ารับการตรวจประเมินความพร้อมมาตรฐานความปลอดภัยด้านสุขอนามัย SHA สามารถลงทะเบียนผ่านทางเว็บไซต์ <a href="http://thailandsha.com" target="_blank" rel="noopener">thailandsha.com</a> หรือสามารอ่านคู่มือเพิ่มเติมได้ที่คู่มือการลงทะเบียน Amazing Thailand Safety and Health Administration (SHA) ได้เลย</p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

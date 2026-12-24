@@ -48,7 +48,7 @@ image: "/imported/img-fccf52842d6c68b4.png"
 </ul>
 <p><!-- notionvc: 32806db9-f9a0-4d8a-a5f7-fb889bbdecbc --></p>
 
-<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่านนะคะ ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วยนะคะ แล้วพบกันใหม่ในบทความหน้าค่ะ 😊</p>
+<p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่าน ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย แล้วพบกันใหม่ในบทความหน้า 😊</p>
 
 <p><strong>📌 ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

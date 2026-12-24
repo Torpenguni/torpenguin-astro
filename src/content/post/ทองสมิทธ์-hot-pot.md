@@ -21,7 +21,7 @@ image: "/imported/img-8613bb868e9b2898.jpg"
 <div></div>
 </div>
 <div>
-<div>เจอกันแน่นอน 1 ธันวาคม นี้ ที่ The Emsphere คะ</div>
+<div>เจอกันแน่นอน 1 ธันวาคม นี้ ที่ The Emsphere</div>
 <div></div>
 </div>
 <div>

@@ -50,7 +50,7 @@ export function rulesBox(get: { editor: () => Editor | null; code: () => HTMLTex
     for (const f of get.fields()) { const v = withoutEndings(f.value); if (v !== f.value) { f.value = v; f.dispatchEvent(new Event('input')); } }
     if (editor) {
       const tr = editor.state.tr;
-      for (const p of paragraphs(editor).reverse()) for (const s of slips(p.text).filter((x) => x.kind === 'end').reverse()) { const c = cut(p.text, s); tr.delete(p.at + c.from, p.at + c.to); }
+      for (const p of paragraphs(editor).reverse()) for (const s of slips(p.text).filter((x) => x.kind === 'end').reverse()) { const c = cut(p.text, s); tr.insertText(c.put, p.at + c.from, p.at + c.to); }
       if (tr.docChanged) editor.view.dispatch(tr);
     }
     look();

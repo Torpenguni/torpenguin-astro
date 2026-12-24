@@ -60,7 +60,7 @@ image: "/imported/img-6f89e1f334b1ddb6.png"
 </div>
 <div>
 
-<p>ขอแสดงความยินดีกับทุกร้านครับผม </p>
+<p>ขอแสดงความยินดีกับทุกร้าน </p>
 </div>
 
 <p><a href="https://guide.michelin.com/th/th/article/michelin-guide-ceremony/michelin-guide-thailand-2025?fbclid=IwZXh0bgNhZW0CMTAAAR0FfZp8AMHop3xEwNHOdUv1Ewjve0e34rT2U7QVLX6GXGeVOOkSJ7SCDKk_aem_5hWX7fzfwp7aFkOKiKvEwg" target="_blank" rel="noopener">Source</a></p>
