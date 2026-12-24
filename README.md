@@ -94,16 +94,13 @@ Login and editing at `/admin`: see [docs/cms.md](docs/cms.md).
 
 ## 🚢 Deploying to Railway
 
-Railway will automatically:
+Railway deploys every push to `main`:
 
-1. Detect this as a Node.js project
-2. Run `npm install`
-3. Run `npm run build` (creates the production `dist/` folder)
-4. Serve it via `npm start`
+1. Build step: `npm run build` creates `dist/` (about 40 seconds, 2,600+ pages).
+2. Start: `npm start` serves `dist/`. It only builds again if `dist/` is missing.
+3. Healthcheck: Railway asks for `/` and switches visitors to the new version once it answers 200. Until then the old version stays up.
 
-Make sure in Railway settings:
-- **Build command**: `npm run build`
-- **Start command**: `npm start`
+The healthcheck path is set in Railway: service → Settings → Deploy → Healthcheck Path = `/`. Without it, the site is down while a new version starts.
 
 ## 🎨 Design Tokens
 
