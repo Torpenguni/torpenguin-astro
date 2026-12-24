@@ -23,7 +23,7 @@ ctas['supplier-guides'] = {
   title: 'อยากให้เจ้าของร้านรู้จักสินค้าของคุณ',
   body: 'ทำคอนเทนต์ร่วมกับ Torpenguin แบบโปร่งใส มีป้ายกำกับชัด',
   label: 'ดูการร่วมงาน',
-  href: '/partner',
+  href: '/about',
 };
 
 const fallback = {

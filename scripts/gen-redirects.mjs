@@ -24,8 +24,8 @@ const redirects = Object.entries(RETIRED).flatMap(([from, to]) => [
   { source: `/${from}`, destination: `/${to}`, type: 301 },
   { source: `/${from}/page/:n`, destination: `/${to}`, type: 301 },
 ]);
-// Contact now lives at the bottom of the About page.
-redirects.push({ source: '/contact', destination: '/about', type: 301 });
+// Contact and Work with us are now one page: About us.
+for (const from of ['/contact', '/partner']) redirects.push({ source: from, destination: '/about', type: 301 });
 // Old WordPress category archives → the closest section here (first match wins, most specific first).
 const WP_CATEGORIES = {
   'article/management': 'operations', 'article/staffmanagement': 'operations', 'article/foodmanagement': 'operations',
@@ -40,8 +40,8 @@ for (const [from, to] of Object.entries(WP_CATEGORIES)) {
 }
 // Old WordPress pages.
 const WP_PAGES = {
-  'privacy-policy': '/privacy', 'cookie-policy': '/privacy', 'term-buy-ticket': '/terms', services: '/partner', benefits: '/partner',
-  testimonials: '/partner', 'business-ecosystem': '/about', 'event-hub': '/events', 'บทความ-torpenguin': '/', 'search-results': '/search',
+  'privacy-policy': '/privacy', 'cookie-policy': '/privacy', 'term-buy-ticket': '/terms', services: '/about', benefits: '/about',
+  testimonials: '/about', 'business-ecosystem': '/about', 'event-hub': '/events', 'บทความ-torpenguin': '/', 'search-results': '/search',
   'author-posts': '/about', portfolio: '/', 'portfolio/:slug': '/', feed: '/rss.xml',
   'event-calendar': '/events', 'event-calendar/:slug': '/events', 'event-calendar/:a/:b': '/events', 'event-calendar/:a/:b/:c': '/events', 'sitemap_index.xml': '/sitemap-index.xml',
 };

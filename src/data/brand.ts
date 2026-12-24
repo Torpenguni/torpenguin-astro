@@ -37,7 +37,7 @@ export const FACEBOOK_URL = 'https://www.facebook.com/torpenguin';
 export const INSTAGRAM_URL = 'https://www.instagram.com/torpenguin.tor';
 export const LINE_URL = 'https://line.me/R/ti/p/@torpenguin';
 // Mailboxes the team really reads.
-export const CONTACT_EMAIL = 'info@penguinx.co';
+export const CONTACT_EMAIL = 'torpenguin.channel@gmail.com';
 export const TOR_EMAIL = 'tor@penguinx.co';
 // English-language sister site for foreign brands. Change here when spoonasia.com goes live.
 export const SPOONASIA_URL = 'https://spoonasia-astro-production.up.railway.app';
