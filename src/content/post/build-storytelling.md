@@ -7,6 +7,10 @@ author: torpenguin
 publishedAt: 2025-05-06T13:56:35
 updatedAt: 2025-10-17T14:27:10
 image: "/imported/img-e782c1952168f4c1.png"
+keyPoints:
+  - "สั้น ๆ เข้าใจง่าย จำง่าย"
+  - "ต้องตอบให้ได้ว่าทีเด็ด หรือจุดขายที่เป็น Uniselling point ของเราคืออะไร"
+  - "มีเป้าหมายเพื่ออะไร"
 ---
 
 <h4><strong>เทคนิคสร้าง Storytelling ร้านอาหาร ฉบับคนตัวเล็ก</strong><br />

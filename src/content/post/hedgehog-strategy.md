@@ -7,6 +7,10 @@ author: torpenguin
 publishedAt: 2025-10-03T10:00:22
 updatedAt: 2025-09-30T14:00:14
 image: "/imported/img-4d77a20200b68fbf.png"
+keyPoints:
+  - "สิ่งที่ทำได้ดีที่สุด (What you can be the best at)"
+  - "สิ่งที่หลงใหล (What you are deeply passionate about)"
+  - "สิ่งที่สร้างรายได้จริง (What drives your economic engine)"
 ---
 
 <p>เรียนรู้ กลยุทธ์เม่น (Hedgehog Strategy) จากหนังสือ Good to Great</p>

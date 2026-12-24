@@ -7,17 +7,22 @@ author: torpenguin
 publishedAt: 2024-12-02T13:34:51
 updatedAt: 2025-06-18T12:00:28
 image: "/imported/img-c2618e056b099eca.png"
+sources:
+  - label: "thinkwithgoogle.com"
+    url: "https://www.thinkwithgoogle.com/consumer-insights/consumer-journey/micro-moments-understand-new-consumer-behavior/"
 ---
 
 <p><strong>Micro-Moment เสี้ยววินาทีที่ลูกค้าตัดสินใจควักเงินซื้อ สุดยอดโมเมนต์ของคนขาย</strong></p>
 
 <p>&#8216;ช่วงเวลา&#8217; เป็นอะไรที่สำคัญมาก มันสำคัญถึงขนาดที่ Google ยังต้องออกมาพูดถึงคำคำนึงนั้นก็คือ Micro-Moment ซึ่งนิยามถึงช่วงเวลาที่สั้นมาก ๆ ที่จะเป็นตัวกำหนดว่าลูกค้ายุคใหม่จะซื้อหรือไม่ซื้อสินค้าหรือบริการนั้น โดยที่มีปฏิสัมพันธ์บนอุปกรณ์การสื่อสารหรือก็คือบนสมาร์ตโฟนนั่นเอง</p>
 
+<h2>Micro-Moment คืออะไร</h2>
 <p>เอาง่าย ๆ ก็คือ Micro-Moment คือช่วงเวลาสั้น ๆ ที่คนยุคใหม่ดูสมาร์ตโฟน แล้วทำการตัดสินใจในเรื่องต่าง ๆ 4 เรื่องด้วยกัน</p>
 
 <p>ซึ่งไอ่ช่วงเวลาสั้น ๆ เพียงเสี้ยววินั้นลูกค้าจะมีความคาดหวังที่สูงมาก ถ้าแบรนด์ออกตัวได้ถูกที่ถูกเวลา ก็สามารถได้ใจได้เงินของผู้บริโภคไปเลย โดย 4 เรื่องที่ว่ามีดังนี้เลย</p>
 
-<div><em><em><strong><span>&#8216;I-want-to-know moments&#8217; ช่วงเวลาที่ลูกค้าอยากรู้เดี๋ยวนี้</span></strong></em></em></p>
+<div>
+<h2>‘I-want-to-know moments’ ช่วงเวลาที่ลูกค้าอยากรู้เดี๋ยวนี้</h2>
 <div>
 
 </div>
@@ -33,7 +38,7 @@ image: "/imported/img-c2618e056b099eca.png"
 <div>
 
 <div></div>
-<p><span><em><strong>&#8216;I-want-to-go moments&#8217; ช่วงเวลาที่ลูกค้าอยากไปเดี๋ยวนี้</strong></em></span></p>
+<h2>‘I-want-to-go moments’ ช่วงเวลาที่ลูกค้าอยากไปเดี๋ยวนี้</h2>
 </div>
 </div>
 </div>
@@ -44,7 +49,7 @@ image: "/imported/img-c2618e056b099eca.png"
 <div>
 
 <div></div>
-<p><em><strong><span>&#8216;I-want-to-do moments&#8217; ช่วงเวลาที่ลูกค้าอยากทำเดี๋ยวนี้</span></strong></em></p>
+<h2>‘I-want-to-do moments’ ช่วงเวลาที่ลูกค้าอยากทำเดี๋ยวนี้</h2>
 </div>
 </div>
 </div>
@@ -55,7 +60,8 @@ image: "/imported/img-c2618e056b099eca.png"
 <div>
 <p>ถ้าเป็นในแง่มุมของร้านอาหารก็อย่างเช่น หนุ่มคนนึงระหว่างทางกลับบ้านพึ่งนึกได้ว่าวันนี้วันเกิดแฟน เลยหยิบมือถือดูร้านเค้กที่ใกล้ที่สุดแล้วสั่งเดลิเวอรีทันทีแบรนด์ควรตามโมเมนต์แบบนี้ให้ทันด้วยการเพิ่มโลเคชั่นให้ค้นหาได้ง่ายที่สุด เพิ่มช่องทางส่งทันที เป็นต้น ซึ่งสิ่งเหล่านี้เป็นสิ่งที่ร้านยุคใหม่ควรจะมี</p>
 
-<div><span><span><em><strong>&#8216;I-want-to-buy moments&#8217; ช่วงเวลาที่ลูกค้าอยากซื้อเดี๋ยวนี้</strong></em></span></span></p>
+<div>
+<h2>‘I-want-to-buy moments’ ช่วงเวลาที่ลูกค้าอยากซื้อเดี๋ยวนี้</h2>
 <div>
 
 </div>
@@ -75,7 +81,6 @@ image: "/imported/img-c2618e056b099eca.png"
 <div></div>
 </div>
 <div>
-<p><a href="https://www.thinkwithgoogle.com/consumer-insights/consumer-journey/micro-moments-understand-new-consumer-behavior/?fbclid=IwZXh0bgNhZW0CMTAAAR1S40ZQWlvluVyb0svLQcJGfgCPkggzvQUdkKY0g2n_o2FnhfnRCiBvwvY_aem_jCEBVqVuCDBvywNAY81ydQ" target="_blank" rel="noopener">Source</a></p>
 <div>
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

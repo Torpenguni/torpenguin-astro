@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2023-10-06T15:02:10
 updatedAt: 2023-10-06T15:08:31
 image: "/imported/img-4d81dc7bcbbd9b1f.jpg"
+sources:
+  - label: "workpointtoday.com"
+    url: "https://workpointtoday.com/hybrid-wholesale-makro-lotus-mall/"
 ---
 
 <p>สู้มาสู้กลับ Makro พร้อมชน Go Wholesale เปิดตัวโมเดลใหม่ แม็คโคร+โลตัส มอลล์ ‘Hybrid Wholesale’ ครบจบที่เดียว<br />
@@ -14,7 +17,6 @@ image: "/imported/img-4d81dc7bcbbd9b1f.jpg"
 บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) หรือ CPAXT พร้อมชน ‘Go Wholesale’ น้องใหม่ในวงการค้าส่งฟู้ดเซอร์วิสจากเครือเซ็นทรัล รีเทล ที่พึ่งเปิดตัวไปได้เมื่อช่วงเดือนที่ผ่านมา และจะเปิดให้บริการเป็นทางการในวันที่ 26 ตุลาคม นี้</p>
 <p>ชิงเปิดตัว ‘Hybrid Wholesale’ รวมพลังแม็คโคร+โลตัส มอลล์ หวังสร้าง Business Ecosystem อย่างไร้รอยต่อ โดยประเดิมสาขาแรกที่สมุทรปราการ โดยเปิดบริการแล้วเมื่อวันที่ 5 ตุลาคมที่ผ่านมา</p>
 <p>ตลาดฟู้ดรีเทลเดือดไม่ไหว งานนี้ </p>
-<p><a href="https://workpointtoday.com/hybrid-wholesale-makro-lotus-mall/?fbclid=IwAR1DAKrlu45J9Oky2ucumbPsE0TDtogm2_1vsXMcwFIjPzyaH8d30IdHpPU" target="_blank" rel="noopener">Source</a></p>
 <p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>

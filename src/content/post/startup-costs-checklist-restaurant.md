@@ -7,6 +7,11 @@ author: torpenguin
 publishedAt: 2026-02-08T10:00:57
 updatedAt: 2026-02-06T18:43:01
 image: "/imported/img-cc8cee3e4015f018.webp"
+keyPoints:
+  - "Hard Cost (ต้นทุนหลัก)"
+  - "Soft Cost (ต้นทุนย่อย)"
+  - "Working Capital (เงินหมุนเวียน)"
+  - "ค่าใช้จ่ายแฝง"
 ---
 
 <h4>เช็กลิสต์ Start-up Costs ร้านอาหาร สำหรับมือใหม่ ก่อนเปิดร้านต้องคิดอะไรบ้าง</h4>

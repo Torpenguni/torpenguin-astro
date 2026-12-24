@@ -8,6 +8,9 @@ author: torpenguin
 publishedAt: 2025-01-04T10:00:01
 updatedAt: 2025-01-03T14:38:45
 image: "/imported/img-6e6223623d3fdf34.png"
+sources:
+  - label: "YouTube"
+    url: "https://youtu.be/ZBiE3_9CWgI"
 ---
 
 <p><strong>Omakahed Mashroom Table <!-- notionvc: be24b63d-6d97-40f0-99a4-8eac24bf64be -->จากไส้เดือน สู่ เห็ด เรื่องราวของชายผู้เกิดมาจากหนอน สู่ คนบ้าเห็ด และโอมากาเสะในแบบ ‘โอมากาเห็ด’</strong><!-- notionvc: 3bd74fe2-85cc-447c-acb5-cf59adb500ea --></p>
@@ -97,7 +100,6 @@ image: "/imported/img-6e6223623d3fdf34.png"
 
 <p>และนี่ก็คือเรื่องราวของ Omakahed และชายที่เติบโตมาจากหนอน ‘ลุงรีย์’ ชารีย์ บุญญวินิจ แห่ง Uncleree Farm หวังว่าเรื่องราวของลุงรีย์จะเป็นแรงบันดาลใจให้กับทุกคน ไว้พบกันใหม่ในบทความหน้า ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย</p>
 <p>#Torpenguin #ต่อเพนกวิน #Omakahed #โอมากาเห็ด<!-- notionvc: d958b786-bbd9-4fa0-b7b2-fb987ec97531 --></p>
-<p><a href="https://youtu.be/ZBiE3_9CWgI?si=Zf_u-78un6FrxKZl" target="_blank" rel="noopener">Source</a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร</strong></p>
 <p><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

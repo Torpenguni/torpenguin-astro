@@ -28,7 +28,7 @@ image: "/imported/img-5f2d30b284aaeede.jpg"
 <div>“มีโอกาสไหมที่เราจะนำชาที่เป็นผลผลิตของประเทศไทย มาให้คนไทยได้กิน” เป็นประโยคที่เธอพูดกับเกษตรกร และเป็นความตั้งใจแรกของเธอในการทำร้าน Khiri Thai Tea</div>
 <div></div>
 <div><img decoding="async" src="/imported/img-b5b32e78c1028402.jpg" alt="Khiri Thai Tea " width="300" height="300" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></div>
-<div><em><strong><span>#ชาไทยกับศิลป์</span></strong></em></div>
+<h2>ชาไทยกับศิลป์</h2>
 <div>.</div>
 <div>Khiri Thai Tea เสิร์ฟใบชาจาก 8 จังหวัดของประเทศไทย ได้แก่ ปัตตานี แพร่ ลำพูน เชียงราย แม่ฮ่องสอน น่าน พะเยา ลำปาง และชาสูตรเฉพาะที่ทางร้านได้เบลนขึ้นมาเอง</div>
 <div>.</div>
@@ -42,7 +42,7 @@ image: "/imported/img-5f2d30b284aaeede.jpg"
 <div></div>
 <div><img loading="lazy" decoding="async" src="/imported/img-15eeab05bff07037.jpg" alt="Khiri Thai Tea " width="300" height="300" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></div>
 <div>.</div>
-<div><em><strong><span>#ชาไทยกับศาสตร์</span></strong></em></div>
+<h2>ชาไทยกับศาสตร์</h2>
 <div>.</div>
 <div>นอกจากร้านชาไทย คุณแพรยังมีร้านกาแฟริมแม่น้ำเจ้าพระยา บริเวณเรียบถนนทรงวาดชื่อว่า Woodbrook Bangkok ประสบการณ์ที่เธอสั่งสมกว่า 7 ปี ทำให้เธอแบ่งแผนการดำเนินร้าน Khiri Thai Tea ออกเป็น 3 ช่วง</div>
 <div>.</div>
@@ -68,7 +68,7 @@ image: "/imported/img-5f2d30b284aaeede.jpg"
 <div>“ความยากของทั้ง 3 ช่วง มันคือการที่เราต้องโฟกัสกับเรื่องอื่น นอกจากเรื่องที่เราเคยโฟกัสมาแล้ว และมันเป็นความยากที่ไม่เหมือนกัน”</div>
 <div></div>
 <div><img loading="lazy" decoding="async" src="/imported/img-0705c7871e76b070.jpg" alt="Khiri Thai Tea " width="300" height="300" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></div>
-<div><em><strong><span>#ชาไทยกับสีส้มที่ค่อยๆจาง</span></strong></em></div>
+<h2>ชาไทยกับสีส้มที่ค่อยๆจาง</h2>
 <div>.</div>
 <div>หลังดื่มชาไทยเสร็จแล้ว หลายครั้งเราจะเจอว่าริมฝีปากของเราถูกย้อมด้วยสีส้มจากชา การพูดคุยกับคุณแพรในครั้งนี้ก็ได้ทิ้งสีของชาไว้ให้เราเช่นเดียวกัน แต่เป็นการทิ้งไว้ในความคิด</div>
 <div>.</div>

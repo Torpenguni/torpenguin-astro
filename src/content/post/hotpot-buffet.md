@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2024-08-22T14:39:45
 updatedAt: 2024-08-22T14:39:45
 image: "/imported/img-cc0521700c3425cc.jpg"
+sources:
+  - label: "Facebook"
+    url: "https://www.facebook.com/HotPotBuffet/posts/pfbid0a4vXiYW67H2RTNpEvrujkKHABU2V7j8NZhd8Kjs1nWuTJAApMXfQ2Pc61KUwPdsFl"
 ---
 
 <p><strong>Hotpot Buffet ลาแล้ว ปิดตำนานบุฟเฟต์หม้อไฟ 20 ปี</strong></p>
@@ -18,7 +21,6 @@ image: "/imported/img-cc0521700c3425cc.jpg"
 <p>Hotpot Buffet ก่อตั้งเมื่อปี 2547 ก่อนจดทะเบียนเข้าตลาดหลักทรัพย์เมื่อปี 2555 ถือเป็นผู้บุกเบิกตลาดสุกี้หม้อไฟเจ้าแรก ๆ ในไทยเลยก็ว่าได้รมก่อนที่จะมีคู่แข่งธุรกิจเข้ามาแย่งชิงส่วนแบ่งทางการตลาด ประกอบกับสภาพเศรษฐกิจ วิกฤตโรคระบาดอย่างโควิด-19 ตลอดจนปัจจัยอื่นๆ ส่งผลให้ HOT POT ทยอยปิดสาขาที่ไม่ทำกำไรไปหลายแห่ง โดยในปี 2555 เหลือสาขาทั้งหมด 33 สาขา</p>
 <p>จนกระทั่งเหลือเพียง 2 สาขาในปัจจุบันก่อนปิดตัวลง โดยก่อนหน้านี้ร้าน Daidomon ปิ้งย่างเกาหลี ใประกาศปิดตำนาน 41 ปีไปแล้วเหมือนกัน</p>
 
-<p><a href="https://www.facebook.com/HotPotBuffet/posts/pfbid0a4vXiYW67H2RTNpEvrujkKHABU2V7j8NZhd8Kjs1nWuTJAApMXfQ2Pc61KUwPdsFl" target="_blank" rel="noopener">Source</a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

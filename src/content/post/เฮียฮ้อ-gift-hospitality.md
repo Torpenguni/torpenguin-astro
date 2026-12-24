@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2024-03-13T15:01:00
 updatedAt: 2024-03-13T15:01:00
 image: "/imported/img-f40cc07c9f1a8fda.jpg"
+sources:
+  - label: "brandbuffet.in.th"
+    url: "https://www.brandbuffet.in.th/2024/03/gift-expands-food-and-beverage-business/"
 ---
 
 <p>เฮียฮ้อ GIFT Hospitality เข้าซื้อสินทรัพย์ธุรกิจ Food &amp; Beverage 6 แบรนด์ มูลค่า 235 ลบ.</p>
@@ -26,7 +29,6 @@ image: "/imported/img-f40cc07c9f1a8fda.jpg"
 
 <p><span>อนาคต GIFT ยังมีแผนขยายสู่ธุรกิจ Hospitality, Wellness &amp; Beauty ด้วย คาดว่าจะมีความเคลื่อนไหวภายในไตรมาส 3 ของปีนี้</span></p>
 
-<p><a href="https://www.brandbuffet.in.th/2024/03/gift-expands-food-and-beverage-business/" target="_blank" rel="noopener"><span>Source</span></a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

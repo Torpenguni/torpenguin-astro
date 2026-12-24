@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2025-09-02T10:00:52
 updatedAt: 2025-09-01T13:49:25
 image: "/imported/img-b3dd3544f006276c.webp"
+sources:
+  - label: "nypost.com"
+    url: "https://nypost.com/2025/07/10/lifestyle/ai-chef-takes-charge-at-five-star-restaurant-as-new-tech-creeps-into-fine-dining/"
 ---
 
 <h5>ร้าน 5 ดาวในดูไบเปิดตัว “เชฟ Aiman” เชฟ AI คนแรกของโลก</h5>
@@ -28,7 +31,6 @@ image: "/imported/img-b3dd3544f006276c.webp"
 <p>เพื่อที่คุณจะได้เอาเวลา และหัวใจไปโฟกัสกับสิ่งที่ AI ไม่มี นั่นคือ ความลึกซึ้งของอารมณ์มนุษย์ที่ส่งผ่านในทุกคำที่เราปรุง หรือ Purpose ดี ๆ ในการทำธุรกิจของเราเอง</p>
 <p><!-- notionvc: 6a8aeb55-717d-48f5-aa65-96ce3ab6aeed --></p>
 
-<p><a href="https://nypost.com/2025/07/10/lifestyle/ai-chef-takes-charge-at-five-star-restaurant-as-new-tech-creeps-into-fine-dining/?fbclid=IwY2xjawMh-btleHRuA2FlbQIxMABicmlkETFCdVVETWV0U3YzblY2a25GAR5XUf85f3Nf8sqwVBIMeyTfGiWDx1YuGesm6JD3znQup1IPFHoDKk6zN49HZQ_aem_kwI36F0OY8TsC0B7pypnDg" target="_blank" rel="noopener">Source</a></p>
 
 <p>หวังว่าบทความที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่าน ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย แล้วพบกันใหม่ในบทความหน้า 😊</p>
 

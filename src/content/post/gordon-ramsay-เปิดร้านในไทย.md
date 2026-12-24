@@ -7,13 +7,15 @@ author: torpenguin
 publishedAt: 2023-10-07T14:25:11
 updatedAt: 2023-10-17T14:24:23
 image: "/imported/img-d9c575bac4a4ac38.jpg"
+sources:
+  - label: "timeout.com"
+    url: "https://www.timeout.com/bangkok/news/gordon-ramsay-to-open-two-restaurants-in-phrom-phong-in-december-092123"
 ---
 
 <p>สวัสดีประเทศไทย Gordon Ramsay เตรียมเปิดร้านอาหาร 14 แห่งในไทย ประเดิม 2 ร้านแรกเดือนธ.ค.นี้ ‘Street Pizza’ และ ‘Bread Street Kitchen’</p>
 <p>เชฟดังระดับโลกชาวอังกฤษที่เรามักคุ้นหน้าคุ้นตากันในรายการ Kitchen Nightmares กำลังจะนำร้านอาหาร 2 แบรนด์ดังจากเครืออย่าง Street Pizza และ Bread Street Kitchen ที่ ‘The Emsphere’ ศูนย์การค้าขนาดยักษ์ย่านพร้อมพงษ์ ที่มีกำลงจะเปิดอย่างเป็นทางการในช่วงต้นเดือนธันวาคมนี้</p>
 <p>โดย Bread Street Kitchen จะอยู่บนชั้น G และ Street Pizza อยู่ชั้น 1 โดยทั้งสองร้านเป็นการร่วมทุนกับเครือธนจิรา บริษัทแม่ของ Harnn และ Marimekko ในไทยนั่นเอง</p>
 <p>สำหรับเครือร้านอาหาร Gordon Ramsay Restaurant ครองมิชลิน 7 ดวงด้วยกันอยู่ทั่วทุกมุมโลก หนึ่งในนั้นคือที่ลอนดอน ที่ครองดาวมิชลินสูงสุดถึง 3 ดวง นานกว่า 20 ปี และในปี 2022 มีรายได้พุ่งขึ้นจากปีที่ผ่านมา ถึง 3 เท่าเป็น 78.9 ล้านปอนด์หรือประมาณ 3,500 ล้านบาท</p>
-<p><a href="https://www.timeout.com/bangkok/news/gordon-ramsay-to-open-two-restaurants-in-phrom-phong-in-december-092123" target="_blank" rel="noopener">Source</a></p>
 <p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
 <p><span><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener"><span>Facebook : Torpenguin</span></a></span></p>

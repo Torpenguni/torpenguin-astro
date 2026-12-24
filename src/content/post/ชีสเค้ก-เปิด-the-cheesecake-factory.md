@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2023-05-30T04:10:01
 updatedAt: 2023-05-30T07:17:34
 image: "/imported/img-eb00a8677a9285f6.jpg"
+sources:
+  - label: "brandbuffet.in.th"
+    url: "https://www.brandbuffet.in.th/2023/05/central-world-lifestyle-destination-landmark/"
 ---
 
 <div>
@@ -27,7 +30,6 @@ image: "/imported/img-eb00a8677a9285f6.jpg"
 <div></div>
 </div>
 <div>
-<div><a href="https://www.brandbuffet.in.th/2023/05/central-world-lifestyle-destination-landmark/?fbclid=IwAR3vOo7WTFWFxMPBrYQmKkLJqllzCjCdOc8dmxQJt_r5LyKErLPFmhwwSpU" target="_blank" rel="noopener">Source</a></div>
 </div>
 <div></div>
 <div>

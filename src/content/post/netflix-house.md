@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2023-10-19T13:47:35
 updatedAt: 2023-10-19T13:47:35
 image: "/imported/img-830d6ed913574ab6.jpg"
+sources:
+  - label: "bloomberg.com"
+    url: "https://www.bloomberg.com/news/articles/2023-10-12/netflix-to-open-stores-where-fans-can-play-shop-and-eat-in-2025"
 ---
 
 <div>Netflix กำลังมีหน้าร้าน !? ที่ขายอาหาร เสื้อผ้า ไปจนถึงอีเวนต์กึ่งถาวร ประเดิมเปิดใน USA ในปี 2025 ก่อนขยายไปทั่วโลก</div>
@@ -19,7 +22,6 @@ image: "/imported/img-830d6ed913574ab6.jpg"
 <div></div>
 <div>การเข้ามาในตลาดออฟไลน์อย่างเต็มตัวเพื่อหาช่องทางรายได้ใหม่ ๆ ของ Netflix เป็นอีกมูฟของรายใหญ่ที่น่าจับตามองเลยละ เพราะนี่เป็นเพียงแค่มูฟแรกเท่านั้นสำหรับบริษัทสตรีมมิ่งยักษ์ใหญ่ หลังจากทิ้งธุรกิจให้เช่าวิดิโอไป และตลาด Merchandise จากซีรีส์ยังคงไปต่อได้อีกไกล มาดูกันต่อไปว่าเขาจะเพิ่มมูลค่า Source ในมือตัวเองอย่างลิขสิทธิ์หนังและซีรีส์ต่อไปในทิศทางไหน</div>
 <div></div>
-<div><a href="https://www.bloomberg.com/news/articles/2023-10-12/netflix-to-open-stores-where-fans-can-play-shop-and-eat-in-2025#xj4y7vzkg" target="_blank" rel="noopener">Source</a></div>
 <p>#Torpenguin #ต่อเพนกวิน #Netflix</p>
 <p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>

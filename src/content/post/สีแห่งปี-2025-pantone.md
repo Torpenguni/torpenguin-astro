@@ -8,6 +8,9 @@ author: torpenguin
 publishedAt: 2024-12-13T10:00:06
 updatedAt: 2025-06-18T12:00:28
 image: "/imported/img-5507a7e645f16c24.png"
+sources:
+  - label: "pantone.com"
+    url: "https://www.pantone.com/color-of-the-year/2025/media-kit"
 ---
 
 <p><strong>สีแห่งปี 2025 Pantone ประกาศให้ ‘สี Mocha Mousse’ เป็น Color of the year ประจำปี 2025 นี้</strong></p>
@@ -33,7 +36,6 @@ image: "/imported/img-5507a7e645f16c24.png"
 
 <p>หวังว่าเรื่องของ สีแห่งปี 2025 Pantone ที่นำมาฝากกันในวันนี้จะเป็นประโยชน์สำหรับผู้ประกอบการทุกท่าน ฝากติดตาม Torpenguin ในทุก ๆ ช่องทางด้วย แล้วพบกันใหม่ในบทความหน้า </p>
 
-<p><a href="https://www.pantone.com/color-of-the-year/2025/media-kit?fbclid=IwY2xjawHHqtZleHRuA2FlbQIxMAABHc-3vkSn874Ru2DIDsSlufxQ5wZY3vsL9oWD2ZagatfKtE1fBfww6q1Dqg_aem_hafs0ZtQkcNOQ31oedHRYw" target="_blank" rel="noopener">Source</a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

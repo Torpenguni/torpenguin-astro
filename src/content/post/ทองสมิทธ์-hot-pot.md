@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2023-11-13T11:18:05
 updatedAt: 2023-12-15T13:54:27
 image: "/imported/img-8613bb868e9b2898.jpg"
+sources:
+  - label: "Facebook"
+    url: "https://www.facebook.com/pla.iberry/posts/pfbid02eAjLLxA7sgFSv3gcjXYevSniMVPTJ4nsE2c42J6jM8R3vg4eMnuEKoRfCshiziw8l"
 ---
 
 <div>‘ทองสมิทธ์ Hot Pot’ โปรเจคใหม่แกะกล่องของพี่ปลา iBerry เปิด 1 ธันวาคม นี้ ที่ The Emsphere</div>
@@ -35,7 +38,6 @@ image: "/imported/img-8613bb868e9b2898.jpg"
 </div>
 </div>
 <div></div>
-<div><a href="https://www.facebook.com/pla.iberry/posts/pfbid02eAjLLxA7sgFSv3gcjXYevSniMVPTJ4nsE2c42J6jM8R3vg4eMnuEKoRfCshiziw8l" target="_blank" rel="noopener">Source</a></div>
 <div></div>
 <div>#Torpenguin #ต่อเพนกวิน</div>
 <div></div>

@@ -7,6 +7,9 @@ author: torpenguin
 publishedAt: 2024-08-14T18:54:58
 updatedAt: 2024-08-14T18:54:58
 image: "/imported/img-a1b7e3d5e2f234aa.jpg"
+sources:
+  - label: "bangkokbiznews.com"
+    url: "https://www.bangkokbiznews.com/finance/stock/1139586"
 ---
 
 <p><strong>After You โตต่อเนื่อง ไตรมาส 2/67 โตพุ่ง 68% เตรียมขยายสาขาเพิ่ม ทั้งในไทยและต่างประเทศ</strong></p>
@@ -19,7 +22,6 @@ image: "/imported/img-a1b7e3d5e2f234aa.jpg"
 
 <p>นอกจาก อาฟเตอร์ ยู แล้ว ทางบริษัทก็มีแผนในการพัฒนาและขยายแบรนด์ภายในเครืออย่าง ลูกก๊อ (Luggaw) และร้านกาแฟมิกก้า (Mikka Cafe) ในช่วงครึ่งปีหลังนี้ด้วย</p>
 
-<p><a href="https://www.bangkokbiznews.com/finance/stock/1139586?fbclid=IwY2xjawEpeTVleHRuA2FlbQIxMAABHXqfHlMpxDZ657oFo9u2zjJmOIR-_d-vyIiz7bgbkaDZgXhqrmBVway2OA_aem_jqFK-4IIhXaEvLyqzsYt7g" target="_blank" rel="noopener">Source</a></p>
 
 <p><img loading="lazy" decoding="async" src="/imported/img-77f5e0ba23d9f00f.jpg" alt="After You" width="640" height="640" title="/ Torpenguin (ต่อเพนกวิน) สื่อออนไลน์เพื่อธุรกิจร้านอาหาร และธุรกิจอาหารของไทย" /></p>
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />

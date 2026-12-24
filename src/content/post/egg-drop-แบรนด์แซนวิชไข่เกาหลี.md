@@ -7,6 +7,11 @@ author: torpenguin
 publishedAt: 2024-04-23T10:00:55
 updatedAt: 2025-06-18T12:01:08
 image: "/imported/img-57e601604535d38b.jpg"
+sources:
+  - label: "eggdrop.co.kr (1)"
+    url: "https://eggdrop.co.kr/en/about/why.php"
+  - label: "eggdrop.co.kr (2)"
+    url: "https://eggdrop.co.kr/en/about/history.php"
 ---
 
 <p><em><strong>EGG DROP แบรนด์แซนวิชไข่เกาหลี ที่ผลักดันตัวเองจนเป็น Soft Power</strong></em></p>
@@ -38,8 +43,6 @@ image: "/imported/img-57e601604535d38b.jpg"
 
 <p>จะเห็นได้ว่า EGG DROP เป็นแบรนด์แฟรนไชส์ที่แข็งแกร่งอย่างมาก เพราะด้วยความที่ตอบโจทย์คนรุ่นใหม่ ที่ชอบใช้ชีวิตแบบรีบเร่ง แต่คุณภาพอาหารยังต้องมาควบคู่ด้วย และที่สำคัญการใช้สื่อโปรโมทอย่างสร้างสรรค์ ใช้ Product ให้สามารถสร้างคอนเทนต์ได้ เรียกได้ว่าน่าจดสูตรไว้เป็นไอเดียปรับใช้กับร้านเราได้</p>
 
-<p><a href="https://eggdrop.co.kr/en/about/why.php" target="_blank" rel="noopener">Source1</a></p>
-<p><a href="https://eggdrop.co.kr/en/about/history.php?fbclid=IwZXh0bgNhZW0CMTAAAR3cFhGraCulu7SAWKfMcUyWhASIQN2Sl2R4SITj6sCURcRjSXATjvaK35Y_aem_AcQRicrKkK7D6smgGREzi0RyX-gEjRj4z7jA7U4Y39iqe2ZnFQD7kq3-gKSo5Utfqk63Y1rNR_qWopAYE0Upv78d" target="_blank" rel="noopener">Source2</a></p>
 
 <p><strong>ติดตามข่าวสารธุรกิจร้านอาหาร<br />
 </strong><a href="https://www.facebook.com/TORPENGUIN/?locale=th_TH" target="_blank" rel="noopener">Facebook : Torpenguin</a><br />

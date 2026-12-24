@@ -7,12 +7,14 @@ author: torpenguin
 publishedAt: 2023-09-18T14:38:50
 updatedAt: 2023-09-18T14:38:50
 image: "/imported/img-44aee8ab9b2e85b8.jpg"
+sources:
+  - label: "thestandard.co"
+    url: "https://thestandard.co/maguro-group-ipo-2567/"
 ---
 
 <p>ฉุดเขาไม่อยู่แล้ว! MAGURO Group เดินหน้าเต็มกำลัง! ตั้งเป้าเตรียมเข้า IPO ปี 2567 นี้</p>
 <p>อะไรก็ฉุดเขาไม่อยู่แล้ว สำหรับ MAGURO Group เครือร้านอาหารญี่ปุ่น เจ้าของร้านที่เรารู้จักกันเป็นอย่างดีอย่าง MAGURO, ร้านปิ้งย่าง SSAMTHING TOGETHER และ HITORI SHABU ร้านชาบูชาบูและสุกี้ยากี้หม้อเดี่ยว</p>
 <p>หลังจากเติบโตอย่างก้าวกระโดดในปี 65 MAGURO Group เดินหน้าเต็มกำลังปักหมุดเตรียมเข้า IPO ปี 2567 นี้ ตั้งเป้าขยายสาขาเพิ่มทั้งในกทม.และ ปริมณฑล ดันรายได้ทะลุ 1,000 ล้านบาทภายในปี 2566 นี้</p>
-<p><a href="https://thestandard.co/maguro-group-ipo-2567/" target="_blank" rel="noopener">Source</a></p>
 <p>
 <p><span><b>ติดตามข่าวสารธุรกิจร้านอาหาร</b></span><span><b><br />
 </b></span></p>
