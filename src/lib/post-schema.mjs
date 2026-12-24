@@ -33,6 +33,7 @@ export const postSchema = z.object({
   isSponsored: z.boolean().default(false),
   sponsorName: z.string().optional(),
   image: z.string().optional(),
+  imageAlt: z.string().optional(), // what the cover shows; the title is used when empty
   sources: z
     .array(z.object({ label: z.string(), url: z.string() }))
     .default([]),

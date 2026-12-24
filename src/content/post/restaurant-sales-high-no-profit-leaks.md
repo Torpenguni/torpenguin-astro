@@ -6,7 +6,8 @@ excerpt: "ขายดีจนเหนื่อย แต่เงินใน
 author: torpenguin
 publishedAt: 2026-02-25T13:20:48
 updatedAt: 2026-02-25T13:20:48
-image: "/imported/img-619f6019d4757eb6.webp"
+image: "/articles/leaking-money-pot.webp"
+imageAlt: "หม้อใส่เหรียญเต็มแต่มีรูรั่ว 4 รู สื่อถึงร้านที่ขายดีแต่ไม่มีกำไรเหลือ"
 ---
 
 <h4><strong>ขายดีจนเหนื่อย แต่เงินในบัญชีหายไปไหนหมด? เช็ก 4 รูรั่วตัวร้ายที่สูบเงินเจ้าของร้าน</strong></h4>

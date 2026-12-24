@@ -14,7 +14,7 @@ const date = (d: Date) => d.toLocaleDateString('th-TH', { day: 'numeric', month:
     <li>
       <a class="prow" href={`/${p.category}/${p.slug}`}>
         {p.image
-          ? <img class="prow-img" src={p.image} alt={p.title} loading="lazy" width="132" height="92" />
+          ? <img class="prow-img" src={p.image} alt={p.imageAlt || p.title} loading="lazy" width="132" height="92" />
           : <span class="prow-img prow-img--fill"></span>}
         <span class="prow-body">
           <span class="prow-title">{p.title}</span>

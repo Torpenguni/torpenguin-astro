@@ -184,9 +184,9 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   const cover = h('div.cover');
   const drawCover = () => cover.replaceChildren(...[
     data.image ? h('img', { src: data.image, alt: 'รูปปกปัจจุบัน' }) : h('div.cover-empty', {}, 'ยังไม่มีรูปปก'),
-    h('div.row', {}, h('button.plain.small', { type: 'button', onclick: () => coverPick.click() }, data.image ? 'เปลี่ยนรูป' : 'อัปโหลดรูปปก'), data.image && h('button.link', { type: 'button', onclick: () => { set('image', ''); drawCover(); } }, 'เอาออก')),
+    h('div.row', {}, h('button.plain.small', { type: 'button', onclick: () => coverPick.click() }, data.image ? 'เปลี่ยนรูป' : 'อัปโหลดรูปปก'), data.image && h('button.link', { type: 'button', onclick: () => { set('image', ''); set('imageAlt', ''); drawCover(); } }, 'เอาออก')),
   ].filter(Boolean) as Node[]);
-  const coverPick = h<HTMLInputElement>('input', { type: 'file', accept: 'image/*', hidden: true, onchange: () => { const f = coverPick.files?.[0]; coverPick.value = ''; if (f) job(async () => { state.textContent = 'กำลังอัปโหลดรูป'; try { set('image', (await upload(f)).src); drawCover(); } finally { if (!dirty) state.textContent = ''; } })(); } });
+  const coverPick = h<HTMLInputElement>('input', { type: 'file', accept: 'image/*', hidden: true, onchange: () => { const f = coverPick.files?.[0]; coverPick.value = ''; if (f) job(async () => { state.textContent = 'กำลังอัปโหลดรูป'; try { set('image', (await upload(f)).src); set('imageAlt', ''); drawCover(); } finally { if (!dirty) state.textContent = ''; } })(); } });
   drawCover();
 
   const title = h<HTMLTextAreaElement>('textarea.title', { rows: 1, value: data.title ?? '', placeholder: 'หัวข้อบทความ', 'aria-label': 'หัวข้อบทความ', oninput: () => { title.value = title.value.replace(/\n/g, ' '); set('title', title.value.trim()); grow(); } });

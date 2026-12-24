@@ -19,7 +19,7 @@ const dateLabel = new Date(post.publishedAt).toLocaleDateString('th-TH', {
 <article class={`card ${feature ? 'card-feature' : ''}`}>
   <a href={href} class="card-cover" aria-hidden="true" tabindex="-1">
     {post.image
-      ? <img class="card-cover-img" src={post.image} alt={post.title} loading="lazy" />
+      ? <img class="card-cover-img" src={post.image} alt={post.imageAlt || post.title} loading="lazy" />
       : <span class="card-cover-fill"></span>}
   </a>
   <div class="card-body">

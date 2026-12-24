@@ -93,7 +93,7 @@ const ecosystem = [
       <h2 class="lead-title"><a href={href(feature)}><ShortTitle text={feature.title} max={90} /></a></h2>
       <a href={href(feature)} tabindex="-1" aria-hidden="true">
         {feature.image
-          ? <img class="lead-img" src={feature.image} alt={feature.title} />
+          ? <img class="lead-img" src={feature.image} alt={feature.imageAlt || feature.title} />
           : <span class="lead-img lead-img--fill"></span>}
       </a>
       </div>
