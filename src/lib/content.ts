@@ -94,7 +94,7 @@ export function excerptOf(entry: PostEntry): string {
   const paragraphs = [...body.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)]
     .map((m) => plainText(m[1]))
     .filter((t) => t.length >= 40);
-  // Markdown posts (written in TinaCMS): first plain paragraph, markup stripped.
+  // Markdown posts (written in Markdown): first plain paragraph, markup stripped.
   const mdParagraph = body
     .split(/\n\s*\n/)
     .map((block) =>
