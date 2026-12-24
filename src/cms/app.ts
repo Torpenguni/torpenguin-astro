@@ -1,6 +1,6 @@
 // torpenguin.com/admin: log in, list of articles, writing screen, team.
 import { categories } from '../data/categories';
-import { call, db, members, rows, sitePosts, type Member, type Row, type SitePost } from './api';
+import { call, db, members, myself, Offline, rows, sitePosts, type Member, type Row, type SitePost } from './api';
 import { articleView, isOpen, onTheWay, type Ctx, type View } from './article';
 import { promoView } from './promo';
 import { peopleView } from './people';
@@ -171,6 +171,8 @@ async function teamView() {
 }
 
 let turn = 0;
+/** After a lost connection: try again by itself, unless they have moved on. */
+const whenBack = (mine: number) => { setTimeout(() => { if (mine === turn) { if (document.hidden) whenBack(mine); else route(); } }, 5000); };
 async function route() {
   const hash = location.hash || '#/';
   const token = hash.match(/^#invite=([\w-]+)$/)?.[1];
@@ -200,14 +202,22 @@ async function route() {
     else if (hash === '#/help') shell('help', helpView());
     else if (hash === '#/team' && me.role === 'admin') await teamView();
     else { await reload(); if (mine === turn) listView(); }
-  } catch (e) { if (mine === turn) shell('posts', h('div.none', {}, h('p', {}, (e as Error).message), h('a.link', { href: '#/' }, 'กลับหน้ารายการ'))); }
+  } catch (e) {
+    if (mine !== turn) return;
+    shell('posts', h('div.none', {}, h('p', {}, (e as Error).message), h('div.row', {}, h('button.primary', { type: 'button', onclick: () => route() }, 'ลองใหม่'), hash !== '#/' && h('a.link', { href: '#/' }, 'กลับหน้ารายการ'))));
+    if (e instanceof Offline) whenBack(mine);
+  }
   scrollTo(0, 0);
 }
 
 async function start() {
-  const { data } = await db.auth.getSession();
+  const noLine = () => { screen(h('p', {}, 'ต่ออินเทอร์เน็ตไม่ได้ กำลังลองใหม่ให้'), h('button.primary', { type: 'button', onclick: () => location.reload() }, 'ลองใหม่')); setTimeout(() => { if (!me) start(); }, 5000); };
+  const { data, error: noSession } = await db.auth.getSession();
+  // Renewing the login failed for lack of a connection: they are still logged in, so do not ask for the password.
+  if (!data.session && noSession?.name === 'AuthRetryableFetchError') return noLine();
   if (!data.session) return loginScreen();
-  const { data: m, error } = await db.from('cms_members').select('*').eq('user_id', data.session.user.id).maybeSingle();
+  const { data: m, error } = await myself(data.session.user.id).catch((error) => ({ data: null, error }));
+  if (error instanceof Offline) return noLine();
   if (error) { screen(h('p', {}, 'ต่อระบบไม่ได้'), h('button.primary', { type: 'button', onclick: () => location.reload() }, 'ลองใหม่')); return; }
   if (!m?.active) { await db.auth.signOut({ scope: 'local' }); loginScreen(); toast('บัญชีนี้ไม่มีสิทธิ์เข้าหลังบ้าน', true); return; }
   me = m as Member;
