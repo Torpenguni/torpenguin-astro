@@ -71,7 +71,7 @@ const longTitle = isLongTitle(d.title);
 
   <div class="container-narrow">
     {d.image
-      ? <img class="art-cover-img" src={d.image} alt={d.title} />
+      ? <img class="art-cover-img" src={d.image} alt={d.imageAlt || d.title} />
       : <div class="art-cover" aria-hidden="true"></div>}
   </div>
 

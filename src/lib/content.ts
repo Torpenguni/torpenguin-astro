@@ -22,6 +22,7 @@ export interface PostMeta {
   featured: boolean;
   sponsorName?: string;
   image?: string;
+  imageAlt?: string;
 }
 
 export function toMeta(entry: PostEntry): PostMeta {
@@ -40,6 +41,7 @@ export function toMeta(entry: PostEntry): PostMeta {
     featured: entry.data.featured,
     sponsorName: entry.data.sponsorName,
     image: entry.data.image,
+    imageAlt: entry.data.imageAlt,
   };
 }
 

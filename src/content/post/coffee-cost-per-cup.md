@@ -33,7 +33,8 @@ youtubeTitle: "กาแฟ 1 แก้วต้นทุนกี่บาท |
 youtubeDate: 2025-10-23
 author: torpenguin
 publishedAt: 2026-12-23T09:00:00
-image: "/articles/coffee-cost-shop.webp"
+image: "/articles/coffee-cost-layers.webp"
+imageAlt: "แก้วกาแฟหั่นเป็นชั้น แต่ละชั้นมีป้ายราคา สื่อถึงต้นทุนกาแฟ 1 แก้ว"
 ---
 
 กาแฟ specialty 1 แก้ว มีต้นทุนวัตถุดิบและแก้วอยู่ราว **20-28 บาท** ตัวเลขนี้มาจากร้าน Bluetamp ที่เปิดต้นทุนให้ดูทีละเมนูในรายการ Cafe 101 (ตุลาคม 2568) โดยใช้เมล็ดกิโลกรัมละ 750 บาท

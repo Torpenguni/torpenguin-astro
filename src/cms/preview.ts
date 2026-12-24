@@ -70,7 +70,7 @@ async function build({ data: d, body, slug, liveUrl }: Draft): Promise<string> {
   part('.art-tags', points(d.tags).length, (e) => repeat(one('.art-tag', e), points(d.tags), (a, t) => { a.textContent = tagLabel(t); a.setAttribute('href', `/tag/${tagSlug(t)}`); }));
 
   const cover = one('.art-cover-img');
-  if (d.image) { cover.setAttribute('src', d.image); cover.setAttribute('alt', d.title ?? ''); } else {
+  if (d.image) { cover.setAttribute('src', d.image); cover.setAttribute('alt', d.imageAlt || (d.title ?? '')); } else {
     const empty = p.createElement('div');
     for (const a of cover.attributes) if (a.name.startsWith('data-astro-cid')) empty.setAttribute(a.name, a.value);
     empty.className = 'art-cover'; cover.replaceWith(empty);
