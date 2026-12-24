@@ -1,0 +1,262 @@
+// The writing screen: one article, its text and its details.
+import type { Editor } from '@tiptap/core';
+import { postSchema } from '../lib/post-schema.mjs';
+import { categories } from '../data/categories';
+import { call, row, siteContent, upload, bangkokNow, ApiError, type Member, type Row, type SitePost } from './api';
+import { createEditor, getHtml, losesContent, toHtml } from './body';
+import { ask, h, job, toast } from './ui';
+
+export interface Ctx { me: Member; posts: SitePost[]; rows: Row[]; reload: () => Promise<void>; go: (hash: string) => void }
+
+const LABEL: Record<string, string> = { title: 'หัวข้อ', category: 'หมวด', excerpt: 'เกริ่น', publishedAt: 'วันที่', youtubeUrl: 'ลิงก์ YouTube', youtubeDate: 'วันที่ลงคลิป', sources: 'แหล่งที่มา', faq: 'คำถามที่พบบ่อย', image: 'รูปปก' };
+
+/** Is this article still on its way to the site? (sent, but the site we are looking at was built before it) */
+export const onTheWay = (r: Row, s?: SitePost) => r.status === 'live' && (s ? s.hash !== r.live_hash && s.hash === r.prev_hash : !r.prev_hash && Date.now() - +new Date(r.live_at ?? 0) < 3600e3);
+/** Does the back office hold something newer than the site? */
+export const isOpen = (r: Row | undefined, s?: SitePost): r is Row => !!r && (r.status !== 'live' || onTheWay(r, s));
+
+export async function articleView(ctx: Ctx, slug: string | null): Promise<{ el: HTMLElement; leave: () => boolean; destroy: () => void }> {
+  const site = slug ? ctx.posts.find((p) => p.slug === slug) : undefined;
+  let saved = slug ? ctx.rows.find((r) => r.slug === slug) : undefined;
+  if (slug && !site && !saved) throw new Error('ไม่พบบทความนี้');
+
+  let data: Record<string, any> = { author: 'torpenguin' };
+  let body = '';
+  let baseHash: string | undefined; // sent only when starting from the site's version
+  if (isOpen(saved, site)) { saved = await row(saved.id); data = saved.data; body = saved.body; }
+  else if (site) { const c = await siteContent(site.key); data = c.data; body = c.body; baseHash = c.hash; }
+  const wasLive = !!site || !!saved?.live_hash;
+  const moved = !!(saved && site && saved.status !== 'live' && saved.base_hash !== site.hash && saved.prev_hash !== site.hash);
+  let slugValue = slug ?? '';
+
+  // ---- unsaved work ----
+  let dirty = false;
+  const backupKey = `tp-admin-backup:${slug ?? 'new'}`;
+  const store = { get: () => { try { return JSON.parse(localStorage.getItem(backupKey) ?? 'null'); } catch { return null; } }, set: (v: unknown) => { try { localStorage.setItem(backupKey, JSON.stringify(v)); } catch { /* full or blocked: the page itself still has the text */ } }, clear: () => { try { localStorage.removeItem(backupKey); } catch { /* nothing to clear */ } } };
+  let backupTimer = 0;
+  const state = h('span.state', { 'aria-live': 'polite' });
+  const touch = () => {
+    dirty = true; state.textContent = 'ยังไม่ได้บันทึก';
+    clearTimeout(backupTimer);
+    backupTimer = window.setTimeout(() => store.set({ at: Date.now(), version: saved?.version ?? 0, base: baseHash ?? null, data, body: currentBody(), slug: slugValue }), 1200);
+  };
+  const old = store.get();
+  if (old && old.version === (saved?.version ?? 0) && old.base === (baseHash ?? null) && (old.data?.title || old.body)) {
+    const use = await ask('มีงานที่ยังไม่ได้บันทึกค้างอยู่', { text: `เขียนค้างไว้ในเครื่องนี้เมื่อ ${new Date(old.at).toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short' })}`, ok: 'เขียนต่อจากที่ค้าง', cancel: 'ไม่ใช้' });
+    if (use) { data = old.data; body = old.body; slugValue = old.slug || slugValue; dirty = true; state.textContent = 'ยังไม่ได้บันทึก'; } else store.clear();
+  }
+
+  // ---- text ----
+  let editor: Editor | null = null;
+  let code: HTMLTextAreaElement | null = null;
+  let textChanged = dirty && !!old;
+  const currentBody = () => (code ? code.value : textChanged && editor ? getHtml(editor) : body);
+  const holder = h('div.write-body');
+  const bar = h('div.bar', { role: 'toolbar', 'aria-label': 'จัดรูปแบบ' });
+  const picker = h<HTMLInputElement>('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true });
+  const addFiles = async (files: File[]) => {
+    for (const f of files) {
+      state.textContent = 'กำลังอัปโหลดรูป';
+      try { const i = await upload(f); editor!.chain().focus().insertContent({ type: 'figure', attrs: { ...i, alt: '', caption: '' } }).run(); } catch (e) { toast((e as Error).message, true); state.textContent = dirty ? 'ยังไม่ได้บันทึก' : ''; }
+    }
+  };
+  picker.addEventListener('change', () => { addFiles([...picker.files!]); picker.value = ''; });
+
+  const tools: [string, string, () => void, (() => boolean)?][] = [
+    ['H2', 'หัวข้อใหญ่', () => editor!.chain().focus().toggleHeading({ level: 2 }).run(), () => editor!.isActive('heading', { level: 2 })],
+    ['H3', 'หัวข้อย่อย', () => editor!.chain().focus().toggleHeading({ level: 3 }).run(), () => editor!.isActive('heading', { level: 3 })],
+    ['หนา', 'ตัวหนา', () => editor!.chain().focus().toggleBold().run(), () => editor!.isActive('bold')],
+    ['เอียง', 'ตัวเอียง', () => editor!.chain().focus().toggleItalic().run(), () => editor!.isActive('italic')],
+    ['ลิงก์', 'ใส่หรือแก้ลิงก์', async () => {
+      const now = editor!.getAttributes('link').href ?? '';
+      if (editor!.state.selection.empty && !now) { toast('เลือกข้อความที่จะใส่ลิงก์ก่อน'); return; }
+      const v = await ask('ลิงก์', { text: 'ลบช่องให้ว่างเพื่อเอาลิงก์ออก', fields: [{ name: 'href', label: 'ที่อยู่ลิงก์', value: now, placeholder: 'https:// หรือ /cost-profit/…', required: false }], ok: 'ใส่ลิงก์' });
+      if (!v) return;
+      const href = v.href.trim();
+      const c = editor!.chain().focus().extendMarkRange('link');
+      if (href) c.setLink({ href: /^(https?:|mailto:|tel:|\/|#)/.test(href) ? href : `https://${href}` }).run(); else c.unsetLink().run();
+    }, () => editor!.isActive('link')],
+    ['• รายการ', 'รายการแบบจุด', () => editor!.chain().focus().toggleBulletList().run(), () => editor!.isActive('bulletList')],
+    ['1. ลำดับ', 'รายการแบบตัวเลข', () => editor!.chain().focus().toggleOrderedList().run(), () => editor!.isActive('orderedList')],
+    ['คำพูด', 'ยกคำพูด', () => editor!.chain().focus().toggleBlockquote().run(), () => editor!.isActive('blockquote')],
+    ['รูป', 'อัปโหลดรูป', () => picker.click()],
+    ['YouTube', 'ใส่คลิป', async () => {
+      const v = await ask('ใส่คลิป YouTube', { fields: [{ name: 'url', label: 'ลิงก์คลิป', placeholder: 'https://www.youtube.com/watch?v=…' }], ok: 'ใส่คลิป' });
+      const id = v?.url.match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/)?.[1];
+      if (v && !id) toast('ลิงก์นี้ไม่ใช่คลิป YouTube', true);
+      if (id) editor!.chain().focus().insertContent({ type: 'embed', attrs: { src: `https://www.youtube-nocookie.com/embed/${id}` } }).run();
+    }],
+    ['ตาราง', 'ใส่ตาราง', () => editor!.chain().focus().insertTable({ rows: 3, cols: 3, withHeaderRow: true }).run()],
+  ];
+  const tableTools: [string, () => void][] = [
+    ['+ แถว', () => editor!.chain().focus().addRowAfter().run()], ['+ คอลัมน์', () => editor!.chain().focus().addColumnAfter().run()],
+    ['ลบแถว', () => editor!.chain().focus().deleteRow().run()], ['ลบคอลัมน์', () => editor!.chain().focus().deleteColumn().run()], ['ลบตาราง', () => editor!.chain().focus().deleteTable().run()],
+  ];
+  const buttons = tools.map(([label, title, run, on]) => ({ on, el: h<HTMLButtonElement>('button', { type: 'button', title, 'aria-label': title, onmousedown: (e: Event) => e.preventDefault(), onclick: run }, label) }));
+  const tableRow = h('span.table-tools', { hidden: true }, tableTools.map(([l, run]) => h('button', { type: 'button', onmousedown: (e: Event) => e.preventDefault(), onclick: run }, l)));
+  const refresh = () => { if (!editor) return; buttons.forEach((b) => b.on && b.el.setAttribute('aria-pressed', String(b.on()))); tableRow.hidden = !editor.isActive('table'); };
+
+  const html = toHtml(body);
+  editor = createEditor(holder, html, {
+    change: () => { textChanged = true; touch(); }, select: refresh, files: addFiles,
+    stripped: () => toast('รูปที่วางมาจากที่อื่นไม่ติดมาด้วย กดปุ่ม "รูป" เพื่ออัปโหลด', true),
+  });
+  if (losesContent(html, getHtml(editor))) {
+    // Some old articles use markup the visual editor would drop. Show the stored text instead.
+    editor.destroy(); editor = null; holder.replaceChildren();
+    code = h<HTMLTextAreaElement>('textarea.code', { value: body, spellcheck: false, 'aria-label': 'เนื้อหาบทความแบบโค้ด', oninput: () => { textChanged = true; touch(); } });
+    holder.append(h('p.note', {}, 'บทความนี้มีรูปแบบพิเศษที่ตัวแก้แบบปกติจะทำหาย จึงแก้ผ่านโค้ดแทน ส่วนอื่นแก้ได้ตามปกติ'), code);
+  } else { bar.append(...buttons.map((b) => b.el), tableRow, picker); refresh(); }
+
+  // ---- details ----
+  const set = (key: string, v: any) => { if (v === '' || v === undefined || v === false || (Array.isArray(v) && !v.length)) delete data[key]; else data[key] = v; touch(); };
+  const text = (key: string, label: string, o: { rows?: number; help?: string; count?: [number, number]; type?: string; placeholder?: string } = {}) => {
+    const counter = o.count && h('small.count');
+    const paint = (v: string) => { if (!counter) return; const n = [...v].length; counter.textContent = `${n} ตัวอักษร (ควรอยู่ที่ ${o.count![0]}–${o.count![1]})`; counter.classList.toggle('off', n > 0 && (n < o.count![0] || n > o.count![1])); };
+    const oninput = (e: Event) => { const v = (e.target as HTMLInputElement).value; paint(v); set(key, v.trim() ? v : ''); };
+    const input = o.rows ? h<HTMLTextAreaElement>('textarea', { rows: o.rows, value: data[key] ?? '', placeholder: o.placeholder, oninput }) : h<HTMLInputElement>('input', { type: o.type ?? 'text', value: data[key] ?? '', placeholder: o.placeholder, oninput });
+    paint(data[key] ?? '');
+    return h('label.field', {}, h('span', {}, label), input, counter, o.help && h('small', {}, o.help));
+  };
+  const lines = (key: string, label: string, help: string) => h('label.field', {}, h('span', {}, label), h('textarea', { rows: 4, value: (data[key] ?? []).join('\n'), oninput: (e: Event) => set(key, (e.target as HTMLTextAreaElement).value.split('\n').map((s) => s.trim()).filter(Boolean)) }), h('small', {}, help));
+  const check = (key: string, label: string, help?: string) => h('label.check', {}, h('input', { type: 'checkbox', checked: !!data[key], onchange: (e: Event) => set(key, (e.target as HTMLInputElement).checked) }), h('span', {}, label, help && h('small', {}, help)));
+  const choose = (key: string, label: string, options: [string, string][], onchange?: () => void) => h('label.field', {}, h('span', {}, label), h('select', { onchange: (e: Event) => { set(key, (e.target as HTMLSelectElement).value); onchange?.(); } }, options.map(([v, l]) => h('option', { value: v, selected: (data[key] ?? '') === v }, l))));
+  const pairs = (key: string, a: [string, string], b: [string, string], add: string) => {
+    const box = h('div.pairs');
+    const list: Record<string, string>[] = structuredClone(data[key] ?? []);
+    const push = () => set(key, list.filter((x) => x[a[0]]?.trim() || x[b[0]]?.trim()).map((x) => ({ ...x })));
+    const draw = () => box.replaceChildren(...list.map((x, i) => h('div.pair', {},
+      h('input', { value: x[a[0]] ?? '', placeholder: a[1], 'aria-label': `${a[1]} ${i + 1}`, oninput: (e: Event) => { x[a[0]] = (e.target as HTMLInputElement).value; push(); } }),
+      h('textarea', { rows: 2, value: x[b[0]] ?? '', placeholder: b[1], 'aria-label': `${b[1]} ${i + 1}`, oninput: (e: Event) => { x[b[0]] = (e.target as HTMLTextAreaElement).value; push(); } }),
+      h('button.link', { type: 'button', onclick: () => { list.splice(i, 1); push(); draw(); } }, 'ลบข้อนี้'))),
+      h('button.plain.small', { type: 'button', onclick: () => { list.push({ [a[0]]: '', [b[0]]: '' }); draw(); (box.querySelector('.pair:last-of-type input') as HTMLElement)?.focus(); } }, add));
+    draw();
+    return box;
+  };
+  const group = (title: string, open: boolean, ...kids: any[]) => h('details.group', { open }, h('summary', {}, title), ...kids);
+
+  const cover = h('div.cover');
+  const drawCover = () => cover.replaceChildren(...[
+    data.image ? h('img', { src: data.image, alt: 'รูปปกปัจจุบัน' }) : h('div.cover-empty', {}, 'ยังไม่มีรูปปก'),
+    h('div.row', {}, h('button.plain.small', { type: 'button', onclick: () => coverPick.click() }, data.image ? 'เปลี่ยนรูป' : 'อัปโหลดรูปปก'), data.image && h('button.link', { type: 'button', onclick: () => { set('image', ''); drawCover(); } }, 'เอาออก')),
+  ].filter(Boolean) as Node[]);
+  const coverPick = h<HTMLInputElement>('input', { type: 'file', accept: 'image/*', hidden: true, onchange: () => { const f = coverPick.files?.[0]; coverPick.value = ''; if (f) job(async () => { state.textContent = 'กำลังอัปโหลดรูป'; try { set('image', (await upload(f)).src); drawCover(); } finally { if (!dirty) state.textContent = ''; } })(); } });
+  drawCover();
+
+  const title = h<HTMLTextAreaElement>('textarea.title', { rows: 1, value: data.title ?? '', placeholder: 'หัวข้อบทความ', 'aria-label': 'หัวข้อบทความ', oninput: () => { title.value = title.value.replace(/\n/g, ' '); set('title', title.value.trim()); grow(); if (!slugTouched && !wasLive && !saved) { slugValue = slugify(title.value); slugInput.value = slugValue; } } });
+  const grow = () => { title.style.height = 'auto'; title.style.height = `${title.scrollHeight}px`; };
+  let slugTouched = !!slugValue;
+  const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
+  const slugInput = h<HTMLInputElement>('input', { value: slugValue, placeholder: 'coffee-cost-per-cup', disabled: wasLive, oninput: () => { slugTouched = true; slugValue = slugInput.value.trim(); touch(); }, onblur: () => { if (!wasLive) { slugValue = slugify(slugInput.value); slugInput.value = slugValue; } } });
+  const moveNote = h('small');
+  const noteMove = () => { moveNote.textContent = site && !site.draft && data.category !== site.category ? 'ย้ายหมวดแล้วที่อยู่จะเปลี่ยน ลิงก์เดิมจะพามาที่ใหม่เอง' : ''; };
+
+  // ---- save and publish ----
+  const keep = (post: Row) => {
+    saved = post; baseHash = undefined; dirty = false; textChanged = textChanged || !!code; clearTimeout(backupTimer); store.clear();
+    body = post.body;
+    state.textContent = `บันทึกแล้ว ${new Date().toLocaleTimeString('th-TH', { hour: '2-digit', minute: '2-digit' })}`;
+  };
+  const payload = () => ({ ...(saved ? { id: saved.id, version: saved.version } : {}), ...(baseHash ? { base_hash: baseHash } : {}), slug: slugValue, data, body: currentBody() });
+  const ready = () => {
+    if (!data.title) throw new Error('ยังไม่ได้ใส่หัวข้อ');
+    if (!data.category) throw new Error('ยังไม่ได้เลือกหมวด');
+    if (!wasLive) {
+      slugValue = slugify(slugValue); slugInput.value = slugValue;
+      if (slugValue.length < 3) { slugInput.focus(); throw new Error('ใส่ที่อยู่หน้าเว็บเป็นภาษาอังกฤษก่อน เช่น coffee-cost-per-cup'); }
+      if (ctx.posts.some((p) => p.slug === slugValue)) throw new ApiError('slug_taken');
+    }
+  };
+  const save = async () => { ready(); const { post } = await call<{ post: Row }>('save', payload()); keep(post); if (!slug) history.replaceState(null, '', `#/post/${encodeURIComponent(post.slug)}`); paint(); };
+  const freshen = h<HTMLInputElement>('input', { type: 'checkbox' });
+
+  const publish = async () => {
+    ready();
+    const b = currentBody();
+    if (!b.replace(/<[^>]+>/g, '').trim()) throw new Error('ยังไม่มีเนื้อหา');
+    if (!data.excerpt) throw new Error('ยังไม่ได้เขียนเกริ่น');
+    if (!data.publishedAt) data.publishedAt = bangkokNow();
+    if (wasLive && freshen.checked) data.updatedAt = bangkokNow();
+    const back = data.draft; delete data.draft;
+    const result = postSchema.safeParse(data);
+    if (!result.success) { const i = result.error.issues[0]; throw new Error(`ข้อมูลช่อง "${LABEL[String(i.path[0])] ?? i.path[0]}" ยังไม่ถูกต้อง`); }
+    const at = new Date(`${data.publishedAt}+07:00`);
+    const later = !wasLive && +at > Date.now() + 60_000;
+    const missing = [!data.image && 'ยังไม่มีรูปปก', editor && /<img(?![^>]*alt="[^"]+")/.test(b) && 'มีรูปที่ยังไม่ได้เขียนบอกว่าคือรูปอะไร'].filter(Boolean) as string[];
+    const yes = await ask(later ? 'ตั้งเวลาขึ้นเว็บ' : back ? 'เอากลับขึ้นเว็บ' : 'เผยแพร่ขึ้นเว็บจริง', {
+      text: [h('p', {}, later ? `จะขึ้นเว็บหลัง ${at.toLocaleString('th-TH', { dateStyle: 'long', timeStyle: 'short' })}` : 'ทุกคนจะเห็นบทความนี้บน torpenguin.com'), missing.length ? h('ul.missing', {}, missing.map((m) => h('li', {}, m))) : null],
+      ok: later ? 'ตั้งเวลา' : 'เผยแพร่',
+    });
+    if (!yes) { if (back) data.draft = true; return; }
+    const { post } = await call<{ post: Row }>('publish', { ...payload(), ...(later ? { publish_at: at.toISOString() } : {}) });
+    keep(post); await ctx.reload(); toast(later ? 'ตั้งเวลาแล้ว' : 'ส่งแล้ว บทความจะขึ้นเว็บเองในไม่กี่นาที'); ctx.go('#/');
+  };
+  const hide = async () => {
+    const yes = await ask('ซ่อนบทความนี้จากเว็บ', { text: 'คนที่เปิดลิงก์นี้จะไม่เจอหน้า และ Google จะค่อยๆ ลบออกจากผลค้นหา เอากลับขึ้นมาทีหลังได้', ok: 'ซ่อนบทความ', danger: true });
+    if (!yes) return;
+    const { post } = await call<{ post: Row }>('publish', { ...payload(), data: { ...data, draft: true } });
+    keep(post); await ctx.reload(); toast('ส่งแล้ว บทความจะหายจากเว็บในไม่กี่นาที'); ctx.go('#/');
+  };
+  const discard = async () => {
+    const yes = await ask(wasLive ? 'ทิ้งฉบับที่แก้ไว้' : 'ลบฉบับร่างนี้', { text: wasLive ? 'บทความบนเว็บไม่เปลี่ยน แต่ส่วนที่แก้ไว้จะหายไป กู้คืนไม่ได้' : 'ฉบับร่างจะหายไป กู้คืนไม่ได้', ok: wasLive ? 'ทิ้งฉบับแก้' : 'ลบ', danger: true });
+    if (!yes) return;
+    await call('discard', { id: saved!.id, version: saved!.version });
+    dirty = false; store.clear(); await ctx.reload(); ctx.go('#/');
+  };
+
+  const actions = h('div.actions');
+  const paint = () => {
+    const live = site && !site.draft;
+    actions.replaceChildren(...[
+      h('button.plain', { type: 'button', onclick: job(save) }, 'บันทึกร่าง'),
+      h('button.primary', { type: 'button', onclick: job(publish) }, data.draft && wasLive ? 'เอากลับขึ้นเว็บ' : wasLive ? 'อัปเดตขึ้นเว็บ' : 'เผยแพร่'),
+    ]);
+    more.replaceChildren(...[
+      live && h('a.link', { href: site!.url, target: '_blank', rel: 'noopener' }, 'ดูหน้านี้บนเว็บ'),
+      saved && ['draft', 'failed'].includes(saved.status) && h('button.link', { type: 'button', onclick: job(discard) }, wasLive ? 'ทิ้งฉบับที่แก้ไว้' : 'ลบฉบับร่าง'),
+      live && ctx.me.role === 'admin' && h('button.link.red', { type: 'button', onclick: job(hide) }, 'ซ่อนจากเว็บ'),
+    ].filter(Boolean) as Node[]);
+  };
+  const more = h('div.more');
+  paint();
+
+  const warn = (moved || saved?.error) && h('div.warn', {},
+    moved || saved?.error === 'conflict'
+      ? [h('p', {}, h('b', {}, 'บทความบนเว็บถูกแก้ไปหลังจากเริ่มฉบับนี้ '), 'ถ้าเผยแพร่ฉบับนี้ทับ ส่วนที่แก้บนเว็บจะหาย'),
+        site && h('div.row', {}, h('button.plain.small', { type: 'button', onclick: job(discard) }, 'ทิ้งฉบับนี้ เปิดฉบับบนเว็บ'), h('button.plain.small', { type: 'button', onclick: (e: Event) => { baseHash = site.hash; touch(); (e.target as HTMLElement).closest('.warn')!.remove(); toast('จะใช้ฉบับนี้ทับเมื่อกดเผยแพร่'); } }, 'ใช้ฉบับนี้ทับ'))]
+      : h('p', {}, h('b', {}, 'ขึ้นเว็บไม่สำเร็จ '), saved!.error!));
+
+  const el = h('div.article-view', {},
+    h('div.top', {}, h('a.back', { href: '#/' }, '← บทความทั้งหมด'), state, actions),
+    warn,
+    h('div.cols', {},
+      h('div.main', {}, title, bar, holder),
+      h('aside.side', {},
+        more,
+        group('รายละเอียดหลัก', true,
+          choose('category', 'หมวด', [['', 'เลือกหมวด'], ...categories.map((c) => [c.slug, `${c.label} (${c.menuLabel})`] as [string, string])], noteMove), moveNote,
+          text('excerpt', 'เกริ่น', { rows: 4, count: [60, 155], help: 'แสดงใต้หัวข้อ บนการ์ด และใน Google' }),
+          h('div.field', {}, h('span', {}, 'รูปปก'), cover, coverPick, h('small', {}, 'แนวนอน 16:9 กว้างอย่างน้อย 1200 พิกเซล')),
+          h('label.field', {}, h('span', {}, 'แท็ก'), h('input', { value: (data.tags ?? []).join(', '), placeholder: 'ต้นทุน, ร้านกาแฟ', oninput: (e: Event) => set('tags', [...new Set((e.target as HTMLInputElement).value.split(',').map((s) => s.trim()).filter(Boolean))]) }), h('small', {}, 'คั่นด้วยจุลภาค')),
+          h('label.field', {}, h('span', {}, 'วันที่เผยแพร่'), h('input', { type: 'datetime-local', value: (data.publishedAt ?? '').slice(0, 16), oninput: (e: Event) => { const v = (e.target as HTMLInputElement).value; set('publishedAt', v ? `${v}:00` : ''); } }), h('small', {}, wasLive ? 'วันที่ที่แสดงบนบทความ' : 'เว้นว่างไว้ = ตอนกดเผยแพร่ ใส่เวลาในอนาคต = ตั้งเวลา')),
+          h('label.field', {}, h('span', {}, 'ที่อยู่หน้าเว็บ'), slugInput, h('small', {}, wasLive ? 'ขึ้นเว็บแล้ว เปลี่ยนไม่ได้' : 'ภาษาอังกฤษ สั้น บอกว่าเรื่องอะไร')),
+          wasLive && h('label.check', {}, freshen, h('span', {}, 'เปลี่ยนวันที่ "อัปเดต" เป็นวันนี้', h('small', {}, 'ติ๊กเมื่อแก้เนื้อหาจริง ไม่ใช่แค่คำผิด')))),
+        group('สรุปและมุมมอง', false,
+          text('whyItMatters', 'ทำไมเจ้าของร้านต้องรู้', { rows: 3, help: 'ขึ้นต้นบทความ 1–2 ประโยค' }), lines('keyPoints', 'สรุปสั้นๆ', 'ข้อละบรรทัด'),
+          text('torTake', 'มุมของต่อเพนกวิน', { rows: 3, help: 'ใส่เฉพาะความเห็นของต่อเองเท่านั้น' }), text('otherSide', 'มุมที่เห็นต่าง', { rows: 3 }), lines('actions', 'ร้านควรทำอะไรต่อ', 'ข้อละบรรทัด')),
+        group('คำถามที่พบบ่อย', false, pairs('faq', ['q', 'คำถาม'], ['a', 'คำตอบ'], '+ เพิ่มคำถาม')),
+        group('แหล่งที่มา', false, pairs('sources', ['label', 'ชื่อแหล่งที่มา'], ['url', 'ลิงก์'], '+ เพิ่มแหล่งที่มา')),
+        group('คลิป YouTube ท้ายบทความ', false, text('youtubeUrl', 'ลิงก์คลิป', { type: 'url' }), text('youtubeTitle', 'ชื่อคลิป'), h('label.field', {}, h('span', {}, 'วันที่ลงคลิป'), h('input', { type: 'date', value: (data.youtubeDate ?? '').slice(0, 10), oninput: (e: Event) => set('youtubeDate', (e.target as HTMLInputElement).value) }))),
+        group('ผู้สนับสนุน', false, check('isSponsored', 'เป็นเนื้อหาสนับสนุน', 'จะมีป้ายกำกับด้านบนบทความ'), text('sponsorName', 'ชื่อผู้สนับสนุน'), text('disclosure', 'แจ้งผลประโยชน์ทับซ้อน', { rows: 3 })),
+        group('Google และการแสดงผล', false, text('metaTitle', 'หัวข้อใน Google', { help: 'เว้นว่างไว้ = ใช้หัวข้อบทความ' }), text('metaDescription', 'คำอธิบายใน Google', { rows: 3, help: 'เว้นว่างไว้ = ใช้เกริ่น' }),
+          check('featured', 'เรื่องเด่นหน้าแรก', 'ถ้าเปิดหลายบทความ ใช้เรื่องที่ใหม่ที่สุด'),
+          choose('format', 'รูปแบบ', [['', 'บทความทั่วไป'], ['interview', 'บทสัมภาษณ์'], ['trend', 'เทรนด์']]), choose('author', 'ผู้เขียน', [['torpenguin', 'ทีม Torpenguin'], ['desk', 'กองบรรณาธิการ']])),
+        (data.guide || data.resource) && h('p.note', {}, 'บทความนี้มีตารางเลือกซัพพลายเออร์หรือกล่องแจกไฟล์ ซึ่งแก้จากหน้านี้ไม่ได้ ข้อมูลเดิมยังอยู่ครบเมื่อบันทึก'))));
+  requestAnimationFrame(grow);
+  noteMove();
+
+  const onUnload = (e: BeforeUnloadEvent) => { if (dirty) e.preventDefault(); };
+  const onKey = (e: KeyboardEvent) => { if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); job(save)(); } };
+  addEventListener('beforeunload', onUnload); addEventListener('keydown', onKey);
+  return { el, leave: () => !dirty, destroy: () => { editor?.destroy(); clearTimeout(backupTimer); removeEventListener('beforeunload', onUnload); removeEventListener('keydown', onKey); } };
+}

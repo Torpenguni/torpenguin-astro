@@ -106,6 +106,9 @@ const headers = [
   // Crawlers must always get the current list of pages.
   cache('**/*.@(xml|txt)', 'no-store'),
   cache('_astro/**', 'public, max-age=31536000, immutable'),
+  // The back office must see the articles of the build that is live now.
+  cache('admin/**', 'no-store'),
+  cache('admin', 'no-store'),
 ];
 const config = { trailingSlash: false, redirects, headers };
 await writeFile('public/serve.json', JSON.stringify(config, null, 0) + '\n');

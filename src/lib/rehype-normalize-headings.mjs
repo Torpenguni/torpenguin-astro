@@ -20,7 +20,7 @@
 // a bold line that only repeats the article title is dropped.
 //
 // It runs on the parsed HTML (after rehype-raw), so it fixes every post at build
-// time without touching the markdown files edited in TinaCMS.
+// time without touching the article files.
 
 const HEADING = /^h([1-6])$/;
 

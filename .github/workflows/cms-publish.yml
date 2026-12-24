@@ -1,0 +1,61 @@
+name: Publish articles from admin
+
+# Articles published at torpenguin.com/admin wait in the database. This collects them, builds the whole
+# site to prove nothing breaks, then commits. A commit to main makes Railway redeploy.
+# The timer is GitHub's: it can run late when GitHub is busy.
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write # lets the database check that it is really this workflow asking
+
+concurrency:
+  group: cms-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Anything waiting?
+        id: peek
+        run: |
+          token=$(curl -sSf -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=torpenguin-cms" | jq -r .value)
+          n=$(curl -sSf -X POST https://pqxbieixljqfqjhycmxw.supabase.co/functions/v1/cms -H "Authorization: Bearer $token" -H 'Content-Type: application/json' -d '{"action":"queue"}' | jq '.posts | length')
+          echo "waiting: $n"
+          echo "n=$n" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.peek.outputs.n != '0'
+      - uses: actions/setup-node@v4
+        if: steps.peek.outputs.n != '0'
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+        if: steps.peek.outputs.n != '0'
+      - name: Write the article files
+        id: fetch
+        if: steps.peek.outputs.n != '0'
+        run: node scripts/cms-sync.mjs fetch
+      - name: Refresh redirects and build the site
+        id: build
+        if: steps.fetch.outputs.write == 'true'
+        run: node scripts/gen-redirects.mjs && npx astro build
+      - name: Commit
+        id: push
+        if: steps.fetch.outputs.write == 'true'
+        run: |
+          git config user.name "torpenguin-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/post src/data/category-moves.json public/articles/cms public/serve.json 2>/dev/null || git add src/content/post src/data/category-moves.json public/serve.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Publish articles from admin"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase -q; done
+          exit 1
+      - name: Tell the back office
+        if: always() && steps.fetch.outputs.any == 'true'
+        run: node scripts/cms-sync.mjs report "${{ (steps.fetch.outputs.write != 'true' || steps.push.outcome == 'success') && 'ok' || 'failed' }}"

@@ -28,7 +28,7 @@ Any change you save to a file will **automatically refresh the browser**.
 
 To stop the server: press **Ctrl + C** in the Terminal.
 
-> `npm run dev` runs TinaCMS alongside Astro. The visual editor lives at **http://localhost:4321/admin** once Tina Cloud credentials are set (see below).
+> Articles are written at **/admin** (see docs/cms.md).
 
 ## 📁 Folder Structure
 
@@ -59,8 +59,6 @@ torpenguin-astro/
 │   │   └── Footer.astro
 │   └── styles/
 │       └── global.css       ← All design tokens & component styles
-├── tina/
-│   └── config.ts            ← TinaCMS schema (essays)
 ├── astro.config.mjs
 ├── package.json
 └── README.md (this file)
@@ -68,8 +66,8 @@ torpenguin-astro/
 
 ## ✏️ How to edit content
 
-- **Essays** → add a `.md` file to `src/content/essays/` (or use `/admin` once Tina is configured)
-- **Topics** → `src/data/topics.ts` (keep in sync with the `topic` enum in `src/content/config.ts` and the options in `tina/config.ts`)
+- **Essays** → add a `.md` file to `src/content/essays/` (or use `/admin`)
+- **Topics** → `src/data/topics.ts` (keep in sync with the `topic` enum in `src/content/config.ts`)
 - **Homepage text** → `src/pages/index.astro`
 - **Nav links** → `src/components/Nav.astro`
 - **Footer** → `src/components/Footer.astro`
@@ -90,13 +88,9 @@ draft: false            # set true to hide from the site
 ---
 ```
 
-## 🧩 TinaCMS (visual editing)
+## 🧩 Back office
 
-The `/admin` editor is gated on a `TINA_TOKEN`:
-
-1. Create a project at [app.tina.io](https://app.tina.io)
-2. Set `TINA_PUBLIC_CLIENT_ID` and `TINA_TOKEN` as environment variables (locally in `.env`, or in Railway)
-3. `npm run build` will then build the admin UI; without the token it's skipped and `/admin` 404s (the rest of the site builds fine)
+Login and editing at `/admin`: see [docs/cms.md](docs/cms.md).
 
 ## 🚢 Deploying to Railway
 
