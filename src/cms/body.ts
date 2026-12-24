@@ -41,7 +41,7 @@ const Figure = Node.create({
     ];
   },
   renderHTML: ({ node: { attrs: a } }) => {
-    const img = ['img', { src: a.src, alt: a.alt ?? '', ...(a.width && a.height ? { width: a.width, height: a.height } : {}), loading: 'lazy' }];
+    const img = ['img', { src: a.src, alt: a.alt || a.caption || '', ...(a.width && a.height ? { width: a.width, height: a.height } : {}), loading: 'lazy' }];
     return ['figure', {}, a.href ? ['a', { href: a.href }, img] : img, ...(a.caption ? [['figcaption', {}, a.caption]] : [])] as any;
   },
   addNodeView: () => ({ node, editor, getPos }) => {

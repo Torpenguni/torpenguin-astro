@@ -18,13 +18,14 @@ function promo(b: Row) {
   }) } };
 }
 
-function article(b: Row) {
+/** A draft may still lack its category; it is needed to publish. */
+function article(b: Row, publish: boolean) {
   if (b.slug === PROMO) return promo(b);
   const slug = str(b.slug, 200);
   if (!/^[\p{L}\p{N}][\p{L}\p{M}\p{N}%._-]*$/u.test(slug) || slug.includes('..') || RESERVED.includes(slug)) throw new Stop('bad_slug');
   const data = b.data, body = String(b.body ?? '');
   if (!data || typeof data !== 'object' || Array.isArray(data) || !str(data.title, 500)) throw new Stop('no_title');
-  if (!CATEGORIES.includes(data.category)) throw new Stop('no_category');
+  if ((publish || data.category) && !CATEGORIES.includes(data.category)) throw new Stop('no_category');
   if (JSON.stringify(data).length > 200_000 || body.length > 600_000) throw new Stop('too_long');
   if (UNSAFE.test(body)) throw new Stop('unsafe_html');
   return { slug, data, body };
@@ -32,7 +33,7 @@ function article(b: Row) {
 
 // One row per article. `version` is the one the editor opened; if it moved on, someone else saved first.
 async function save(m: Member, b: Row, extra: Row = {}) {
-  const a = article(b);
+  const a = article(b, extra.status === 'queued');
   const now = new Date().toISOString();
   const row = { ...a, status: 'draft', publish_at: null, error: null, updated_by: m.user_id, updated_by_name: m.name, updated_at: now, ...extra };
   if (b.id) {
@@ -67,7 +68,17 @@ async function startWorkflow() {
   return !!r?.ok;
 }
 
+/** Can articles go live at once? Asks GitHub, so an expired token is noticed before someone publishes. */
+async function publishHealth() {
+  const token = Deno.env.get('GH_DISPATCH_TOKEN');
+  if (!token) return 'missing';
+  const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${WORKFLOW}`, { headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json', 'user-agent': 'torpenguin-cms' } }).catch(() => null);
+  return r?.ok ? 'ok' : r && [401, 403, 404].includes(r.status) ? 'refused' : 'unknown';
+}
+
 export const articles: Record<string, Action> = {
+  async health(req) { adminOnly(await member(req)); return { publish: await publishHealth(), mail: !!Deno.env.get('RESEND_API_KEY') }; },
+
   // Called every 5 minutes by the database (supabase/migrations/20261224_cms_timer.sql). Anyone may call it:
   // it only starts the workflow, only when something is due, and at most once every 4 minutes.
   async tick() {
