@@ -11,7 +11,7 @@ export const stats = [
   { value: '2 ล้าน+', label: 'ผู้ติดตาม Torpenguin ทุกช่อง' },
   { value: '12,000+', label: 'เจ้าของร้านอาหารทั่วประเทศที่อยู่ในคอมมูนิตี้' },
   { value: '5,000+', label: 'ผู้ประกอบการที่ผ่านหลักสูตร Restaurant Business Academy' },
-  { value: '35,000+', label: 'คนที่มาเดินงานที่เราจัดในแต่ละปี' },
+  { value: '35,000+', label: 'คนที่มาเดินงานที่เราจัดในทุกปี' },
 ];
 
 export const founder = {
