@@ -45,7 +45,6 @@ const isActive = (href: string) =>
         </a>
       ))}
       <a href="/watch" class={`primary-nav-link ${isActive('/watch') ? 'active' : ''}`}>Videos</a>
-      <a href="/partner" class={`primary-nav-link primary-nav-partner ${isActive('/partner') ? 'active' : ''}`}>Work with us</a>
       <a href="/about" class={`primary-nav-link primary-nav-about ${isActive('/about') ? 'active' : ''}`}>About us</a>
     </div>
   </div>
@@ -67,8 +66,7 @@ const isActive = (href: string) =>
       <a href={`/${c.slug}`} class={`drawer-link ${isActive(`/${c.slug}`) ? 'active' : ''}`}>{c.menuLabel}</a>
     ))}
     <a href="/watch" class={`drawer-link ${isActive('/watch') ? 'active' : ''}`}>Videos</a>
-    <a href="/partner" class={`drawer-link drawer-about ${isActive('/partner') ? 'active' : ''}`}>Work with us</a>
-    <a href="/about" class={`drawer-link ${isActive('/about') ? 'active' : ''}`}>About us</a>
+    <a href="/about" class={`drawer-link drawer-about ${isActive('/about') ? 'active' : ''}`}>About us</a>
     <div class="drawer-social">
       <SocialIcons />
     </div>
@@ -194,8 +192,7 @@ const isActive = (href: string) =>
     transition: color 0.15s ease;
   }
   .primary-nav-link:first-child { padding-left: 0; }
-  .primary-nav-partner { margin-left: auto; }
-  .primary-nav-about { padding-right: 0; }
+  .primary-nav-about { margin-left: auto; padding-right: 0; }
   .primary-nav-link:not(:first-child):not(.primary-nav-about) { padding-left: 9px; padding-right: 9px; }
   .primary-nav-about { padding-left: 9px; }
   .primary-nav-link:hover { color: var(--accent-ink); }

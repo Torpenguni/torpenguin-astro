@@ -5,13 +5,13 @@
 export const STATS_AS_OF = 'ธันวาคม 2569';
 
 /** Total followers across all Torpenguin channels, written as Thai text. */
-export const FOLLOWERS_TEXT = '1.95 ล้านคน';
+export const FOLLOWERS_TEXT = '2 ล้านคน';
 
 export const stats = [
-  { value: '1.95 ล้าน+', label: 'ผู้ติดตาม Torpenguin รวมทุกช่องทาง' },
-  { value: '10,000+', label: 'คนทำร้านอาหารในคอมมูนิตี้ทั่วประเทศ' },
+  { value: '2 ล้าน+', label: 'ผู้ติดตาม Torpenguin ทุกช่อง' },
+  { value: '12,000+', label: 'เจ้าของร้านอาหารทั่วประเทศที่อยู่ในคอมมูนิตี้' },
   { value: '5,000+', label: 'ผู้ประกอบการที่ผ่านหลักสูตร Restaurant Business Academy' },
-  { value: '4,500', label: 'เจ้าของร้านที่มางาน Thailand Restaurant Conference 2025' },
+  { value: '35,000+', label: 'คนที่มาเดินงานที่เราจัดในแต่ละปี' },
 ];
 
 export const founder = {
@@ -37,7 +37,7 @@ export const FACEBOOK_URL = 'https://www.facebook.com/torpenguin';
 export const INSTAGRAM_URL = 'https://www.instagram.com/torpenguin.tor';
 export const LINE_URL = 'https://line.me/R/ti/p/@torpenguin';
 // Mailboxes the team really reads.
-export const CONTACT_EMAIL = 'info@penguinx.co';
+export const CONTACT_EMAIL = 'torpenguin.channel@gmail.com';
 export const TOR_EMAIL = 'tor@penguinx.co';
 // English-language sister site for foreign brands. Change here when spoonasia.com goes live.
 export const SPOONASIA_URL = 'https://spoonasia-astro-production.up.railway.app';
