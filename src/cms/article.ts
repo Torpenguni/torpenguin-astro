@@ -2,11 +2,12 @@
 import type { Editor } from '@tiptap/core';
 import { postSchema } from '../lib/post-schema.mjs';
 import { categories } from '../data/categories';
-import { call, row, siteContent, upload, bangkokNow, version, versions, ApiError, type Member, type Row, type SitePost } from './api';
+import { call, row, siteContent, upload, bangkokNow, version, versions, ApiError, type Helped, type Member, type Row, type SitePost } from './api';
 import { createEditor, getHtml, losesContent, toHtml } from './body';
 import { ask, h, job, toast } from './ui';
 import type { Draft } from './preview';
 import { rulesBox } from './rules';
+import { aiStatus, askFields, filled } from './start';
 
 export interface Ctx { me: Member; posts: SitePost[]; rows: Row[]; reload: () => Promise<void>; go: (hash: string) => void; at: (hash: string) => void }
 /** A screen that can hold unsaved work. `flush` saves it when that needs no decision from the writer; false = ask them. */
@@ -23,6 +24,9 @@ export const sentText = (instant: boolean, done: string) => (instant ? done : '�
 // Loaded when first used: it brings the site's own text clean-up with it.
 const preview = async (d: Draft, next?: string) => (await import('./preview').catch(() => { throw new Error('เปิดตัวอย่างไม่ได้ บันทึกงานก่อน แล้วรีเฟรชหน้านี้'); })).preview(d, next);
 const thaiTime = (at: string) => new Date(at).toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Bangkok' });
+/** A plan or draft from the AI writer, waiting to be opened as a new article. */
+let planted: { data: Record<string, any>; body: string; ai: Helped } | null = null;
+export const plant = (p: NonNullable<typeof planted>) => { planted = p; };
 let restoring: { slug: string; data: Record<string, any>; body: string; from: string } | null = null;
 
 export async function articleView(ctx: Ctx, slug: string | null): Promise<View> {
@@ -38,13 +42,16 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   // An old version was picked from the history: put it in the editor, unsaved, on top of what is there now.
   const old_ = restoring?.slug === slug ? restoring : null; restoring = null;
   if (old_) { data = { ...old_.data }; if (site?.draft) data.draft = true; else delete data.draft; body = old_.body; }
+  const seed = slug ? null : planted; planted = null;
+  if (seed) { data = seed.data; body = seed.body; }
+  let ai: Helped | null = seed?.ai ?? (isOpen(saved, site) ? saved.ai ?? null : null);
   const wasLive = !!site || !!saved?.live_hash;
   const moved = !!(saved && site && saved.status !== 'live' && saved.base_hash !== site.hash && saved.prev_hash !== site.hash);
   let slugValue = slug ?? '';
 
   // ---- unsaved work ----
   let dirty = false;
-  const backupKey = `tp-admin-backup:${slug ?? 'new'}`;
+  const backupKey = `tp-admin-backup:${slug ?? (seed ? 'ai' : 'new')}`; // an unfinished article of their own is not overwritten by a draft
   const store = { get: () => { try { return JSON.parse(localStorage.getItem(backupKey) ?? 'null'); } catch { return null; } }, set: (v: unknown) => { try { localStorage.setItem(backupKey, JSON.stringify(v)); } catch { /* full or blocked: the page itself still has the text */ } }, clear: () => { try { localStorage.removeItem(backupKey); } catch { /* nothing to clear */ } } };
   let backupTimer = 0, autoTimer = 0;
   let edits = 0;      // goes up with every change, so a save knows whether more was typed while it was being sent
@@ -58,13 +65,13 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     dirty = true; edits++; state.textContent = 'ยังไม่ได้บันทึก'; checks(); rules.soon();
     clearTimeout(autoTimer); if (canAuto()) autoTimer = window.setTimeout(auto, 2500);
     clearTimeout(backupTimer);
-    backupTimer = window.setTimeout(() => store.set({ at: Date.now(), version: saved?.version ?? 0, base: baseHash ?? null, data, body: currentBody(), slug: slugValue }), 1200);
+    backupTimer = window.setTimeout(() => store.set({ at: Date.now(), version: saved?.version ?? 0, base: baseHash ?? null, data, body: currentBody(), slug: slugValue, ai }), 1200);
   };
-  const old = old_ ? null : store.get();
+  const old = old_ || seed ? null : store.get();
   if (old_) { dirty = true; state.textContent = `ฉบับ ${old_.from} ยังไม่ได้บันทึก`; }
   if (old && old.version === (saved?.version ?? 0) && old.base === (baseHash ?? null) && (old.data?.title || old.body)) {
     const use = await ask('มีงานที่ยังไม่ได้บันทึกค้างอยู่', { text: `เขียนค้างไว้ในเครื่องนี้เมื่อ ${new Date(old.at).toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short' })}`, ok: 'เขียนต่อจากที่ค้าง', cancel: 'ไม่ใช้' });
-    if (use) { data = old.data; body = old.body; slugValue = old.slug || slugValue; dirty = true; state.textContent = 'ยังไม่ได้บันทึก'; } else store.clear();
+    if (use) { data = old.data; body = old.body; slugValue = old.slug || slugValue; ai = old.ai ?? ai; dirty = true; state.textContent = 'ยังไม่ได้บันทึก'; } else store.clear();
   }
 
   // ---- text ----
@@ -138,10 +145,15 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     { label: 'เกริ่น', done: () => !!data.excerpt, at: () => side.querySelector('[data-key=excerpt]') },
     { label: 'รูปปก', done: () => !!data.image, at: () => cover.querySelector('button'), advised: 'ควรมี' },
     // Hundreds of older articles break the style: there it is advice, so a typo can still be fixed quickly.
+    ...(ai?.mode === 'draft' ? [{ label: 'เช็กร่างจาก AI', done: () => ai!.checks.every((c) => c.done), at: () => aiBox.querySelector<HTMLElement>('input:not(:checked)'), advised: wasLive ? 'ควรเช็ก' : undefined }] : []),
     { label: 'กฎการเขียน', done: () => !rules.count(), at: () => rules.first(), advised: wasLive ? 'ควรแก้' : undefined },
   ];
   const show = (el: HTMLElement | null) => { el?.scrollIntoView({ block: 'center' }); el?.focus({ preventScroll: true }); };
   const checkBox = h('div.checks');
+  /** What a person still has to check in an AI draft (required), or find for an AI plan (a reminder). */
+  const aiBox = h('div.ai-checks', { hidden: !ai?.checks.length });
+  if (ai?.checks.length) aiBox.append(h('b', {}, ai.mode === 'draft' ? 'ร่างจาก AI ต้องเช็กก่อนเผยแพร่' : 'สิ่งที่ควรหาเพิ่ม'),
+    ...ai.checks.map((c) => h('label.check', {}, h('input', { type: 'checkbox', checked: c.done, onchange: (e: Event) => { c.done = (e.target as HTMLInputElement).checked; touch(); } }), h('span', {}, c.t))));
   const rules = rulesBox({ editor: () => editor, code: () => code, fields: () => [title, ...side.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[data-prose]')] }, () => checks());
   let checkKey = '';
   const checks = () => {
@@ -221,7 +233,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     if (dirty) return;
     state.textContent = `บันทึกแล้ว ${new Date().toLocaleTimeString('th-TH', { hour: '2-digit', minute: '2-digit' })}`;
   };
-  const payload = () => ({ ...(saved ? { id: saved.id, version: saved.version } : {}), ...(baseHash ? { base_hash: baseHash } : {}), slug: slugValue, data, body: currentBody() });
+  const payload = () => ({ ...(saved ? { id: saved.id, version: saved.version } : {}), ...(baseHash ? { base_hash: baseHash } : {}), slug: slugValue, data, body: currentBody(), ...(ai ? { ai } : {}) });
   const ready = () => {
     if (!data.title) { show(title); throw new Error('ใส่หัวข้อก่อนบันทึก'); }
     if (!wasLive) {
@@ -347,6 +359,23 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     input.value = p.length <= cut.length ? p : at > 60 ? cut.slice(0, at) : cut;
     input.dispatchEvent(new Event('input')); show(input);
   };
+  /** Fills only the boxes that are still empty, from the text as it stands. */
+  const fill = async () => {
+    const plain = code ? code.value.replace(/<[^>]+>/g, ' ') : editor!.getText({ blockSeparator: '\n' });
+    if (!data.title) { show(title); throw new Error('ใส่หัวข้อก่อน'); }
+    state.textContent = 'AI กำลังอ่านบทความ';
+    try {
+      const f = filled(await askFields(data.title, plain));
+      if (closed) return;
+      const added = Object.entries(f).filter(([k]) => !data[k]?.length);
+      if (!added.length) { toast('ทุกช่องมีข้อมูลอยู่แล้ว ไม่มีอะไรถูกแก้'); return; }
+      for (const [k, v] of added) data[k] = v;
+      drawSide(true); touch(); rules.look();
+      toast(`เติมให้ ${added.length} ช่อง อ่านทวนก่อนเผยแพร่`);
+    } finally { if (!closed && !dirty) state.textContent = ''; }
+  };
+  const fillBox = h('div.ai-fill', { hidden: true }, h('button.plain.small', { type: 'button', onclick: job(fill) }, 'ให้ AI เติมช่องที่ว่าง'), h('small', {}, 'เกริ่น สรุป คำถามที่พบบ่อย และช่องสำหรับ Google ช่องที่เขียนแล้วไม่ถูกแก้'));
+  aiStatus().then((s) => { fillBox.hidden = !s.on; });
   const side = h('aside.side');
   const el = h('div.article-view', {},
     h('div.top', {}, h('a.back', { href: '#/' }, '← บทความทั้งหมด'), state, actions),
@@ -354,8 +383,8 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     h('div.cols', {},
       h('div.main', {}, title, bar, holder),
       side));
-  side.append(...[
-        checkBox, rules.el, more,
+  const drawSide = (open = false) => side.replaceChildren(...[
+        checkBox, aiBox, rules.el, more, fillBox,
           choose('category', 'หมวด', [['', 'เลือกหมวด'], ...categories.map((c) => [c.slug, `${c.label} (${c.menuLabel})`] as [string, string])], noteMove), moveNote,
           text('excerpt', 'เกริ่น', { rows: 4, count: [60, 155], help: 'แสดงใต้หัวข้อ บนการ์ด และใน Google' }),
           h('button.link.pull', { type: 'button', onclick: firstLines }, 'ดึงจากย่อหน้าแรก'),
@@ -365,19 +394,21 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
           h('label.field', {}, h('span', {}, 'วันที่เผยแพร่'), h('input', { type: 'datetime-local', value: (data.publishedAt ?? '').slice(0, 16), oninput: (e: Event) => { const v = (e.target as HTMLInputElement).value; set('publishedAt', v ? `${v}:00` : ''); } }), h('small', {}, wasLive ? 'วันที่ที่แสดงบนบทความ' : 'เว้นว่างไว้ = ตอนกดเผยแพร่')),
           h('label.field', {}, h('span', {}, 'ที่อยู่หน้าเว็บ'), slugInput, h('small', {}, wasLive ? 'ขึ้นเว็บแล้ว เปลี่ยนไม่ได้' : 'ระบบตั้งให้เอง ถ้าอยากตั้งเอง ใช้คำอังกฤษสั้นๆ เช่น coffee-cost-per-cup')),
           wasLive && h('label.check', {}, freshen, h('span', {}, 'เปลี่ยนวันที่ "อัปเดต" เป็นวันนี้', h('small', {}, 'ติ๊กเมื่อแก้เนื้อหาจริง ไม่ใช่แค่คำผิด'))),
-        group('สรุปและมุมมอง', false,
+        group('สรุปและมุมมอง', open,
           text('whyItMatters', 'ทำไมเจ้าของร้านต้องรู้', { rows: 3, help: 'ขึ้นต้นบทความ 1–2 ประโยค' }), lines('keyPoints', 'สรุปสั้นๆ', 'ข้อละบรรทัด'),
           text('torTake', 'มุมของต่อเพนกวิน', { rows: 3, help: 'ใส่เฉพาะความเห็นของต่อเองเท่านั้น' }), text('otherSide', 'มุมที่เห็นต่าง', { rows: 3 }), lines('actions', 'ร้านควรทำอะไรต่อ', 'ข้อละบรรทัด')),
-        group('คำถามที่พบบ่อย', false, pairs('faq', ['q', 'คำถาม'], ['a', 'คำตอบ'], '+ เพิ่มคำถาม')),
+        group('คำถามที่พบบ่อย', open, pairs('faq', ['q', 'คำถาม'], ['a', 'คำตอบ'], '+ เพิ่มคำถาม')),
         group('แหล่งที่มา', false, pairs('sources', ['label', 'ชื่อแหล่งที่มา'], ['url', 'ลิงก์'], '+ เพิ่มแหล่งที่มา')),
         group('คลิป YouTube ท้ายบทความ', false, text('youtubeUrl', 'ลิงก์คลิป', { type: 'url' }), text('youtubeTitle', 'ชื่อคลิป'), h('label.field', {}, h('span', {}, 'วันที่ลงคลิป'), h('input', { type: 'date', value: (data.youtubeDate ?? '').slice(0, 10), oninput: (e: Event) => set('youtubeDate', (e.target as HTMLInputElement).value) }))),
         group('ผู้สนับสนุน', false, check('isSponsored', 'เป็นเนื้อหาสนับสนุน', 'จะมีป้ายกำกับด้านบนบทความ'), text('sponsorName', 'ชื่อผู้สนับสนุน'), text('disclosure', 'แจ้งผลประโยชน์ทับซ้อน', { rows: 3 })),
-        group('Google และการแสดงผล', false, text('metaTitle', 'หัวข้อใน Google', { help: 'เว้นว่างไว้ = ใช้หัวข้อบทความ' }), text('metaDescription', 'คำอธิบายใน Google', { rows: 3, help: 'เว้นว่างไว้ = ใช้เกริ่น' }),
+        group('Google และการแสดงผล', open, text('metaTitle', 'หัวข้อใน Google', { help: 'เว้นว่างไว้ = ใช้หัวข้อบทความ' }), text('metaDescription', 'คำอธิบายใน Google', { rows: 3, help: 'เว้นว่างไว้ = ใช้เกริ่น' }),
           check('featured', 'เรื่องเด่นหน้าแรก', 'ถ้าเปิดหลายบทความ ใช้เรื่องที่ใหม่ที่สุด'),
           choose('format', 'รูปแบบ', [['', 'บทความทั่วไป'], ['interview', 'บทสัมภาษณ์'], ['trend', 'เทรนด์']]), choose('author', 'ผู้เขียน', [['torpenguin', 'ทีม Torpenguin'], ['desk', 'กองบรรณาธิการ']])),
         (data.guide || data.resource) && h('p.note', {}, 'บทความนี้มีตารางเลือกซัพพลายเออร์หรือกล่องแจกไฟล์ ซึ่งแก้จากหน้านี้ไม่ได้ ข้อมูลเดิมยังอยู่ครบเมื่อบันทึก')),
   ].filter(Boolean) as Node[]);
+  drawSide(!!seed && seed.ai.mode === 'draft');
   paint(); checks(); rules.look();
+  if (seed) { textChanged = true; touch(); } // keep it at once: it took time and money to make
   if (dirty && !old_) touch(); // text recovered from this computer: save it like any other change
   requestAnimationFrame(grow);
   noteMove();

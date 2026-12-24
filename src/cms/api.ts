@@ -9,8 +9,10 @@ export interface SitePost { slug: string; key: string; hash: string; url: string
 export interface Row {
   id: string; slug: string; data: Record<string, any>; body: string; status: 'draft' | 'queued' | 'live' | 'failed'; version: number;
   base_hash: string | null; live_hash: string | null; prev_hash: string | null; publish_at: string | null; error: string | null;
-  updated_by_name: string | null; updated_at: string; live_at: string | null;
+  updated_by_name: string | null; updated_at: string; live_at: string | null; ai?: Helped | null;
 }
+/** How the AI helped with an article, and what a person has checked since. */
+export interface Helped { mode: 'plan' | 'draft'; checks: { t: string; done: boolean }[] }
 export interface Member { user_id: string; email: string; name: string; role: 'admin' | 'editor'; active: boolean }
 
 const MESSAGES: Record<string, string> = {
@@ -34,6 +36,19 @@ const MESSAGES: Record<string, string> = {
   too_many: 'ขอหลายครั้งเกินไป รอ 1 ชั่วโมงแล้วลองใหม่',
   promo_incomplete: 'ใส่ประเภท ชื่อ และลิงก์ (ขึ้นต้นด้วย https:// หรือ /) ให้ครบทุกรายการ',
   not_self: 'แก้สิทธิ์ของตัวเองไม่ได้',
+  ai_off: 'AI ยังไม่เปิดใช้งาน เขียนเองได้ตามปกติ',
+  ai_key: 'Claude API key ใช้ไม่ได้ ให้แอดมินเช็กใน Supabase',
+  ai_credit: 'เครดิต Claude API หมด ให้แอดมินเติมเครดิตก่อน',
+  ai_cap: 'เดือนนี้ใช้ AI ครบเพดานแล้ว เขียนเองได้ตามปกติ',
+  ai_often: 'ใช้ AI ถี่เกินไป รอสักพักแล้วลองใหม่',
+  ai_busy: 'AI กำลังมีคนใช้มาก รอ 1 นาทีแล้วลองใหม่',
+  ai_slow: 'AI ใช้เวลานานเกินไป ลองใหม่ หรือแบ่งสคริปต์ให้สั้นลง',
+  ai_long: 'เรื่องยาวเกินจะเขียนจบในครั้งเดียว ลองเน้นให้แคบลง',
+  ai_failed: 'AI ตอบกลับมาไม่ครบ ลองใหม่อีกครั้ง',
+  ai_source_none: 'ใส่หัวข้อหรือโน้ตก่อน',
+  ai_source_short: 'ข้อมูลน้อยเกินไป ถ้ามีแค่หัวข้อ ให้ AI ช่วยคิดก่อน',
+  ai_source_long: 'ต้นฉบับยาวเกิน 80,000 ตัวอักษร แบ่งเป็นหลายบทความ',
+  ai_text_short: 'เขียนเนื้อหาให้ยาวกว่านี้ก่อน แล้วค่อยให้ AI เติมช่อง',
 };
 export class ApiError extends Error { constructor(public code: string) { super(MESSAGES[code] ?? 'ระบบขัดข้อง ลองใหม่อีกครั้ง'); } }
 
@@ -44,8 +59,9 @@ export async function call<T = any>(action: string, body: Record<string, unknown
     headers: { 'content-type': 'application/json', apikey: NEWSLETTER.publishableKey, ...(data.session ? { authorization: `Bearer ${data.session.access_token}` } : {}) },
     body: JSON.stringify({ action, ...body }),
   }).catch(() => { throw new Error('ต่ออินเทอร์เน็ตไม่ได้ งานที่เขียนยังอยู่ในหน้านี้'); });
-  const j = await r.json().catch(() => ({}));
-  if (!r.ok) throw new ApiError(j.error ?? 'server');
+  // A slow answer starts before its result is known, so it can fail with status 200, or be cut off (null).
+  const j = await r.json().catch(() => (r.ok ? null : {}));
+  if (!r.ok || !j || j.error) throw new ApiError(j?.error ?? 'server');
   return j;
 }
 

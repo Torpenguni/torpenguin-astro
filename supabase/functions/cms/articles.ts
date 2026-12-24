@@ -28,8 +28,11 @@ function article(b: Row, publish: boolean) {
   if ((publish || data.category) && !CATEGORIES.includes(data.category)) throw new Stop('no_category');
   if (JSON.stringify(data).length > 200_000 || body.length > 600_000) throw new Stop('too_long');
   if (UNSAFE.test(body)) throw new Stop('unsafe_html');
-  return { slug, data, body };
+  return { slug, data, body, ...('ai' in b ? { ai: helped(b.ai) } : {}) };
 }
+/** How the AI helped, and what a person has checked since. Only sent for articles it helped with. */
+const helped = (v: Row | null) => (v && ['plan', 'draft'].includes(v.mode) && Array.isArray(v.checks)
+  ? { mode: v.mode, checks: v.checks.slice(0, 30).map((x: Row) => ({ t: str(x?.t, 400), done: x?.done === true })).filter((x: Row) => x.t) } : null);
 
 // One row per article. `version` is the one the editor opened; if it moved on, someone else saved first.
 async function save(m: Member, b: Row, extra: Row = {}) {

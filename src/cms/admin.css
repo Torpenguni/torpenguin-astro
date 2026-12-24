@@ -139,3 +139,21 @@ dialog h2 { font-size: 21px; line-height: 1.4; margin-bottom: 10px; } .ask-text 
   .top { flex-wrap: wrap; gap: 6px 12px; } .actions { width: 100%; } .actions button { flex: 1; padding: 0 8px; } .bar { top: 102px; flex-wrap: nowrap; overflow-x: auto; } .bar button { flex: none; } .title { font-size: 24px; }
   input, textarea, select { font-size: 16px; }
 }
+
+/* Starting an article, and the AI writer. */
+.start h1, .ai-page h1 { font-size: 28px; line-height: 1.35; } .start h1 { margin: 14px 0 18px; } .start .back, .ai-page > .back { margin-bottom: 14px; }
+.start .hint, .ai-page .hint { font-size: 14px; color: var(--ink-faint); margin: 16px 0 0; }
+.ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.way { display: flex; flex-direction: column; gap: 6px; padding: 20px; border: 1px solid #c9c9ce; border-radius: 8px; line-height: 1.6; }
+a.way:hover { border-color: var(--ink); } .way b { font: 700 20px/1.4 var(--font-heading); } .way span { color: var(--ink-soft); font-size: 15px; } .way small { margin-top: auto; padding-top: 10px; }
+.way.off { background: #f7f7f8; color: var(--ink-faint); } .way.off span { color: inherit; }
+.ai-page { max-width: 1000px; } .ai-form { max-width: 760px; } .ai-page .list-head { margin-top: 14px; }
+.ai-wait { padding: 12vh 0; display: grid; justify-items: center; gap: 6px; text-align: center; } .ai-wait b { font-size: 19px; line-height: 1.5; }
+.lead { margin: 6px 0 22px; line-height: 1.6; }
+.angle { border-top: 1px solid var(--ink); padding: 18px 0 24px; } .angle h2 { font-size: 21px; line-height: 1.45; margin: 2px 0 8px; } .angle p { line-height: 1.7; } .angle .why { color: var(--ink-soft); }
+.angle ol { margin: 12px 0 16px 22px; line-height: 1.75; }
+.two-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; border-top: 1px solid var(--ink); padding-top: 18px; } .two-notes h2 { font-size: 17px; margin-bottom: 8px; } .two-notes ul { margin-left: 20px; line-height: 1.7; }
+.ai-checks { background: #fdf0d5; border-radius: 6px; padding: 14px 14px 4px; margin-bottom: 14px; } .ai-checks > b { display: block; margin-bottom: 10px; line-height: 1.5; } .ai-checks .check { font-size: 14px; margin-bottom: 10px; }
+.ai-checks .check span { min-width: 0; overflow-wrap: anywhere; } .ai-checks input:checked + span { color: var(--ink-faint); text-decoration: line-through; }
+.ai-fill { margin: 4px 0 18px; }
+@media (max-width: 800px) { .ways, .two-notes { grid-template-columns: 1fr; } }

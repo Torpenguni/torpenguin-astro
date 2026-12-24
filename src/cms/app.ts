@@ -3,6 +3,7 @@ import { categories } from '../data/categories';
 import { call, db, members, myself, Offline, rows, sitePosts, type Member, type Row, type SitePost } from './api';
 import { articleView, isOpen, onTheWay, type Ctx, type View } from './article';
 import { promoView } from './promo';
+import { aiView, startView, type Way } from './start';
 import { peopleView } from './people';
 import { helpView } from './help';
 import { ask, h, job, toast } from './ui';
@@ -122,7 +123,7 @@ function listView() {
   const work = all.filter((i) => i.tab === 'work').length;
   const tabs = [['all', 'ทั้งหมด'], ['work', `กำลังทำ${work ? ` (${work})` : ''}`], ['live', 'อยู่บนเว็บ']].map(([k, l]) => h('button', { type: 'button', 'aria-pressed': String(filter.tab === k), onclick: (e: Event) => { filter.tab = k; filter.show = 40; tabs.forEach((t) => t.setAttribute('aria-pressed', String(t === e.currentTarget))); draw(); } }, l));
   shell('posts', h('div', {},
-    h('div.list-head', {}, h('h1', {}, 'บทความ'), h('a.button.primary', { href: '#/new' }, 'เขียนบทความใหม่')),
+    h('div.list-head', {}, h('h1', {}, 'บทความ'), h('a.button.primary', { href: '#/start' }, 'เขียนบทความใหม่')),
     h('div.filters', {}, h('div.tabs', {}, tabs),
       h('input', { type: 'search', value: filter.q, placeholder: 'ค้นหาหัวข้อ', 'aria-label': 'ค้นหาหัวข้อ', oninput: (e: Event) => { filter.q = (e.target as HTMLInputElement).value; filter.show = 40; draw(); } }),
       h('select', { 'aria-label': 'หมวด', onchange: (e: Event) => { filter.cat = (e.target as HTMLSelectElement).value; filter.show = 40; draw(); } }, h('option', { value: '' }, 'ทุกหมวด'), categories.map((c) => h('option', { value: c.slug, selected: filter.cat === c.slug }, c.label)))),
@@ -191,6 +192,14 @@ async function route() {
       shell('posts', h('p.none', {}, 'กำลังเปิดบทความ'));
       if (slug) await reload();
       const v = await articleView(ctx(), slug ? decodeURIComponent(slug) : null);
+      if (mine !== turn) { v.destroy(); return; }
+      view = v; shell('posts', v.el);
+    } else if (hash === '#/start') {
+      shell('posts', h('p.none', {}, 'กำลังเปิด'));
+      const el = await startView(ctx()); if (mine === turn) shell('posts', el);
+    } else if (/^#\/ai\/(plan|draft)$/.test(hash)) {
+      shell('posts', h('p.none', {}, 'กำลังเปิด')); if (!posts.length) await reload();
+      const v = await aiView(ctx(), hash.slice(5) as Way);
       if (mine !== turn) { v.destroy(); return; }
       view = v; shell('posts', v.el);
     } else if (hash === '#/promo') {
