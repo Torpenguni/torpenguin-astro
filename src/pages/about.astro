@@ -49,7 +49,7 @@ const faqs = [
 
 const brief = ['แบรนด์และสินค้า', 'อยากได้อะไร: ให้คนรู้จัก ให้คนลอง หรือให้เกิดการขาย', 'ร้านแบบไหนที่อยากเข้าถึง', 'งบและช่วงเวลาที่อยากเริ่ม'];
 const body = `${brief.map((b, i) => `${i + 1}. ${b}\n`).join('\n')}\nชื่อผู้ติดต่อ / เบอร์โทร:\n`;
-const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใจร่วมงานกับ Torpenguin')}&body=${encodeURIComponent(body)}`;
+const mailTo = (address: string) => `mailto:${address}?subject=${encodeURIComponent('สนใจร่วมงานกับ Torpenguin')}&body=${encodeURIComponent(body)}`;
 ---
 
 <BaseLayout
@@ -65,7 +65,7 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
     <div class="container hero-in">
       <h1><span>อยากขายของ</span><span>ให้ร้านอาหาร</span> <span>มาคุยกับเรา</span></h1>
       <p>เจ้าของร้านดูคลิปเรา อ่านบทความเรา และมาเดินงานที่เราจัด ใครมีของที่ร้านอาหารต้องใช้ เราพาไปเจอเขาได้</p>
-      <a class="btn" href={mailto}>อีเมลหาเรา</a>
+      <a class="btn" href={mailTo(TOR_EMAIL)}>อีเมลหาเรา</a>
     </div>
   </section>
 
@@ -144,7 +144,7 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
   <section class="cta">
     <div class="container">
       <h2>มีของอยากขายให้ร้านอาหาร</h2>
-      <p><a class="mail" href={mailto}>{PARTNER_EMAIL}</a> <span>หรือคุยกับต่อ <a href={`mailto:${TOR_EMAIL}`}>{TOR_EMAIL}</a></span></p>
+      <p><a class="mail" href={mailTo(PARTNER_EMAIL)}>{PARTNER_EMAIL}</a> <span>หรือคุยกับต่อ <a href={`mailto:${TOR_EMAIL}`}>{TOR_EMAIL}</a></span></p>
     </div>
   </section>
 </BaseLayout>
@@ -240,7 +240,7 @@ const mailto = `mailto:${PARTNER_EMAIL}?subject=${encodeURIComponent('สนใ�
   .cta h2 { font-size: 24px; margin: 0; }
   .cta p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 20px; font-size: 16px; line-height: 1.7; margin: 0; color: var(--ink); }
   .cta a { color: var(--ink); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
-  .cta .mail { font-family: var(--font-heading); font-size: 24px; }
+  .cta .mail { font-family: var(--font-heading); font-size: clamp(19px, 5.6vw, 24px); }
 
   @media (max-width: 900px) {
     .logos { grid-template-columns: repeat(8, 1fr); }
