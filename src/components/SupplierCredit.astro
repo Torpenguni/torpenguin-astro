@@ -1,0 +1,36 @@
+---
+// Quiet credit at the end of a sponsored story: who the information came from. Nothing shows for a company
+// that is not in data/suppliers.ts; the disclosure at the top of the article names every sponsor either way.
+import { suppliers } from '../data/suppliers';
+interface Props { name: string }
+const { name } = Astro.props;
+const s = suppliers[name];
+---
+
+{s && (
+  <aside class="sc" aria-label="ที่มาของข้อมูลในเรื่องนี้">
+    <span class:list={['sc-logo', s.dark && 'sc-logo--dark']}><img src={s.logo} alt={`โลโก้ ${name}`} width={s.width} height={s.height} loading="lazy" /></span>
+    <span class="sc-text">
+      <span class="sc-k">เรื่องนี้คุยกับ</span>
+      <span class="sc-n">{name}</span>
+      <span class="sc-d">{s.does}</span>
+    </span>
+    <a class="sc-a" href={s.url} target="_blank" rel="sponsored noopener noreferrer">{s.link ?? 'เว็บไซต์'} ↗</a>
+  </aside>
+)}
+
+<style>
+  .sc { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 18px; align-items: center; margin: 0 0 28px; padding: 16px 0; border-top: 1px solid var(--hairline); }
+  .sc-logo { width: 104px; height: 60px; display: grid; place-items: center; border-radius: 6px; }
+  .sc-logo--dark { background: var(--ink); padding: 0 8px; }
+  .sc-logo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 56px; }
+  .sc-text { display: grid; line-height: 1.5; }
+  .sc-k, .sc-d { font-size: 14px; color: var(--ink-faint); }
+  .sc-n { font-family: var(--font-heading); font-size: 17px; font-weight: 700; color: var(--ink); }
+  .sc-a { font-size: 14px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+  @media (max-width: 480px) {
+    .sc { grid-template-columns: auto minmax(0, 1fr); gap: 12px 14px; }
+    .sc-logo { width: 88px; }
+    .sc-a { grid-column: 2; justify-self: start; }
+  }
+</style>
