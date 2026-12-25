@@ -41,6 +41,8 @@ export const CONTACT_EMAIL = 'torpenguin.channel@gmail.com';
 export const TOR_EMAIL = 'tor@penguinx.co';
 // English-language sister site for foreign brands. Change here when spoonasia.com goes live.
 export const SPOONASIA_URL = 'https://spoonasia-astro-production.up.railway.app';
+// Not finished yet (Dec 2026): its name shows without a link. Set to true to turn every link back on.
+export const SPOONASIA_LIVE = false;
 // Branding & marketing agency for food suppliers. Stays on this subdomain when torpenguin.com moves to this site.
 export const SUPERSUPP_URL = 'https://supersupp.torpenguin.com/';
 export const PARTNER_EMAIL = CONTACT_EMAIL;
