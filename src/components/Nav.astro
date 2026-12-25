@@ -11,6 +11,8 @@ const isActive = (href: string) =>
 
 ---
 
+{/* Logo row and menu stick together: hidden while reading down, back as soon as the reader scrolls up. */}
+<div class="site-head" data-site-head>
 <header class="masthead">
   <div class="container">
     <div class="masthead-inner">
@@ -49,6 +51,7 @@ const isActive = (href: string) =>
     </div>
   </div>
 </nav>
+</div>
 
 <!-- Mobile drawer -->
 <div class="drawer" data-drawer hidden role="dialog" aria-modal="true" aria-label="เมนู">
@@ -90,9 +93,28 @@ const isActive = (href: string) =>
   // Going back in the browser must not land on a page with the menu still open.
   window.addEventListener('pagehide', () => setOpen(false));
   window.matchMedia('(min-width: 1125px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
+
+  const head = document.querySelector<HTMLElement>('[data-site-head]');
+  if (head) {
+    let last = Math.max(0, scrollY);
+    addEventListener('scroll', () => {
+      const y = Math.max(0, scrollY);
+      // Near the top it is at (or next to) its own place under the banner, so it stays visible.
+      const above = document.querySelector<HTMLElement>('[data-top-banner]')?.offsetHeight ?? 0;
+      if (y <= above + head.offsetHeight) head.classList.remove('is-away');
+      else if (Math.abs(y - last) < 6) return; // ignore tiny jitters
+      else head.classList.toggle('is-away', y > last);
+      last = y;
+    }, { passive: true });
+    head.addEventListener('focusin', () => head.classList.remove('is-away'));
+  }
 </script>
 
 <style>
+  .site-head { position: sticky; top: 0; z-index: 40; transition: transform 0.25s ease; }
+  .site-head.is-away { transform: translateY(-100%); }
+  @media (prefers-reduced-motion: reduce) { .site-head { transition: none; } }
+  @media print { .site-head { position: static; } }
   .masthead {
     background: var(--paper);
     padding: 16px 0;
@@ -167,9 +189,6 @@ const isActive = (href: string) =>
   .primary-nav {
     background: var(--paper);
     border-bottom: 2px solid var(--ink);
-    position: sticky;
-    top: 0;
-    z-index: 40;
   }
   .primary-nav-inner {
     display: flex;

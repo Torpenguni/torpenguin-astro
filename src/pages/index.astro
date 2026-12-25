@@ -7,7 +7,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ShortTitle from '../components/ShortTitle.astro';
 import { categoryBySlug } from '../data/categories';
 import NewsletterForm from '../components/NewsletterForm.astro';
-import SuperSuppBanner from '../components/SuperSuppBanner.astro';
 import ToolGate from '../components/ToolGate.astro';
 import ToolPlatforms from '../components/ToolPlatforms.astro';
 import { tools } from '../data/tools';
@@ -337,9 +336,6 @@ const ecosystem = [
       </div>
     </div>
   </section>
-
-  {/* SUPERSUPP — agency for restaurants, food brands and suppliers */}
-  <section class="container sec ss-sec"><SuperSuppBanner /></section>
 </BaseLayout>
 
 <script>
@@ -440,7 +436,6 @@ const ecosystem = [
 
   /* SECTIONS */
   .sec { margin-top: 32px; }
-  .ss-sec { margin-bottom: 40px; }
   .tools { display: grid; gap: 16px; }
   .sub { padding-top: 32px; }
   .sub-card { display: grid; grid-template-columns: 260px minmax(0, 1fr); border-radius: 14px; overflow: hidden; background: var(--ink); }

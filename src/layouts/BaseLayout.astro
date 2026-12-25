@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import TopBanner from '../components/TopBanner.astro';
 import Nav from '../components/Nav.astro';
 import CookieConsent from '../components/CookieConsent.astro';
 import Footer from '../components/Footer.astro';
@@ -214,6 +215,7 @@ if (faq.length > 0) {
   ))}
 </head>
 <body>
+  <TopBanner />
   <Nav />
   <slot />
   <Footer />
