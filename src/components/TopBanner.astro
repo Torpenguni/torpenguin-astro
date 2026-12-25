@@ -1,0 +1,89 @@
+---
+// Full-width banner above the logo. It scrolls away with the page; the header below it is what sticks.
+// The height is fixed in CSS so nothing jumps while the page loads or when banners change.
+import SuperSuppBanner from './SuperSuppBanner.astro';
+import { topBanners, TOP_BANNER_SECONDS } from '../data/top-banners';
+
+const endOfDay = (d: string) => new Date(`${d}T23:59:59+07:00`).getTime();
+const items = topBanners.filter((b) => !b.showUntil || endOfDay(b.showUntil) > Date.now());
+---
+
+{items.length > 0 && (
+  <aside class="tb" aria-label="แบนเนอร์" data-top-banner data-seconds={TOP_BANNER_SECONDS}>
+    {items.map((b, i) => (
+      <div class={`tb-item ${i === 0 ? 'is-on' : ''}`} data-until={b.showUntil ? endOfDay(b.showUntil) : undefined}>
+        {b.kind === 'supersupp' ? <SuperSuppBanner variant="top" /> : (
+          <a class="tb-link" href={b.url} target={b.url.startsWith('http') ? '_blank' : undefined} rel={b.url.startsWith('http') ? 'noopener' : undefined} style={b.background ? `background:${b.background}` : undefined}>
+            <picture>
+              {b.imageMobile && <source media="(max-width: 760px)" srcset={b.imageMobile} />}
+              <img src={b.image} alt={b.alt} loading={i === 0 ? 'eager' : 'lazy'} />
+            </picture>
+          </a>
+        )}
+      </div>
+    ))}
+    {items.length > 1 && (
+      <div class="tb-dots" hidden>
+        {items.map((_, i) => <button type="button" aria-label={`แบนเนอร์ที่ ${i + 1}`}></button>)}
+      </div>
+    )}
+  </aside>
+)}
+
+<script>
+  // Waits while the visitor points at or tabs into the banner, has scrolled past it, or is on another tab.
+  // Visitors who ask for reduced motion change banners with the dots only.
+  const box = document.querySelector<HTMLElement>('[data-top-banner]');
+  if (box) {
+    const all = [...box.querySelectorAll<HTMLElement>('.tb-item')];
+    const live = all.filter((el) => {
+      const on = !(Number(el.dataset.until || Infinity) < Date.now());
+      if (!on) el.hidden = true;
+      return on;
+    });
+    const dotsBox = box.querySelector<HTMLElement>('.tb-dots');
+    const dots = [...(dotsBox?.querySelectorAll('button') ?? [])];
+    dots.forEach((d, i) => { d.hidden = !live.includes(all[i]); });
+    let at = 0;
+    let waited = 0;
+    const show = (n: number) => {
+      at = n; waited = 0;
+      all.forEach((el, i) => {
+        const on = el === live[at];
+        el.classList.toggle('is-on', on);
+        dots[i]?.classList.toggle('is-on', on);
+        dots[i]?.setAttribute('aria-pressed', String(on));
+      });
+    };
+    if (live.length === 0) box.hidden = true;
+    else show(0);
+    if (live.length > 1 && dotsBox) {
+      dotsBox.hidden = false;
+      live.forEach((el, n) => dots[all.indexOf(el)].addEventListener('click', () => show(n)));
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        setInterval(() => {
+          if (document.hidden || box.matches(':hover') || box.querySelector(':focus-visible') || box.getBoundingClientRect().bottom <= 0) return;
+          if (++waited >= Number(box.dataset.seconds)) show((at + 1) % live.length);
+        }, 1000);
+      }
+    }
+  }
+</script>
+
+<style>
+  .tb { position: relative; height: 200px; overflow: hidden; background: var(--ink); }
+  .tb[hidden] { display: none; }
+  .tb-item { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity 0.5s ease, visibility 0.5s; }
+  .tb-item.is-on { opacity: 1; visibility: visible; }
+  .tb-item[hidden] { display: none; }
+  .tb-link { display: block; height: 100%; border-bottom: none; }
+  .tb-link img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .tb-dots { position: absolute; left: 0; right: 0; bottom: 4px; display: flex; justify-content: center; pointer-events: none; }
+  .tb-dots[hidden], .tb-dots button[hidden] { display: none; }
+  .tb-dots button { width: 24px; height: 24px; padding: 0; border: none; background: none; cursor: pointer; display: grid; place-items: center; pointer-events: auto; }
+  .tb-dots button::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, 0.55); box-shadow: 0 0 2px rgba(0, 0, 0, 0.6); }
+  .tb-dots button.is-on::before { background: #fff; }
+  @media (max-width: 760px) { .tb { height: 132px; } }
+  @media (prefers-reduced-motion: reduce) { .tb-item { transition: none; } }
+  @media print { .tb { display: none; } }
+</style>
