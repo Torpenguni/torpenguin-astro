@@ -82,13 +82,15 @@ export const ai: Record<string, Action> = {
     const d = await write(m, 'draft', text);
     const body = onlyLinks(String(d.body), related.map((x: Row) => x.url));
     const checks = list(d.confirm, 8, 300);
-    // Tor's box carries his name: it stays empty unless the words it rests on are really in the material.
-    const real = !!str(d.tor_view, 10) && isQuoted(String(d.tor_quote), source);
+    // Tor's box carries his name. Without words of his in the material it is only a suggestion, and the article cannot go live until he has confirmed it.
+    const view = str(d.tor_view, 800);
+    const real = !!view && isQuoted(String(d.tor_quote), source);
+    if (view && !real) checks.unshift('มุมของต่อเพนกวิน รอต่อยืนยัน: ข้อความนี้ AI ร่างจากจุดยืนในคู่มือ ไม่มีในต้นฉบับ ติ๊กได้เมื่อต่ออนุมัติแล้วเท่านั้น');
     if (real) checks.unshift(`มุมของต่อเพนกวิน มาจากช่วงนี้ในต้นฉบับ ดูว่าต่อเป็นคนพูดจริง: “${str(d.tor_quote, 180)}”`);
     const odd = newNumbers(`${d.title}\n${body}`, source);
     checks.push(...odd.slice(0, 10).map((n) => `ตัวเลขนี้ไม่มีในต้นฉบับ เช็กว่าคิดถูกหรือเป็นตัวเลขสมมติ: “${n}”`));
     if (odd.length > 10) checks.push(`ยังมีตัวเลขที่ไม่มีในต้นฉบับอีก ${odd.length - 10} จุด`);
-    return { draft: { title: str(d.title, 300), category: d.category, body, torTake: real ? str(d.tor_view, 800) : '', checks } };
+    return { draft: { title: str(d.title, 300), category: d.category, body, torTake: view, checks } };
   },
 
   async ai_fields(req, b) {
