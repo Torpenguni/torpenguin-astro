@@ -13,6 +13,7 @@ import ArticleBrief from './ArticleBrief.astro';
 import ArticleViews from './ArticleViews.astro';
 import ResourceBox from './ResourceBox.astro';
 import ToolGate from './ToolGate.astro';
+import SupplierCredit from './SupplierCredit.astro';
 import { getOffer } from '../data/next-steps';
 import { getCta } from '../data/article-cta';
 import { YOUTUBE_URL, INSTAGRAM_URL, LINE_URL, founder } from '../data/brand';
@@ -115,6 +116,8 @@ const longTitle = isLongTitle(d.title);
         </ol>
       </section>
     )}
+
+    {d.isSponsored && d.sponsorName && <SupplierCredit name={d.sponsorName} />}
 
     {!d.isSponsored && (getOffer(slug) ? <NextStep slug={slug} /> : <ArticleCta category={d.category} />)}
 
