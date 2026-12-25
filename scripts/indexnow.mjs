@@ -7,7 +7,7 @@ import { readFile } from 'node:fs/promises';
 const HOST = 'torpenguin.com';
 const KEY = 'e49dd5b1bab1a342a385f23ed9f9476c';
 // Every address changed in the Dec 23 2026 move from WordPress, so all of them are sent until this date.
-const SEND_ALL_UNTIL = Date.parse('2026-12-25T00:00:00+07:00');
+const SEND_ALL_UNTIL = Date.parse('2026-12-26T00:00:00+07:00');
 const RECENT = 3 * 24 * 60 * 60 * 1000;
 
 if (!process.env.RAILWAY_ENVIRONMENT) process.exit(0);
