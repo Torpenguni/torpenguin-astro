@@ -12,7 +12,8 @@ keyPoints:
   - "วัตถุดิบหลักควรมีเจ้าสำรองอย่างน้อยหนึ่งเจ้า"
 author: torpenguin
 publishedAt: 2026-12-23T09:30:00
-image: "/imported/img-c99d67bc1e92f5c7.jpg"
+image: "/articles/supplier-ingredient-fish-scale.webp"
+imageAlt: "ปลาทั้งตัววางบนตาชั่ง แต่เหลือเนื้อแค่ส่วนหน้า ข้างหนึ่งเป็นกองเหรียญที่จ่ายไป อีกข้างเป็นเนื้อชิ้นเล็กที่ขึ้นจาน"
 guide:
   productCategory: "ซัพพลายเออร์วัตถุดิบ"
   lastReviewed: 2026-12-23

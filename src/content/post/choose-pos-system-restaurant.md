@@ -13,7 +13,8 @@ keyPoints:
   - "ถามให้ชัดว่าเน็ตล่มแล้วขายต่อได้ไหม และเอาข้อมูลออกได้ไหมถ้าวันหนึ่งอยากเปลี่ยนเจ้า"
 author: torpenguin
 publishedAt: 2026-12-23T09:30:00
-image: "/imported/img-c936790b470d3bce.jpg"
+image: "/articles/supplier-pos-hidden-cost.webp"
+imageAlt: "เครื่อง POS บนตาชั่ง มีสายไฟห้อยเหรียญบาทสี่เหรียญ หมายถึงค่าใช้จ่ายที่ตามมาหลังค่ารายเดือน"
 guide:
   productCategory: "ระบบ POS"
   lastReviewed: 2026-12-23
