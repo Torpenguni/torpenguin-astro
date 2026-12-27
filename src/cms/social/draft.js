@@ -1,5 +1,6 @@
 // Reads the AI's answer into a post, and checks it against the story the staff gave.
 import { lines } from './render.js';
+import { style } from './style.js';
 const TX = ['t', 's', 'src', 'q', 'n', 'r', 'rows', 'hd', 'tot', 'b', 'st', 'p0', 'p1', 'p2'];
 const each = (S, fn) => { [...S.pages, ...(S.fb ? [S.fb] : [])].forEach(q => TX.forEach(k => { if (q[k]) q[k] = fn(q[k]); })); S.heads = S.heads.map(fn); S.cap = fn(S.cap); S.fcap = fn(S.fcap); };
 export const has = (S, x) => { let y = false; each(S, v => (y ||= v.includes(x), v)); return y; };
@@ -47,7 +48,9 @@ export function check(S) {
   tx.concat(S.heads).forEach(v => near.forEach(n => { for (const m of th(v).matchAll(new RegExp('(.{0,9})(?<![\\d,])' + n + '(?![\\d,])(.?)', 'g'))) if (!/(กว่า|ราว|ประมาณ|เกือบ)\s*$/.test(m[1]) && m[2] !== '+') lost.add(n); }));
   if (lost.size) out.push('เลข ' + [...lost].join(', ') + ' ในเรื่องมีคำว่า กว่า หรือ ราว นำหน้า แต่ในร่างหายไป');
   const b = flat(S.brief); P.forEach(p => { if (p.k === 'quote' && p.q && !b.includes(flat(p.q))) out.push('คำพูดของ ' + (p.n || 'คนในเรื่อง') + ' ไม่ตรงกับเรื่องที่ให้ไว้คำต่อคำ'); if (p.k === 'clip' && ['p0', 'p1', 'p2'].some(k => p[k] && !b.includes(flat(p[k])))) out.push('คำพูดในคลิป 3 ช่องไม่ตรงกับเรื่องที่ให้ไว้คำต่อคำ'); });
-  if (/ครับ/.test(tx.join(' '))) out.push('มีคำว่า "ครับ" ในข้อความ');
+  // A quote or a clip line is someone's own words.
+  const own = P.flatMap(p => ['t', 's', ...(p.k === 'quote' ? [] : ['q']), 'rows', 'tot', 'b', 'st', 'hd'].map(k => p[k]));
+  out.push(...style([...own, ...S.heads, S.ch.ig ? S.cap : '', S.ch.fb ? S.fcap : '']));
   return [...new Set(out)];
 }
 export const SAMPLE = {
