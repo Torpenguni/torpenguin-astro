@@ -3,6 +3,7 @@ import { db, member, adminOnly, Stop, str, ok, hash, log, EMAIL, type Action, ty
 import { MAIL_KEY, sendLink } from './mail.ts';
 
 const MIN_PASSWORD = 10;
+const ROLES = ['admin', 'lead', 'editor'];
 const FORGOT_PER_EMAIL = 3, FORGOT_ALL = 20; // per hour
 
 async function makeLink(by: Member | null, email: string, name: string, role: string, hours = 24 * 7) {
@@ -16,7 +17,7 @@ export const team: Record<string, Action> = {
   async invite(req, b) {
     const m = await member(req); adminOnly(m);
     const email = str(b.email, 254).toLowerCase(), name = str(b.name, 80);
-    if (!EMAIL.test(email) || !name || !['admin', 'editor'].includes(b.role)) throw new Stop('incomplete');
+    if (!EMAIL.test(email) || !name || !ROLES.includes(b.role)) throw new Stop('incomplete');
     if (ok(await db.from('cms_members').select('user_id').eq('email', email).maybeSingle())) throw new Stop('already_member', 409);
     const token = await makeLink(m, email, name, b.role);
     await log(m.name, 'invite', `${email} (${b.role})`);
@@ -36,7 +37,7 @@ export const team: Record<string, Action> = {
     const m = await member(req); adminOnly(m);
     if (b.user_id === m.user_id) throw new Stop('not_self');
     const patch: Row = {};
-    if (['admin', 'editor'].includes(b.role)) patch.role = b.role;
+    if (ROLES.includes(b.role)) patch.role = b.role;
     if (typeof b.active === 'boolean') patch.active = b.active;
     if (!Object.keys(patch).length) throw new Stop('incomplete');
     const t = ok(await db.from('cms_members').update(patch).eq('user_id', b.user_id).select().maybeSingle()) as Member | null;

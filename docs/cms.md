@@ -51,3 +51,16 @@ Secret `GH_DISPATCH_TOKEN` ใน Supabase → Edge Functions → Secrets เป
 ## เพิ่มช่องใหม่ในบทความ
 
 แก้ `src/lib/post-schema.mjs` (ใช้ร่วมกันทั้งเว็บ หน้าจอ และตัวส่งขึ้นเว็บ) แล้วเพิ่มช่องใน `src/cms/article.ts`
+
+## โพสต์โซเชียล (`/admin/social`)
+
+| ส่วน | อยู่ที่ |
+|---|---|
+| หน้าจอ | `src/pages/admin/social`, `src/cms/social` (`app.js` หน้าจอ, `render.js` วาดภาพ, `draft.js` อ่านคำตอบและตรวจตัวเลข, `backend.js` คุยกับเซิร์ฟเวอร์) |
+| เก็บงาน อนุมัติ และเรียก AI | `supabase/functions/cms/social.ts` และ `social-prompt.ts` |
+| ข้อมูล | ตาราง `social_*` (`supabase/migrations/20261227_social.sql`) รูปอยู่ใน bucket ส่วนตัว `social-media` |
+
+- **ขั้นตอน** กำลังทำ → หัวหน้าทีมตรวจ → ต่อเพนกวินตรวจ (แอดมิน) → พร้อมโพสต์ → โพสต์แล้ว กติกาอยู่ใน `MOVES` หัวหน้าทีมตรวจงานตัวเองไม่ได้
+- **รหัส AI** secret `ANTHROPIC_API_KEY` ใน Supabase → Edge Functions → Secrets เปลี่ยนรุ่นได้ด้วย `SOCIAL_MODEL` (ค่าเริ่มต้น `claude-sonnet-5-6`)
+- **คำสั่งการเขียน** อยู่ในตาราง `social_settings` แก้จากหน้า "คำสั่ง AI" ไม่เก็บในโค้ด เพราะ repo นี้เป็นสาธารณะ แถว `ai` คือชุดที่ใช้ `ai_default` คือชุดเริ่มต้น
+- **จำกัดการใช้** นับต่อคนต่อวันตามเวลาไทยจาก `social_usage` ค่าเริ่มต้น 30 ครั้ง

@@ -1,0 +1,14 @@
+/* The bar at the top of every back office page. */
+.head { border-bottom: 2px solid var(--ink); background: #fff; }
+.head-in { max-width: 1240px; margin: 0 auto; padding: 0 20px; min-height: 56px; display: flex; align-items: center; gap: 20px; }
+.brand { display: flex; align-items: center; gap: 9px; white-space: nowrap; }
+.brand b { font: 800 18px/1 var(--font-brand); letter-spacing: -.02em; }
+.brand span { font-size: 14px; color: var(--ink-faint); }
+.head nav { display: flex; align-self: stretch; gap: 18px; margin-left: 12px; }
+.head nav a { display: flex; align-items: center; font-weight: 600; font-size: 15px; border-bottom: 3px solid transparent; border-top: 3px solid transparent; }
+.head nav a[aria-current] { border-bottom-color: var(--accent); }
+.me { margin-left: auto; font-size: 14px; color: var(--ink-soft); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 640px) {
+  .brand span { display: none; } .head nav { gap: 14px; min-width: 0; overflow-x: auto; scrollbar-width: none; } .head nav a { font-size: 14px; white-space: nowrap; } .head-in > .link { font-size: 13px; flex: none; }
+  .head-in { gap: 12px; padding: 0 16px; } .brand b, .me { display: none; } .head nav { margin-left: 4px; } .head-in > .link { margin-left: auto; }
+}

@@ -71,7 +71,7 @@ function shell(tab: string, body: Node) {
   root.replaceChildren(
     h('header.head', {}, h('div.head-in', {},
       h('a.brand', { href: '#/' }, h('img', { src: '/penguin.png', alt: '', width: 32, height: 32 }), h('b', {}, 'torpenguin'), h('span', {}, 'หลังบ้าน')),
-      h('nav', {}, h('a', { href: '#/', 'aria-current': tab === 'posts' ? 'page' : null }, 'บทความ'), h('a', { href: '#/promo', 'aria-current': tab === 'promo' ? 'page' : null }, 'โปสเตอร์'), me!.role === 'admin' && h('a', { href: '#/people', 'aria-current': tab === 'people' ? 'page' : null }, 'รายชื่อ'), me!.role === 'admin' && h('a', { href: '#/team', 'aria-current': tab === 'team' ? 'page' : null }, 'ทีม'), h('a', { href: '#/help', 'aria-current': tab === 'help' ? 'page' : null }, 'วิธีใช้')),
+      h('nav', {}, h('a', { href: '#/', 'aria-current': tab === 'posts' ? 'page' : null }, 'บทความ'), h('a', { href: '/admin/social' }, 'โพสต์โซเชียล'), h('a', { href: '#/promo', 'aria-current': tab === 'promo' ? 'page' : null }, 'โปสเตอร์'), me!.role === 'admin' && h('a', { href: '#/people', 'aria-current': tab === 'people' ? 'page' : null }, 'รายชื่อ'), me!.role === 'admin' && h('a', { href: '#/team', 'aria-current': tab === 'team' ? 'page' : null }, 'ทีม'), h('a', { href: '#/help', 'aria-current': tab === 'help' ? 'page' : null }, 'วิธีใช้')),
       h('span.me', {}, me!.name), h('button.link', { type: 'button', onclick: job(async () => { if (view && !view.leave() && !(await view.flush?.()) && !(await sure())) return; view?.destroy(); view = null; me = null; await db.auth.signOut({ scope: 'local' }); loginScreen(); }) }, 'ออกจากระบบ'))),
     h('main.page', {}, body));
 }
@@ -152,7 +152,8 @@ const showLink = (token: string, name: string) => {
 };
 async function teamView() {
   const team = await members();
-  const ROLES: [string, string][] = [['editor', 'Editor: เขียน แก้ เผยแพร่บทความ และเปลี่ยนโปสเตอร์หน้าแรก'], ['admin', 'แอดมิน: ทำได้ทุกอย่าง รวมจัดการทีม ดูรายชื่อ และซ่อนบทความ']];
+  const ROLES: [string, string][] = [['editor', 'Editor: ทำบทความและโพสต์'], ['lead', 'หัวหน้าทีม: ตรวจโพสต์คนอื่นได้'], ['admin', 'แอดมิน: อนุมัติขั้นสุดท้าย จัดการทีม']];
+  const NAME: Record<string, string> = { editor: 'Editor', lead: 'หัวหน้าทีม', admin: 'แอดมิน' };
   const again = async () => { await teamView(); };
   shell('team', h('div', {},
     h('div.list-head', {}, h('h1', {}, 'ทีม'), h('button.primary', { type: 'button', onclick: job(async () => {
@@ -163,10 +164,10 @@ async function teamView() {
     }) }, 'เพิ่มคน')),
     h('div.items', {}, team.map((m) => h(`div.item.person${m.active ? '' : '.off'}`, {},
       h('span.item-main', {}, h('b', {}, m.name), h('small', {}, m.email)),
-      h(`span.chip.${m.active ? (m.role === 'admin' ? 'live' : 'grey') : 'bad'}`, {}, m.active ? (m.role === 'admin' ? 'แอดมิน' : 'Editor') : 'ปิดอยู่'),
+      h(`span.chip.${m.active ? (m.role === 'admin' ? 'live' : m.role === 'lead' ? 'draft' : 'grey') : 'bad'}`, {}, m.active ? NAME[m.role] : 'ปิดอยู่'),
       m.user_id === me!.user_id ? h('small.self', {}, 'คุณ') : h('span.row', {},
         m.active && h('button.link', { type: 'button', onclick: job(async () => { showLink((await call('reset', { user_id: m.user_id })).token, m.name); }) }, 'ลิงก์ตั้งรหัสใหม่'),
-        m.active && h('button.link', { type: 'button', onclick: job(async () => { const to = m.role === 'admin' ? 'editor' : 'admin'; if (await ask(`เปลี่ยนสิทธิ์ของ ${m.name}`, { text: ROLES.find(([r]) => r === to)![1], ok: 'เปลี่ยน' })) { await call('member', { user_id: m.user_id, role: to }); await again(); } }) }, m.role === 'admin' ? 'ลดเป็น Editor' : 'ตั้งเป็นแอดมิน'),
+        m.active && h('button.link', { type: 'button', onclick: job(async () => { const v = await ask(`เปลี่ยนสิทธิ์ของ ${m.name}`, { fields: [{ name: 'role', label: 'สิทธิ์', options: ROLES, value: m.role }], ok: 'เปลี่ยน' }); if (v && v.role !== m.role) { await call('member', { user_id: m.user_id, role: v.role }); await again(); } }) }, 'เปลี่ยนสิทธิ์'),
         h(`button.link${m.active ? '.red' : ''}`, { type: 'button', onclick: job(async () => { if (!m.active || await ask(`ปิดบัญชี ${m.name}`, { text: 'จะเข้าหลังบ้านไม่ได้ทันที บทความที่เขียนไว้ยังอยู่ เปิดกลับได้ทีหลัง', ok: 'ปิดบัญชี', danger: true })) { await call('member', { user_id: m.user_id, active: !m.active }); await again(); } }) }, m.active ? 'ปิดบัญชี' : 'เปิดบัญชีอีกครั้ง')))))));
 }
 
@@ -178,6 +179,7 @@ async function route() {
   const token = hash.match(/^#invite=([\w-]+)$/)?.[1];
   if (token) { view?.destroy(); view = null; await inviteScreen(token); return; }
   if (!me) return start();
+  if (hash === '#/social') { location.replace('/admin/social'); return; } // sent here to log in
   if (view && !view.leave() && hash !== current) {
     history.replaceState(null, '', current); // stay until they decide
     if (!(await view.flush?.()) && !(await sure())) return;

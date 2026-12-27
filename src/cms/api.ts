@@ -11,7 +11,7 @@ export interface Row {
   base_hash: string | null; live_hash: string | null; prev_hash: string | null; publish_at: string | null; error: string | null;
   updated_by_name: string | null; updated_at: string; live_at: string | null;
 }
-export interface Member { user_id: string; email: string; name: string; role: 'admin' | 'editor'; active: boolean }
+export interface Member { user_id: string; email: string; name: string; role: 'admin' | 'lead' | 'editor'; active: boolean }
 
 const MESSAGES: Record<string, string> = {
   login: 'หมดเวลาใช้งาน เข้าสู่ระบบอีกครั้ง',
@@ -34,6 +34,19 @@ const MESSAGES: Record<string, string> = {
   too_many: 'ขอหลายครั้งเกินไป รอ 1 ชั่วโมงแล้วลองใหม่',
   promo_incomplete: 'ใส่ประเภท ชื่อ และลิงก์ (ขึ้นต้นด้วย https:// หรือ /) ให้ครบทุกรายการ',
   not_self: 'แก้สิทธิ์ของตัวเองไม่ได้',
+  changed_job: 'มีคนแก้หรือส่งงานนี้ไปแล้ว เปิดใหม่จากงานทั้งหมด',
+  locked_job: 'งานนี้ส่งตรวจแล้ว แก้ได้เฉพาะคนตรวจ',
+  not_yours: 'ขั้นนี้ต้องให้คนอื่นตรวจ',
+  bad_photo: 'มีรูปที่ใช้ไม่ได้ ลบแล้วใส่ใหม่',
+  ai_off: 'AI ยังไม่เปิดใช้ ต้องให้แอดมินใส่รหัส API ก่อน',
+  ai_limit: 'วันนี้ใช้ AI ครบจำนวนแล้ว พรุ่งนี้ใช้ได้ใหม่ หรือขอแอดมินเพิ่มจำนวน',
+  ai_key: 'รหัส API ใช้ไม่ได้ แจ้งแอดมินให้เปลี่ยนรหัส',
+  ai_money: 'วงเงิน AI ของเดือนนี้หมดหรือบัตรมีปัญหา แจ้งแอดมิน',
+  ai_busy: 'AI มีคนใช้เยอะ รอสักครู่แล้วกดใหม่',
+  ai_slow: 'AI ใช้เวลานานเกินไป กดอีกครั้ง',
+  ai_refused: 'AI ไม่รับเรื่องนี้ ลองปรับเนื้อหา',
+  ai_answer: 'AI ตอบไม่ครบ กดอีกครั้ง ถ้ายังไม่ได้ให้ย่อเรื่องลง',
+  ai_bad: 'AI ไม่รับคำขอนี้ ลองเอารูปออกบางรูป ถ้ายังไม่ได้ให้แอดมินเช็กวงเงิน API',
 };
 export class ApiError extends Error { constructor(public code: string) { super(MESSAGES[code] ?? 'ระบบขัดข้อง ลองใหม่อีกครั้ง'); } }
 
