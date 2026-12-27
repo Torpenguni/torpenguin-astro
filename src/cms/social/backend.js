@@ -1,7 +1,7 @@
 // Everything the social screen asks of the server. A preview build swaps this file for an in-memory one.
 import { call, db, myself, ApiError } from '../api';
 
-const row = r => ({ ...r.data, id: r.id, version: r.version, status: r.status, note: r.note, by: r.created_by, who: r.created_by_name, at: +new Date(r.updated_at) });
+const row = r => ({ ...r.data, id: r.id, version: r.version, status: r.status, note: r.note, by: r.created_by, who: r.created_by_name, ok: r.approved_by_name, at: +new Date(r.updated_at) });
 
 /** The person logged in, or null. The login screen itself is at /admin. */
 export async function me() {
@@ -13,7 +13,7 @@ export const login = () => location.replace('/admin#/social');
 export async function logout() { await db.auth.signOut({ scope: 'local' }); location.replace('/admin'); }
 
 export async function jobs() {
-  const { data, error } = await db.from('social_jobs').select('id,data,status,version,note,created_by,created_by_name,updated_at').order('updated_at', { ascending: false }).limit(400);
+  const { data, error } = await db.from('social_jobs').select('id,data,status,version,note,created_by,created_by_name,approved_by_name,updated_at').order('updated_at', { ascending: false }).limit(400);
   if (error) throw new Error('โหลดงานไม่ได้ ลองใหม่อีกครั้ง'); return data.map(row);
 }
 export const save = async (id, version, job) => row((await call('social_save', { id, version, job })).job);

@@ -152,7 +152,7 @@ const showLink = (token: string, name: string) => {
 };
 async function teamView() {
   const team = await members();
-  const ROLES: [string, string][] = [['editor', 'Editor: ทำบทความและโพสต์'], ['lead', 'หัวหน้าทีม: ตรวจโพสต์คนอื่นได้'], ['admin', 'แอดมิน: อนุมัติขั้นสุดท้าย จัดการทีม']];
+  const ROLES: [string, string][] = [['editor', 'Editor: ทำบทความและโพสต์'], ['lead', 'หัวหน้าทีม: อนุมัติโพสต์ของคนอื่น'], ['admin', 'แอดมิน: ดูทุกงาน จัดการทีม']];
   const NAME: Record<string, string> = { editor: 'Editor', lead: 'หัวหน้าทีม', admin: 'แอดมิน' };
   const again = async () => { await teamView(); };
   shell('team', h('div', {},

@@ -1,5 +1,5 @@
 // Social posts (/admin/social): save, move along the approval steps, and the AI that drafts and fact-checks.
-// draft -> lead (team lead) -> tor (admin) -> ready -> done, or back to the writer with a note.
+// draft -> lead (waiting for a team lead) -> ready -> done, or back to the writer with a note. Admins watch, and may do any step.
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
 import { build, verify, SPEC, type Job, type Rules } from './social-prompt.ts';
 
@@ -43,15 +43,17 @@ const put = async (r: Row, version: unknown, patch: Row) => {
   return n;
 };
 const note = async (m: Member, id: string, action: string, text = '') => ok(await db.from('social_log').insert({ job_id: id, who: m.name, action, note: text }));
-/** Once a post is with someone for checking, only that person (or the admin) changes it. */
-const mayEdit = (m: Member, r: Row) => ['draft', 'back'].includes(r.status) || m.role === 'admin' || (r.status === 'lead' && m.role === 'lead' && r.created_by !== m.user_id);
+/** A team lead checks other people's posts, never their own. */
+const checks = (m: Member, r: Row) => m.role === 'admin' || (m.role === 'lead' && r.created_by !== m.user_id);
+/** Once sent, only the one checking changes a post; once approved, only an admin. */
+const mayEdit = (m: Member, r: Row) => ['draft', 'back'].includes(r.status) || m.role === 'admin' || (r.status === 'lead' && checks(m, r));
 
 /** Who may do what at each step. */
-const MOVES: Record<string, { from: string[]; to: string | ((r: Row) => string); may: (m: Member, r: Row) => boolean }> = {
+const MOVES: Record<string, { from: string[]; to: string; may: (m: Member, r: Row) => boolean }> = {
   submit: { from: ['draft', 'back'], to: 'lead', may: () => true },
   recall: { from: ['lead'], to: 'draft', may: (m, r) => r.created_by === m.user_id },
-  pass: { from: ['lead', 'tor'], to: (r) => (r.status === 'lead' ? 'tor' : 'ready'), may: (m, r) => m.role === 'admin' || (r.status === 'lead' && m.role === 'lead' && r.created_by !== m.user_id) },
-  back: { from: ['lead', 'tor', 'ready'], to: 'back', may: (m, r) => m.role === 'admin' || (r.status === 'lead' && m.role === 'lead' && r.created_by !== m.user_id) },
+  approve: { from: ['lead'], to: 'ready', may: checks },
+  back: { from: ['lead', 'ready'], to: 'back', may: checks },
   done: { from: ['ready'], to: 'done', may: () => true },
 };
 
@@ -121,7 +123,7 @@ export const social: Record<string, Action> = {
     if (!step.may(m, r)) throw new Stop('not_yours', 403);
     if (b.move === 'back' && !text) throw new Stop('incomplete');
     if (b.move === 'submit' && (!(r.data.pages.length || r.data.fb) || (r.data.photos.length && !r.data.rights))) throw new Stop('incomplete');
-    const n = await put(r, b.version, { status: typeof step.to === 'string' ? step.to : step.to(r), note: b.move === 'back' ? text : '', updated_by_name: m.name });
+    const n = await put(r, b.version, { status: step.to, note: b.move === 'back' ? text : '', updated_by_name: m.name, ...(b.move === 'done' ? {} : { approved_by_name: b.move === 'approve' ? m.name : null, approved_at: b.move === 'approve' ? new Date().toISOString() : null }) });
     await note(m, r.id, b.move as string, text);
     return { job: n };
   },

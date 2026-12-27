@@ -1,4 +1,4 @@
-// torpenguin.com/admin/social: staff tell a story, AI drafts the posts, a team lead and then Tor approve.
+// torpenguin.com/admin/social: staff tell a story, AI drafts the posts, a team lead approves, Tor watches.
 import { draw, ready, KINDS, SEC, boxes, inB, lines } from './render.js';
 import { SAMPLE, take, check, has, swapText, readFix } from './draft.js';
 import * as api from './backend.js';
@@ -15,7 +15,7 @@ let sayT; const say = (m, ms = 3600) => { $('#say').textContent = m; clearTimeou
 const LS = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 
 // ---------- ข้อมูล
-const blank = () => ({ id: null, step: 1, brief: '', cat: 'news', ch: { ig: true, fb: true }, ig: { k: 'bar', album: false }, fbk: 'fbcover', fba: false, photos: [], heads: [], pages: [], cap: '', fb: null, fcap: '', ask: [], dirty: false, fx: [], fxs: '', when: '', rights: false, status: 'draft', version: 0, tab: 'ig', pi: 0, note: '', by: null, who: '' });
+const blank = () => ({ id: null, step: 1, brief: '', cat: 'news', ch: { ig: true, fb: true }, ig: { k: 'bar', album: false }, fbk: 'fbcover', fba: false, photos: [], heads: [], pages: [], cap: '', fb: null, fcap: '', ask: [], dirty: false, fx: [], fxs: '', when: '', rights: false, status: 'draft', version: 0, tab: 'ig', pi: 0, note: '', by: null, who: '', ok: '' });
 let S = blank(), rules = null, first = null, jobs = null, jobErr = '', busy = null, me = null, on = true, art = {};
 const isAdmin = () => me.role === 'admin', isLead = () => me.role !== 'editor', mine = j => j.by === me.id;
 // ส่งตรวจแล้วแก้ได้เฉพาะคนที่กำลังตรวจ
@@ -108,7 +108,7 @@ async function ai(ask) {
   } catch (e) { if (e?.code !== 'cancelled') e1 = e?.message || 'AI ขัดข้อง ลองกดอีกครั้ง'; }
   clearInterval(tick); busy = null; render(true); if (e1) say(e1, 9000);
 }
-const send = () => { const { step, tab, pi, id, version, status, note, by, who, dirty, at, ...d } = S; return JSON.parse(JSON.stringify(d)); };
+const send = () => { const { step, tab, pi, id, version, status, note, by, who, ok, dirty, at, ...d } = S; return JSON.parse(JSON.stringify(d)); };
 const b64 = bl => new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result.split(',')[1]); f.readAsDataURL(bl); });
 async function facts() { // ตรวจข้อเท็จจริงเองทันทีหลังได้ร่าง
   const J = S; J.fxs = 'run'; J.fx = []; paintAll();
@@ -195,7 +195,7 @@ async function zip(files) { // ไฟล์ zip แบบไม่บีบอ�
 }
 
 // ---------- ส่งงานและตรวจ
-const ST = { draft: 'กำลังทำ', back: 'กำลังทำ', lead: 'หัวหน้าทีมตรวจ', tor: 'ต่อเพนกวินตรวจ', ready: 'พร้อมโพสต์', done: 'โพสต์แล้ว' };
+const ST = { draft: 'กำลังทำ', back: 'กำลังทำ', lead: 'หัวหน้าทีมตรวจ', ready: 'พร้อมโพสต์', done: 'โพสต์แล้ว' };
 async function store() { // เก็บส่วนที่แก้ แล้วคืน true
   if (ups.size) { say('กำลังเก็บรูป รอสักครู่'); await Promise.all(ups); } if (S.photos.some(p => p.id.startsWith('l:'))) return say('มีรูปที่เก็บขึ้นระบบไม่ได้ ลบรูปนั้นแล้วใส่ใหม่'), false;
   if (S.id && !S.dirty) return true;
@@ -218,11 +218,13 @@ function Send() {
 }
 function Review() {
   if (!S.id) return null; if (S.status === 'back' && S.note) return h('.note', { style: 'margin-bottom:16px' }, h('b', null, 'ให้แก้: '), S.note);
-  if (S.status === 'ready') return h('.note.row.between', { style: 'margin-bottom:16px' }, h('b', null, 'อนุมัติแล้ว ดาวน์โหลดรูปและคัดลอกแคปชันไปโพสต์ได้'), btn('โพสต์แล้ว', () => move('done', '', 'ย้ายไปโพสต์แล้ว')));
-  if (!['lead', 'tor'].includes(S.status)) return null;
-  if (!canEdit()) return h('.note.row.between', { style: 'margin-bottom:16px' }, h('span', null, S.status === 'tor' ? 'รอต่อเพนกวินตรวจ' : mine(S) && isLead() ? 'รอหัวหน้าทีมคนอื่นหรือแอดมินตรวจ คนทำตรวจงานตัวเองไม่ได้' : 'รอหัวหน้าทีมตรวจ'), S.status === 'lead' && mine(S) && btn('ดึงกลับมาแก้', () => move('recall', '', 'ดึงงานกลับมาแล้ว')));
-  const n = h('input', { type: 'text', id: 'back', 'aria-label': 'ให้แก้ตรงไหน', placeholder: 'ให้แก้ตรงไหน' }), lead = S.status === 'lead';
-  return h('.note', { style: 'margin-bottom:18px' }, h('b', null, ST[S.status]), h('.row', { style: 'margin-top:8px' }, h('div', { style: 'flex:1 1 240px' }, n), btn('ส่งกลับแก้', () => n.value.trim() ? move('back', n.value.trim(), 'ส่งกลับแก้แล้ว') : (n.focus(), say('พิมพ์ว่าให้แก้ตรงไหนก่อน'))), btn(lead ? 'อนุมัติ ส่งให้ต่อเพนกวิน' : 'อนุมัติ พร้อมโพสต์', () => move('pass', '', lead ? 'อนุมัติแล้ว ส่งให้ต่อเพนกวินตรวจ' : 'อนุมัติแล้ว งานพร้อมโพสต์'), { pri: 1 })));
+  if (!['lead', 'ready', 'done'].includes(S.status)) return null;
+  const ready = S.status === 'ready', check = (isAdmin() || (me.role === 'lead' && !mine(S))) && S.status !== 'done', by = S.ok && h('p', null, 'อนุมัติโดย ' + S.ok);
+  if (S.status === 'done') return h('.note', { style: 'margin-bottom:16px' }, h('b', null, 'โพสต์แล้ว'), by);
+  if (!check && !ready) return h('.note.row.between', { style: 'margin-bottom:16px' }, h('span', null, mine(S) && isLead() ? 'รอหัวหน้าทีมคนอื่นตรวจ คนทำอนุมัติงานตัวเองไม่ได้' : 'รอหัวหน้าทีมตรวจ'), mine(S) && btn('ดึงกลับมาแก้', () => move('recall', '', 'ดึงงานกลับมาแล้ว')));
+  const n = h('input', { type: 'text', id: 'back', 'aria-label': 'ให้แก้ตรงไหน', placeholder: 'ให้แก้ตรงไหน' });
+  return h('.note', { style: 'margin-bottom:18px' }, h('.row.between', null, h('div', null, h('b', null, ready ? 'อนุมัติแล้ว ดาวน์โหลดรูปและคัดลอกแคปชันไปโพสต์ได้' : ST.lead), ready && by), ready && btn('โพสต์แล้ว', () => move('done', '', 'ย้ายไปโพสต์แล้ว'), { pri: 1 })),
+    check && h('.row', { style: 'margin-top:8px' }, h('div', { style: 'flex:1 1 240px' }, n), btn('ส่งกลับแก้', () => n.value.trim() ? move('back', n.value.trim(), 'ส่งกลับแก้แล้ว') : (n.focus(), say('พิมพ์ว่าให้แก้ตรงไหนก่อน'))), !ready && btn('อนุมัติ', () => S.fx.length ? say(`ยังมี ${S.fx.length} จุดที่ไม่ตรงกับต้นทาง กดแก้หรือคงไว้ให้ครบก่อนอนุมัติ`, 7000) : move('approve', '', 'อนุมัติแล้ว งานพร้อมโพสต์'), { pri: 1 })));
 }
 function Del() { const b = h('div', { style: 'margin-top:24px' }), a = () => b.replaceChildren(h('button.link', { type: 'button', onclick: () => b.replaceChildren(h('.row', null, 'ลบงานนี้ถาวร', btn('ลบ', async () => { try { await api.remove(S.id); jobs = jobs?.filter(x => x.id !== S.id); clearTimeout(keep.t); S = blank(); location.hash = '#jobs'; render(true); say('ลบงานแล้ว'); } catch (e) { say(e.message); } }), btn('ไม่ลบ', a))) }, 'ลบงานนี้')); a(); return b; }
 function open(j) { clearTimeout(keep.t); S = { ...blank(), ...JSON.parse(JSON.stringify(j)), step: 3, tab: j.pages.length ? 'ig' : 'fb', pi: 0, fba: j.fba ?? j.fbk === 'fbphotos' }; if (here() === 'new') render(true); else location.hash = '#new'; }
@@ -230,9 +232,9 @@ function Jobs() {
   const top = h('.row.between', null, h('.row', { style: 'gap:18px' }, h('h1', null, 'งานทั้งหมด'), h('.row', null, btn('กระดาน', () => { board = 'b'; render(); }, { on: board === 'b' }), btn('ปฏิทิน', () => { board = 'c'; render(); }, { on: board === 'c' }))), btn('สร้างโพสต์ใหม่', reset, { pri: 1 })); if (jobErr) return [top, h('.empty', null, jobErr)]; if (!jobs) return [top, h('.empty', null, 'กำลังโหลดงาน')];
   if (!jobs.length) return [top, h('.empty', null, h('h2', null, 'ยังไม่มีงาน'), h('p.mute', null, 'งานที่ส่งตรวจหรือเก็บไว้ทำต่อจะมาอยู่ที่นี่'))];
   if (board === 'c') return [top, Cal()];
-  const card = j => h('button.job', { type: 'button', onclick: () => open(j) }, h('canvas', { 'data-job': j.id, width: 200, height: 250 }), h('span', null, h('span.tag', { style: '--c:' + SEC[j.cat] }, j.cat), h('b', null, lines((j.pages[0]?.t || j.fb?.t || j.pages[0]?.q || j.brief).replace(/\*\*/g, '')).slice(0, 3).join(' ').slice(0, 80)), h('small', null, [j.ch.ig && (j.pages.length > 1 ? 'Instagram album ' + j.pages.length + ' หน้า' : 'Instagram'), j.ch.fb && (j.fba ? 'Facebook album' : 'Facebook')].filter(Boolean).join(', ')), j.status === 'back' && h('small.err', null, 'ให้แก้: ' + j.note), j.when && h('small', null, dt(j.when)), h('small', null, 'โดย ' + j.who)));
+  const card = j => h('button.job', { type: 'button', onclick: () => open(j) }, h('canvas', { 'data-job': j.id, width: 200, height: 250 }), h('span', null, h('span.tag', { style: '--c:' + SEC[j.cat] }, j.cat), h('b', null, lines((j.pages[0]?.t || j.fb?.t || j.pages[0]?.q || j.brief).replace(/\*\*/g, '')).slice(0, 3).join(' ').slice(0, 80)), h('small', null, [j.ch.ig && (j.pages.length > 1 ? 'Instagram album ' + j.pages.length + ' หน้า' : 'Instagram'), j.ch.fb && (j.fba ? 'Facebook album' : 'Facebook')].filter(Boolean).join(', ')), j.status === 'back' && h('small.err', null, 'ให้แก้: ' + j.note), j.when && h('small', null, dt(j.when)), h('small', null, 'โดย ' + j.who + (j.ok ? ' อนุมัติโดย ' + j.ok : ''))));
   const col = (t, f) => { const L = jobs.filter(f); return h('.col', null, h('h2', null, t, h('span.mute', null, String(L.length))), L.map(card)); }, done = jobs.filter(j => j.status === 'done');
-  return [top, h('.cols', null, col('กำลังทำ', j => ['draft', 'back'].includes(j.status)), col('หัวหน้าทีมตรวจ', j => j.status === 'lead'), col('ต่อเพนกวินตรวจ', j => j.status === 'tor'), col('พร้อมโพสต์', j => j.status === 'ready')), done.length && h('details', { style: 'margin-top:20px' }, h('summary', { style: 'cursor:pointer;font-weight:600;padding:10px 0' }, 'โพสต์แล้ว ' + done.length), h('.cols', { style: 'margin-top:0' }, done.map(card)))].filter(Boolean);
+  return [top, h('.cols', null, col('กำลังทำ', j => ['draft', 'back'].includes(j.status)), col('หัวหน้าทีมตรวจ', j => j.status === 'lead'), col('พร้อมโพสต์', j => j.status === 'ready'), h('.col', null, h('h2', null, 'โพสต์แล้ว', h('span.mute', null, String(done.length))), done.slice(0, 6).map(card))), done.length > 6 && h('details', { style: 'margin-top:20px' }, h('summary', { style: 'cursor:pointer;font-weight:600;padding:10px 0' }, 'โพสต์แล้วก่อนหน้านี้ ' + (done.length - 6)), h('.cols', { style: 'margin-top:0' }, done.slice(6).map(card)))].filter(Boolean);
 }
 let board = 'b', calAt = new Date();
 const name = j => lines((j.pages[0]?.t || j.fb?.t || j.pages[0]?.q || j.brief).replace(/\*\*/g, '')).join(' ').slice(0, 60);
@@ -263,7 +265,9 @@ async function boot() {
   try { me = await api.me(); } catch (e) { view.replaceChildren(h('.empty', null, h('p', { style: 'margin-bottom:14px' }, e.message), btn('ลองใหม่', () => location.reload(), { pri: 1 }))); return; }
   if (!me) return api.login();
   $('.me').textContent = me.name; $('#out').addEventListener('click', () => api.logout()); document.querySelectorAll('[data-admin]').forEach(e => { e.hidden = !isAdmin(); });
-  const d = LS.get(DRAFT()); if (d?.photos && d.ch) S = { ...blank(), ...d, fba: d.fba ?? d.fbk === 'fbphotos' }; render();
+  const d = LS.get(DRAFT()); if (d?.photos && d.ch) S = { ...blank(), ...d, fba: d.fba ?? d.fbk === 'fbphotos' };
+  if (isAdmin() && !location.hash && !S.brief) history.replaceState(null, '', '#jobs'); // ต่อเพนกวินเข้ามาเพื่อดูงาน
+  render();
   Promise.all([ready().catch(() => 0), img(im_('tor.png')), img(im_('penguin.png'))]).then(([, tor, logo]) => { art = { tor, logo, ok: true }; paintAll(); });
   load(); api.rules().then(r => { rules = r.now; first = r.first; if (here() === 'rules') render(); }, e => say(e.message));
   setInterval(() => { if (!document.hidden && here() === 'jobs') load(); }, 20000); addEventListener('hashchange', () => { if (here() === 'jobs') load(); });

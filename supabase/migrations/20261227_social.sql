@@ -1,17 +1,19 @@
--- Social posts at torpenguin.com/admin/social: staff draft them with AI, a team lead checks, an admin (Tor) gives the last yes.
+-- Social posts at torpenguin.com/admin/social: staff draft them with AI, a team lead approves. Admins (Tor) watch every post and may step in.
 -- Reads go through row-level security. Every write goes through the "cms" edge function.
 
--- A third role between editor and admin: may pass other people's posts on to the admin.
+-- A third role between editor and admin: may approve other people's posts.
 alter table public.cms_members drop constraint cms_members_role_check, add constraint cms_members_role_check check (role in ('admin', 'lead', 'editor'));
 alter table public.cms_invites drop constraint cms_invites_role_check, add constraint cms_invites_role_check check (role in ('admin', 'lead', 'editor'));
 
 create table public.social_jobs (
   id uuid primary key default gen_random_uuid(),
   data jsonb not null,                   -- story, chosen layouts, pages, captions, photo paths
-  status text not null default 'draft' check (status in ('draft', 'back', 'lead', 'tor', 'ready', 'done')),
+  status text not null default 'draft' check (status in ('draft', 'back', 'lead', 'ready', 'done')),
   version integer not null default 1,    -- goes up on every save; stops two people overwriting each other
   note text not null default '',         -- what to fix, when sent back
   post_at timestamptz,                   -- planned time
+  approved_by_name text,
+  approved_at timestamptz,
   created_by uuid references auth.users on delete set null,
   created_by_name text not null,
   updated_by_name text not null,
