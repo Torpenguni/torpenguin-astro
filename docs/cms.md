@@ -29,6 +29,10 @@ Secret `GH_DISPATCH_TOKEN` ใน Supabase → Edge Functions → Secrets เป
 - **ฉบับเก่า** ตาราง `cms_versions` เก็บทุกฉบับที่ขึ้นเว็บจากหลังบ้าน และฉบับที่ถูกแทนครั้งแรก
 - **รายชื่อ** `newsletter_subscribers` และ `site_leads` เห็นเฉพาะแอดมิน
 
+## อัปเดตหลังบ้าน (edge function `cms`)
+
+โค้ดจริงอยู่ใน `supabase/functions/cms` ตัวที่ deploy ใน Supabase มีบรรทัดเดียว คือ import `index.ts` จาก GitHub ตาม commit ที่ระบุไว้ แก้โค้ดแล้วให้ push ก่อน จากนั้นเปลี่ยนรหัส commit ในไฟล์นั้นแล้ว deploy ใหม่ (ปิด verify_jwt เพราะฟังก์ชันเช็กสิทธิ์เอง)
+
 ## อีเมล (ลืมรหัสผ่าน และเชิญคนเข้าทีม)
 
 ส่งผ่าน Resend ต้องมี secret `RESEND_API_KEY` ใน Supabase และผู้ส่ง (`MAIL_FROM` ค่าเริ่มต้น `Torpenguin <info@torpenguin.com>`) ต้องอยู่บนโดเมนที่ยืนยันใน Resend แล้ว เชิญคนใหม่ได้ทางอีเมลเท่านั้น เพราะการเปิดลิงก์ในอีเมลคือการยืนยันว่าอีเมลเป็นของคนนั้นจริง ระหว่างที่ยังไม่มีรหัส Resend จึงเพิ่มคนไม่ได้ ส่วนคนที่อยู่ในทีมแล้ว แอดมินยังคัดลอกลิงก์ตั้งรหัสใหม่ให้ได้
