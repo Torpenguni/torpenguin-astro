@@ -3,14 +3,13 @@
 import { fromHtml } from 'hast-util-from-html';
 import { toHtml } from 'hast-util-to-html';
 import { marked } from 'marked';
-import normalizeHeadings from '../lib/rehype-normalize-headings.mjs';
-import { excerptOf, getAuthor, readingTime, tagSlug } from '../lib/post-text';
-import { fmt, isLongTitle, tagLabel } from '../lib/article-labels';
-import { getOffer } from '../data/next-steps';
-import { page } from './api';
-import { h } from './ui';
-
-export interface Draft { data: Record<string, any>; body: string; slug: string; liveUrl?: string }
+import normalizeHeadings from '../../../lib/rehype-normalize-headings.mjs';
+import { excerptOf, getAuthor, readingTime, tagSlug } from '../../../lib/post-text';
+import { fmt, isLongTitle, tagLabel } from '../../../lib/article-labels';
+import { getOffer } from '../../../data/next-steps';
+import { page } from '../../api';
+import { showPage } from '../../show-page';
+import type { Draft } from '../types';
 
 const videoId = (u: string) => u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/)?.[1];
 const doc = (html: string) => new DOMParser().parseFromString(html, 'text/html');
@@ -126,20 +125,4 @@ async function build({ data: d, body, slug, liveUrl }: Draft): Promise<string> {
   return `<!doctype html>${p.documentElement.outerHTML}`;
 }
 
-/** Shows the page. With `next`, it asks to go on (before publishing) and answers true or false. */
-export async function preview(draft: Draft, next?: string): Promise<boolean> {
-  const html = await build(draft);
-  return new Promise((done) => {
-    // A frame of its own, without scripts and cut off from the back office: nothing in the text can reach the login.
-    const frame = h<HTMLIFrameElement>('iframe', { title: 'ตัวอย่างบทความ', sandbox: 'allow-popups allow-popups-to-escape-sandbox' });
-    frame.srcdoc = html;
-    const stage = h('div.pre-stage.phone', {}, frame);
-    const sizes = [['phone', 'มือถือ'], ['wide', 'คอม']].map(([k, l]) => h('button', { type: 'button', 'aria-pressed': String(k === 'phone'), onclick: (e: Event) => { stage.className = `pre-stage ${k}`; sizes.forEach((s) => s.setAttribute('aria-pressed', String(s === e.currentTarget))); } }, l));
-    let go = false;
-    const d = h<HTMLDialogElement>('dialog.pre-dialog', { onclose: () => { d.remove(); done(go); }, 'aria-label': 'ตัวอย่างบทความ' },
-      h('div.pre-head', {}, h('div.tabs', {}, sizes), h('small', {}, next ? 'ดูให้ครบก่อนไปต่อ' : 'ยังไม่ขึ้นเว็บ'),
-        h('span.row', {}, h('button.plain', { type: 'button', onclick: () => d.close() }, next ? 'กลับไปแก้' : 'ปิด'), next && h('button.primary', { type: 'button', onclick: () => { go = true; d.close(); } }, next))), stage);
-    document.body.append(d);
-    d.showModal();
-  });
-}
+export const preview = async (draft: Draft, next?: string) => showPage(await build(draft), next);

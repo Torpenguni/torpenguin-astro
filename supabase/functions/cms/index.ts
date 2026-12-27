@@ -1,4 +1,5 @@
-// Back office of torpenguin.com (/admin). Every write happens here:
+// Back office of every brand, at torpenguin.com/admin. A request names its brand; what someone may do depends on their
+// role on that brand (core.ts), and what differs between brands is in brands.ts. Every write happens here:
 //   - members: save, publish, unpublish and discard articles
 //   - admins: invite people, make a new-password link, change a role, switch an account off
 //   - anyone holding a one-time link: set a password

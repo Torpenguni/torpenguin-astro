@@ -1,6 +1,7 @@
 // Social posts (/admin/social): save, move along the approval steps, and the AI that drafts and fact-checks.
 // draft -> lead (waiting for a team lead) -> ready -> done, or back to the writer with a note. Admins watch, and may do any step.
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
+import { BRANDS } from './brands.ts';
 import { build, verify, SPEC, type Job, type Rules } from './social-prompt.ts';
 
 const CATS = ['news', 'interview', 'knowledge', 'case study', 'event'];
@@ -30,9 +31,11 @@ export function clean(b: any): Job {
   return job;
 }
 
-const get = async (id: unknown) => {
+/** Social posts need layouts of the brand's own; a brand without them has none. */
+const poster = async (req: Request, b: Row): Promise<Member> => { const m = await member(req, b); if (!BRANDS[m.brand].social) throw new Stop('no_social'); return m; };
+const get = async (m: Member, id: unknown) => {
   if (!/^[0-9a-f-]{36}$/.test(String(id))) throw new Stop('gone', 404);
-  const r = ok(await db.from('social_jobs').select('*').eq('id', id).maybeSingle()) as Row | null;
+  const r = ok(await db.from('social_jobs').select('*').eq('id', id).eq('brand', m.brand).maybeSingle()) as Row | null;
   if (!r) throw new Stop('gone', 404);
   return r;
 };
@@ -57,8 +60,8 @@ const MOVES: Record<string, { from: string[]; to: string; may: (m: Member, r: Ro
   done: { from: ['ready'], to: 'done', may: () => true },
 };
 
-async function rules(): Promise<Rules> {
-  const r = ok(await db.from('social_settings').select('data').eq('key', 'ai').maybeSingle()) as Row | null;
+async function rules(brand: string): Promise<Rules> {
+  const r = ok(await db.from('social_settings').select('data').eq('brand', brand).eq('key', 'ai').maybeSingle()) as Row | null;
   return obj(r?.data);
 }
 
@@ -68,7 +71,7 @@ async function count(m: Member, kind: 'draft' | 'facts', limit: number): Promise
   const { count: n, error } = await db.from('social_usage').select('id', { count: 'exact', head: true }).eq('user_id', m.user_id).eq('kind', kind).gte('at', `${day}T00:00:00+07:00`);
   if (error) throw error;
   if ((n ?? 0) >= limit) throw new Stop('ai_limit', 429);
-  const u = ok(await db.from('social_usage').insert({ user_id: m.user_id, who: m.name, kind, model: MODEL }).select('id').single()) as Row;
+  const u = ok(await db.from('social_usage').insert({ brand: m.brand, user_id: m.user_id, who: m.name, kind, model: MODEL }).select('id').single()) as Row;
   return { id: u.id, left: limit - (n ?? 0) - 1 };
 }
 
@@ -103,21 +106,21 @@ const needKey = () => { if (!Deno.env.get('ANTHROPIC_API_KEY')) throw new Stop('
 
 export const social: Record<string, Action> = {
   async social_save(req, b) {
-    const m = await member(req), data = clean(b.job);
+    const m = await poster(req, b), data = clean(b.job);
     const post_at = data.when ? `${data.when}:00+07:00` : null;
     if (!b.id) {
       if (!data.brief) throw new Stop('incomplete');
-      const r = ok(await db.from('social_jobs').insert({ data, post_at, created_by: m.user_id, created_by_name: m.name, updated_by_name: m.name }).select().single()) as Row;
+      const r = ok(await db.from('social_jobs').insert({ brand: m.brand, data, post_at, created_by: m.user_id, created_by_name: m.name, updated_by_name: m.name }).select().single()) as Row;
       await note(m, r.id, 'new');
       return { job: r };
     }
-    const r = await get(b.id);
+    const r = await get(m, b.id);
     if (!mayEdit(m, r)) throw new Stop('locked_job', 403);
     return { job: await put(r, b.version, { data, post_at, updated_by_name: m.name }) };
   },
 
   async social_move(req, b) {
-    const m = await member(req), r = await get(b.id), step = Object.hasOwn(MOVES, b.move) ? MOVES[b.move as string] : null, text = str(b.note, 1000);
+    const m = await poster(req, b), r = await get(m, b.id), step = Object.hasOwn(MOVES, b.move) ? MOVES[b.move as string] : null, text = str(b.note, 1000);
     if (!step) throw new Stop('unknown_action');
     if (!step.from.includes(r.status)) throw new Stop('changed_job', 409);
     if (!step.may(m, r)) throw new Stop('not_yours', 403);
@@ -129,44 +132,44 @@ export const social: Record<string, Action> = {
   },
 
   async social_delete(req, b) {
-    const m = await member(req), r = await get(b.id);
+    const m = await poster(req, b), r = await get(m, b.id);
     if (m.role !== 'admin' && !(r.created_by === m.user_id && ['draft', 'back'].includes(r.status))) throw new Stop('not_yours', 403);
     ok(await db.from('social_jobs').delete().eq('id', r.id));
-    await log(m.name, 'social delete', `${r.id} ${str(r.data.brief, 80)}`);
+    await log(m.name, 'social delete', `${r.id} ${str(r.data.brief, 80)}`, m.brand);
     return {};
   },
 
   async social_rules(req, b) {
-    const m = await member(req); adminOnly(m);
+    const m = await poster(req, b); adminOnly(m);
     const d = obj(b.rules), limit = Math.round(Number(d.limit));
     const data = { all: str(d.all, 6000), ig: str(d.ig, 4000), fb: str(d.fb, 4000), ex: str(d.ex, 20000), limit: limit >= 1 && limit <= 500 ? limit : DAILY };
-    ok(await db.from('social_settings').upsert({ key: 'ai', data, updated_by_name: m.name, updated_at: new Date().toISOString() }));
-    await log(m.name, 'social rules');
+    ok(await db.from('social_settings').upsert({ brand: m.brand, key: 'ai', data, updated_by_name: m.name, updated_at: new Date().toISOString() }));
+    await log(m.name, 'social rules', '', m.brand);
     return { rules: data };
   },
 
   async social_draft(req, b) {
-    const m = await member(req); needKey();
+    const m = await poster(req, b); needKey();
     const job = clean(b.job), images = list(b.images, 10);
     if (job.brief.length < 20 || (!job.ch.ig && !job.ch.fb)) throw new Stop('incomplete');
     if (images.length !== job.photos.length || images.some((x) => typeof x !== 'string' || x.length > 900_000 || !/^[A-Za-z0-9+/]+=*$/.test(x))) throw new Stop('bad_photo');
-    const R = await rules(), u = await count(m, 'draft', R.limit ?? DAILY);
+    const R = await rules(m.brand), u = await count(m, 'draft', R.limit ?? DAILY);
     return { draft: await claude(u.id, build(job, R, str(b.ask, 2000)), images, 'medium'), left: u.left };
   },
 
   async social_facts(req, b) {
-    const m = await member(req); needKey();
-    const job = clean(b.job), R = await rules(), u = await count(m, 'facts', (R.limit ?? DAILY) * 3);
+    const m = await poster(req, b); needKey();
+    const job = clean(b.job), R = await rules(m.brand), u = await count(m, 'facts', (R.limit ?? DAILY) * 3);
     return { fixes: await claude(u.id, verify(job), [], 'low') };
   },
 
   /** This month's use, by person. Everyone may know whether the AI is switched on. */
-  async social_usage(req) {
-    const m = await member(req), on = !!Deno.env.get('ANTHROPIC_API_KEY');
+  async social_usage(req, b) {
+    const m = await poster(req, b), on = !!Deno.env.get('ANTHROPIC_API_KEY');
     if (m.role !== 'admin') return { on };
     const month = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7), by = new Map<string, { who: string; drafts: number; usd: number }>();
     for (let from = 0; ; from += 1000) {
-      const rows = ok(await db.from('social_usage').select('who,kind,model,input_tokens,output_tokens').gte('at', `${month}-01T00:00:00+07:00`).order('id').range(from, from + 999)) as Row[];
+      const rows = ok(await db.from('social_usage').select('who,kind,model,input_tokens,output_tokens').eq('brand', m.brand).gte('at', `${month}-01T00:00:00+07:00`).order('id').range(from, from + 999)) as Row[];
       for (const r of rows) {
         const v = by.get(r.who) ?? { who: r.who, drafts: 0, usd: 0 }, [i, o] = PRICE[r.model] ?? [4, 20];
         if (r.kind === 'draft') v.drafts++;

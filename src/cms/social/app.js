@@ -263,8 +263,8 @@ const img = s => new Promise(r => { const i = new Image(); i.onload = () => r(i)
 async function load() { try { jobs = await api.jobs(); jobErr = ''; } catch (e) { if (!jobs) jobErr = e.message; } if (here() === 'jobs') render(); }
 async function boot() {
   try { me = await api.me(); } catch (e) { view.replaceChildren(h('.empty', null, h('p', { style: 'margin-bottom:14px' }, e.message), btn('ลองใหม่', () => location.reload(), { pri: 1 }))); return; }
-  if (!me) return api.login();
-  $('.me').textContent = me.name; $('#out').addEventListener('click', () => api.logout()); document.querySelectorAll('[data-admin]').forEach(e => { e.hidden = !isAdmin(); });
+  if (me === undefined) return; if (!me) return api.login();
+  $('.head').replaceWith(me.head);
   const d = LS.get(DRAFT()); if (d?.photos && d.ch) S = { ...blank(), ...d, fba: d.fba ?? d.fbk === 'fbphotos' };
   if (isAdmin() && !location.hash && !S.brief) history.replaceState(null, '', '#jobs'); // ต่อเพนกวินเข้ามาเพื่อดูงาน
   render();

@@ -4,11 +4,16 @@ import StarterKit from '@tiptap/starter-kit';
 import Placeholder from '@tiptap/extension-placeholder';
 import { Table, TableRow, TableCell, TableHeader } from '@tiptap/extension-table';
 import { marked } from 'marked';
+import type { Brand } from './brands';
 
 const parse = (html: string) => new DOMParser().parseFromString(`<body>${html}</body>`, 'text/html').body;
 
+/** Pictures are stored as /images/…, which only works on the brand's own site. While editing elsewhere they get its address in front. */
+const near = (root: HTMLElement, brand?: Brand) => { if (brand?.origin) root.querySelectorAll('img[src^="/"]').forEach((i) => i.setAttribute('src', brand.pic(i.getAttribute('src')!))); };
+const far = (root: HTMLElement, brand: Brand) => { if (brand.origin) root.querySelectorAll(`img[src^="${brand.origin}/"]`).forEach((i) => i.setAttribute('src', i.getAttribute('src')!.slice(brand.origin.length))); };
+
 /** Stored text → HTML for the editor. Heading levels follow src/lib/rehype-normalize-headings.mjs: the levels used become h2, h3, h4. */
-export function toHtml(body: string): string {
+export function toHtml(body: string, brand?: Brand): string {
   const root = parse(marked.parse(body, { async: false, gfm: true }) as string);
   const w = document.createTreeWalker(root, NodeFilter.SHOW_COMMENT);
   const comments: ChildNode[] = [];
@@ -23,6 +28,7 @@ export function toHtml(body: string): string {
     const n = document.createElement(`h${Math.min(4, levels.indexOf(h.tagName) + 2)}`);
     n.append(...h.childNodes); h.replaceWith(n);
   }
+  near(root, brand);
   return root.innerHTML;
 }
 
@@ -84,7 +90,7 @@ const Embed = Node.create({
 
 const keepClass = { addAttributes(this: any) { return { ...this.parent?.(), class: { default: null } }; } };
 
-export function createEditor(element: HTMLElement, html: string, on: { change: () => void; select: () => void; files: (f: File[]) => void; stripped: () => void }) {
+export function createEditor(element: HTMLElement, html: string, brand: Brand, on: { change: () => void; select: () => void; files: (f: File[]) => void; stripped: () => void }) {
   return new Editor({
     element,
     content: html,
@@ -99,9 +105,10 @@ export function createEditor(element: HTMLElement, html: string, on: { change: (
       // Pictures pasted from Google Docs or other sites stop working later, so they must be uploaded here.
       transformPastedHTML: (h) => {
         const root = parse(h);
-        const out = [...root.querySelectorAll('img')].filter((i) => !/^\/(?!\/)/.test(i.getAttribute('src') ?? '') && !(i.getAttribute('src') ?? '').includes('/cms-media/'));
+        const out = [...root.querySelectorAll('img')].filter((i) => { const s = i.getAttribute('src') ?? ''; return !/^\/(?!\/)/.test(s) && !s.includes(`/public/${brand.media}/`) && !(brand.origin && s.startsWith(`${brand.origin}/`)); });
         out.forEach((i) => i.remove());
         if (out.length) on.stripped();
+        near(root, brand);
         return root.innerHTML;
       },
       handlePaste: (_v, e) => { const f = [...(e.clipboardData?.files ?? [])].filter((x) => x.type.startsWith('image/')); if (!f.length || e.clipboardData?.getData('text/html').includes('<p')) return false; on.files(f); return true; },
@@ -114,8 +121,9 @@ export function createEditor(element: HTMLElement, html: string, on: { change: (
 }
 
 /** Editor → clean HTML: one block per paragraph, blank line between, so Markdown leaves it alone. */
-export function getHtml(editor: Editor): string {
+export function getHtml(editor: Editor, brand: Brand): string {
   const root = parse(editor.getHTML());
+  far(root, brand);
   root.querySelectorAll('colgroup').forEach((e) => e.remove());
   root.querySelectorAll('table').forEach((t) => {
     t.removeAttribute('style');
@@ -125,7 +133,7 @@ export function getHtml(editor: Editor): string {
   root.querySelectorAll('td,th,li').forEach((c) => { const ps = [...c.children].filter((x) => x.tagName === 'P'); if (ps.length === 1) ps[0].replaceWith(...ps[0].childNodes); });
   root.querySelectorAll('a[href]').forEach((a) => {
     a.removeAttribute('class');
-    const out = /^https?:\/\//.test(a.getAttribute('href')!) && !/^https?:\/\/(www\.)?torpenguin\.com/.test(a.getAttribute('href')!);
+    const out = /^https?:\/\//.test(a.getAttribute('href')!) && !brand.own.test(a.getAttribute('href')!);
     if (out) { a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener'); } else { a.removeAttribute('target'); a.removeAttribute('rel'); }
   });
   return [...root.children].filter((e) => e.textContent?.trim() || e.matches('figure,iframe,hr') || e.querySelector('img,iframe')).map((e) => e.outerHTML.replace(/\n+/g, ' ')).join('\n\n');

@@ -3,12 +3,20 @@
 .head-in { max-width: 1240px; margin: 0 auto; padding: 0 20px; min-height: 56px; display: flex; align-items: center; gap: 20px; }
 .brand { display: flex; align-items: center; gap: 9px; white-space: nowrap; }
 .brand b { font: 800 18px/1 var(--font-brand); letter-spacing: -.02em; }
-.brand span { font-size: 14px; color: var(--ink-faint); }
+.brand > span:last-child { font-size: 14px; color: var(--ink-faint); }
+/* Brand marks. The bar's own line takes the brand's colour, so it is clear at a glance where you are. */
+.lg { display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; color: #121110; } .lg b { font: 800 18px/1 var(--font-brand, 'Plus Jakarta Sans', sans-serif); letter-spacing: -.02em; } .lg img { width: 32px; height: 32px; }
+.lg.sa { gap: 0; align-items: baseline; font: 400 20px/1 var(--font-brand, 'Plus Jakarta Sans', sans-serif); letter-spacing: -.035em; } .lg.sa b { font-size: 1em; letter-spacing: inherit; } .lg.sa i { width: 6px; height: 6px; background: #c4161c; margin-left: 3px; }
+.switch { position: relative; flex: none; } .switch summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; margin-left: -12px; border-radius: 6px; } .switch summary::-webkit-details-marker { display: none; }
+.switch summary::after { content: ''; width: 7px; height: 7px; border: solid var(--ink-soft); border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); } .switch summary:hover, .switch[open] summary { background: #f1f1f2; }
+.switch-list { position: absolute; z-index: 20; top: calc(100% + 4px); left: -12px; min-width: 230px; background: #fff; border-radius: 8px; box-shadow: 0 10px 34px rgba(0, 0, 0, .18), 0 0 0 1px rgba(0, 0, 0, .07); padding: 6px; }
+.switch-list a { display: flex; align-items: center; min-height: 50px; padding: 0 12px; border-radius: 5px; color: #121110; text-decoration: none; border: 0; } .switch-list a:hover { background: #f4f4f5; } .switch-list a[aria-current]::after { content: ''; width: 6px; height: 12px; border: solid #121110; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); margin-left: auto; }
+.switch-list .every { border-top: 1px solid #e4e4e7; border-radius: 0 0 5px 5px; margin-top: 6px; font-weight: 600; font-size: 15px; }
 .head nav { display: flex; align-self: stretch; gap: 18px; margin-left: 12px; }
 .head nav a { display: flex; align-items: center; font-weight: 600; font-size: 15px; border-bottom: 3px solid transparent; border-top: 3px solid transparent; }
 .head nav a[aria-current] { border-bottom-color: var(--accent); }
 .me { margin-left: auto; font-size: 14px; color: var(--ink-soft); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-@media (max-width: 640px) {
-  .brand span { display: none; } .head nav { gap: 14px; min-width: 0; overflow-x: auto; scrollbar-width: none; } .head nav a { font-size: 14px; white-space: nowrap; } .head-in > .link { font-size: 13px; flex: none; }
-  .head-in { gap: 12px; padding: 0 16px; } .brand b, .me { display: none; } .head nav { margin-left: 4px; } .head-in > .link { margin-left: auto; }
+@media (max-width: 720px) {
+  .head-in { flex-wrap: wrap; gap: 0 12px; padding: 0 16px; } .me { display: none; } .head-in > .out { margin-left: auto; font-size: 13px; flex: none; } .head-in > .brand { min-height: 48px; }
+  .head nav { order: 1; flex: 1 0 100%; margin: 0; gap: 18px; min-height: 42px; overflow-x: auto; scrollbar-width: none; } .head nav:empty { display: none; } .head nav a { font-size: 14.5px; white-space: nowrap; flex: none; }
 }

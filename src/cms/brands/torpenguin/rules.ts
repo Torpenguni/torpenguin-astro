@@ -1,7 +1,7 @@
 // The "กฎการเขียน" box: shows where an article breaks the house style (src/lib/writing-rules.ts) and removes the endings.
 import type { Editor } from '@tiptap/core';
-import { cut, slips, withoutEndings, type Slip } from '../lib/writing-rules';
-import { h, toast } from './ui';
+import { cut, slips, withoutEndings, type Slip } from '../../../lib/writing-rules';
+import { h, toast } from '../../ui';
 
 interface Found extends Slip { near: string; go: () => void }
 type Field = HTMLInputElement | HTMLTextAreaElement;

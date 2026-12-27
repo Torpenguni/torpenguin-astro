@@ -1,18 +1,13 @@
-// The writing screen: one article, its text and its details.
+// The writing screen: one article, its text and its details. The same for every brand; the details each brand asks for are in src/cms/brands.
 import type { Editor } from '@tiptap/core';
-import { postSchema } from '../lib/post-schema.mjs';
-import { categories } from '../data/categories';
-import { call, row, siteContent, upload, bangkokNow, version, versions, ApiError, type Member, type Row, type SitePost } from './api';
+import { call, row, siteContent, upload, bangkokNow, version, versions, ApiError, type Role, type Row, type SitePost } from './api';
 import { createEditor, getHtml, losesContent, toHtml } from './body';
 import { ask, h, job, toast } from './ui';
-import type { Draft } from './preview';
-import { rulesBox } from './rules';
+import type { Brand, Form, Need } from './brands/types';
 
-export interface Ctx { me: Member; posts: SitePost[]; rows: Row[]; reload: () => Promise<void>; go: (hash: string) => void; at: (hash: string) => void }
+export interface Ctx { brand: Brand; me: { user_id: string; name: string; role: Role }; posts: SitePost[]; rows: Row[]; reload: () => Promise<void>; /** Opens a screen of this brand, such as /post/some-article. */ go: (path: string) => void; at: (hash: string) => void; to: (path: string) => string }
 /** A screen that can hold unsaved work. `flush` saves it when that needs no decision from the writer; false = ask them. */
 export interface View { el: HTMLElement; leave: () => boolean; flush?: () => Promise<boolean>; destroy: () => void }
-
-const LABEL: Record<string, string> = { title: 'หัวข้อ', category: 'หมวด', excerpt: 'เกริ่น', publishedAt: 'วันที่', youtubeUrl: 'ลิงก์ YouTube', youtubeDate: 'วันที่ลงคลิป', sources: 'แหล่งที่มา', faq: 'คำถามที่พบบ่อย', image: 'รูปปก' };
 
 /** Is this article still on its way to the site? (sent, but the site we are looking at was built before it) */
 export const onTheWay = (r: Row, s?: SitePost) => r.status === 'live' && (s ? s.hash !== r.live_hash && s.hash === r.prev_hash : !r.prev_hash && Date.now() - +new Date(r.live_at ?? 0) < 3600e3);
@@ -20,17 +15,18 @@ export const onTheWay = (r: Row, s?: SitePost) => r.status === 'live' && (s ? s.
 export const isOpen = (r: Row | undefined, s?: SitePost): r is Row => !!r && (r.status !== 'live' || onTheWay(r, s));
 /** What to tell someone who just published. `instant` is false when the publishing job could not be started. */
 export const sentText = (instant: boolean, done: string) => (instant ? done : 'เข้าคิวแล้ว แต่ระบบเริ่มส่งเองไม่ได้ อาจช้าเป็นชั่วโมง แจ้งแอดมินให้เช็กรหัส GitHub');
-// Loaded when first used: it brings the site's own text clean-up with it.
-const preview = async (d: Draft, next?: string) => (await import('./preview').catch(() => { throw new Error('เปิดตัวอย่างไม่ได้ บันทึกงานก่อน แล้วรีเฟรชหน้านี้'); })).preview(d, next);
 const thaiTime = (at: string) => new Date(at).toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Bangkok' });
 let restoring: { slug: string; data: Record<string, any>; body: string; from: string } | null = null;
 
-export async function articleView(ctx: Ctx, slug: string | null): Promise<View> {
+/** `wish`: an idea from the content plan to start from (brands that have a plan). */
+export async function articleView(ctx: Ctx, slug: string | null, wish?: string): Promise<View> {
+  const { brand } = ctx, A = await brand.article(), K = A.keys;
   const site = slug ? ctx.posts.find((p) => p.slug === slug) : undefined;
   let saved = slug ? ctx.rows.find((r) => r.slug === slug) : undefined;
   if (slug && !site && !saved) throw new Error('ไม่พบบทความนี้');
 
-  let data: Record<string, any> = { author: 'torpenguin' };
+  const fresh = A.blank(slug ? undefined : wish);
+  let data: Record<string, any> = fresh.data;
   let body = '';
   let baseHash: string | undefined; // sent only when starting from the site's version
   if (isOpen(saved, site)) { saved = await row(saved.id); data = saved.data; body = saved.body; }
@@ -40,11 +36,11 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   if (old_) { data = { ...old_.data }; if (site?.draft) data.draft = true; else delete data.draft; body = old_.body; }
   const wasLive = !!site || !!saved?.live_hash;
   const moved = !!(saved && site && saved.status !== 'live' && saved.base_hash !== site.hash && saved.prev_hash !== site.hash);
-  let slugValue = slug ?? '';
+  let slugValue = slug ?? fresh.slug ?? '';
 
   // ---- unsaved work ----
   let dirty = false;
-  const backupKey = `tp-admin-backup:${slug ?? 'new'}`;
+  const backupKey = `${brand.backup}:${slug ?? (fresh.slug ? `new-${wish}` : 'new')}`;
   const store = { get: () => { try { return JSON.parse(localStorage.getItem(backupKey) ?? 'null'); } catch { return null; } }, set: (v: unknown) => { try { localStorage.setItem(backupKey, JSON.stringify(v)); } catch { /* full or blocked: the page itself still has the text */ } }, clear: () => { try { localStorage.removeItem(backupKey); } catch { /* nothing to clear */ } } };
   let backupTimer = 0, autoTimer = 0;
   let edits = 0;      // goes up with every change, so a save knows whether more was typed while it was being sent
@@ -55,7 +51,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   const inTurn = <T,>(fn: () => Promise<T>): Promise<T> => { const p = chain.catch(() => {}).then(fn); chain = p; return p; };
   const state = h('span.state', { 'aria-live': 'polite' });
   const touch = () => {
-    dirty = true; edits++; state.textContent = 'ยังไม่ได้บันทึก'; checks(); rules.soon();
+    dirty = true; edits++; state.textContent = 'ยังไม่ได้บันทึก'; checks(); kind.changed();
     clearTimeout(autoTimer); if (canAuto()) autoTimer = window.setTimeout(auto, 2500);
     clearTimeout(backupTimer);
     backupTimer = window.setTimeout(() => store.set({ at: Date.now(), version: saved?.version ?? 0, base: baseHash ?? null, data, body: currentBody(), slug: slugValue }), 1200);
@@ -71,7 +67,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   let editor: Editor | null = null;
   let code: HTMLTextAreaElement | null = null;
   let textChanged = dirty && !!old && !old_;
-  const currentBody = () => (code ? code.value : textChanged && editor ? getHtml(editor) : body);
+  const currentBody = () => (code ? code.value : textChanged && editor ? getHtml(editor, brand) : body);
   const holder = h('div.write-body');
   const bar = h('div.bar', { role: 'toolbar', 'aria-label': 'จัดรูปแบบ' });
   const picker = h<HTMLInputElement>('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true });
@@ -91,7 +87,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     ['ลิงก์', 'ใส่หรือแก้ลิงก์', async () => {
       const now = editor!.getAttributes('link').href ?? '';
       if (editor!.state.selection.empty && !now) { toast('เลือกข้อความที่จะใส่ลิงก์ก่อน'); return; }
-      const v = await ask('ลิงก์', { text: 'ลบช่องให้ว่างเพื่อเอาลิงก์ออก', fields: [{ name: 'href', label: 'ที่อยู่ลิงก์', value: now, placeholder: 'https:// หรือ /cost-profit/…', required: false }], ok: 'ใส่ลิงก์' });
+      const v = await ask('ลิงก์', { text: 'ลบช่องให้ว่างเพื่อเอาลิงก์ออก', fields: [{ name: 'href', label: 'ที่อยู่ลิงก์', value: now, placeholder: `https:// หรือ ${A.linkExample}`, required: false }], ok: 'ใส่ลิงก์' });
       if (!v) return;
       const href = v.href.trim();
       const c = editor!.chain().focus().extendMarkRange('link');
@@ -117,12 +113,12 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   const tableRow = h('span.table-tools', { hidden: true }, tableTools.map(([l, run]) => h('button', { type: 'button', onmousedown: (e: Event) => e.preventDefault(), onclick: run }, l)));
   const refresh = () => { if (!editor) return; buttons.forEach((b) => b.on && b.el.setAttribute('aria-pressed', String(b.on()))); tableRow.hidden = !editor.isActive('table'); };
 
-  const html = toHtml(body);
-  editor = createEditor(holder, html, {
+  const html = toHtml(body, brand);
+  editor = createEditor(holder, html, brand, {
     change: () => { textChanged = true; touch(); }, select: refresh, files: addFiles,
     stripped: () => toast('รูปที่วางมาจากที่อื่นไม่ติดมาด้วย กดปุ่ม "รูป" เพื่ออัปโหลด', true),
   });
-  if (losesContent(html, getHtml(editor))) {
+  if (losesContent(toHtml(body), getHtml(editor, brand))) {
     // Some old articles use markup the visual editor would drop. Show the stored text instead.
     editor.destroy(); editor = null; holder.replaceChildren();
     code = h<HTMLTextAreaElement>('textarea.code', { value: body, spellcheck: false, 'aria-label': 'เนื้อหาบทความแบบโค้ด', oninput: () => { textChanged = true; touch(); } });
@@ -130,19 +126,13 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   } else { bar.append(...buttons.map((b) => b.el), tableRow, picker); refresh(); }
 
   // ---- details ----
-  /** The parts an article needs. The first four are required; the picture is only advised. */
-  const needs: { label: string; done: () => boolean; at: () => HTMLElement | null; advised?: string }[] = [
+  /** The parts an article needs. The first two are the same everywhere. */
+  const needs: Need[] = [
     { label: 'หัวข้อ', done: () => !!data.title, at: () => title },
     { label: 'เนื้อหา', done: () => (code ? !!code.value.trim() : !!editor && !editor.isEmpty), at: () => code ?? holder.querySelector<HTMLElement>('.prose') },
-    { label: 'หมวด', done: () => !!data.category, at: () => side.querySelector('[data-key=category]') },
-    { label: 'เกริ่น', done: () => !!data.excerpt, at: () => side.querySelector('[data-key=excerpt]') },
-    { label: 'รูปปก', done: () => !!data.image, at: () => cover.querySelector('button'), advised: 'ควรมี' },
-    // Hundreds of older articles break the style: there it is advice, so a typo can still be fixed quickly.
-    { label: 'กฎการเขียน', done: () => !rules.count(), at: () => rules.first(), advised: wasLive ? 'ควรแก้' : undefined },
   ];
   const show = (el: HTMLElement | null) => { el?.scrollIntoView({ block: 'center' }); el?.focus({ preventScroll: true }); };
   const checkBox = h('div.checks');
-  const rules = rulesBox({ editor: () => editor, code: () => code, fields: () => [title, ...side.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[data-prose]')] }, () => checks());
   let checkKey = '';
   const checks = () => {
     const done = needs.map((n) => n.done());
@@ -155,12 +145,11 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
       h('ul', {}, needs.map((n, i) => h(`li${done[i] ? '.done' : ''}`, {}, done[i] ? n.label : h('button.link', { type: 'button', onclick: () => show(n.at()) }, n.label, n.advised && ` (${n.advised})`)))));
   };
   const set = (key: string, v: any) => { if (v === '' || v === undefined || v === false || (Array.isArray(v) && !v.length)) delete data[key]; else data[key] = v; touch(); };
-  const NOT_PROSE = ['youtubeUrl', 'youtubeTitle', 'sponsorName', 'disclosure'];
-  const text = (key: string, label: string, o: { rows?: number; help?: string; count?: [number, number]; type?: string; placeholder?: string } = {}) => {
+  const text = (key: string, label: string, o: { rows?: number; help?: string; count?: [number, number] | (() => [number, number]); type?: string; placeholder?: string } = {}) => {
     const counter = o.count && h('small.count');
-    const paint = (v: string) => { if (!counter) return; const n = [...v].length; counter.textContent = `${n} ตัวอักษร (ควรอยู่ที่ ${o.count![0]}–${o.count![1]})`; counter.classList.toggle('off', n > 0 && (n < o.count![0] || n > o.count![1])); };
+    const paint = (v: string) => { if (!counter) return; const n = [...v].length, [a, b] = typeof o.count === 'function' ? o.count() : o.count!; counter.textContent = `${n} ตัวอักษร (ควรอยู่ที่ ${a}–${b})`; counter.classList.toggle('off', n > 0 && (n < a || n > b)); };
     const oninput = (e: Event) => { const v = (e.target as HTMLInputElement).value; paint(v); set(key, v.trim() ? v : ''); };
-    const input = o.rows ? h<HTMLTextAreaElement>('textarea', { 'data-key': key, 'data-prose': !NOT_PROSE.includes(key), rows: o.rows, value: data[key] ?? '', placeholder: o.placeholder, oninput }) : h<HTMLInputElement>('input', { 'data-prose': !NOT_PROSE.includes(key), type: o.type ?? 'text', value: data[key] ?? '', placeholder: o.placeholder, oninput });
+    const input = o.rows ? h<HTMLTextAreaElement>('textarea', { 'data-key': key, 'data-prose': !A.notProse.includes(key), rows: o.rows, value: data[key] ?? '', placeholder: o.placeholder, oninput }) : h<HTMLInputElement>('input', { 'data-key': key, 'data-prose': !A.notProse.includes(key), type: o.type ?? 'text', value: data[key] ?? '', placeholder: o.placeholder, oninput });
     paint(data[key] ?? '');
     return h('label.field', {}, h('span', {}, label), input, counter, o.help && h('small', {}, o.help));
   };
@@ -183,7 +172,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
 
   const cover = h('div.cover');
   const drawCover = () => cover.replaceChildren(...[
-    data.image ? h('img', { src: data.image, alt: 'รูปปกปัจจุบัน' }) : h('div.cover-empty', {}, 'ยังไม่มีรูปปก'),
+    data.image ? h('img', { src: brand.pic(data.image), alt: 'รูปปกปัจจุบัน' }) : h('div.cover-empty', {}, 'ยังไม่มีรูปปก'),
     h('div.row', {}, h('button.plain.small', { type: 'button', onclick: () => coverPick.click() }, data.image ? 'เปลี่ยนรูป' : 'อัปโหลดรูปปก'), data.image && h('button.link', { type: 'button', onclick: () => { set('image', ''); set('imageAlt', ''); drawCover(); } }, 'เอาออก')),
   ].filter(Boolean) as Node[]);
   const coverPick = h<HTMLInputElement>('input', { type: 'file', accept: 'image/*', hidden: true, onchange: () => { const f = coverPick.files?.[0]; coverPick.value = ''; if (f) job(async () => { state.textContent = 'กำลังอัปโหลดรูป'; try { set('image', (await upload(f)).src); set('imageAlt', ''); drawCover(); } finally { if (!dirty) state.textContent = ''; } })(); } });
@@ -194,18 +183,16 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
   const titleSlug = () => { const s = slugify(data.title ?? ''); return (s.match(/[a-z]{2,}/g) ?? []).length >= 2 ? s : ''; };
   // Until it is published, an address the system chose keeps following the title and category.
-  let slugAuto = !wasLive && (!slugValue || /^[a-z-]+-\d{10}(-\d+)?$/.test(slugValue) || slugValue.replace(/-\d+$/, '') === titleSlug().replace(/-\d+$/, ''));
+  let slugAuto = !wasLive && !fresh.slug && (!slugValue || /^[a-z-]+-\d{10}(-\d+)?$/.test(slugValue) || slugValue.replace(/-\d+$/, '') === titleSlug().replace(/-\d+$/, ''));
   /** An address for an article whose writer did not choose one: the English words of the title, or its category and time. */
   const autoSlug = () => {
     const stamp = slugValue.match(/-(\d{10})(?:-\d+)?$/)?.[1] ?? bangkokNow().slice(2, 16).replace(/\D/g, '');
-    const base = titleSlug() || `${data.category || 'article'}-${stamp}`;
+    const base = titleSlug() || `${data[A.slugFrom] || 'article'}-${stamp}`;
     const taken = (s: string) => ctx.posts.some((p) => p.slug === s) || ctx.rows.some((r) => r.slug === s && r.id !== saved?.id);
     let s = base; for (let i = 2; taken(s); i++) s = `${base}-${i}`;
     return s;
   };
-  const slugInput = h<HTMLInputElement>('input', { value: slugValue, placeholder: 'ระบบตั้งให้', disabled: wasLive, oninput: () => { slugValue = slugInput.value.trim(); slugAuto = !slugValue; touch(); }, onblur: () => { if (!wasLive) { slugValue = slugify(slugInput.value); slugInput.value = slugValue; } } });
-  const moveNote = h('small');
-  const noteMove = () => { moveNote.textContent = site && !site.draft && data.category !== site.category ? 'ย้ายหมวดแล้วที่อยู่จะเปลี่ยน ลิงก์เดิมจะพามาที่ใหม่เอง' : ''; };
+  const slugInput = h<HTMLInputElement>('input', { value: slugValue, 'data-key': 'slug', placeholder: 'ระบบตั้งให้', disabled: wasLive, oninput: () => { slugValue = slugInput.value.trim(); slugAuto = !slugValue; touch(); }, onblur: () => { if (!wasLive) { slugValue = slugify(slugInput.value); slugInput.value = slugValue; } } });
 
   // ---- save and publish ----
   /** `n`: the number of changes that were sent. More typing since then stays marked as unsaved. */
@@ -215,7 +202,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     if (n === edits) { dirty = false; clearTimeout(backupTimer); clearTimeout(autoTimer); store.clear(); }
     if (closed) return;
     // The address in the browser follows the article, so reloading the page finds it again.
-    const here = `#/post/${encodeURIComponent(post.slug)}`;
+    const here = ctx.to(`/post/${encodeURIComponent(post.slug)}`);
     if (location.hash !== here) { history.replaceState(null, '', here); ctx.at(here); }
     if (first) paint();
     if (dirty) return;
@@ -249,56 +236,56 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   const freshen = h<HTMLInputElement>('input', { type: 'checkbox' });
 
   /** What the preview shows: the article exactly as it would be sent now. */
-  const draft = (): Draft => ({ data: { ...data, ...(wasLive && freshen.checked ? { updatedAt: bangkokNow() } : {}) }, body: currentBody(), slug: slugValue, liveUrl: site && !site.draft ? site.url : undefined });
+  const draft = () => ({ data: { ...data, ...(wasLive && freshen.checked ? { [K.updated]: bangkokNow() } : {}) }, body: currentBody(), slug: slugValue, liveUrl: site && !site.draft ? site.url : undefined });
 
   const publish = async () => {
-    rules.look();
+    kind.look();
     const lack = needs.filter((n) => !n.advised && !n.done());
-    if (lack.length) { show(lack[0].at()); const parts = lack.filter((n) => n.label !== 'กฎการเขียน').map((n) => n.label);
-      throw new Error([parts.length > 0 && `ยังขาด: ${parts.join(', ')}`, rules.count() > 0 && `แก้ตามกฎการเขียนอีก ${rules.count()} จุด`].filter(Boolean).join(' และ')); }
+    if (lack.length) { show(lack[0].at()); const parts = lack.filter((n) => !n.say).map((n) => n.label);
+      throw new Error([parts.length > 0 && `ยังขาด: ${parts.join(', ')}`, ...lack.map((n) => n.say?.())].filter(Boolean).join(' และ ')); }
     ready();
     const b = currentBody();
     const back = data.draft;
-    const result = postSchema.safeParse({ ...data, publishedAt: data.publishedAt || bangkokNow() });
-    if (!result.success) { const i = result.error.issues[0]; throw new Error(`ข้อมูลช่อง "${LABEL[String(i.path[0])] ?? i.path[0]}" ยังไม่ถูกต้อง`); }
+    const wrong = A.wrong({ ...data, [K.date]: data[K.date] || bangkokNow() });
+    if (wrong) throw new Error(`ข้อมูลช่อง "${wrong}" ยังไม่ถูกต้อง`);
     const inBangkok = (s: string) => new Date(`${s.slice(0, 16)}:00+07:00`);
-    const planned = !wasLive && data.publishedAt && +inBangkok(data.publishedAt) > Date.now() ? data.publishedAt.slice(0, 16) : '';
-    const missing = [rules.count() > 0 && `ยังผิดกฎการเขียน ${rules.count()} จุด`, !data.image && 'ยังไม่มีรูปปก', editor && /<img(?![^>]*alt="[^"]+")/.test(b) && 'มีรูปที่ยังไม่ได้เขียนบอกว่าคือรูปอะไร'].filter(Boolean) as string[];
+    const planned = !wasLive && data[K.date] && +inBangkok(data[K.date]) > Date.now() ? data[K.date].slice(0, 16) : '';
+    const missing = [...kind.missing(), editor && /<img(?![^>]*alt="[^"]+")/.test(b) && 'มีรูปที่ยังไม่ได้เขียนบอกว่าคือรูปอะไร'].filter(Boolean) as string[];
     // Everyone sees the whole page once before it goes out. If the preview itself fails, that is said, not hidden.
     let seen = true;
-    try { seen = await preview(draft(), 'ไปต่อ'); } catch (e) { missing.unshift(`ดูตัวอย่างไม่ได้: ${(e as Error).message}`); }
+    try { seen = await A.preview(draft(), 'ไปต่อ'); } catch (e) { missing.unshift(`ดูตัวอย่างไม่ได้: ${(e as Error).message}`); }
     if (!seen) return;
     const name = back ? 'เอากลับขึ้นเว็บ' : wasLive ? 'อัปเดตขึ้นเว็บ' : 'เผยแพร่';
     const when = !wasLive && h('label.field', {}, h('span', {}, 'ตั้งเวลา (ไม่บังคับ)'),
       h('input', { type: 'datetime-local', name: 'when', value: planned, min: bangkokNow().slice(0, 16), oninput: (e: Event) => { const i = e.target as HTMLInputElement; i.form!.querySelector('[type=submit]')!.textContent = i.value ? 'ตั้งเวลา' : name; } }), h('small', {}, 'เว้นว่างไว้ = ขึ้นเว็บเลย'));
     const yes = await ask(back ? 'เอากลับขึ้นเว็บ' : wasLive ? 'อัปเดตบทความบนเว็บ' : 'เผยแพร่ขึ้นเว็บจริง', {
-      text: [h('p', {}, 'ทุกคนจะเห็นบทความนี้บน torpenguin.com'), missing.length ? h('ul.missing', {}, missing.map((m) => h('li', {}, m))) : null, when],
+      text: [h('p', {}, `ทุกคนจะเห็นบทความนี้บน ${brand.place}`), missing.length ? h('ul.missing', {}, missing.map((m) => h('li', {}, m))) : null, when],
       ok: planned ? 'ตั้งเวลา' : name,
     });
     if (!yes) return;
     const later = !!yes.when;
     if (later && +inBangkok(yes.when) < Date.now()) throw new Error('เวลาที่ตั้งไว้ผ่านไปแล้ว เลือกเวลาใหม่');
     const { post, instant } = await inTurn(async () => {
-      if (later) data.publishedAt = `${yes.when}:00`; else if (!data.publishedAt || planned) data.publishedAt = bangkokNow();
-      if (wasLive && freshen.checked) data.updatedAt = bangkokNow();
+      if (later) data[K.date] = `${yes.when}:00`; else if (!data[K.date] || planned) data[K.date] = bangkokNow();
+      if (wasLive && freshen.checked) data[K.updated] = bangkokNow();
       const n = edits; const { draft: _hidden, ...shown } = data;
       const r = await call<{ post: Row; instant: boolean }>('publish', { ...payload(), data: shown, ...(later ? { publish_at: inBangkok(yes.when).toISOString() } : {}) });
       delete data.draft; keep(r.post, n); return r;
     });
-    await ctx.reload(); toast(later ? `ตั้งเวลาแล้ว จะขึ้นเว็บ ${thaiTime(post.publish_at!)}` : sentText(instant, 'ส่งแล้ว บทความจะขึ้นเว็บในราว 5 นาที'), !later && !instant); ctx.go('#/');
+    await ctx.reload(); toast(later ? `ตั้งเวลาแล้ว จะขึ้นเว็บ ${thaiTime(post.publish_at!)}` : sentText(instant, 'ส่งแล้ว บทความจะขึ้นเว็บในราว 5 นาที'), !later && !instant); ctx.go('/');
   };
   const hide = async () => {
     const yes = await ask('ซ่อนบทความนี้จากเว็บ', { text: 'คนที่เปิดลิงก์นี้จะไม่เจอหน้า และ Google จะค่อยๆ ลบออกจากผลค้นหา เอากลับขึ้นมาทีหลังได้', ok: 'ซ่อนบทความ', danger: true });
     if (!yes) return;
     const { instant } = await inTurn(async () => { const n = edits; const r = await call<{ post: Row; instant: boolean }>('publish', { ...payload(), data: { ...data, draft: true } }); keep(r.post, n); return r; });
-    await ctx.reload(); toast(sentText(instant, 'ส่งแล้ว บทความจะหายจากเว็บในราว 5 นาที'), !instant); ctx.go('#/');
+    await ctx.reload(); toast(sentText(instant, 'ส่งแล้ว บทความจะหายจากเว็บในราว 5 นาที'), !instant); ctx.go('/');
   };
   const discard = async () => {
     const yes = await ask(wasLive ? 'ทิ้งฉบับที่แก้ไว้' : 'ลบฉบับร่างนี้', { text: wasLive ? 'บทความบนเว็บไม่เปลี่ยน แต่ส่วนที่แก้ไว้จะหายไป กู้คืนไม่ได้' : 'ฉบับร่างจะหายไป กู้คืนไม่ได้', ok: wasLive ? 'ทิ้งฉบับแก้' : 'ลบ', danger: true });
     if (!yes) return;
     clearTimeout(autoTimer); autoOff = true;
     await inTurn(() => call('discard', { id: saved!.id, version: saved!.version })).catch((e) => { autoOff = false; throw e; });
-    dirty = false; store.clear(); await ctx.reload(); ctx.go('#/');
+    dirty = false; store.clear(); await ctx.reload(); ctx.go('/');
   };
 
   const history_ = async () => {
@@ -309,19 +296,19 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     if (!pick) return;
     const v = list.find((x) => String(x.id) === pick.id)!;
     restoring = { slug: slug!, ...(await version(v.id)), from: name(v) };
-    dirty = false; store.clear(); ctx.go(`#/post/${encodeURIComponent(slug!)}`);
+    dirty = false; store.clear(); ctx.go(`/post/${encodeURIComponent(slug!)}`);
   };
 
   const actions = h('div.actions');
   const paint = () => {
     const live = site && !site.draft;
     actions.replaceChildren(...[
-      h('button.plain', { type: 'button', onclick: job(() => preview(draft())) }, 'ดูตัวอย่าง'),
+      h('button.plain', { type: 'button', onclick: job(() => A.preview(draft())) }, 'ดูตัวอย่าง'),
       h('button.plain', { type: 'button', onclick: job(save) }, 'บันทึกร่าง'),
       h('button.primary', { type: 'button', onclick: job(publish) }, data.draft && wasLive ? 'เอากลับขึ้นเว็บ' : wasLive ? 'อัปเดตขึ้นเว็บ' : 'เผยแพร่'),
     ]);
     more.replaceChildren(...[
-      live && h('a.link', { href: site!.url, target: '_blank', rel: 'noopener' }, 'ดูหน้านี้บนเว็บ'),
+      live && h('a.link', { href: brand.page(site!.url), target: '_blank', rel: 'noopener' }, 'ดูหน้านี้บนเว็บ'),
       slug && wasLive && h('button.link', { type: 'button', onclick: job(history_) }, 'ฉบับเก่า'),
       saved && ['draft', 'failed'].includes(saved.status) && h('button.link', { type: 'button', onclick: job(discard) }, wasLive ? 'ทิ้งฉบับที่แก้ไว้' : 'ลบฉบับร่าง'),
       live && ctx.me.role === 'admin' && h('button.link.red', { type: 'button', onclick: job(hide) }, 'ซ่อนจากเว็บ'),
@@ -343,44 +330,32 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     if (!p) { toast('เขียนเนื้อหาก่อน แล้วค่อยดึงมาเป็นเกริ่น'); return; }
     const cut = [...p].slice(0, 150).join('');
     const at = cut.lastIndexOf(' ');
-    const input = side.querySelector<HTMLTextAreaElement>('[data-key=excerpt]')!;
+    const input = side.querySelector<HTMLTextAreaElement>(`[data-key=${K.lead}]`)!;
     input.value = p.length <= cut.length ? p : at > 60 ? cut.slice(0, at) : cut;
     input.dispatchEvent(new Event('input')); show(input);
   };
   const side = h('aside.side');
   const el = h('div.article-view', {},
-    h('div.top', {}, h('a.back', { href: '#/' }, '← บทความทั้งหมด'), state, actions),
+    h('div.top', {}, h('a.back', { href: ctx.to('/') }, '← บทความทั้งหมด'), state, actions),
     warn, waiting,
     h('div.cols', {},
       h('div.main', {}, title, bar, holder),
       side));
-  side.append(...[
-        checkBox, rules.el, more,
-          choose('category', 'หมวด', [['', 'เลือกหมวด'], ...categories.map((c) => [c.slug, `${c.label} (${c.menuLabel})`] as [string, string])], noteMove), moveNote,
-          text('excerpt', 'เกริ่น', { rows: 4, count: [60, 155], help: 'แสดงใต้หัวข้อ บนการ์ด และใน Google' }),
-          h('button.link.pull', { type: 'button', onclick: firstLines }, 'ดึงจากย่อหน้าแรก'),
-          h('div.field', {}, h('span', {}, 'รูปปก'), cover, coverPick, h('small', {}, 'แนวนอน 16:9 กว้างอย่างน้อย 1200 พิกเซล')),
-        group('ตั้งค่าเพิ่มเติม (ไม่บังคับ)', false,
-          h('label.field', {}, h('span', {}, 'แท็ก'), h('input', { value: (data.tags ?? []).join(', '), placeholder: 'ต้นทุน, ร้านกาแฟ', oninput: (e: Event) => set('tags', [...new Set((e.target as HTMLInputElement).value.split(',').map((s) => s.trim()).filter(Boolean))]) }), h('small', {}, 'คั่นด้วยจุลภาค')),
-          h('label.field', {}, h('span', {}, 'วันที่เผยแพร่'), h('input', { type: 'datetime-local', value: (data.publishedAt ?? '').slice(0, 16), oninput: (e: Event) => { const v = (e.target as HTMLInputElement).value; set('publishedAt', v ? `${v}:00` : ''); } }), h('small', {}, wasLive ? 'วันที่ที่แสดงบนบทความ' : 'เว้นว่างไว้ = ตอนกดเผยแพร่')),
-          h('label.field', {}, h('span', {}, 'ที่อยู่หน้าเว็บ'), slugInput, h('small', {}, wasLive ? 'ขึ้นเว็บแล้ว เปลี่ยนไม่ได้' : 'ระบบตั้งให้เอง ถ้าอยากตั้งเอง ใช้คำอังกฤษสั้นๆ เช่น coffee-cost-per-cup')),
-          wasLive && h('label.check', {}, freshen, h('span', {}, 'เปลี่ยนวันที่ "อัปเดต" เป็นวันนี้', h('small', {}, 'ติ๊กเมื่อแก้เนื้อหาจริง ไม่ใช่แค่คำผิด'))),
-        group('สรุปและมุมมอง', false,
-          text('whyItMatters', 'ทำไมเจ้าของร้านต้องรู้', { rows: 3, help: 'ขึ้นต้นบทความ 1–2 ประโยค' }), lines('keyPoints', 'สรุปสั้นๆ', 'ข้อละบรรทัด'),
-          text('torTake', 'มุมของต่อเพนกวิน', { rows: 3, help: 'ใส่เฉพาะความเห็นของต่อเองเท่านั้น' }), text('otherSide', 'มุมที่เห็นต่าง', { rows: 3 }), lines('actions', 'ร้านควรทำอะไรต่อ', 'ข้อละบรรทัด')),
-        group('คำถามที่พบบ่อย', false, pairs('faq', ['q', 'คำถาม'], ['a', 'คำตอบ'], '+ เพิ่มคำถาม')),
-        group('แหล่งที่มา', false, pairs('sources', ['label', 'ชื่อแหล่งที่มา'], ['url', 'ลิงก์'], '+ เพิ่มแหล่งที่มา')),
-        group('คลิป YouTube ท้ายบทความ', false, text('youtubeUrl', 'ลิงก์คลิป', { type: 'url' }), text('youtubeTitle', 'ชื่อคลิป'), h('label.field', {}, h('span', {}, 'วันที่ลงคลิป'), h('input', { type: 'date', value: (data.youtubeDate ?? '').slice(0, 10), oninput: (e: Event) => set('youtubeDate', (e.target as HTMLInputElement).value) }))),
-        group('ผู้สนับสนุน', false, check('isSponsored', 'เป็นเนื้อหาสนับสนุน', 'จะมีป้ายกำกับด้านบนบทความ'), text('sponsorName', 'ชื่อผู้สนับสนุน'), text('disclosure', 'แจ้งผลประโยชน์ทับซ้อน', { rows: 3 })),
-        group('Google และการแสดงผล', false, text('metaTitle', 'หัวข้อใน Google', { help: 'เว้นว่างไว้ = ใช้หัวข้อบทความ' }), text('metaDescription', 'คำอธิบายใน Google', { rows: 3, help: 'เว้นว่างไว้ = ใช้เกริ่น' }),
-          check('featured', 'เรื่องเด่นหน้าแรก', 'ถ้าเปิดหลายบทความ ใช้เรื่องที่ใหม่ที่สุด'),
-          choose('format', 'รูปแบบ', [['', 'บทความทั่วไป'], ['interview', 'บทสัมภาษณ์'], ['trend', 'เทรนด์']]), choose('author', 'ผู้เขียน', [['torpenguin', 'ทีม Torpenguin'], ['desk', 'กองบรรณาธิการ']])),
-        (data.guide || data.resource) && h('p.note', {}, 'บทความนี้มีตารางเลือกซัพพลายเออร์หรือกล่องแจกไฟล์ ซึ่งแก้จากหน้านี้ไม่ได้ ข้อมูลเดิมยังอยู่ครบเมื่อบันทึก')),
-  ].filter(Boolean) as Node[]);
-  paint(); checks(); rules.look();
+  const form: Form = {
+    ctx, data, site, wasLive, side, title, editor: () => editor, code: () => code, body: currentBody, slug: () => slugValue, live: () => !closed,
+    set, touch, checks, show, text, lines, check, choose, pairs, group,
+    pull: () => h('button.link.pull', { type: 'button', onclick: firstLines }, 'ดึงจากย่อหน้าแรก'),
+    cover: (help) => h('div.field', { 'data-key': 'image', tabIndex: -1 }, h('span', {}, 'รูปปก'), cover, coverPick, h('small', {}, help)),
+    date: () => h('label.field', {}, h('span', {}, 'วันที่เผยแพร่'), h('input', { type: 'datetime-local', value: (data[K.date] ?? '').slice(0, 16), oninput: (e: Event) => { const v = (e.target as HTMLInputElement).value; set(K.date, v ? `${v}:00` : ''); } }), h('small', {}, wasLive ? 'วันที่ที่แสดงบนบทความ' : 'เว้นว่างไว้ = ตอนกดเผยแพร่')),
+    address: (help) => h('label.field', {}, h('span', {}, 'ที่อยู่หน้าเว็บ'), slugInput, h('small', {}, wasLive ? 'ขึ้นเว็บแล้ว เปลี่ยนไม่ได้' : help)),
+    freshen: (label) => wasLive && h('label.check', {}, freshen, h('span', {}, label, h('small', {}, 'ติ๊กเมื่อแก้เนื้อหาจริง ไม่ใช่แค่คำผิด'))),
+  };
+  const kind = A.form(form);
+  needs.push(...kind.needs);
+  side.append(...[checkBox, kind.top, more, ...kind.parts].filter(Boolean) as Node[]);
+  paint(); checks(); kind.look();
   if (dirty && !old_) touch(); // text recovered from this computer: save it like any other change
   requestAnimationFrame(grow);
-  noteMove();
 
   const onUnload = (e: BeforeUnloadEvent) => { if (dirty) e.preventDefault(); };
   const onKey = (e: KeyboardEvent) => { if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); job(save)(); } };
@@ -390,5 +365,5 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     if (!canAuto()) return false;
     clearTimeout(autoTimer); await auto(); return !dirty;
   };
-  return { el, leave: () => !dirty, flush, destroy: () => { closed = true; rules.stop(); editor?.destroy(); clearTimeout(backupTimer); clearTimeout(autoTimer); removeEventListener('beforeunload', onUnload); removeEventListener('keydown', onKey); } };
+  return { el, leave: () => !dirty, flush, destroy: () => { closed = true; kind.stop(); editor?.destroy(); clearTimeout(backupTimer); clearTimeout(autoTimer); removeEventListener('beforeunload', onUnload); removeEventListener('keydown', onKey); } };
 }

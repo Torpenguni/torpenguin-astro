@@ -1,27 +1,39 @@
 import { createClient } from '@supabase/supabase-js';
 import { NEWSLETTER } from '../data/brand';
+import { BRANDS, type Brand } from './brands';
 
 const URL_ = new URL(NEWSLETTER.endpoint).origin;
 export const db = createClient(URL_, NEWSLETTER.publishableKey, { auth: { storageKey: 'tp-admin', detectSessionInUrl: false } });
-export const MEDIA = `${URL_}/storage/v1/object/public/cms-media/`;
 
-export interface SitePost { slug: string; key: string; hash: string; url: string; title: string; category: string; date?: string; image?: string; draft: boolean }
+/** The brand being worked on. Everything below reads and writes that brand only. */
+let brand: Brand = BRANDS[0];
+export const useBrand = (b: Brand) => { brand = b; };
+
+export interface SitePost { slug: string; key: string; hash: string; url: string; title: string; date?: string; image?: string; draft: boolean; /** Torpenguin */ category?: string; /** SpoonAsia */ section?: string; topic?: string; updated?: string; lang?: string; plan?: string }
 export interface Row {
   id: string; slug: string; data: Record<string, any>; body: string; status: 'draft' | 'queued' | 'live' | 'failed'; version: number;
   base_hash: string | null; live_hash: string | null; prev_hash: string | null; publish_at: string | null; error: string | null;
   updated_by_name: string | null; updated_at: string; live_at: string | null;
 }
-export interface Member { user_id: string; email: string; name: string; role: 'admin' | 'lead' | 'editor'; active: boolean }
+export type Role = 'admin' | 'lead' | 'editor';
+/** Someone in this brand's team; the role and "active" are about this brand. */
+export interface Member { user_id: string; email: string; name: string; role: Role; active: boolean }
 
 const MESSAGES: Record<string, string> = {
   login: 'หมดเวลาใช้งาน เข้าสู่ระบบอีกครั้ง',
-  not_member: 'บัญชีนี้ยังไม่มีสิทธิ์เข้าหลังบ้าน',
+  not_member: 'บัญชีนี้ไม่มีสิทธิ์ในแบรนด์นี้',
   admin_only: 'เรื่องนี้ต้องให้แอดมินทำ',
   bad_slug: 'ที่อยู่หน้าเว็บใช้ไม่ได้ ใช้ตัวอักษรอังกฤษพิมพ์เล็ก ตัวเลข และขีดกลาง',
   slug_taken: 'มีบทความใช้ที่อยู่นี้แล้ว',
   slug_locked: 'บทความขึ้นเว็บแล้ว เปลี่ยนที่อยู่ไม่ได้',
   no_title: 'ยังไม่ได้ใส่หัวข้อ',
   no_category: 'ยังไม่ได้เลือกหมวด',
+  no_section: 'ยังไม่ได้เลือกหมวด',
+  no_topic: 'ยังไม่ได้เลือกหัวข้อย่อย',
+  no_brand: 'ไม่รู้จักแบรนด์นี้ รีเฟรชหน้าแล้วลองใหม่',
+  no_social: 'แบรนด์นี้ยังไม่มีแบบโพสต์โซเชียล',
+  site_down: 'เปิดบทความจากเว็บของแบรนด์นี้ไม่ได้ รอสักครู่แล้วลองใหม่',
+  shared_login: 'คนนี้ทำงานในแบรนด์ที่คุณไม่ได้เป็นแอดมินด้วย ให้เจ้าตัวกด "ลืมรหัสผ่าน" ที่หน้าเข้าสู่ระบบ',
   too_long: 'บทความยาวเกินที่ระบบรับได้',
   unsafe_html: 'เนื้อหามีโค้ดที่ไม่อนุญาต เช่น script หรือ form',
   changed: 'มีคนบันทึกบทความนี้ไปก่อนแล้ว คัดลอกส่วนที่แก้เก็บไว้ แล้วเปิดบทความใหม่',
@@ -58,7 +70,7 @@ export async function call<T = any>(action: string, body: Record<string, unknown
   const r = await fetch(`${URL_}/functions/v1/cms`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', apikey: NEWSLETTER.publishableKey, ...(data.session ? { authorization: `Bearer ${data.session.access_token}` } : {}) },
-    body: JSON.stringify({ action, ...body }),
+    body: JSON.stringify({ action, brand: brand.id, ...body }),
   }).catch(() => { throw new Error('ต่ออินเทอร์เน็ตไม่ได้ งานที่เขียนยังอยู่ในหน้านี้'); });
   const j = await r.json().catch(() => ({}));
   if (!r.ok) throw new ApiError(j.error ?? 'server');
@@ -78,8 +90,10 @@ const again = async <T>(read: () => PromiseLike<T>, dropped: (r: T) => boolean =
 /** supabase-js reports a lost connection as an error with status 0. */
 const lost = (r: { error: unknown; status: number }) => !!r.error && r.status === 0;
 
-const siteJson = async (path: string) => {
-  const r = await again(() => fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' }));
+/** What is on the brand's site now. Another site's files cannot be read from here, so the server fetches those. */
+const siteJson = async (file: string) => {
+  if (brand.origin) return (await call('site', { file })).json;
+  const r = await again(() => fetch(`/admin/${file}.json?t=${Date.now()}`, { cache: 'no-store' }));
   if (!r.ok) throw new Error('โหลดบทความจากเว็บไม่ได้ ลองใหม่อีกครั้ง');
   return r.json();
 };
@@ -89,13 +103,13 @@ export const page = async (path: string): Promise<string> => {
   if (!r.ok) throw new Error('เปิดตัวอย่างไม่ได้ ลองใหม่อีกครั้ง');
   return r.text();
 };
-export const sitePosts = (): Promise<SitePost[]> => siteJson('/admin/posts.json');
-export const siteContent = (key: string): Promise<{ slug: string; hash: string; data: Record<string, any>; body: string }> => siteJson(`/admin/content/${key}.json`);
+export const sitePosts = (): Promise<SitePost[]> => siteJson('posts');
+export const siteContent = (key: string): Promise<{ slug: string; hash: string; data: Record<string, any>; body: string }> => siteJson(`content/${key}`);
 
-export const sitePromo = (): Promise<{ hash: string; data: { items: Record<string, any>[] } }> => siteJson('/admin/promo.json');
+export const sitePromo = (): Promise<{ hash: string; data: { items: Record<string, any>[] } }> => siteJson('promo');
 export interface Version { id: number; slug: string; hash: string; who: string | null; at: string | null }
 export async function versions(slug: string): Promise<Version[]> {
-  const { data, error } = await db.from('cms_versions').select('id,slug,hash,who,at').eq('slug', slug).order('id', { ascending: false }).limit(50);
+  const { data, error } = await db.from('cms_versions').select('id,slug,hash,who,at').eq('brand', brand.id).eq('slug', slug).order('id', { ascending: false }).limit(50);
   if (error) throw new Error('โหลดประวัติไม่ได้');
   return data as Version[];
 }
@@ -106,7 +120,7 @@ export async function version(id: number): Promise<{ data: Record<string, any>; 
 }
 
 export async function rows(): Promise<Row[]> {
-  const { data, error } = await again(() => db.from('cms_posts').select('id,slug,data,status,version,base_hash,live_hash,prev_hash,publish_at,error,updated_by_name,updated_at,live_at').order('updated_at', { ascending: false }).limit(1000), lost);
+  const { data, error } = await again(() => db.from('cms_posts').select('id,slug,data,status,version,base_hash,live_hash,prev_hash,publish_at,error,updated_by_name,updated_at,live_at').eq('brand', brand.id).order('updated_at', { ascending: false }).limit(1000), lost);
   if (error) throw new Error('โหลดรายการไม่ได้ ลองใหม่อีกครั้ง');
   return data as Row[];
 }
@@ -115,11 +129,30 @@ export async function row(id: string): Promise<Row> {
   if (error) throw new ApiError('gone');
   return data as Row;
 }
-export const myself = (id: string) => again(() => db.from('cms_members').select('*').eq('user_id', id).maybeSingle(), lost);
+/** The person logged in, with their role on each brand they may work on. */
+export interface Me { user_id: string; name: string; email: string; roles: Partial<Record<Brand['id'], Role>> }
+export async function myself(id: string): Promise<{ data: Me | null; error: unknown }> {
+  const { data: m, error } = await again(() => db.from('cms_members').select('user_id,name,email,cms_access(brand,role)').eq('user_id', id).eq('cms_access.active', true).maybeSingle(), lost);
+  return { data: m?.cms_access.length ? { user_id: m.user_id, name: m.name, email: m.email, roles: Object.fromEntries(m.cms_access.map((a: any) => [a.brand, a.role])) } : null, error };
+}
 export async function members(): Promise<Member[]> {
-  const { data, error } = await again(() => db.from('cms_members').select('*').order('created_at'), lost);
+  const { data, error } = await again(() => db.from('cms_access').select('user_id,role,active,cms_members(name,email)').eq('brand', brand.id).order('created_at'), lost);
   if (error) throw new Error('โหลดรายชื่อทีมไม่ได้');
-  return data as Member[];
+  return data.map((a: any) => ({ user_id: a.user_id, role: a.role, active: a.active, name: a.cms_members.name, email: a.cms_members.email }));
+}
+
+/** Work that is not finished, for every brand this person may see. */
+export interface Open { brand: string; kind: 'post' | 'social'; id: string; slug?: string; title: string; status: string; at: string | null; by: string; updated: string }
+export async function openWork(): Promise<Open[]> {
+  const [p, s] = await Promise.all([
+    again(() => db.from('cms_posts').select('id,brand,slug,title:data->>title,status,publish_at,updated_by_name,updated_at').neq('status', 'live').order('updated_at', { ascending: false }).limit(500), lost),
+    again(() => db.from('social_jobs').select('id,brand,brief:data->>brief,head:data->heads->>0,status,post_at,created_by_name,updated_at').neq('status', 'done').order('updated_at', { ascending: false }).limit(500), lost),
+  ]);
+  if (p.error || s.error) throw new Error('โหลดงานไม่ได้ ลองใหม่อีกครั้ง');
+  return [
+    ...p.data.map((r: any): Open => ({ brand: r.brand, kind: 'post', id: r.id, slug: r.slug, title: r.slug === '@promo' ? 'โปสเตอร์หน้าแรก' : r.title ?? r.slug, status: r.status, at: r.publish_at, by: r.updated_by_name ?? '', updated: r.updated_at })),
+    ...s.data.map((r: any): Open => ({ brand: r.brand, kind: 'social', id: r.id, title: (r.head || r.brief || '').slice(0, 120), status: r.status, at: r.post_at, by: r.created_by_name, updated: r.updated_at })),
+  ].sort((a, b) => b.updated.localeCompare(a.updated));
 }
 
 /** Shrinks a picture to at most 1600px wide, then uploads it. Returns its temporary address and size. */
@@ -141,9 +174,9 @@ export async function upload(file: File): Promise<{ src: string; width: number; 
   const name = file.name.replace(/\.\w+$/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
   const id = crypto.randomUUID().replace(/-/g, '').slice(0, 10);
   const path = `${bangkokNow().slice(0, 7)}/${name ? `${name}-` : ''}${id}.${blob.type === 'image/webp' ? 'webp' : 'jpg'}`;
-  const { error } = await db.storage.from('cms-media').upload(path, blob, { contentType: blob.type, cacheControl: '31536000' });
+  const { error } = await db.storage.from(brand.media).upload(path, blob, { contentType: blob.type, cacheControl: '31536000' });
   if (error) throw new Error('อัปโหลดรูปไม่สำเร็จ ลองใหม่อีกครั้ง');
-  return { src: MEDIA + path, width: c.width, height: c.height };
+  return { src: `${URL_}/storage/v1/object/public/${brand.media}/${path}`, width: c.width, height: c.height };
 }
 
 /** The site writes every date as Bangkok time without a zone: 2026-12-24T09:30:00 */

@@ -1,17 +1,18 @@
 // Emails with a one-time link. Needs the secret RESEND_API_KEY and a sender (MAIL_FROM) on a domain verified in Resend.
-import { SITE } from './core.ts';
+import { HOME } from './core.ts';
 
 export const MAIL_KEY = Deno.env.get('RESEND_API_KEY');
 const MAIL_FROM = Deno.env.get('MAIL_FROM') ?? 'Torpenguin <info@torpenguin.com>';
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
-export async function sendLink(to: string, name: string, token: string, kind: 'invite' | 'reset') {
+/** With a brand it is an invitation to it, without one a link to set a new password. */
+export async function sendLink(to: string, name: string, token: string, brand?: string) {
   if (!MAIL_KEY) return false;
-  const link = `${SITE}/admin#invite=${token}`;
-  const c = kind === 'invite'
-    ? { subject: 'เข้าใช้หลังบ้าน Torpenguin', lead: 'คุณได้รับสิทธิ์เข้าหลังบ้านเว็บ Torpenguin กดปุ่มเพื่อยืนยันอีเมลและตั้งรหัสผ่าน', button: 'ยืนยันอีเมลและตั้งรหัสผ่าน', foot: 'ลิงก์ใช้ได้ครั้งเดียว ภายใน 7 วัน ถ้าไม่ได้ทำงานกับ Torpenguin ไม่ต้องทำอะไร' }
+  const link = `${HOME}/admin#invite=${token}`;
+  const c = brand
+    ? { subject: `เข้าใช้หลังบ้าน ${brand}`, lead: `คุณได้รับสิทธิ์เข้าหลังบ้านเว็บ ${brand} กดปุ่มเพื่อยืนยันอีเมลและตั้งรหัสผ่าน`, button: 'ยืนยันอีเมลและตั้งรหัสผ่าน', foot: `ลิงก์ใช้ได้ครั้งเดียว ภายใน 7 วัน ถ้าไม่ได้ทำงานกับ ${brand} ไม่ต้องทำอะไร` }
     : { subject: 'ตั้งรหัสผ่านใหม่ หลังบ้าน Torpenguin', lead: 'มีการขอตั้งรหัสผ่านใหม่ของบัญชีนี้ กดปุ่มเพื่อยืนยันว่าเป็นคุณ แล้วตั้งรหัสใหม่', button: 'ยืนยันและตั้งรหัสใหม่', foot: 'ลิงก์ใช้ได้ครั้งเดียว ภายใน 1 ชั่วโมง ถ้าไม่ได้เป็นคนขอ ไม่ต้องทำอะไร รหัสเดิมยังใช้ได้' };
-  const html = `<!doctype html><html lang="th"><body style="margin:0;background:#f4f4f5;padding:24px 12px;font-family:'IBM Plex Sans Thai',Sarabun,Tahoma,sans-serif;color:#0a0a0a"><table role="presentation" width="100%" style="max-width:500px;margin:auto;background:#fff;border-radius:10px"><tr><td style="padding:28px"><p style="margin:0 0 18px;font-weight:700;font-size:18px">torpenguin</p><p style="margin:0 0 8px;font-size:16px;line-height:1.7">สวัสดี ${esc(name)}</p><p style="margin:0 0 22px;font-size:16px;line-height:1.7">${c.lead}</p><a href="${link}" style="display:inline-block;background:#E9A714;color:#0a0a0a;font-weight:700;font-size:16px;text-decoration:none;border-radius:6px;padding:12px 22px">${c.button}</a><p style="margin:24px 0 0;font-size:13px;line-height:1.7;color:#5c5c63">${c.foot}</p></td></tr></table></body></html>`;
+  const html = `<!doctype html><html lang="th"><body style="margin:0;background:#f4f4f5;padding:24px 12px;font-family:'IBM Plex Sans Thai',Sarabun,Tahoma,sans-serif;color:#0a0a0a"><table role="presentation" width="100%" style="max-width:500px;margin:auto;background:#fff;border-radius:10px"><tr><td style="padding:28px"><p style="margin:0 0 18px;font-weight:700;font-size:18px">${esc(brand ?? 'Torpenguin')}</p><p style="margin:0 0 8px;font-size:16px;line-height:1.7">สวัสดี ${esc(name)}</p><p style="margin:0 0 22px;font-size:16px;line-height:1.7">${c.lead}</p><a href="${link}" style="display:inline-block;background:#E9A714;color:#0a0a0a;font-weight:700;font-size:16px;text-decoration:none;border-radius:6px;padding:12px 22px">${c.button}</a><p style="margin:24px 0 0;font-size:13px;line-height:1.7;color:#5c5c63">${c.foot}</p></td></tr></table></body></html>`;
   const r = await fetch('https://api.resend.com/emails', {
     method: 'POST', headers: { authorization: `Bearer ${MAIL_KEY}`, 'content-type': 'application/json' },
     body: JSON.stringify({ from: MAIL_FROM, to: [to], subject: c.subject, html, text: `สวัสดี ${name}\n\n${c.lead}\n${link}\n\n${c.foot}` }),

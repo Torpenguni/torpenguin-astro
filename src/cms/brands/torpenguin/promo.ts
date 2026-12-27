@@ -1,7 +1,7 @@
 // The rotating posters on the homepage.
-import { call, row, sitePromo, upload, type Row, type SitePost } from './api';
-import { isOpen, onTheWay, sentText, type Ctx } from './article';
-import { ask, h, job, toast } from './ui';
+import { call, row, sitePromo, upload, type Row, type SitePost } from '../../api';
+import { isOpen, onTheWay, sentText, type Ctx } from '../../article';
+import { ask, h, job, toast } from '../../ui';
 
 const SLUG = '@promo';
 type Item = Record<string, any>;
@@ -67,7 +67,7 @@ export async function promoView(ctx: Ctx): Promise<{ el: HTMLElement; leave: () 
   };
   const reset = async () => {
     if (!await ask('ทิ้งฉบับที่แก้ไว้', { text: 'กลับไปใช้โปสเตอร์ชุดที่อยู่บนเว็บตอนนี้', ok: 'ทิ้งฉบับแก้', danger: true })) return;
-    await call('discard', { id: saved!.id, version: saved!.version }); dirty = false; ctx.go('#/promo');
+    await call('discard', { id: saved!.id, version: saved!.version }); dirty = false; ctx.go('/promo');
   };
   const el = h('div', {},
     h('div.list-head', {}, h('h1', {}, 'โปสเตอร์หน้าแรก'), h('div.row', {}, state, h('button.plain', { type: 'button', onclick: () => { items.unshift({ kind: '', title: '', url: '', active: true }); draw(); touch(); } }, 'เพิ่มรายการ'), h('button.primary', { type: 'button', onclick: job(publish) }, 'อัปเดตขึ้นเว็บ'))),
