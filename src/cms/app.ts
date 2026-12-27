@@ -139,7 +139,7 @@ function setupNote() {
     const bad = health.publish === 'missing' || health.publish === 'refused';
     if (bad) box.append(h('div.warn.setup', {}, h('p', {}, h('b', {}, health.publish === 'missing' ? 'บทความยังขึ้นเว็บทันทีไม่ได้ ' : 'รหัส GitHub ใช้ไม่ได้หรือหมดอายุ '), 'กดเผยแพร่แล้วอาจต้องรอหลายชั่วโมง ต้องใส่รหัส GitHub ชื่อ GH_DISPATCH_TOKEN ก่อน'),
       h('div.row', {}, h('a.button.plain.small', { href: 'https://github.com/settings/personal-access-tokens/new?name=torpenguin-admin-publish&target_name=Torpenguni&expires_in=365&actions=write', target: '_blank', rel: 'noopener' }, '1. สร้างรหัสใน GitHub'), h('a.button.plain.small', { href: 'https://supabase.com/dashboard/project/pqxbieixljqfqjhycmxw/functions/secrets', target: '_blank', rel: 'noopener' }, '2. วางรหัสใน Supabase'))));
-    if (!health.mail) box.append(h('p.setup-small', {}, 'ระบบยังส่งอีเมลไม่ได้ ถ้ามีคนลืมรหัสผ่านหรือเข้าทีมใหม่ ให้คัดลอกลิงก์จากหน้าทีมส่งให้'));
+    if (!health.mail) box.append(h('p.setup-small', {}, 'ยังเพิ่มคนเข้าทีมไม่ได้ เพราะระบบยังส่งอีเมลยืนยันไม่ได้ ต้องใส่รหัส Resend ชื่อ RESEND_API_KEY ก่อน'));
   };
   if (me!.role === 'admin') { if (health) draw(); else call('health').then((r) => { health = r; draw(); }).catch(() => { /* only a hint: the list works without it */ }); }
   return box;
@@ -159,8 +159,8 @@ async function teamView() {
     h('div.list-head', {}, h('h1', {}, 'ทีม'), h('button.primary', { type: 'button', onclick: job(async () => {
       const v = await ask('เพิ่มคนในทีม', { fields: [{ name: 'name', label: 'ชื่อ' }, { name: 'email', label: 'อีเมล', type: 'email' }, { name: 'role', label: 'สิทธิ์', options: ROLES, value: 'editor' }], ok: 'เชิญเข้าทีม' });
       if (!v) return;
-      const { token, sent } = await call('invite', v);
-      if (sent) toast(`ส่งอีเมลเชิญไปที่ ${v.email} แล้ว`); else showLink(token, v.name);
+      await call('invite', v);
+      toast(`ส่งอีเมลยืนยันไปที่ ${v.email} แล้ว เข้าได้เมื่อกดลิงก์ในอีเมล`);
     }) }, 'เพิ่มคน')),
     h('div.items', {}, team.map((m) => h(`div.item.person${m.active ? '' : '.off'}`, {},
       h('span.item-main', {}, h('b', {}, m.name), h('small', {}, m.email)),

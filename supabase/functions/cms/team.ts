@@ -19,9 +19,15 @@ export const team: Record<string, Action> = {
     const email = str(b.email, 254).toLowerCase(), name = str(b.name, 80);
     if (!EMAIL.test(email) || !name || !ROLES.includes(b.role)) throw new Stop('incomplete');
     if (ok(await db.from('cms_members').select('user_id').eq('email', email).maybeSingle())) throw new Stop('already_member', 409);
+    // Opening the emailed link is what proves the address, so an invitation is only ever sent by email.
+    if (!MAIL_KEY) throw new Stop('mail_needed');
     const token = await makeLink(m, email, name, b.role);
+    if (!await sendLink(email, name, token, 'invite')) {
+      ok(await db.from('cms_invites').update({ used_at: new Date().toISOString() }).eq('token_hash', await hash(token)));
+      throw new Stop('mail_failed', 502);
+    }
     await log(m.name, 'invite', `${email} (${b.role})`);
-    return { token, sent: await sendLink(email, name, token, 'invite') };
+    return {};
   },
 
   async reset(req, b) {

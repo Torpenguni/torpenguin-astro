@@ -16,6 +16,7 @@ export async function member(req: Request): Promise<Member> {
   const jwt = (req.headers.get('authorization') ?? '').replace(/^Bearer /, '');
   const { data } = await db.auth.getUser(jwt);
   if (!data?.user) throw new Stop('login', 401);
+  if (!data.user.email_confirmed_at) throw new Stop('unverified', 403);
   const m = ok(await db.from('cms_members').select('*').eq('user_id', data.user.id).maybeSingle()) as Member | null;
   if (!m?.active) throw new Stop('not_member', 403);
   return m;
