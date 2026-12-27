@@ -1,6 +1,6 @@
 // Reads the AI's answer into a post, and checks it against the story the staff gave.
 import { lines } from './render.js';
-import { style } from './style.js';
+import { style, length } from './style.js';
 const TX = ['t', 's', 'src', 'q', 'n', 'r', 'rows', 'hd', 'tot', 'b', 'st', 'p0', 'p1', 'p2'];
 const each = (S, fn) => { [...S.pages, ...(S.fb ? [S.fb] : [])].forEach(q => TX.forEach(k => { if (q[k]) q[k] = fn(q[k]); })); S.heads = S.heads.map(fn); S.cap = fn(S.cap); S.fcap = fn(S.fcap); };
 export const has = (S, x) => { let y = false; each(S, v => (y ||= v.includes(x), v)); return y; };
@@ -51,6 +51,7 @@ export function check(S) {
   // A quote or a clip line is someone's own words.
   const own = P.flatMap(p => ['t', 's', ...(p.k === 'quote' ? [] : ['q']), 'rows', 'tot', 'b', 'st', 'hd'].map(k => p[k]));
   out.push(...style([...own, ...S.heads, S.ch.ig ? S.cap : '', S.ch.fb ? S.fcap : '']));
+  out.push(...[S.ch.ig && length('Instagram', S.cap, 60, 120), S.ch.fb && length('Facebook', S.fcap, 150, 300)].filter(Boolean));
   return [...new Set(out)];
 }
 export const SAMPLE = {

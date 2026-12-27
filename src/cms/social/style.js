@@ -24,3 +24,9 @@ export function style(texts) {
   const s = all(self), p = all(polite), k = all(stock);
   return [s.length && 'มีคำเรียกตัวเอง ' + q(s) + ' ให้ตัดออก หรือเปลี่ยนเป็น เจ้าของร้าน คนทำร้าน', p.length && 'มีคำลงท้าย ' + q(p) + ' ในข้อความ', k.length && 'อ่านแล้วเหมือน AI เขียน แก้ตรง ' + q(k)].filter(Boolean);
 }
+/** Thai has no spaces between words, so count them the way the browser segments them. Hashtags are left out. */
+export const words = (text) => seg ? [...seg.segment(String(text || '').replace(/#[^\s#]+/g, ' '))].filter((x) => x.isWordLike).length : 0;
+export function length(name, text, lo, hi) {
+  const n = words(text); if (!n || (n >= lo * .85 && n <= hi * 1.15)) return null;
+  return 'แคปชัน ' + name + ' ยาว ' + n + ' คำ เป้าคือ ' + lo + '–' + hi + ' คำ';
+}
