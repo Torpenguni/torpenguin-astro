@@ -22,7 +22,7 @@ const isAdmin = () => me.role === 'admin', isLead = () => me.role !== 'editor', 
 // ส่งตรวจแล้วแก้ได้เฉพาะคนที่กำลังตรวจ
 const canEdit = (j = S) => !Q.held(j.id) && (['draft', 'back'].includes(j.status) || isAdmin() || (j.status === 'lead' && me.role === 'lead' && !mine(j)));
 // อยู่ในคิวแล้วแก้ไม่ได้ จนกว่าจะเอาออกจากคิว
-const Q = Queue({ h, say, api, render: () => render(), job: () => S, admin: () => isAdmin(), btn: (...a) => btn(...a), when: w => dt(w), store: () => store(), shots: fb => shots(fb), took: j => { Object.assign(S, j, { dirty: false }); swapJob(j); }, reload: () => load() });
+const Q = Queue({ h, say, api, render: () => render(), job: () => S, admin: () => isAdmin(), btn: (...a) => btn(...a), when: w => dt(w), store: () => store(), shots: fb => shots(fb), took: (j, from) => { if (S === from) Object.assign(S, j, { dirty: false }); swapJob(j); }, reload: () => load() });
 const DRAFT = () => 'tp-draft-' + me.id;
 const keep = () => { S.dirty = true; clearTimeout(keep.t); keep.t = setTimeout(() => { if (!S.id) LS.set(DRAFT(), { ...S, photos: S.photos.filter(p => !p.id.startsWith('l:')) }); }, 400); };
 

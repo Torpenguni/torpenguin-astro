@@ -20,11 +20,14 @@ export function Queue({ h, say, api, render, job, admin, btn, when, store, shots
   const text = s => !s ? 'ยังไม่ได้ส่ง' : { sending: 'กำลังส่งเข้าคิว', queued: 'เข้าคิวแล้ว จะโพสต์ ' + when(local(s.due)), sent: 'โพสต์แล้ว', cancelled: 'เอาออกจากคิวแล้ว', failed: 'ส่งไม่สำเร็จ', unsure: 'รอ Buffer ยืนยัน' }[s.status];
   const act = async (name, f) => { if (busy) return; busy = name; render(); try { await f(); } catch (e) { say(e.message, 8000); } busy = ''; await reload(); render(); };
   async function send(list) {
-    const j = job(); if (!at) return say('เลือกวันและเวลาที่จะโพสต์ก่อน');
+    const j = job(), due = at; if (!at) return say('เลือกวันและเวลาที่จะโพสต์ก่อน');
     if (+new Date(at + ':00+07:00') < Date.now() + 5 * 60e3) return say('เวลาโพสต์ต้องห่างจากตอนนี้อย่างน้อย 5 นาที', 6000);
     await act('send', async () => {
-      if (!await store()) return; let bad = 0;
-      for (const k of list) { const r = await api.enqueue(j.id, j.version, k, at, await shots(k === 'fb')); took(r.job); put(r.send); if (r.send.status !== 'queued') bad++; }
+      if (!await store()) return; let bad = 0, version = j.version; const files = {};
+      // The pictures are drawn from the post on the screen: get all of them before anything is sent, and stop if another post was opened.
+      for (const k of list) files[k] = await shots(k === 'fb');
+      if (job() !== j) throw new Error('เปิดงานอื่นระหว่างเตรียมรูป งานเดิมยังไม่ได้ส่ง เปิดแล้วส่งใหม่');
+      for (const k of list) { const r = await api.enqueue(j.id, version, k, due, files[k]); version = r.job.version; took(r.job, j); put(r.send); if (r.send.status !== 'queued') bad++; }
       say(bad ? 'มีช่องทางที่ยังไม่เข้าคิว ดูรายละเอียดในงาน' : 'ส่งเข้าคิวแล้ว', 6000);
     });
   }
