@@ -32,6 +32,8 @@ const until = (signal, p) => signal ? Promise.race([p, new Promise((_, no) => si
 export const draft = (job, ask, images, signal) => until(signal, call('social_draft', { job, ask, images }));
 export const facts = async job => (await call('social_facts', { job })).fixes;
 
+/** One turn of the conversation. */
+export const chat = async (job, images) => (await call('social_chat', { job: { ...job, photos: [] }, images })).turn;
 /** Angles on the story. `not` holds the ones already seen. */
 export const ideas = async (job, ask, not) => (await call('social_ideas', { job, ask, not })).ideas;
 /** What to look for, read from the story. */

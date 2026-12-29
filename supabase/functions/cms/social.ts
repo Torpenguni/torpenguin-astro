@@ -1,7 +1,7 @@
 // Social posts (/admin/social): save, move along the approval steps, and the AI that drafts and fact-checks.
 // draft -> lead (waiting for a team lead) -> ready -> done, or back to the writer with a note. Admins watch, and may do any step.
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
-import { build, verify, shots, angles, SPEC, type Job, type Rules } from './social-prompt.ts';
+import { build, verify, shots, angles, talk, SPEC, type Job, type Rules } from './social-prompt.ts';
 import { search, keep, STOCK } from './social-photos.ts';
 
 const CATS = ['news', 'interview', 'knowledge', 'case study', 'event', 'good tables'];
@@ -26,6 +26,7 @@ export function clean(b: any): Job {
   const job: Job = {
     brief: str(d.brief, 15000), cat: CATS.includes(d.cat) ? d.cat : 'news', ch: { ig: !!ch.ig, fb: !!ch.fb },
     ig: { k: IG.includes(ig.k) ? ig.k : 'bar', album: !!ig.album }, fbk: FB.includes(d.fbk) ? d.fbk : 'fbcover', fba: !!d.fba,
+    talk: !!d.talk, catBy: !!d.catBy, chat: list(d.chat, 60).map((m) => ({ me: !!m?.me, t: str(m?.t, 12000), ...(m?.me ? {} : { ideas: list(m?.ideas, 4).map((x) => ({ head: str(x?.head, 120), why: str(x?.why, 400), k: IG.includes(x?.k) ? x.k : '', gap: str(x?.gap, 200) })), chips: list(m?.chips, 3).map((x) => str(x, 40)) }) })),
     photos, heads: list(d.heads, 3).map((x) => str(x, 200)), pages: list(d.pages, 8).map(part).filter(Boolean), fb: d.fb ? part(d.fb) : null,
     cap: str(d.cap, 5000), fcap: str(d.fcap, 10000), ask: list(d.ask, 3).map((x) => str(x, 400)),
     fx: list(d.fx, 8).map((v) => ({ x: str(v?.x, 600), y: str(v?.y, 400), z: str(v?.z, 600) })), fxs: ['ok', 'err'].includes(d.fxs) ? d.fxs : '',
@@ -69,7 +70,7 @@ async function rules(): Promise<Rules> {
 }
 
 /** Counts a request against today's limit (Bangkok days) before it is made. */
-async function count(m: Member, kind: 'draft' | 'facts' | 'find' | 'idea', limit: number): Promise<{ id: number; left: number }> {
+async function count(m: Member, kind: 'draft' | 'facts' | 'find' | 'idea' | 'chat', limit: number): Promise<{ id: number; left: number }> {
   const day = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
   const { count: n, error } = await db.from('social_usage').select('id', { count: 'exact', head: true }).eq('user_id', m.user_id).eq('kind', kind).gte('at', `${day}T00:00:00+07:00`);
   if (error) throw error;
@@ -166,6 +167,15 @@ export const social: Record<string, Action> = {
     return { fixes: await claude(u.id, verify(job), [], 'low') };
   },
 
+  /** One turn of the conversation that starts a post. */
+  async social_chat(req, b) {
+    const m = await member(req); needKey();
+    const job = clean(b.job), images = list(b.images, 6);
+    if (!job.chat.length || !job.chat.at(-1).me) throw new Stop('incomplete');
+    if (images.some((x) => typeof x !== 'string' || x.length > 500_000 || !/^[A-Za-z0-9+/]+=*$/.test(x))) throw new Stop('bad_photo');
+    const R = await rules(), u = await count(m, 'chat', (R.limit ?? DAILY) * 5);
+    return { turn: await claude(u.id, talk(job, R, images.length), images, 'low') };
+  },
   /** A few angles to choose from before anything is drafted. */
   async social_ideas(req, b) {
     const m = await member(req); needKey();
