@@ -64,7 +64,7 @@ export function shelf({ h, btn, say, api, me, take, close }) {
     const set = f => e => { f(e.target.value); more = 20; fill(); };
     lands = h('select.sm', { 'aria-label': 'ประเทศ', onchange: set(v => from = v) }, h('option', { value: '' }, 'ทุกประเทศ'));
     fill();
-    return h('.shelf', null, h('.row.between', null, h('h1', null, 'เลือกข่าวจากคลัง'), h('button.link', { type: 'button', onclick: close }, 'กลับไปคุยกับ AI')),
+    return h('.newsbox', null, h('.row.between', null, h('h1', null, 'เลือกข่าวจากคลัง'), h('button.link', { type: 'button', onclick: close }, 'กลับไปคุยกับ AI')),
       h('.row.filt', null, h('input', { type: 'text', id: 'news-q', 'aria-label': 'ค้นหาข่าว', placeholder: 'ค้นหา เช่น กาแฟ แฟรนไชส์ บุฟเฟต์', value: q, oninput: set(v => q = v) }),
         h('select.sm', { 'aria-label': 'ประเภท', onchange: set(v => kind = v) }, [['', 'ทุกประเภท'], ['Topical', 'ข่าว'], ['Evergreen', 'ความรู้']].map(([v, t]) => h('option', { value: v, selected: v === kind }, t))), lands,
         h('label.ck', null, h('input', { type: 'checkbox', checked: sure, onchange: e => { sure = e.target.checked; more = 20; fill(); } }), 'เฉพาะที่เทียบตัวเลขแล้ว')), box);
