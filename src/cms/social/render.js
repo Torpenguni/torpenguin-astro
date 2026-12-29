@@ -133,7 +133,7 @@ const D = {
   },
   text(c, p, g, cat, w, x) {
     c.fillStyle = PAPER; c.fillRect(0, 0, W, H); label(c, cat, 'tag');
-    const im = p.tor ? x.tor : null; if (im) c.drawImage(im, 520, 505, 540, 845);
+    const im = p.tor ? x.tor : null; if (im) { const r = x.seat('tor', 'รูปต่อเพนกวิน', 520, 505, 540, 845); c.drawImage(im, r.x, r.y, r.w, r.h); }
     const b = sub(c, p.s, im ? 470 : 900, im ? 5 : 4, w), t = fit(c, p.t, 700, 940, im ? 92 : 112, 60, 4), f1 = t.ls.length > 1;
     let y = 112; if (f1) { T(c, t.ls[0], t.fs, 66, y, { col: K }); y += t.fs * 1.447; } bars(c, f1 ? t.ls.slice(1) : t.ls, t.fs, SEC[cat], y, 'left', 66);
     T(c, b.ls, b.fs, 68, 1239 - subH(b), { col: K, wt: 500, lh: 1.36 });
@@ -178,20 +178,22 @@ const D = {
     const bg = SEC[cat]; c.fillStyle = bg; c.fillRect(0, 0, W, H); label(c, cat, 'plain');
     const t = fit(c, p.t, 800, 950, 104, 60, 1); if (t.cut) w.push('หัวข้อของแบบใบเสร็จใส่ได้ 1 บรรทัด'); T(c, t.ls, t.fs, 67, 82 + (104 - t.fs) * .7, { col: K, wt: 800 });
     // ใบเสร็จ
-    const x0 = 190, x1 = 890, y0 = 224, y1 = 1034, n = 28, st = (x1 - x0) / n, P = new Path2D(); P.moveTo(x0, y1); P.lineTo(x0, y0 + 12); for (let i = 0; i < n; i++) { P.lineTo(x0 + st * (i + .5), y0); P.lineTo(x0 + st * (i + 1), y0 + 12); } P.lineTo(x1, y1); P.closePath();
+    // Few rows: taller rows on a shorter receipt, then the whole receipt grows to fill the space again.
+    const R = cells(p.rows); if (R.length > 6) w.push('ใบเสร็จใส่ได้ 6 รายการ'); const N = Math.min(6, Math.max(1, R.length)), pit = Math.min(116, 434.4 / N), big = Math.min(1.28, pit / 72.4), dy = pit * N - 434.4;
+    const x0 = 190, x1 = 890, y0 = 224, y1 = 1034 + dy, zoom = Math.min(1.2, 810 / (y1 - y0)), top = y0 + (810 - (y1 - y0) * zoom) / 2, foot = top + (y1 - y0) * zoom; c.save(); c.translate(540, top); c.scale(zoom, zoom); c.translate(-540, -y0);
+    const n = 28, st = (x1 - x0) / n, P = new Path2D(); P.moveTo(x0, y1); P.lineTo(x0, y0 + 12); for (let i = 0; i < n; i++) { P.lineTo(x0 + st * (i + .5), y0); P.lineTo(x0 + st * (i + 1), y0 + 12); } P.lineTo(x1, y1); P.closePath();
     c.save(); c.shadowColor = 'rgba(90,55,0,.42)'; c.shadowBlur = 46; c.shadowOffsetY = 16; c.fillStyle = PAPER; c.fill(P); c.restore();
     c.save(); c.clip(P); let gr = c.createLinearGradient(x0, 0, x1, 0); [[0, .16], [.05, .03], [.12, 0], [.9, 0], [.97, .04], [1, .14]].forEach(([a, v]) => gr.addColorStop(a, `rgba(120,95,45,${v})`)); c.fillStyle = gr; c.fillRect(x0, y0, x1 - x0, y1 - y0);
     gr = c.createLinearGradient(0, 560, 0, 612); [[0, 0], [.45, .13], [.55, 0], [1, 0]].forEach(([a, v]) => gr.addColorStop(a, `rgba(120,95,45,${v})`)); c.fillStyle = gr; c.fillRect(x0, 560, x1 - x0, 52); c.restore();
     const hd = (cells(p.hd)[0] || []), dot = (y, d, lw, col) => { c.save(); c.setLineDash(d); c.lineWidth = lw; c.strokeStyle = col; c.beginPath(); c.moveTo(232, y); c.lineTo(850, y); c.stroke(); c.restore(); };
     T(c, hd[0] || '', 28, 232, 264, { col: '#5d564a', wt: 500 }); T(c, hd[1] || '', 28, 850, 264, { col: '#5d564a', wt: 500, al: 'right' }); dot(312, [8, 5], 5, K);
-    const R = cells(p.rows); if (R.length > 6) w.push('ใบเสร็จใส่ได้ 6 รายการ');
-    for (let i = 0; i < 6; i++) { const y = 332 + i * 72.4, r = R[i]; dot(398 + i * 72.4, [2, 4], 2.5, '#8d8675'); if (!r) continue; const v = r[1] || '', l = fit(c, r[0], 500, 590 - width(c, v, 48, 700), 45, 28, 1); T(c, l.ls, l.fs, 232, y + (45 - l.fs) * .7, { col: K, wt: 500 }); T(c, v, 48, 848, y - 2, { col: K, al: 'right' }); }
-    c.fillStyle = K; c.fillRect(232, 773, 618, 4); c.fillRect(232, 782, 618, 4);
+    for (let i = 0; i < N; i++) { const y = 332 + i * pit + (pit - 72.4) * .42, r = R[i]; dot(398 + (pit - 72.4) + i * pit, [2, 4], 2.5, '#8d8675'); if (!r) continue; const v = r[1] || '', l = fit(c, r[0], 500, 590 - width(c, v, 48 * big, 700), Math.round(45 * big), 28, 1); T(c, l.ls, l.fs, 232, y + (45 - l.fs) * .5, { col: K, wt: 500 }); T(c, v, 48 * big, 848, y - 2 + (48 - 48 * big) * .5, { col: K, al: 'right' }); }
+    c.translate(0, dy); c.fillStyle = K; c.fillRect(232, 773, 618, 4); c.fillRect(232, 782, 618, 4);
     const tt = cells(p.tot)[0] || []; const tv = fit(c, tt[1] || '?', 800, 176, 120, 44, 1), tl = fit(c, tt[0] || '', 800, 420, 63, 36, 1);
     T(c, tl.ls, tl.fs, 230, 852 - tl.fs * .6, { col: RED, wt: 800 }); T(c, tv.ls, tv.fs, 778, 864 - tv.fs * .62, { col: RED, wt: 800, al: 'center' });
     c.save(); c.strokeStyle = RED; c.lineWidth = 9; c.lineCap = 'round'; c.stroke(new Path2D('M806 768C742 768 682 800 678 862C676 920 736 942 790 940C846 936 880 896 876 844C872 792 822 768 762 778C738 782 716 790 700 802')); c.restore();
     c.fillStyle = K; for (let x = 232, i = 0; x < 848; i++) { const b = [3, 5, 2, 7, 3, 2, 4][i * 5 % 7]; c.fillRect(x, 960, Math.min(b, 850 - x), 44); x += b + [3, 4, 2, 5][i * 3 % 4]; }
-    gr = c.createLinearGradient(0, 984, 0, 1050); gr.addColorStop(0, bg + '00'); gr.addColorStop(1, bg); c.fillStyle = gr; c.fillRect(0, 984, W, H - 984);
+    c.restore(); gr = c.createLinearGradient(0, foot - 50, 0, foot + 16); gr.addColorStop(0, bg + '00'); gr.addColorStop(1, bg); c.fillStyle = gr; c.fillRect(0, foot - 50, W, H - foot + 50);
     const b = sub(c, p.s, 950, 3, w), bt = fit(c, p.b, 700, 950, 56, 38, 1); T(c, bt.ls, bt.fs, 70, 1058, { col: K }); T(c, b.ls, b.fs, 70, 1128, { col: K, wt: 500, lh: 1.36 });
   },
   slip(c, p, g, cat, w) {
@@ -208,9 +210,12 @@ const D = {
   fbcover(c, p, g, cat, w, x) {
     c.fillStyle = '#000'; c.fillRect(0, 0, W, H); const [A] = boxes(p); photo(c, g(0), ...A.slice(0, 4), p.f?.[0], A[4], A[5]);
     const gr = c.createLinearGradient(0, 470, 0, 862); [[0, 0], [.3, .22], [.6, .62], [.85, .93], [1, 1]].forEach(([a, v]) => gr.addColorStop(a, `rgba(0,0,0,${v})`)); c.fillStyle = gr; c.fillRect(0, 470, W, 394);
-    if (p.k === 'fbbrand' && x.marks?.length) disc(c, x.marks[0], 248, 430, 178);
-    else if (p.k === 'fbbrand') { const im = g(1); c.fillStyle = '#fff'; c.beginPath(); c.arc(248, 430, 178, 0, 7); c.fill(); c.save(); c.beginPath(); c.arc(248, 430, 166, 0, 7); c.clip(); photo(c, im, 82, 264, 332, 332, p.f?.[1], .5, .5); c.restore(); }
-    if (x.logo) c.drawImage(x.logo, 930, 42, 108, 108);
+    if (p.k === 'fbbrand') {
+      const q = x.seat('disc', 'วงกลมรูปแบรนด์', 70, 252, 356, 356), r = q.w / 2, X = q.x + r, Y = q.y + r, e = r * .933;
+      if (x.marks?.length) disc(c, x.marks[0].im, X, Y, r);
+      else { c.fillStyle = '#fff'; c.beginPath(); c.arc(X, Y, r, 0, 7); c.fill(); c.save(); c.beginPath(); c.arc(X, Y, e, 0, 7); c.clip(); photo(c, g(1), X - e, Y - e, e * 2, e * 2, p.f?.[1], .5, .5); c.restore(); }
+    }
+    if (x.logo) { const r = x.seat('logo', 'ตราเพนกวิน', 930, 42, 108, 108); c.drawImage(x.logo, r.x, r.y, r.w, r.h); }
     const t = fit(c, p.t, 700, 960, 84, 58, 3), ty = 1098 - t.ls.length * t.fs * 1.24, b = sub(c, p.s, 960, 3, w); T(c, t.ls, t.fs, W / 2, ty, { col: YEL, al: 'center' });
     T(c, b.ls, b.fs, W / 2, 1120, { col: '#fff', wt: 500, lh: 1.42, al: 'center' });
   }
@@ -222,16 +227,21 @@ function left(c, p, cat, w, one) {
   if (p.num) { c.fillStyle = SEC[cat]; c.fillRect(66, ty - 128, 104, 112); T(c, String(p.num), 80, 118, ty - 122, { col: K, al: 'center' }); }
   T(c, t.ls, t.fs, 66, ty); T(c, b.ls, b.fs, 68, top, { col: OFF, wt: 500, lh: 1.36 });
 }
+/** The nearest place for a piece's middle that keeps it in the picture. */
+export const within = (v, size, all, k) => { const e = k === 'tor' ? 0 : Math.min(size, all) / 2; return Math.min(all - e, Math.max(e, v)); };
 /** draw(canvas, page, {cat, get, tor, logo, marks, arrow, w}) คืนคำเตือนเรื่องข้อความยาว */
 export function draw(cv, p, o) {
-  const s = (o.w || W) / W, c = cv.getContext('2d'), warn = []; cv.width = W * s; cv.height = H * s; c.setTransform(s, 0, 0, s, 0, 0); c.imageSmoothingQuality = 'high';
+  const s = (o.w || W) / W, c = cv.getContext('2d'), warn = [], hits = [];
+  // Where a piece sits: its usual place, plus how far staff moved it and how much bigger they made it (p.o[key] = [dx, dy, scale]). It stays inside the picture; only Tor's cut-out may run over the edge.
+  o = { ...o, seat(k, n, x, y, w, h) { const [dx = 0, dy = 0, z = 1] = p.o?.[k] || [], q = Math.min(4, Math.max(.3, z)), X = within(x + w / 2 + dx, w * q, W, k), Y = within(y + h / 2 + dy, h * q, H, k), r = { k, n, x: X - w * q / 2, y: Y - h * q / 2, w: w * q, h: h * q }; hits.push(r); return r; } }; cv.width = W * s; cv.height = H * s; c.setTransform(s, 0, 0, s, 0, 0); c.imageSmoothingQuality = 'high';
   (D[p.k] || D.point)(c, p, i => o.get(p.ph?.[i]), o.cat, warn, o);
   const fb = KINDS[p.k]?.fb, st = o.stock && (p.ph || []).slice(0, KINDS[p.k]?.ph || 0).some(o.stock), M = (o.marks || []).slice(p.k === 'fbbrand' ? 1 : 0);
-  if (fb) marks(c, M, 56, st ? 98 : 44, 104, 'left'); else if (['text', 'list', 'visual', 'slip'].includes(p.k)) marks(c, M, 1012, 22, 68, 'right', 480); else marks(c, M, 1012, st ? 94 : 34, 104, 'right');
+  if (fb) marks(c, M, 56, st ? 108 : 44, 104, 'left', 560, o.seat); else if (['text', 'list', 'visual', 'slip'].includes(p.k)) marks(c, M, 1012, 22, 68, 'right', 480, o.seat); else marks(c, M, 1012, st ? 104 : 34, 104, 'right', 560, o.seat);
   if (st) { // a stock photo must not pass for the real place
-    c.save(); c.shadowColor = 'rgba(0,0,0,.65)'; c.shadowBlur = 10; T(c, 'ภาพประกอบ', 28, fb ? 56 : 1009, fb ? 48 : 41, { wt: 500, al: fb ? 'left' : 'right' }); c.restore();
+    const w = width(c, 'ภาพประกอบ', 28, 500), x = fb ? 56 : 1012 - w - 32; c.fillStyle = 'rgba(0,0,0,.62)'; c.beginPath(); c.roundRect(x, 38, w + 32, 52, 12); c.fill(); T(c, 'ภาพประกอบ', 28, x + 16, 47, { wt: 500 });
   }
   if (o.arrow) arrow(c, ['text', 'list', 'visual', 'slip'].includes(p.k) ? K : SEC[o.cat]);
+  if (o.hits) o.hits.push(...hits);
   return [...new Set(warn)];
 }
 export const ready = () => Promise.all([500, 600, 700, 800].map(w => document.fonts.load(`${w} 40px Prompt`, 'กTorpenguin123')));
