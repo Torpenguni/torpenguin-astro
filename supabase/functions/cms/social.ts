@@ -2,7 +2,7 @@
 // draft -> lead (waiting for a team lead) -> ready -> done, or back to the writer with a note. Admins watch, and may do any step.
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
 import { build, verify, shots, angles, talk, SPEC, type Job, type Rules } from './social-prompt.ts';
-import { search, keep, STOCK } from './social-photos.ts';
+import { search, keep, ready, STOCK, SOURCE } from './social-photos.ts';
 
 const CATS = ['news', 'interview', 'knowledge', 'case study', 'event', 'good tables'];
 const IG = ['bar', 'white', 'split', 'text', 'visual', 'clip', 'quote', 'list'], FB = ['fbcover', 'fbbrand', 'fbphotos'];
@@ -18,7 +18,7 @@ export function clean(b: any): Job {
   const d = obj(b), ch = obj(d.ch), ig = obj(d.ig);
   const photos = list(d.photos, 10).map((p) => ({
     id: str(obj(p).id, 120), w: Number(p?.w) || undefined, h: Number(p?.h) || undefined,
-    k: str(p?.k, 200) || undefined, by: str(p?.by, 80) || undefined, url: /^https:\/\/www\.pexels\.com\//.test(p?.url) ? str(p.url, 300) : undefined, // where it came from
+    k: str(p?.k, 200) || undefined, by: str(p?.by, 80) || undefined, url: SOURCE.test(p?.url) ? str(p.url, 300) : undefined, // where it came from
     auto: p?.auto === true || undefined, flip: p?.flip === true || undefined, tone: TONES.includes(p?.tone) ? p.tone : undefined, // how it is edited
   }));
   if (photos.some((p) => !/^(s:[\w.-]+|\d{4}-\d{2}\/[\w-]+\.(jpg|png))$/.test(p.id))) throw new Stop('bad_photo');
@@ -199,7 +199,7 @@ export const social: Record<string, Action> = {
 
   /** This month's use, by person. Everyone may know whether the AI is switched on. */
   async social_usage(req) {
-    const m = await member(req), on = !!Deno.env.get('ANTHROPIC_API_KEY'), stock = !!Deno.env.get('PEXELS_API_KEY');
+    const m = await member(req), on = !!Deno.env.get('ANTHROPIC_API_KEY'), stock = ready();
     if (m.role !== 'admin') return { on, stock };
     const month = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7), by = new Map<string, { who: string; drafts: number; usd: number }>();
     for (let from = 0; ; from += 1000) {

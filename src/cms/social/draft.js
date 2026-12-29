@@ -56,7 +56,7 @@ export function check(S) {
   return [...new Set(out)];
 }
 /** Stock photos are known by their file name. */
-export const isStock = p => /\/px-\d+\.jpg$/.test(p?.id || '');
+export const isStock = p => /\/p[xb]-\d+\.jpg$/.test(p?.id || '');
 function photosOk(S) {
   const st = i => isStock(S.photos[i]), P = [...S.pages, ...(S.fb ? [S.fb] : [])], out = [];
   if (P.some(p => p.k === 'quote' && p.ph?.some(st))) out.push('หน้าคำพูดใช้รูปสต็อก คนอ่านจะเข้าใจว่าเป็นคนพูด เปลี่ยนเป็นรูปจริงหรือเปลี่ยนรูปแบบ');

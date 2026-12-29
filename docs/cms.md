@@ -68,7 +68,7 @@ Secret `GH_DISPATCH_TOKEN` ใน Supabase → Edge Functions → Secrets เป
 - **รหัส AI** secret `ANTHROPIC_API_KEY` ใน Supabase → Edge Functions → Secrets เปลี่ยนรุ่นได้ด้วย `SOCIAL_MODEL` (ค่าเริ่มต้น `claude-sonnet-5-6`)
 - **คุยกับ AI** (`src/cms/social/chat.js`, action `social_chat`) เรื่องต้นทางที่ใช้ร่างและตรวจข้อเท็จจริงคือข้อความของพนักงานตามตัวอักษร ไม่ใช่สิ่งที่ AI ตอบ
 - **เลือกมุม** (`src/cms/social/ideas.js`) AI เสนอ 4 มุมก่อนร่าง มุมที่เลือกส่งต่อให้ขั้นหารูปและขั้นร่าง
-- **ยังไม่มีรูป** (`src/cms/social/find.js`, `supabase/functions/cms/social-photos.ts`) AI วางแผนภาพจากเรื่อง แล้วค้นรูปสต็อกจาก Pexels (secret `PEXELS_API_KEY` ขอฟรีที่ pexels.com/api) และคลังรูปในบทความ (`/admin/photos.json` สร้างตอน build) รูปสต็อกที่เลือกถูกคัดลอกเข้า bucket `social-media` ชื่อ `px-<เลขรูป>.jpg` ระบบรู้ว่าเป็นรูปสต็อกจากชื่อไฟล์นี้
+- **ยังไม่มีรูป** (`src/cms/social/find.js`, `supabase/functions/cms/social-photos.ts`) AI วางแผนภาพจากเรื่อง แล้วค้นรูปสต็อกจาก Pixabay (secret `PIXABAY_API_KEY` ดูรหัสที่ pixabay.com/api/docs หลังล็อกอิน) หรือ Pexels (`PEXELS_API_KEY`) ถ้าไม่มีรหัส Pixabay ผลค้นเก็บไว้ 1 วันในตาราง `social_stock` และคลังรูปในบทความ (`/admin/photos.json` สร้างตอน build) รูปสต็อกที่เลือกถูกคัดลอกเข้า bucket `social-media` ชื่อ `pb-<เลขรูป>.jpg` หรือ `px-<เลขรูป>.jpg` ระบบรู้ว่าเป็นรูปสต็อกจากชื่อไฟล์นี้
 - **แต่งรูป** (`src/cms/social/edit.js`) เก็บเป็นค่าของรูปในงาน ไฟล์ต้นฉบับไม่เปลี่ยน
 - **คำสั่งการเขียน** อยู่ในตาราง `social_settings` แก้จากหน้า "คำสั่ง AI" ไม่เก็บในโค้ด เพราะ repo นี้เป็นสาธารณะ แถว `ai` คือชุดที่ใช้ `ai_default` คือชุดเริ่มต้น
 - **จำกัดการใช้** นับต่อคนต่อวันตามเวลาไทยจาก `social_usage` ค่าเริ่มต้น 30 ครั้ง
