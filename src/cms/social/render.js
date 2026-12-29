@@ -1,4 +1,5 @@
 // วาดภาพโพสต์ลง canvas 1080 × 1350 ตามเทมเพลต Torpenguin IG 4:5 และปก Facebook
+import { marks, disc } from './brands.js';
 const W = 1080, H = 1350, K = '#0a0a0a', OFF = '#f2f2f2', YEL = '#e9a714', PAPER = '#f7f3ea', RED = '#d93a1e';
 export const SEC = { news: '#9bcbe8', interview: '#ffb3c7', knowledge: '#e9a714', 'case study': '#c9b6f2', event: '#a8d98a', 'good tables': '#ff9f80' };
 // ค่าความทึบทุก 5% ของความสูง จากไฟล์เฟดในเทมเพลต
@@ -207,7 +208,8 @@ const D = {
   fbcover(c, p, g, cat, w, x) {
     c.fillStyle = '#000'; c.fillRect(0, 0, W, H); const [A] = boxes(p); photo(c, g(0), ...A.slice(0, 4), p.f?.[0], A[4], A[5]);
     const gr = c.createLinearGradient(0, 470, 0, 862); [[0, 0], [.3, .22], [.6, .62], [.85, .93], [1, 1]].forEach(([a, v]) => gr.addColorStop(a, `rgba(0,0,0,${v})`)); c.fillStyle = gr; c.fillRect(0, 470, W, 394);
-    if (p.k === 'fbbrand') { const im = g(1); c.fillStyle = '#fff'; c.beginPath(); c.arc(248, 430, 178, 0, 7); c.fill(); c.save(); c.beginPath(); c.arc(248, 430, 166, 0, 7); c.clip(); photo(c, im, 82, 264, 332, 332, p.f?.[1], .5, .5); c.restore(); }
+    if (p.k === 'fbbrand' && x.marks?.length) disc(c, x.marks[0], 248, 430, 178);
+    else if (p.k === 'fbbrand') { const im = g(1); c.fillStyle = '#fff'; c.beginPath(); c.arc(248, 430, 178, 0, 7); c.fill(); c.save(); c.beginPath(); c.arc(248, 430, 166, 0, 7); c.clip(); photo(c, im, 82, 264, 332, 332, p.f?.[1], .5, .5); c.restore(); }
     if (x.logo) c.drawImage(x.logo, 930, 42, 108, 108);
     const t = fit(c, p.t, 700, 960, 84, 58, 3), ty = 1098 - t.ls.length * t.fs * 1.24, b = sub(c, p.s, 960, 3, w); T(c, t.ls, t.fs, W / 2, ty, { col: YEL, al: 'center' });
     T(c, b.ls, b.fs, W / 2, 1120, { col: '#fff', wt: 500, lh: 1.42, al: 'center' });
@@ -220,12 +222,14 @@ function left(c, p, cat, w, one) {
   if (p.num) { c.fillStyle = SEC[cat]; c.fillRect(66, ty - 128, 104, 112); T(c, String(p.num), 80, 118, ty - 122, { col: K, al: 'center' }); }
   T(c, t.ls, t.fs, 66, ty); T(c, b.ls, b.fs, 68, top, { col: OFF, wt: 500, lh: 1.36 });
 }
-/** draw(canvas, page, {cat, get, tor, logo, arrow, w}) คืนคำเตือนเรื่องข้อความยาว */
+/** draw(canvas, page, {cat, get, tor, logo, marks, arrow, w}) คืนคำเตือนเรื่องข้อความยาว */
 export function draw(cv, p, o) {
   const s = (o.w || W) / W, c = cv.getContext('2d'), warn = []; cv.width = W * s; cv.height = H * s; c.setTransform(s, 0, 0, s, 0, 0); c.imageSmoothingQuality = 'high';
   (D[p.k] || D.point)(c, p, i => o.get(p.ph?.[i]), o.cat, warn, o);
-  if (o.stock && (p.ph || []).slice(0, KINDS[p.k]?.ph || 0).some(o.stock)) { // a stock photo must not pass for the real place
-    c.save(); c.shadowColor = 'rgba(0,0,0,.65)'; c.shadowBlur = 10; const fb = KINDS[p.k]?.fb; T(c, 'ภาพประกอบ', 28, fb ? 56 : 1009, fb ? 48 : 41, { wt: 500, al: fb ? 'left' : 'right' }); c.restore();
+  const fb = KINDS[p.k]?.fb, st = o.stock && (p.ph || []).slice(0, KINDS[p.k]?.ph || 0).some(o.stock), M = (o.marks || []).slice(p.k === 'fbbrand' ? 1 : 0);
+  if (fb) marks(c, M, 56, st ? 98 : 44, 104, 'left'); else if (['text', 'list', 'visual', 'slip'].includes(p.k)) marks(c, M, 1012, 22, 68, 'right', 480); else marks(c, M, 1012, st ? 94 : 34, 104, 'right');
+  if (st) { // a stock photo must not pass for the real place
+    c.save(); c.shadowColor = 'rgba(0,0,0,.65)'; c.shadowBlur = 10; T(c, 'ภาพประกอบ', 28, fb ? 56 : 1009, fb ? 48 : 41, { wt: 500, al: fb ? 'left' : 'right' }); c.restore();
   }
   if (o.arrow) arrow(c, ['text', 'list', 'visual', 'slip'].includes(p.k) ? K : SEC[o.cat]);
   return [...new Set(warn)];

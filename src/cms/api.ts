@@ -40,8 +40,19 @@ const MESSAGES: Record<string, string> = {
   changed_job: 'มีคนแก้หรือส่งงานนี้ไปแล้ว เปิดใหม่จากงานทั้งหมด',
   locked_job: 'งานนี้ส่งตรวจแล้ว แก้ได้เฉพาะคนตรวจ',
   not_yours: 'ขั้นนี้ต้องให้คนอื่นตรวจ',
+  news_taken: 'มีคนหยิบข่าวนี้ไปแล้ว เลือกข่าวอื่น',
+  web_check: 'เปิดลิงก์ที่ค้นเพิ่ม เทียบตัวเลข แล้วติ๊กยืนยันก่อนส่ง',
+  search_off: 'บัญชี AI ของบริษัทยังปิดการค้นเว็บอยู่ ให้แอดมินเปิดใน Claude Console',
+  news_check: 'เปิดข่าวต้นทาง เทียบตัวเลข แล้วติ๊กยืนยันก่อนส่ง',
   bad_photo: 'มีรูปที่ใช้ไม่ได้ ลบแล้วใส่ใหม่',
-  stock_off: 'ยังไม่ได้เปิดใช้คลังรูปฟรี ต้องให้แอดมินใส่รหัส Pixabay ก่อน ระหว่างนี้ค้นจากคลัง Torpenguin ได้',
+  cover_off: 'ยังไม่ได้เปิดทำภาพด้วย AI ต้องให้แอดมินใส่รหัส OpenAI ก่อน',
+  cover_key: 'รหัส OpenAI ใช้ไม่ได้ แจ้งแอดมินให้เช็กรหัสและการยืนยันองค์กร',
+  cover_money: 'วงเงิน OpenAI หมดหรือบัตรมีปัญหา แจ้งแอดมิน',
+  cover_blocked: 'AI ไม่รับทำภาพนี้ ลองขอแบบใหม่หรือเปลี่ยนคำสั่งแก้',
+  cover_busy: 'AI ทำภาพมีคนใช้เยอะ รอสักครู่แล้วกดใหม่',
+  cover_slow: 'ทำภาพนานเกินไป กดอีกครั้ง',
+  cover_bad: 'ทำภาพไม่สำเร็จ ลองอีกครั้ง',
+  stock_off: 'ยังไม่ได้เปิดใช้คลังรูปฟรี ต้องให้แอดมินใส่รหัส Pixabay ก่อน',
   stock_key: 'รหัสคลังรูปฟรีใช้ไม่ได้ แจ้งแอดมินให้เปลี่ยนรหัส',
   stock_busy: 'ค้นรูปถี่เกินไป รอสักครู่แล้วลองใหม่',
   stock_gone: 'รูปนี้ถูกลบจากคลังแล้ว เลือกรูปอื่น',
@@ -97,8 +108,6 @@ export const page = async (path: string): Promise<string> => {
 export const sitePosts = (): Promise<SitePost[]> => siteJson('/admin/posts.json');
 export const siteContent = (key: string): Promise<{ slug: string; hash: string; data: Record<string, any>; body: string }> => siteJson(`/admin/content/${key}.json`);
 
-export interface SitePhoto { src: string; w: number; h: number; title: string; cover?: boolean }
-export const sitePhotos = (): Promise<SitePhoto[]> => siteJson('/admin/photos.json');
 export const sitePromo = (): Promise<{ hash: string; data: { items: Record<string, any>[] } }> => siteJson('/admin/promo.json');
 export interface Version { id: number; slug: string; hash: string; who: string | null; at: string | null }
 export async function versions(slug: string): Promise<Version[]> {
