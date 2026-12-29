@@ -16,7 +16,17 @@ let current = '';
 let filter = { q: '', cat: '', tab: 'all', show: 40 };
 
 const screen = (...kids: any[]) => root.replaceChildren(h('div.door', {}, h('img', { src: '/penguin.png', alt: '', width: 64, height: 64 }), ...kids));
-const passwordField = (name: string, label: string, auto: string) => h('label.field', {}, h('span', {}, label), h('input', { type: 'password', name, autocomplete: auto, required: true, minLength: auto === 'new-password' ? 10 : 1, maxLength: 72 }));
+// Same rule as Supabase: Authentication > Sign In / Providers > Email. Change both together.
+const MIN_PASSWORD = 12;
+const PASSWORD_RULE = `${MIN_PASSWORD} ตัวขึ้นไป มีตัวพิมพ์เล็ก ตัวพิมพ์ใหญ่ ตัวเลข และสัญลักษณ์ เช่น ! @ # อย่างน้อยอย่างละตัว`;
+const passwordGaps = (p: string) => [
+  p.length < MIN_PASSWORD && `ความยาว ${MIN_PASSWORD} ตัวขึ้นไป`,
+  !/[a-z]/.test(p) && 'ตัวพิมพ์เล็ก (a-z)',
+  !/[A-Z]/.test(p) && 'ตัวพิมพ์ใหญ่ (A-Z)',
+  !/[0-9]/.test(p) && 'ตัวเลข',
+  !/[!@#$%^&*()_+\-=[\]{};'\\:"|<>?,./`~]/.test(p) && 'สัญลักษณ์ เช่น ! @ #',
+].filter(Boolean);
+const passwordField = (name: string, label: string, auto: string) => h('label.field', {}, h('span', {}, label), h('input', { type: 'password', name, autocomplete: auto, required: true, minLength: auto === 'new-password' ? MIN_PASSWORD : 1, maxLength: 72 }));
 
 function loginScreen(email = '') {
   const form = h<HTMLFormElement>('form', { onsubmit: job(async () => {
@@ -49,6 +59,8 @@ async function inviteScreen(token: string) {
   try { who = (await call('peek', { token })).invite; } catch (e) { screen(h('h1', {}, 'เปิดลิงก์ไม่ได้'), h('p', {}, (e as Error).message), h('a.link', { href: '#/' }, 'ไปหน้าเข้าสู่ระบบ')); return; }
   const form = h<HTMLFormElement>('form', { onsubmit: job(async () => {
     const f = new FormData(form); const p = String(f.get('p1'));
+    const gaps = passwordGaps(p);
+    if (gaps.length) throw new Error(`รหัสผ่านยังขาด: ${gaps.join(', ')}`);
     if (p !== f.get('p2')) throw new Error('รหัสผ่านสองช่องไม่ตรงกัน');
     await db.auth.signOut({ scope: 'local' });
     await call('accept', { token, password: p });
@@ -58,7 +70,7 @@ async function inviteScreen(token: string) {
     await start();
   }) },
   h('label.field', {}, h('span', {}, 'อีเมล'), h('input', { type: 'email', value: who.email, autocomplete: 'username', readOnly: true })),
-  passwordField('p1', 'รหัสผ่านใหม่ (10 ตัวขึ้นไป)', 'new-password'), passwordField('p2', 'พิมพ์รหัสผ่านอีกครั้ง', 'new-password'),
+  passwordField('p1', 'รหัสผ่านใหม่', 'new-password'), h('p.hint', {}, PASSWORD_RULE), passwordField('p2', 'พิมพ์รหัสผ่านอีกครั้ง', 'new-password'),
   h('button.primary', { type: 'submit' }, 'ตั้งรหัสและเข้าใช้งาน'));
   screen(h('h1', {}, `สวัสดี ${who.name}`), h('p', {}, 'ตั้งรหัสผ่านสำหรับเข้าหลังบ้าน Torpenguin'), form);
 }
