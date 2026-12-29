@@ -38,21 +38,27 @@ export function coverer({ h, btn, say, steps, go, render, keep, api, job, send, 
     keep(); go(S.pages.length || S.fb ? 3 : 2);
   }
   const copy = c => navigator.clipboard.writeText(c.p).then(() => say('คัดลอก prompt แล้ว วางใน ChatGPT ได้เลย'), () => say('คัดลอกไม่ได้ ลองอีกครั้ง'));
-  const file = c => h('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', onchange: async e => { const f = e.target.files[0]; if (!f) return; wait.set(c, 'กำลังเก็บภาพ'); show(); try { c.v = [...c.v, await keepFile(f)].slice(-6); c.i = c.v.length - 1; job().cover.pick = job().cover.list.indexOf(c); keep(); } catch { say('เปิดไฟล์นี้ไม่ได้ ลองบันทึกเป็น JPG แล้วใส่ใหม่'); } wait.delete(c); show(); } }).click();
+  /** Opens ChatGPT with the prompt filled in. It is copied too, in case the link is cut short or a sign-in page drops it. */
+  const gpt = c => { navigator.clipboard?.writeText(c.p).catch(() => {}); job().cover.pick = job().cover.list.indexOf(c); keep(); open('https://chatgpt.com/?hints=image&q=' + encodeURIComponent(c.p), '_blank', 'noopener'); say('เปิด ChatGPT แล้ว ถ้าช่องข้อความว่าง ให้วางได้เลย prompt คัดลอกไว้แล้ว', 7000); render(); };
+  const put = async (c, f) => { if (wait.get(c)) return; wait.set(c, 'กำลังเก็บภาพ'); show(); try { c.v = [...c.v, await keepFile(f)].slice(-6); c.i = c.v.length - 1; job().cover.pick = job().cover.list.indexOf(c); keep(); } catch { say('เปิดไฟล์นี้ไม่ได้ ลองบันทึกเป็น JPG แล้วใส่ใหม่'); } wait.delete(c); show(); };
+  const paste = e => { const S = job(); if (S.step !== 1.6 || !S.cover) return; const f = [...(e.clipboardData?.files || [])].find(f => /^image\/(png|jpeg|webp)$/.test(f.type)); if (f) { e.preventDefault(); put(S.cover.list[S.cover.pick], f); } };
+  addEventListener('paste', paste);
+  const drop = c => ({ ondragover: e => e.preventDefault(), ondrop: e => { e.preventDefault(); const f = [...e.dataTransfer.files].find(f => /^image\//.test(f.type)); if (f) put(c, f); } });
+  const file = c => h('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', onchange: e => { const f = e.target.files[0]; if (f) put(c, f); } }).click();
 
-  const Card = (c, i, C) => { const on = C.pick === i, w = wait.get(c), id = c.v[c.i]; return h('div.cv' + (on ? '.on' : ''), null,
+  const Card = (c, i, C) => { const on = C.pick === i, w = wait.get(c), id = c.v[c.i]; return h('div.cv' + (on ? '.on' : ''), drop(c),
     h('button.cvim', { type: 'button', 'aria-pressed': String(on), 'aria-label': 'เลือกแบบ ' + c.n, onclick: () => { C.pick = i; keep(); render(); } }, id && photo(id, c.see), w ? h('span.cvw', null, dots(w)) : !id && h('span.cvw', null, err.get(c) || 'ยังไม่มีภาพ'), h('i.tick', { 'aria-hidden': 'true' }, on ? '✓' : '')),
     h('b', null, c.n), h('p', null, c.see), h('p.mute', null, c.mean), id && err.get(c) && h('p.err', null, err.get(c)),
-    h('.row', null, !w && !id && !off && btn('ทำภาพนี้', () => paint(c), { cls: 'sm' }), h('button.link', { type: 'button', onclick: () => copy(c) }, 'คัดลอก prompt'), !w && h('button.link', { type: 'button', onclick: () => file(c) }, 'ใส่ภาพที่ทำเอง'))); };
+    h('.row', null, !w && !id && !off && btn('ทำภาพนี้', () => paint(c), { cls: 'sm' }), off && btn('ทำใน ChatGPT', () => gpt(c), { cls: 'sm' }), h('button.link', { type: 'button', onclick: () => copy(c) }, 'คัดลอก prompt'), !w && h('button.link', { type: 'button', onclick: () => file(c) }, 'ใส่ภาพ'))); };
   const Edit = c => { const w = wait.get(c), box = h('textarea', { id: 'cv-ask', rows: 2, placeholder: 'เช่น ขยับจานขึ้นอีกนิด เอาไอน้ำออก', value: text.get(c) || '', oninput: e => text.set(c, e.target.value) }), run = t => t.trim() ? paint(c, t.trim()) : box.focus();
     return h('section.cvedit', null, h('h2', null, 'แก้แบบที่เลือก: ' + c.n),
       c.v.length > 1 && h('.thumbs', { role: 'group', 'aria-label': 'ภาพที่แก้มาแล้ว' }, c.v.map((id, i) => h('button', { type: 'button', 'aria-label': 'ภาพครั้งที่ ' + (i + 1), 'aria-pressed': String(i === c.i), onclick: () => { c.i = i; keep(); render(); } }, photo(id, '')))),
-      off ? h('p.mute', null, 'แก้ใน ChatGPT แล้วใส่ภาพกลับมาที่แบบนี้') : w ? dots(w) : [h('label', { for: 'cv-ask', style: 'display:block;margin:8px 0' }, 'บอกว่าอยากแก้อะไร ส่วนที่ไม่ได้พูดถึงจะคงไว้'), box, h('.row', { style: 'margin-top:10px' }, btn('แก้ภาพ', () => run(box.value)), QUICK.map(t => btn(t, () => run(t), { cls: 'sm' })))]); };
+      off ? h('p.mute', null, 'สั่งแก้ต่อในแชทเดิมของ ChatGPT แล้ววางภาพใหม่ที่นี่ ภาพเก่ายังย้อนกลับได้') : w ? dots(w) : [h('label', { for: 'cv-ask', style: 'display:block;margin:8px 0' }, 'บอกว่าอยากแก้อะไร ส่วนที่ไม่ได้พูดถึงจะคงไว้'), box, h('.row', { style: 'margin-top:10px' }, btn('แก้ภาพ', () => run(box.value)), QUICK.map(t => btn(t, () => run(t), { cls: 'sm' })))]); };
 
   return function StepC() {
     const S = job(), C = S.cover, c = C?.list[C.pick], own = mine(S).length, busy = C?.list.some(x => wait.get(x));
     return [steps(), h('h1', null, 'ภาพปกแบบตัดต่อ'), h('p.mute', { style: 'margin-top:6px' }, 'AI ทำให้ 3 แบบจากเรื่องนี้ ติ๊กแบบที่ชอบ แล้วสั่งแก้ต่อได้ หัวข้อและโลโก้ระบบใส่ให้ทีหลัง'),
-      off && h('.note', { style: 'margin-top:14px' }, h('b', null, 'ทำภาพในหน้านี้ยังไม่ได้'), h('p', null, 'ระบบยังไม่มีรหัส OpenAI ระหว่างนี้คัดลอก prompt ไปทำใน ChatGPT แล้วใส่ภาพกลับมาได้')),
+      off && h('.note', { style: 'margin-top:14px' }, h('b', null, 'ทำภาพในหน้านี้ยังไม่ได้'), h('p', null, 'กด ทำใน ChatGPT ที่แบบที่ชอบ พอได้ภาพแล้วคัดลอกภาพ กลับมาหน้านี้ แล้วกด Ctrl+V หรือ Cmd+V ภาพจะเข้าแบบที่ติ๊กไว้')),
       planErr && h('.note.row.between', { style: 'margin-top:14px' }, planErr, btn('ลองใหม่', start)),
       !C && !plan && !planErr && h('.row', { style: 'margin-top:18px' }, btn('ให้ AI ทำ 3 แบบ', start, { pri: 1 })),
       plan && h('div', { style: 'margin-top:18px' }, dots('AI กำลังอ่านเรื่องและคิดภาพ')),
