@@ -18,6 +18,10 @@ export async function jobs() {
 }
 export const save = async (id, version, job) => row((await call('social_save', { id, version, job })).job);
 export const move = async (id, version, step, note) => row((await call('social_move', { id, version, move: step, note })).job);
+/** Alerts on LINE: { on, linked }. */
+export const line = () => call('line_status');
+export const lineCode = () => call('line_code');
+export const lineOff = () => call('line_unlink');
 export const remove = id => call('social_delete', { id });
 
 export async function rules() {

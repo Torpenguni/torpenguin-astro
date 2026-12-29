@@ -5,6 +5,7 @@ import { build, verify, shots, angles, talk, dig, covers, coverPrompt, coverEdit
 import { search, keep, ready, STOCK, SOURCE } from './social-photos.ts';
 import { make, coverReady, COVER_MODEL, COVER_PRICE } from './social-cover.ts';
 import { release, needsCheck } from './social-news.ts';
+import { announce } from './line.ts';
 
 const CATS = ['news', 'interview', 'knowledge', 'case study', 'event', 'good tables'];
 const IG = ['bar', 'white', 'split', 'text', 'visual', 'clip', 'quote', 'list'], FB = ['fbcover', 'fbbrand', 'fbphotos'];
@@ -168,6 +169,9 @@ export const social: Record<string, Action> = {
     if (b.move === 'submit' && fromWeb(r.data) && !r.data.webOk) throw new Stop('web_check');
     const n = await put(r, b.version, { status: step.to, note: b.move === 'back' ? text : '', updated_by_name: m.name, ...(b.move === 'done' ? {} : { approved_by_name: b.move === 'approve' ? m.name : null, approved_at: b.move === 'approve' ? new Date().toISOString() : null }) });
     await note(m, r.id, b.move as string, text);
+    // Answer first, alert after: a slow or broken LINE never holds up the work.
+    const told = announce(m, n, b.move as string).catch((e) => console.error('announce', e));
+    (globalThis as Row).EdgeRuntime?.waitUntil(told);
     return { job: n };
   },
 

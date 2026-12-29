@@ -8,6 +8,7 @@ import { thinker } from './ideas.js';
 import { talker } from './chat.js';
 import { CHECKED, label, when } from './news.js';
 import { formName } from './forms.js';
+import { liner } from './line.js';
 import * as brands from './brands.js';
 import * as api from './backend.js';
 
@@ -294,8 +295,9 @@ function Review() {
 }
 function Del() { const b = h('div', { style: 'margin-top:24px' }), a = () => b.replaceChildren(h('button.link', { type: 'button', onclick: () => b.replaceChildren(h('.row', null, 'ลบงานนี้ถาวร', btn('ลบ', async () => { try { await api.remove(S.id); jobs = jobs?.filter(x => x.id !== S.id); clearTimeout(keep.t); S = blank(); location.hash = '#jobs'; render(true); say('ลบงานแล้ว'); } catch (e) { say(e.message); } }), btn('ไม่ลบ', a))) }, 'ลบงานนี้')); a(); return b; }
 function open(j) { clearTimeout(keep.t); S = { ...blank(), talk: false, ...JSON.parse(JSON.stringify(j)), step: 3, tab: j.pages.length ? 'ig' : 'fb', pi: 0, fba: j.fba ?? j.fbk === 'fbphotos' }; if (here() === 'new') render(true); else location.hash = '#new'; }
+const Line = liner({ h, btn, say, api, show: () => { if (here() === 'jobs') render(); } });
 function Jobs() {
-  const top = h('.row.between', null, h('.row', { style: 'gap:18px' }, h('h1', null, 'งานทั้งหมด'), h('.row', null, btn('กระดาน', () => { board = 'b'; render(); }, { on: board === 'b' }), btn('ปฏิทิน', () => { board = 'c'; render(); }, { on: board === 'c' }))), btn('สร้างโพสต์ใหม่', reset, { pri: 1 })); if (jobErr) return [top, h('.empty', null, jobErr)]; if (!jobs) return [top, h('.empty', null, 'กำลังโหลดงาน')];
+  const top = h('div', null, h('.row.between', null, h('.row', { style: 'gap:18px' }, h('h1', null, 'งานทั้งหมด'), h('.row', null, btn('กระดาน', () => { board = 'b'; render(); }, { on: board === 'b' }), btn('ปฏิทิน', () => { board = 'c'; render(); }, { on: board === 'c' }))), btn('สร้างโพสต์ใหม่', reset, { pri: 1 })), Line.pane()); if (jobErr) return [top, h('.empty', null, jobErr)]; if (!jobs) return [top, h('.empty', null, 'กำลังโหลดงาน')];
   if (!jobs.length) return [top, h('.empty', null, h('h2', null, 'ยังไม่มีงาน'), h('p.mute', null, 'งานที่ส่งตรวจหรือเก็บไว้ทำต่อจะมาอยู่ที่นี่'))];
   if (board === 'c') return [top, Cal()];
   const card = j => h('button.job', { type: 'button', onclick: () => open(j) }, h('canvas', { 'data-job': j.id, width: 200, height: 250 }), h('span', null, h('span.tag', { style: '--c:' + SEC[j.cat] }, j.cat), h('b', null, lines((j.pages[0]?.t || j.fb?.t || j.pages[0]?.q || j.brief).replace(/\*\*/g, '')).slice(0, 3).join(' ').slice(0, 80)), h('small', null, [j.ch.ig && (j.pages.length > 1 ? 'Instagram album ' + j.pages.length + ' หน้า' : 'Instagram'), j.ch.fb && (j.fba ? 'Facebook album' : 'Facebook')].filter(Boolean).join(', ')), j.status === 'back' && h('small.err', null, 'ให้แก้: ' + j.note), j.when && h('small', null, dt(j.when)), h('small', null, 'โดย ' + j.who + (j.ok ? ' อนุมัติโดย ' + j.ok : ''))));
@@ -327,7 +329,18 @@ function Rules() {
 // ---------- เริ่ม
 const img = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = s; });
 async function load() { try { jobs = await api.jobs(); jobErr = ''; } catch (e) { if (!jobs) jobErr = e.message; } if (here() === 'jobs') render(); }
+/** A link in an alert opens its post. It is kept through the login screen. */
+const JOB = 'tp-open';
+function wanted() {
+  const q = new URLSearchParams(location.search).get('job'); if (q) history.replaceState(null, '', location.pathname + '#jobs');
+  try { if (q) sessionStorage.setItem(JOB, q); return sessionStorage.getItem(JOB); } catch { return q; }
+}
+async function openWanted(id) {
+  if (!id) return; try { sessionStorage.removeItem(JOB); } catch {}
+  const j = jobs?.find(x => x.id === id); if (j) open(j); else if (jobs) say('ไม่พบงานนี้แล้ว อาจถูกลบไป', 7000);
+}
 async function boot() {
+  const want = wanted();
   try { me = await api.me(); } catch (e) { view.replaceChildren(h('.empty', null, h('p', { style: 'margin-bottom:14px' }, e.message), btn('ลองใหม่', () => location.reload(), { pri: 1 }))); return; }
   if (!me) return api.login();
   $('.me').textContent = me.name; $('#out').addEventListener('click', () => api.logout()); document.querySelectorAll('[data-admin]').forEach(e => { e.hidden = !isAdmin(); });
@@ -335,7 +348,7 @@ async function boot() {
   if (isAdmin() && !location.hash && !S.brief) history.replaceState(null, '', '#jobs'); // ต่อเพนกวินเข้ามาเพื่อดูงาน
   render();
   Promise.all([ready().catch(() => 0), img(im_('tor.png')), img(im_('penguin.png'))]).then(([, tor, logo]) => { art = { tor, logo, ok: true }; paintAll(); });
-  load(); api.rules().then(r => { rules = r.now; first = r.first; if (here() === 'rules') render(); }, e => say(e.message));
+  load().then(() => openWanted(want)); Line.load(); api.rules().then(r => { rules = r.now; first = r.first; if (here() === 'rules') render(); }, e => say(e.message));
   setInterval(() => { if (!document.hidden && here() === 'jobs') load(); }, 20000); addEventListener('hashchange', () => { if (here() === 'jobs') load(); });
 }
 addEventListener('beforeunload', e => { if (me && S.id && S.dirty && canEdit()) e.preventDefault(); });

@@ -65,6 +65,10 @@ Secret `GH_DISPATCH_TOKEN` ใน Supabase → Edge Functions → Secrets เป
 | ข้อมูล | ตาราง `social_*` (`supabase/migrations/20261227_social.sql`) รูปอยู่ใน bucket ส่วนตัว `social-media` |
 
 - **ขั้นตอน** กำลังทำ → หัวหน้าทีมตรวจ → พร้อมโพสต์ → โพสต์แล้ว กติกาอยู่ใน `MOVES` หัวหน้าทีมอนุมัติงานตัวเองไม่ได้ แอดมินดูได้ทุกงาน และเข้าไปแก้ อนุมัติแทน หรือส่งกลับแก้ได้
+- **แจ้งเตือนงาน** (`src/cms/social/line.js`, `supabase/functions/cms/line.ts`, ตาราง `cms_line`, `cms_line_codes`) ส่งตรวจ → แจ้งหัวหน้าทีมทุกคนที่ตรวจงานนั้นได้ (ถ้าไม่มี แจ้งแอดมิน) ส่งกลับแก้หรืออนุมัติ → แจ้งคนทำ คนที่กดเองไม่ได้รับ คนที่เชื่อม LINE แล้วได้ทาง LINE คนที่ยังไม่เชื่อม หรือเมื่อ LINE ส่งไม่ได้ (เช่น ข้อความฟรีของเดือนหมด) ได้ทางอีเมล
+  - Secret `LINE_CHANNEL_ID` และ `LINE_CHANNEL_SECRET` จาก LINE Official Account Manager → ตั้งค่า → Messaging API (OA `teamguin`)
+  - ลิงก์ Webhook ในหน้าเดียวกัน `https://pqxbieixljqfqjhycmxw.supabase.co/functions/v1/cms` และเปิด Webhook ที่ ตั้งค่าการตอบกลับ พร้อมปิดข้อความตอบกลับอัตโนมัติ
+  - ออก Channel secret ใหม่เมื่อไร ต้องเปลี่ยนใน Supabase ด้วย
 - **รหัส AI** secret `ANTHROPIC_API_KEY` ใน Supabase → Edge Functions → Secrets เปลี่ยนรุ่นได้ด้วย `SOCIAL_MODEL` (ค่าเริ่มต้น `claude-sonnet-5-6`)
 - **คุยกับ AI** (`src/cms/social/chat.js`, action `social_chat`) เรื่องต้นทางที่ใช้ร่างและตรวจข้อเท็จจริงคือข้อความของพนักงานตามตัวอักษร ไม่ใช่สิ่งที่ AI ตอบ
 - **เลือกมุม** (`src/cms/social/ideas.js`) AI เสนอ 4 มุมก่อนร่าง มุมที่เลือกส่งต่อให้ขั้นหารูปและขั้นร่าง
