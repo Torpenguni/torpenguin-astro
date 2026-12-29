@@ -49,6 +49,10 @@ export async function newsOne(id) { const { data, error } = await db.from('socia
 export const takeNews = async id => (await call('social_news_use', { id })).news;
 export const dropNews = id => call('social_news_release', { id });
 
+/** Three photo-composite covers as ideas, each with its image prompt. `own` = how many of our photos will be used. */
+export const covers = async (job, not, own) => (await call('social_covers', { job: { ...job, photos: [] }, not, own })).covers;
+/** Makes one cover from a prompt, or changes one: { p, ask, from }. */
+export const makeCover = async b => (await call('social_cover', b)).photo;
 /** What to look for, read from the story. */
 export const plan = async job => (await call('social_find', { job })).plan;
 export const stock = (q, page) => call('social_photos', { q, page });
@@ -56,8 +60,8 @@ export const takeStock = async pid => (await call('social_take', { pid })).photo
 
 const box = db.storage.from('social-media');
 /** Two sizes: the photo itself, and a small one for the board. */
-export async function upload(big, small, png) {
-  const month = new Date().toLocaleString('sv-SE', { timeZone: 'Asia/Bangkok' }).slice(0, 7), id = `${month}/${crypto.randomUUID()}.${png ? 'png' : 'jpg'}`, o = { cacheControl: '31536000' };
+export async function upload(big, small, png, made) {
+  const month = new Date().toLocaleString('sv-SE', { timeZone: 'Asia/Bangkok' }).slice(0, 7), id = `${month}/${made ? 'ai-' : ''}${crypto.randomUUID()}.${png ? 'png' : 'jpg'}`, o = { cacheControl: '31536000' };
   const r = await Promise.all([box.upload(id, big, { ...o, contentType: big.type }), box.upload(thumb(id), small, { ...o, contentType: 'image/jpeg' })]);
   if (r.some(x => x.error)) throw new Error('upload'); return id;
 }

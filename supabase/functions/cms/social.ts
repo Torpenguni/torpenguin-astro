@@ -1,14 +1,15 @@
 // Social posts (/admin/social): save, move along the approval steps, and the AI that drafts and fact-checks.
 // draft -> lead (waiting for a team lead) -> ready -> done, or back to the writer with a note. Admins watch, and may do any step.
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
-import { build, verify, shots, angles, talk, dig, SPEC, type Job, type Rules } from './social-prompt.ts';
+import { build, verify, shots, angles, talk, dig, covers, coverPrompt, coverEdit, SPEC, type Job, type Rules } from './social-prompt.ts';
 import { search, keep, ready, STOCK, SOURCE } from './social-photos.ts';
+import { make, coverReady, COVER_MODEL, COVER_PRICE } from './social-cover.ts';
 import { release, needsCheck } from './social-news.ts';
 
 const CATS = ['news', 'interview', 'knowledge', 'case study', 'event', 'good tables'];
 const IG = ['bar', 'white', 'split', 'text', 'visual', 'clip', 'quote', 'list'], FB = ['fbcover', 'fbbrand', 'fbphotos'];
 const MODEL = Deno.env.get('SOCIAL_MODEL') ?? 'claude-sonnet-5-6';
-const PRICE: Record<string, [number, number]> = { 'claude-sonnet-5-6': [2, 10], 'claude-opus-5-6': [4, 20] }; // USD per million tokens, Dec 2026
+const PRICE: Record<string, [number, number]> = { 'claude-sonnet-5-6': [2, 10], 'claude-opus-5-6': [4, 20], [COVER_MODEL]: COVER_PRICE }; // USD per million tokens, Dec 2026
 const FORM = (v: unknown) => (['news', 'story', 'view'].includes(v as string) ? (v as string) : ''); // how a story is told: src/cms/social/forms.js
 const DAILY = 30, TONES = ['warm', 'cool', 'bw'];
 
@@ -21,6 +22,7 @@ const finds = (v: any): Row[] => list(v, 8).map((x) => ({ t: str(x?.t, 600), sou
 /** Links whose content went into the story: the writer must have opened them before the post is sent. */
 const fromWeb = (d: Row) => list(d.chat, 60).some((m) => m.done && m.finds?.some((x: Row) => x.on));
 
+const OWN = /^\d{4}-\d{2}\/[\w-]+\.(jpg|png)$/, MADE = /^\d{4}-\d{2}\/ai-[\w-]+\.jpg$/; // a file in our storage; one made by AI
 /** Keeps only the fields a post has, within sane sizes. */
 export function clean(b: any): Job {
   const d = obj(b), ch = obj(d.ch), ig = obj(d.ig);
@@ -40,6 +42,7 @@ export function clean(b: any): Job {
     fx: list(d.fx, 8).map((v) => ({ x: str(v?.x, 600), y: str(v?.y, 400), z: str(v?.z, 600) })), fxs: ['ok', 'err'].includes(d.fxs) ? d.fxs : '',
     when: /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(d.when) ? d.when : '', rights: !!d.rights, webOk: !!d.webOk, np: !!d.np,
     news: /^\d{8}-\d{2,3}$/.test(obj(d.news).id) ? { id: d.news.id, head: str(d.news.head, 400), url: /^https?:\/\//.test(d.news.url) ? str(d.news.url, 1000) : '', source: str(d.news.source, 200), date: /^\d{4}-\d{2}-\d{2}$/.test(d.news.date) ? d.news.date : '', until: /^\d{4}-\d{2}-\d{2}$/.test(d.news.until) ? d.news.until : '', verdict: str(d.news.verdict, 60), checks: str(d.news.checks, 1500), form: FORM(d.news.form), sub: str(d.news.sub, 30), ok: d.news.ok === true } : null, // the story taken from the shelf
+    cover: list(obj(d.cover).list, 3).length ? { pick: Math.min(2, Math.max(0, Number(d.cover.pick) || 0)), own: d.cover.own === true, not: list(d.cover.not, 9).map((x) => str(x, 60)), list: list(d.cover.list, 3).map((c) => ({ n: str(c?.n, 60), see: str(c?.see, 200), mean: str(c?.mean, 160), p: str(c?.p, 5000), v: list(c?.v, 6).filter((x) => MADE.test(x)), i: Math.min(5, Math.max(0, Number(c?.i) || 0)) })) } : null, // the three covers AI made
     idea: str(obj(d.idea).head, 120) ? { head: str(d.idea.head, 120), why: str(d.idea.why, 400), k: IG.includes(d.idea.k) ? d.idea.k : '', form: FORM(d.idea.form) } : null,
   };
   if (JSON.stringify(job).length > 120_000) throw new Stop('too_long');
@@ -79,12 +82,12 @@ async function rules(): Promise<Rules> {
 }
 
 /** Counts a request against today's limit (Bangkok days) before it is made. */
-async function count(m: Member, kind: 'draft' | 'facts' | 'find' | 'idea' | 'chat' | 'search', limit: number): Promise<{ id: number; left: number }> {
+async function count(m: Member, kind: 'draft' | 'facts' | 'find' | 'idea' | 'chat' | 'search' | 'cover', limit: number, model = MODEL): Promise<{ id: number; left: number }> {
   const day = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
   const { count: n, error } = await db.from('social_usage').select('id', { count: 'exact', head: true }).eq('user_id', m.user_id).eq('kind', kind).gte('at', `${day}T00:00:00+07:00`);
   if (error) throw error;
   if ((n ?? 0) >= limit) throw new Stop('ai_limit', 429);
-  const u = ok(await db.from('social_usage').insert({ user_id: m.user_id, who: m.name, kind, model: MODEL }).select('id').single()) as Row;
+  const u = ok(await db.from('social_usage').insert({ user_id: m.user_id, who: m.name, kind, model }).select('id').single()) as Row;
   return { id: u.id, left: limit - (n ?? 0) - 1 };
 }
 
@@ -160,7 +163,7 @@ export const social: Record<string, Action> = {
     if (!step.from.includes(r.status)) throw new Stop('changed_job', 409);
     if (!step.may(m, r)) throw new Stop('not_yours', 403);
     if (b.move === 'back' && !text) throw new Stop('incomplete');
-    if (b.move === 'submit' && (!(r.data.pages.length || r.data.fb) || (r.data.photos.some((p: Row) => !STOCK.test(p.id)) && !r.data.rights))) throw new Stop('incomplete');
+    if (b.move === 'submit' && (!(r.data.pages.length || r.data.fb) || (r.data.photos.some((p: Row) => !STOCK.test(p.id) && !MADE.test(p.id)) && !r.data.rights))) throw new Stop('incomplete');
     if (b.move === 'submit' && r.data.news && !r.data.news.ok && (await needsCheck(r.data.news.id))) throw new Stop('news_check');
     if (b.move === 'submit' && fromWeb(r.data) && !r.data.webOk) throw new Stop('web_check');
     const n = await put(r, b.version, { status: step.to, note: b.move === 'back' ? text : '', updated_by_name: m.name, ...(b.move === 'done' ? {} : { approved_by_name: b.move === 'approve' ? m.name : null, approved_at: b.move === 'approve' ? new Date().toISOString() : null }) });
@@ -234,6 +237,23 @@ export const social: Record<string, Action> = {
     const R = await rules(), u = await count(m, 'find', (R.limit ?? DAILY) * 2);
     return { plan: await claude(u.id, shots(job), [], 'low') };
   },
+  /** Three ideas for a photo-composite cover, each with its image prompt. */
+  async social_covers(req, b) {
+    const m = await member(req); needKey();
+    const job = clean(b.job), own = Math.min(2, Math.max(0, Number(b.own) || 0));
+    if (job.brief.length < 20) throw new Stop('incomplete');
+    const R = await rules(), u = await count(m, 'find', (R.limit ?? DAILY) * 2), d = obj(await claude(u.id, covers(job, list(b.not, 9).map((x) => str(x, 60)), own), [], 'low'));
+    return { covers: list(d.covers, 3).map((c) => ({ n: str(c?.n, 60), see: str(c?.see, 200), mean: str(c?.mean, 160), p: coverPrompt({ line: str(c?.line, 300), back: str(c?.back, 700), hero: str(c?.hero, 900), twist: str(c?.twist, 900), color: str(c?.color, 300) }, own) })).filter((c) => c.n) };
+  },
+  /** Makes one cover, or changes one made earlier. */
+  async social_cover(req, b) {
+    const m = await member(req), ask = str(b.ask, 600), p = str(b.p, 5000), from = list(b.from, 2);
+    if (!coverReady()) throw new Stop('cover_off', 503);
+    if (p.length < 100 || (ask && !MADE.test(from[0]))) throw new Stop('incomplete');
+    if (from.some((x) => typeof x !== 'string' || !OWN.test(x))) throw new Stop('bad_photo');
+    const R = await rules(), u = await count(m, 'cover', R.limit ?? DAILY, COVER_MODEL);
+    return { photo: await make(u.id, ask ? coverEdit(ask) : p, from) };
+  },
   /** Stock photos for a search. */
   async social_photos(req, b) { await member(req); return await search(str(b.q, 100), Number(b.page)); },
   /** Copies one stock photo into our own storage, so the post still works if the photo is taken down there. */
@@ -241,8 +261,8 @@ export const social: Record<string, Action> = {
 
   /** This month's use, by person. Everyone may know whether the AI is switched on. */
   async social_usage(req) {
-    const m = await member(req), on = !!Deno.env.get('ANTHROPIC_API_KEY'), stock = ready();
-    if (m.role !== 'admin') return { on, stock };
+    const m = await member(req), on = !!Deno.env.get('ANTHROPIC_API_KEY'), stock = ready(), cover = coverReady();
+    if (m.role !== 'admin') return { on, stock, cover };
     const month = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7), by = new Map<string, { who: string; drafts: number; usd: number }>();
     for (let from = 0; ; from += 1000) {
       const rows = ok(await db.from('social_usage').select('who,kind,model,input_tokens,output_tokens,searches').gte('at', `${month}-01T00:00:00+07:00`).order('id').range(from, from + 999)) as Row[];
@@ -254,6 +274,6 @@ export const social: Record<string, Action> = {
       }
       if (rows.length < 1000) break;
     }
-    return { on, stock, month, people: [...by.values()].sort((a, b) => b.usd - a.usd) };
+    return { on, stock, cover, month, people: [...by.values()].sort((a, b) => b.usd - a.usd) };
   },
 };

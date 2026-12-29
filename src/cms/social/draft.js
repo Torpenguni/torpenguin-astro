@@ -2,6 +2,7 @@
 import { lines } from './render.js';
 import { style, length } from './style.js';
 import { missing } from './brands.js';
+import { isMade } from './cover.js';
 const TX = ['t', 's', 'src', 'q', 'n', 'r', 'rows', 'hd', 'tot', 'b', 'st', 'p0', 'p1', 'p2'];
 const each = (S, fn) => { [...S.pages, ...(S.fb ? [S.fb] : [])].forEach(q => TX.forEach(k => { if (q[k]) q[k] = fn(q[k]); })); S.heads = S.heads.map(fn); S.cap = fn(S.cap); S.fcap = fn(S.fcap); };
 export const has = (S, x) => { let y = false; each(S, v => (y ||= v.includes(x), v)); return y; };
@@ -59,10 +60,10 @@ export function check(S) {
 /** Stock photos are known by their file name. */
 export const isStock = p => /\/p[xb]-\d+\.jpg$/.test(p?.id || '');
 function photosOk(S) {
-  const st = i => isStock(S.photos[i]), P = [...S.pages, ...(S.fb ? [S.fb] : [])], out = [];
-  if (P.some(p => p.k === 'quote' && p.ph?.some(st))) out.push('หน้าคำพูดใช้รูปสต็อก คนอ่านจะเข้าใจว่าเป็นคนพูด เปลี่ยนเป็นรูปจริงหรือเปลี่ยนรูปแบบ');
-  if (P.some(p => p.k === 'clip' && p.ph?.some(st))) out.push('คลิป 3 ช่องใช้รูปสต็อก ควรเป็นภาพจากคลิปจริง');
-  if (S.fb && S.fba && (S.fbk === 'fbphotos' ? S.fb.ph : S.fb.xs || []).some(st)) out.push('อัลบั้ม Facebook มีรูปสต็อก ซึ่งไม่มีป้าย "ภาพประกอบ" บนรูป เอาออก หรือบอกไว้ในแคปชัน');
+  const st = i => isStock(S.photos[i]) || isMade(S.photos[i]), P = [...S.pages, ...(S.fb ? [S.fb] : [])], out = [];
+  if (P.some(p => p.k === 'quote' && p.ph?.some(st))) out.push('หน้าคำพูดใช้ภาพประกอบ คนอ่านจะเข้าใจว่าเป็นคนพูด เปลี่ยนเป็นรูปจริงหรือเปลี่ยนรูปแบบ');
+  if (P.some(p => p.k === 'clip' && p.ph?.some(st))) out.push('คลิป 3 ช่องใช้ภาพประกอบ ควรเป็นภาพจากคลิปจริง');
+  if (S.fb && S.fba && (S.fbk === 'fbphotos' ? S.fb.ph : S.fb.xs || []).some(st)) out.push('อัลบั้ม Facebook มีภาพประกอบ ซึ่งไม่มีป้าย "ภาพประกอบ" บนรูป เอาออก หรือบอกไว้ในแคปชัน');
   return out;
 }
 export const SAMPLE = {

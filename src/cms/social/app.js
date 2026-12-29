@@ -3,6 +3,7 @@ import { draw, ready, KINDS, SEC, boxes, inB, lines } from './render.js';
 import { SAMPLE, SAMPLE_NP, take, check, has, swapText, readFix, isStock } from './draft.js';
 import { edit, TONES } from './edit.js';
 import { finder } from './find.js';
+import { coverer, isMade, seat } from './cover.js';
 import { thinker } from './ideas.js';
 import { talker } from './chat.js';
 import { CHECKED, label, when } from './news.js';
@@ -22,7 +23,7 @@ let sayT; const say = (m, ms = 3600) => { $('#say').textContent = m; clearTimeou
 const LS = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 
 // ---------- ข้อมูล
-const blank = () => ({ id: null, step: 1, brief: '', cat: 'news', ch: { ig: true, fb: true }, ig: { k: 'bar', album: false }, fbk: 'fbcover', fba: false, np: false, news: null, idea: null, talk: true, chat: [], catBy: false, photos: [], brands: [], heads: [], pages: [], cap: '', fb: null, fcap: '', ask: [], dirty: false, fx: [], fxs: '', when: '', rights: false, webOk: false, status: 'draft', version: 0, tab: 'ig', pi: 0, note: '', by: null, who: '', ok: '' });
+const blank = () => ({ id: null, step: 1, brief: '', cat: 'news', ch: { ig: true, fb: true }, ig: { k: 'bar', album: false }, fbk: 'fbcover', fba: false, np: false, news: null, idea: null, talk: true, chat: [], catBy: false, photos: [], cover: null, brands: [], heads: [], pages: [], cap: '', fb: null, fcap: '', ask: [], dirty: false, fx: [], fxs: '', when: '', rights: false, webOk: false, status: 'draft', version: 0, tab: 'ig', pi: 0, note: '', by: null, who: '', ok: '' });
 let S = blank(), rules = null, first = null, jobs = null, jobErr = '', busy = null, me = null, on = true, art = {};
 const isAdmin = () => me.role === 'admin', isLead = () => me.role !== 'editor', mine = j => j.by === me.id;
 // ส่งตรวจแล้วแก้ได้เฉพาะคนที่กำลังตรวจ
@@ -38,7 +39,7 @@ function pic(id, small) { // รูปที่โหลดแล้ว หร�
 }
 const photo = (id, alt) => h('img', { 'data-pic': id, src: pic(id)?.src, alt });
 const getter = (job, small) => i => i == null ? null : edit(pic(job.photos[i]?.id, small), job.photos[i]);
-const opts = (job, p, i, w) => ({ cat: job.cat, get: getter(job, job !== S), stock: job.cat === 'knowledge' ? null : i => isStock(job.photos[i]), tor: art.tor, logo: art.logo, marks: p === job.pages[0] || p === job.fb ? brands.shown(job).map(b => pic(b.id)).filter(Boolean) : [], w, arrow: !p.k.startsWith('fb') && job.pages.length > 1 && i < job.pages.length - 1 });
+const opts = (job, p, i, w) => ({ cat: job.cat, get: getter(job, job !== S), stock: i => isMade(job.photos[i]) || (job.cat !== 'knowledge' && isStock(job.photos[i])), tor: art.tor, logo: art.logo, marks: p === job.pages[0] || p === job.fb ? brands.shown(job).map(b => pic(b.id)).filter(Boolean) : [], w, arrow: !p.k.startsWith('fb') && job.pages.length > 1 && i < job.pages.length - 1 });
 
 async function addFiles(fl) {
   const fs = [...fl].filter(f => /^image\/(jpe?g|png|webp|gif)$/.test(f.type)); if (fs.length < fl.length) say('ใช้ได้เฉพาะรูป JPG PNG หรือ WebP');
@@ -75,12 +76,12 @@ const NAV = ['new', 'jobs', 'rules'], here = () => NAV.includes(location.hash.sl
 let last = '';
 function render(top) {
   const v = here(), key = v + S.step + (S.id || '') + !!busy; document.querySelectorAll('.sub a').forEach(a => a.hash === '#' + (v === 'new' && S.id ? 'jobs' : v) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  const y = scrollY; view.replaceChildren(...[v === 'jobs' ? Jobs() : v === 'rules' ? Rules() : busy ? Wait() : ({ 1: S.talk ? Talk : Step1, 1.2: StepI, 1.5: StepF, 2: Step2, 3: Step3 })[S.step]()].flat().filter(Boolean)); paintAll();
+  const y = scrollY; view.replaceChildren(...[v === 'jobs' ? Jobs() : v === 'rules' ? Rules() : busy ? Wait() : ({ 1: S.talk ? Talk : Step1, 1.2: StepI, 1.5: StepF, 1.6: StepC, 2: Step2, 3: Step3 })[S.step]()].flat().filter(Boolean)); paintAll();
   scrollTo(0, top || key !== last ? 0 : y); last = key;
 }
 addEventListener('hashchange', () => render(true));
 const go = n => { S.step = n; keep(); render(true); };
-const steps = () => h('.steps', null, [[1, S.talk ? 'คุยกับ AI' : 'เรื่องและช่องทาง'], !S.talk && [1.2, 'เลือกมุม'], S.np && [1.5, 'หารูป'], [2, 'รูปแบบ'], [3, 'ตรวจและแก้']].filter(Boolean).map(([n, t], i) => { const x = i + 1 + ' ' + t, can = n < S.step || (S.pages.length || S.fb); return n === S.step ? h('b', { 'aria-current': 'step' }, x) : can ? h('button', { onclick: () => go(n) }, x) : h('span', null, x); }));
+const steps = () => h('.steps', null, [[1, S.talk ? 'คุยกับ AI' : 'เรื่องและช่องทาง'], !S.talk && [1.2, 'เลือกมุม'], S.np && [1.5, 'หารูป'], (S.cover || S.step === 1.6) && [1.6, 'ภาพปก'], [2, 'รูปแบบ'], [3, 'ตรวจและแก้']].filter(Boolean).map(([n, t], i) => { const x = i + 1 + ' ' + t, can = n < S.step || (S.pages.length || S.fb); return n === S.step ? h('b', { 'aria-current': 'step' }, x) : can ? h('button', { onclick: () => go(n) }, x) : h('span', null, x); }));
 const btn = (t, on, a = {}) => h('button.btn' + (a.pri ? '.pri' : '') + (a.cls ? '.' + a.cls : ''), { type: 'button', onclick: on, 'aria-pressed': a.on == null ? null : String(!!a.on), disabled: a.off, style: a.style }, t);
 
 const isA = k => k === 'ig' ? S.ig.album : S.fba;
@@ -118,7 +119,7 @@ function Step2() {
     msg.replaceChildren(); if (need > S.photos.length) return msg.append(`${who} ใช้อย่างน้อย ${need} รูป ตอนนี้มี ${S.photos.length} `, h('button.link', { type: 'button', onclick: () => go(S.np ? 1.5 : 1) }, S.np ? 'หารูปเพิ่ม' : 'กลับไปเพิ่มรูป'));
     ai();
   };
-  return [steps(),
+  return [steps(), h('.note.row.between', { style: 'margin-bottom:22px' }, h('span', null, S.photos.some(isMade) ? 'ปกใช้ภาพตัดต่อที่ AI ทำไว้แล้ว' : 'อยากได้ปกแบบตัดต่อภาพ ให้ AI ทำ 3 แบบมาเลือก'), btn(S.cover ? 'เปิดดูหรือแก้ภาพ' : 'ทำภาพปก', () => go(1.6))),
     S.ch.ig && h('div', null, h('.row.between', null, h('h1', null, 'เลือกหน้าตาโพสต์ Instagram'), kindOf('ig', 'Instagram')), h('p.mute', { style: 'margin:6px 0 16px' }, S.ig.album ? 'แบบที่เลือกใช้เป็นหน้าปก AI จัดหน้าในให้' : 'ทุกแบบใช้สีของหมวด ' + S.cat), h('.pick', null, ig.map(k => card(k, S.ig.k === k, x => S.ig.k = x, tip.includes(k))))),
     S.ch.fb && h('section', null, h('.row.between', null, h(S.ch.ig ? 'h2' : 'h1', null, 'หน้าตาโพสต์ Facebook'), kindOf('fb', 'Facebook')), S.fba && h('p.mute', { style: 'margin-top:6px' }, 'ปก 1 ภาพ ตามด้วยภาพจริง หรือลงภาพจริงล้วน'), h('.pick.three', { style: 'margin-top:14px' }, (S.fba ? ['fbcover', 'fbbrand', 'fbphotos'] : ['fbcover', 'fbbrand']).map(k => card(k, S.fbk === k, x => S.fbk = x)))),
     h('.bar', null, msg = h('span.err', { role: 'alert' }), btn(S.pages.length || S.fb ? 'ให้ AI ร่างใหม่ทั้งหมด' : 'ให้ AI ร่าง', run, { pri: 1 }))];
@@ -132,7 +133,7 @@ async function ai(ask) {
   try {
     const images = await Promise.all(S.photos.map(async p => { pic(p.id); const o = pics.get(p.id), im = o && (o.ok ? o.im : await o.p); if (!im) throw new Error('เปิดรูปบางรูปไม่ได้ ลบแล้วใส่ใหม่'); return b64(await small(edit(im, p), 900)); }));
     const { draft, left } = await api.draft(send(), ask, images, ctl.signal);
-    const before = JSON.stringify(S); try { take(S, draft, KINDS); S.brands = brands.merge(S.brands, draft.brands, jobs); } catch { S = JSON.parse(before); throw new Error('AI ตอบไม่ครบ กดอีกครั้ง ถ้ายังไม่ได้ให้ย่อเรื่องลง'); }
+    const before = JSON.stringify(S); try { take(S, draft, KINDS); S.brands = brands.merge(S.brands, draft.brands, jobs); const mk = S.photos.findIndex(isMade); if (mk >= 0 && !ask) seat(S, mk); } catch { S = JSON.parse(before); throw new Error('AI ตอบไม่ครบ กดอีกครั้ง ถ้ายังไม่ได้ให้ย่อเรื่องลง'); }
     S.step = 3; S.tab = S.ch.ig ? (ask ? S.tab : 'ig') : 'fb'; S.fx = []; keep(); facts(); if (left <= 5) e1 = `วันนี้ใช้ AI ร่างได้อีก ${left} ครั้ง`;
   } catch (e) { if (e?.code !== 'cancelled') e1 = e?.message || 'AI ขัดข้อง ลองกดอีกครั้ง'; }
   clearInterval(tick); busy = null; render(true); if (e1) say(e1, 9000);
@@ -184,7 +185,7 @@ function Step3() {
         showHeads && h('div', { style: 'margin-top:4px' }, h('h2', null, 'เลือกหัวข้อที่ใช่'), h('.heads', null, S.heads.map(t => h('button', { type: 'button', 'aria-pressed': String(lines(t).join() === lines(P.t).join()), onclick: () => { P.t = t; keep(); render(); } }, lines(t).join(' '))))),
         alt && h('label.f', null, h('b', null, 'รูปแบบของหน้านี้'), h('select', { id: 'kind', onchange: e => { P.k = e.target.value; const n = KINDS[P.k].ph; P.ph = (P.ph || []).slice(0, n); while (P.ph.length < n) P.ph.push(0); P.f = P.ph.map((_, i) => P.f?.[i] || [.5, .4, 1]); keep(); render(); } }, alt.map(k => h('option', { value: k, selected: k === P.k }, KINDS[k].n)))),
         K.f.map(f => f === 'tor' ? art.tor && h('label.ck', { style: 'margin-top:10px' }, h('input', { type: 'checkbox', id: 'tor', checked: P.tor, onchange: e => { P.tor = e.target.checked; touch(); } }), 'ใส่รูปต่อเพนกวิน') : h('label.f', null, h('b', null, LAB[f][0]), input('f-' + f, P[f], v => { P[f] = v; touch(); }, LAB[f][1]), LAB[f][2] && h('small', null, LAB[f][2]))),
-        !raw && (fb || S.pi === 0) && Brands(), photos, !lock && K.ph > 0 && h('div', { style: 'margin-top:10px' }, h('button.link', { type: 'button', onclick: () => { S.np = true; go(1.5); } }, 'หารูปเพิ่ม')), album, When(), h('label.f', null, h('b', null, 'แคปชัน ' + (fb ? 'Facebook' : 'Instagram')), cb),
+        !raw && (fb || S.pi === 0) && Brands(), photos, !lock && K.ph > 0 && h('div', { style: 'margin-top:10px' }, h('button.link', { type: 'button', onclick: () => { S.np = true; go(1.5); } }, 'หารูปเพิ่ม'), (fb || S.pi === 0) && h('button.link', { type: 'button', style: 'margin-left:18px', onclick: () => go(1.6) }, S.cover ? 'แก้ภาพปกที่ AI ทำ' : 'ให้ AI ทำภาพปก 3 แบบ')), album, When(), h('label.f', null, h('b', null, 'แคปชัน ' + (fb ? 'Facebook' : 'Instagram')), cb),
         !lock && h('.f', { style: 'margin-top:22px' }, h('label', { for: 'ask' }, h('b', { style: 'font-weight:600' }, 'บอก AI ให้แก้')), h('div', { style: 'margin:6px 0 8px' }, askB), btn('ให้ AI แก้', () => askB.value.trim() ? ai(askB.value.trim()) : askB.focus())),
         S.id && (isAdmin() || (mine(S) && ['draft', 'back'].includes(S.status))) && Del())), Send()];
 }
@@ -212,6 +213,10 @@ const TalkPane = talker({ h, btn, say, go, render, keep, api, job: () => S, send
   images: () => Promise.all(S.photos.slice(0, 6).map(async p => { pic(p.id); const o = pics.get(p.id), im = o && (o.ok ? o.im : await o.p); if (!im) throw new Error('เปิดรูปบางรูปไม่ได้ ลบแล้วใส่ใหม่'); return b64(await small(im, 600)); })) });
 const StepI = thinker({ h, btn, steps, go, render, keep, api, job: () => S, send });
 const StepF = finder({ h, btn, say, steps, go, render, keep, api, dropPhoto, pickFiles, job: () => S, send });
+const StepC = coverer({ h, btn, say, steps, go, render, keep, api, job: () => S, send, photo, isStock, keepFile: async f => {
+  const bm = await createImageBitmap(f), k = Math.min(1, 2160 / Math.max(bm.width, bm.height)), cv = document.createElement('canvas'); cv.width = Math.round(bm.width * k); cv.height = Math.round(bm.height * k); cv.getContext('2d').drawImage(bm, 0, 0, cv.width, cv.height);
+  return api.upload(await new Promise(r => cv.toBlob(r, 'image/jpeg', .9)), await small(cv, 480), false, true);
+} });
 function dragger(cv, P) {
   const B = boxes(P); let d = null; const mv = (j, dx, dy) => { const id = S.photos[P.ph[j]]?.id, im = pics.get(id)?.im; if (!im || !B[j]) return; const f = (P.f ||= [])[j] ||= [.5, .4, 1], [, , w, hh, tx, ty] = B[j], s = Math.max(w / im.naturalWidth, hh / im.naturalHeight) * f[2], sw = im.naturalWidth * s, sh = im.naturalHeight * s, cl = (v, bs, t, z) => { const o = Math.min(0, Math.max(bs - z, bs * t - v * z)); return (bs * t - o) / z; }; f[0] = cl(cl(f[0], w, tx, sw) - dx / sw, w, tx, sw); f[1] = cl(cl(f[1], hh, ty, sh) - dy / sh, hh, ty, sh); };
   const at = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * 1080, (e.clientY - r.top) / r.height * 1350]; };
@@ -272,7 +277,7 @@ function News() {
 function Send() {
   if (!canEdit()) return null;
   if (!['draft', 'back'].includes(S.status)) return h('.bar', null, h('span.mute', null, 'แก้แล้วกดบันทึก งานยังอยู่ขั้นเดิม'), btn('บันทึกที่แก้', async () => { if (await store()) { say('บันทึกแล้ว'); render(); } }));
-  let msg; const own = S.photos.some(p => !isStock(p)), c = own && h('label.ck', null, h('input', { type: 'checkbox', id: 'rights', checked: S.rights, onchange: e => { S.rights = e.target.checked; msg.textContent = ''; keep(); } }), S.photos.some(isStock) ? 'มีสิทธิ์ใช้รูปที่ไม่ใช่รูปสต็อกแล้ว' : 'มีสิทธิ์ใช้รูปทุกรูปแล้ว');
+  let msg; const own = S.photos.some(p => !isStock(p) && !isMade(p)), c = own && h('label.ck', null, h('input', { type: 'checkbox', id: 'rights', checked: S.rights, onchange: e => { S.rights = e.target.checked; msg.textContent = ''; keep(); } }), S.photos.some(isStock) ? 'มีสิทธิ์ใช้รูปที่ไม่ใช่รูปสต็อกแล้ว' : 'มีสิทธิ์ใช้รูปทุกรูปแล้ว');
   const must = S.news && S.news.verdict !== CHECKED, c2 = must && h('label.ck', null, h('input', { type: 'checkbox', id: 'compared', checked: S.news.ok, onchange: e => { S.news.ok = e.target.checked; msg.textContent = ''; keep(); } }), 'เปิดข่าวต้นทางและเทียบตัวเลขแล้ว');
   const web = S.chat.some(m => m.done && m.finds?.some(x => x.on)), c3 = web && h('label.ck', null, h('input', { type: 'checkbox', id: 'opened', checked: S.webOk, onchange: e => { S.webOk = e.target.checked; msg.textContent = ''; keep(); } }), 'เปิดลิงก์ที่ค้นเพิ่มและเทียบตัวเลขแล้ว');
   return h('.bar', null, h('div', null, c, c2, c3, msg = h('span.err', { role: 'alert' })), h('.row', null, btn('เก็บไว้ทำต่อ', () => move('', '', 'เก็บงานแล้ว')), btn('ส่งให้หัวหน้าทีม', () => { if (own && !S.rights) { msg.textContent = 'ติ๊กเรื่องสิทธิ์ใช้รูปก่อนส่ง'; return; } if (must && !S.news.ok) { msg.textContent = 'เปิดข่าวต้นทาง เทียบตัวเลข แล้วติ๊กก่อนส่ง'; return; } if (web && !S.webOk) { msg.textContent = 'เปิดลิงก์ที่ค้นเพิ่ม เทียบตัวเลข แล้วติ๊กก่อนส่ง'; return; } move('submit', '', 'ส่งให้หัวหน้าทีมแล้ว'); }, { pri: 1 })));
@@ -313,7 +318,7 @@ function Rules() {
   const D = { ...rules }, can = isAdmin(), f = (k, t, n, sm) => h('label.f', null, h('b', null, t), h('textarea', { id: 'r-' + k, rows: n, value: D[k] || '', readonly: !can, oninput: e => D[k] = e.target.value }), sm && h('small', null, sm));
   if (can && !use) api.usage().then(u => { use = u; if (here() === 'rules' && !document.activeElement?.id?.startsWith('r-')) render(); }, () => {});
   return [h('h1', null, 'คำสั่ง AI'), h('p.mute', { style: 'margin-top:6px' }, can ? 'แก้ตรงนี้ครั้งเดียว AI ใช้กับงานใหม่ของทุกคน' : 'ดูได้ แต่แก้ได้เฉพาะแอดมิน'),
-    can && use && h('section', { style: 'margin-top:18px' }, h('h2', null, 'ใช้ AI เดือนนี้'), !use.on && h('p.err', null, 'ยังไม่ได้ใส่รหัส API ของบริษัท AI จึงยังไม่ทำงาน'), use.stock === false && h('p.err', null, 'ยังไม่ได้ใส่รหัส Pixabay จึงค้นรูปสต็อกไม่ได้'), use.people?.length ? h('table.use', null, h('tr', null, ['ชื่อ', 'ร่างและแก้', 'ค่าใช้จ่ายโดยประมาณ'].map(x => h('th', null, x))), use.people.map(p => h('tr', null, h('td', null, p.who), h('td', null, p.drafts + ' ครั้ง'), h('td', null, '$' + p.usd.toFixed(2)))), use.people.length > 1 && h('tr', null, h('td', null, h('b', null, 'รวม')), h('td', null, use.people.reduce((s, p) => s + p.drafts, 0) + ' ครั้ง'), h('td', null, '$' + use.people.reduce((s, p) => s + p.usd, 0).toFixed(2)))) : use.on && h('p.mute', null, 'ยังไม่มีการใช้')),
+    can && use && h('section', { style: 'margin-top:18px' }, h('h2', null, 'ใช้ AI เดือนนี้'), !use.on && h('p.err', null, 'ยังไม่ได้ใส่รหัส API ของบริษัท AI จึงยังไม่ทำงาน'), use.cover === false && h('p.err', null, 'ยังไม่ได้ใส่รหัส OpenAI จึงทำภาพปกในระบบไม่ได้ ทีมยังคัดลอก prompt ไปใช้ใน ChatGPT ได้'), use.stock === false && h('p.err', null, 'ยังไม่ได้ใส่รหัส Pixabay จึงค้นรูปสต็อกไม่ได้'), use.people?.length ? h('table.use', null, h('tr', null, ['ชื่อ', 'ร่างและแก้', 'ค่าใช้จ่ายโดยประมาณ'].map(x => h('th', null, x))), use.people.map(p => h('tr', null, h('td', null, p.who), h('td', null, p.drafts + ' ครั้ง'), h('td', null, '$' + p.usd.toFixed(2)))), use.people.length > 1 && h('tr', null, h('td', null, h('b', null, 'รวม')), h('td', null, use.people.reduce((s, p) => s + p.drafts, 0) + ' ครั้ง'), h('td', null, '$' + use.people.reduce((s, p) => s + p.usd, 0).toFixed(2)))) : use.on && h('p.mute', null, 'ยังไม่มีการใช้')),
     f('all', 'กติกาทุกช่องทาง', 8), f('ig', 'แคปชัน Instagram', 5), f('fb', 'แคปชัน Facebook', 5), f('ex', 'ตัวอย่างโพสต์ที่ชอบ', 8, 'วางโพสต์เก่า 2–5 โพสต์ AI จะเขียนน้ำเสียงใกล้เคียง โดยไม่เอาข้อมูลมาใช้'),
     can && h('label.f', null, h('b', null, 'ให้ AI ร่างหรือแก้ได้กี่ครั้งต่อคนต่อวัน'), h('input', { type: 'number', id: 'r-limit', min: 1, max: 500, value: D.limit || 30, oninput: e => D.limit = +e.target.value })),
     can && h('.bar', null, first ? h('button.link', { type: 'button', onclick: () => { for (const k of ['all', 'ig', 'fb']) $('#r-' + k).value = D[k] = first[k]; } }, 'ใช้คำสั่งเริ่มต้น') : h('span'), btn('บันทึกคำสั่ง', async () => { try { rules = await api.saveRules(D); say('บันทึกแล้ว ใช้กับงานถัดไป'); } catch (e) { say(e.message); } }, { pri: 1 }))];

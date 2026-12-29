@@ -57,6 +57,7 @@ export function finder({ h, btn, say, steps, go, render, keep, api, dropPhoto, p
     const next = async g => { if (taking.size) { say('กำลังเก็บรูป รอสักครู่'); await Promise.all(taking.values()); } go(g); };
     const auto = async () => { for (const s of shots) { const r = results(s), p = r.list.find(x => idx(x.k) < 0 && !taking.has(x.k)); if (p) await toggle(p); } }; // one at a time, so the cover photo stays first
     return [steps(), h('h1', null, 'เลือกรูปที่จะใช้'),
+      h('.note.row.between', { style: 'margin-top:14px' }, h('span', null, 'ไม่มีรูปที่ใช่ ให้ AI ทำภาพปกแบบตัดต่อ 3 แบบมาเลือก'), btn(S.cover ? 'เปิดดูภาพปก' : 'ทำภาพปก', () => next(1.6))),
       F.wait && h('p.mute', { style: 'margin-top:10px', role: 'status' }, 'AI กำลังอ่านเรื่องและคิดว่าควรใช้รูปอะไร'),
       F.err && h('.note.row.between', { style: 'margin-top:14px' }, h('span', null, F.err + ' ระหว่างนี้พิมพ์คำค้นเองได้'), btn('ให้ AI ลองใหม่', plan)),
       P?.real && h('.note', { style: 'margin-top:14px' }, h('b', null, 'เรื่องนี้ควรมีรูปจริงของ ' + P.real), h('p', null, 'รูปสต็อกใช้เสริมได้ แต่ปกควรเป็นของจริง'), h('.row', { style: 'margin-top:8px' }, P.msg && btn('คัดลอกข้อความขอรูป', () => navigator.clipboard.writeText(P.msg).then(() => say('คัดลอกแล้ว ส่งให้เจ้าของเรื่องได้เลย'), () => say(P.msg, 12000))), btn('ใส่รูปจริง', pickFiles))),
