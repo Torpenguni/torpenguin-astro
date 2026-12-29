@@ -14,7 +14,7 @@ export function readPlan(d) {
 
 export function finder({ h, btn, say, steps, go, render, keep, api, addFile, dropPhoto, blobOf, pickFiles, job, send }) {
   const fresh = brief => ({ brief, plan: null, wait: false, err: '', tab: 'stock', q: '', own: [], res: new Map() });
-  let F = fresh(null); const taking = new Map();
+  let from = { name: 'Pixabay', site: 'https://pixabay.com' }, F = fresh(null); const taking = new Map();
   const show = () => { if (job().step === 1.5) render(); };
   const idx = k => job().photos.findIndex(p => p.k === k);
 
@@ -32,7 +32,7 @@ export function finder({ h, btn, say, steps, go, render, keep, api, addFile, dro
     r.wait = true; r.err = '';
     try {
       if (G.tab === 'stock') {
-        const d = await api.stock(s.en, r.page + 1); r.list.push(...d.photos.map(p => ({ k: 'px:' + p.pid, thumb: p.thumb, alt: p.alt || s.what, by: p.by, pid: p.pid })).filter(p => !r.list.some(x => x.k === p.k))); r.more = d.more;
+        const d = await api.stock(s.en, r.page + 1); r.list.push(...d.photos.map(p => ({ k: (d.from?.tag || 'px') + ':' + p.pid, thumb: p.thumb, alt: p.alt || s.what, by: p.by, pid: p.pid })).filter(p => !r.list.some(x => x.k === p.k))); r.more = d.more; if (d.from) from = d.from;
       } else {
         r.all ||= match(await api.library(), s.th); const n = 12; r.list = r.all.slice(0, (r.page + 1) * n).map(p => ({ k: 'lib:' + p.src, thumb: p.src, alt: p.title, by: p.title, src: p.src })); r.more = r.all.length > r.list.length;
       }
@@ -67,7 +67,7 @@ export function finder({ h, btn, say, steps, go, render, keep, api, addFile, dro
       F.err && h('.note.row.between', { style: 'margin-top:14px' }, h('span', null, F.err + ' ระหว่างนี้พิมพ์คำค้นเองได้'), btn('ให้ AI ลองใหม่', plan)),
       P?.real && h('.note', { style: 'margin-top:14px' }, h('b', null, 'เรื่องนี้ควรมีรูปจริงของ ' + P.real), h('p', null, 'รูปสต็อกใช้เสริมได้ แต่ปกควรเป็นของจริง'), h('.row', { style: 'margin-top:8px' }, P.msg && btn('คัดลอกข้อความขอรูป', () => navigator.clipboard.writeText(P.msg).then(() => say('คัดลอกแล้ว ส่งให้เจ้าของเรื่องได้เลย'), () => say(P.msg, 12000))), btn('ใส่รูปจริง', pickFiles))),
       h('.row.find', { style: 'margin-top:18px' }, h('.seg', { role: 'group', 'aria-label': 'ค้นจากไหน' }, [['stock', 'รูปสต็อกฟรี'], ['lib', 'คลัง Torpenguin']].map(([v, t]) => h('button', { type: 'button', 'aria-pressed': String(F.tab === v), onclick: () => { F.tab = v; render(); } }, h('b', null, t)))), h('.row.q', null, q, btn('ค้น', look))),
-      h('p.mute', { style: 'margin-top:10px' }, F.tab === 'stock' ? ['รูปจาก ', h('a', { href: 'https://www.pexels.com', target: '_blank', rel: 'noopener' }, 'Pexels'), ' ใช้ในงานได้ฟรีและตัดแต่งได้'] : 'รูปจากบทความในเว็บเรา บางรูปขอมาใช้เฉพาะบทความนั้น เช็กสิทธิ์ก่อนใช้'),
+      h('p.mute', { style: 'margin-top:10px' }, F.tab === 'stock' ? ['รูปจาก ', h('a', { href: from.site, target: '_blank', rel: 'noopener' }, from.name), ' ใช้ในงานได้ฟรีและตัดแต่งได้'] : 'รูปจากบทความในเว็บเรา บางรูปขอมาใช้เฉพาะบทความนั้น เช็กสิทธิ์ก่อนใช้'),
       ...shots.map(shelf),
       h('.bar', null, h('span', null, n ? `เลือกแล้ว ${n} รูป` : h('span.mute', null, 'ยังไม่ได้เลือก')), h('.row', null, shots.length > 0 && !n && btn('เลือกให้เลย', auto), back ? btn('กลับไปที่ร่าง', () => next(3), { pri: 1 }) : btn(n ? 'เลือกรูปแบบ' : 'ไปต่อโดยไม่ใช้รูป', () => next(2), { pri: 1 })))];
   };

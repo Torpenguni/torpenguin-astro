@@ -59,7 +59,7 @@ export function build(S: Job, R: Rules, ask = ''): string {
   o.push('ตอบเป็น JSON ก้อนเดียวเท่านั้น\n{' + f.join(',\n') + '}');
   return o.join('\n\n');
 }
-const stock = (id: string) => /\/px-\d+\.jpg$/.test(id);
+const stock = (id: string) => /\/p[xb]-\d+\.jpg$/.test(id);
 /** Angles to choose from. The staff's story may still be thin here, so each angle says what is missing. */
 export const angles = (S: Job, R: Rules, ask: string, not: string[]): string => `คุณเป็นบรรณาธิการคอนเทนต์ของ Torpenguin สื่อไทยสำหรับคนทำร้านอาหาร พนักงานมีเรื่องหนึ่งเรื่อง ช่วยคิดว่าจะเล่ามุมไหนได้บ้างก่อนเขียนจริง
 ${R.all ? '\nกติกาการเขียน ใช้กับหัวข้อที่เสนอด้วย\n' + R.all + '\n' : ''}
