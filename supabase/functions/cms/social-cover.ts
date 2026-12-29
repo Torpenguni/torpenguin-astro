@@ -1,11 +1,13 @@
 // Cover images made by AI: a photo composite from a prompt, from our own photos, or a change to one made earlier.
-// The key is the secret OPENAI_API_KEY. Without it staff can still copy the prompt and use it in ChatGPT.
+// The key is the secret OPENAI_API_KEY (or torpenguin-backoffice). Without it staff can still copy the prompt and use it in ChatGPT.
 import { db, Stop, type Row } from './core.ts';
 
 export const COVER_MODEL = Deno.env.get('COVER_MODEL') ?? 'gpt-image-2.5-sunburst';
 /** USD per million tokens, Dec 2026. Text in costs less than pictures in, so this is the ceiling. */
 export const COVER_PRICE: [number, number] = [8, 30];
-export const coverReady = () => !!Deno.env.get('OPENAI_API_KEY');
+/** The key was first saved under its OpenAI name, so both names work. */
+const openai = () => Deno.env.get('OPENAI_API_KEY') || Deno.env.get('torpenguin-backoffice');
+export const coverReady = () => !!openai();
 const SIZE = [1088, 1360]; // 4:5, both sides a multiple of 16
 const box = () => db.storage.from('social-media');
 
@@ -16,7 +18,7 @@ async function source(id: string) {
 }
 /** Makes one picture and keeps it. `from` holds the pictures to start from. `fine` = the detailed version, which costs about four times as much. The turn is given back if nothing was made. */
 export async function make(usage: number, prompt: string, from: string[], fine = false) {
-  const back = () => db.from('social_usage').delete().eq('id', usage), key = Deno.env.get('OPENAI_API_KEY');
+  const back = () => db.from('social_usage').delete().eq('id', usage), key = openai()?.trim();
   let r: Response, j: any;
   try {
     const images = await Promise.all(from.map(source));
