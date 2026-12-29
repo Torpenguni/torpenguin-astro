@@ -55,3 +55,5 @@ input[type=range]{width:100%;accent-color:var(--yel);height:44px}.ck{display:fle
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .use{border-collapse:collapse;margin-top:8px}.use td,.use th{text-align:left;padding:7px 28px 7px 0;border-bottom:1px solid var(--line);font-weight:400}.use th{color:var(--mute);font-size:14px}.use td+td{font-variant-numeric:tabular-nums}
 .locked :is(textarea,input,select){background:var(--soft)}.locked canvas.drag{cursor:default}input[type=number]{width:120px;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 14px}
+.queue{border-top:1px solid var(--line);margin-top:12px;padding-top:4px}.q-line{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:10px 0}.q-line+.q-line{border-top:1px solid var(--line)}.q-line>div{flex:1 1 220px}.q-line small{display:block;font-size:14px;overflow-wrap:anywhere}
+.set{margin:0 0 18px;padding-left:22px;max-width:680px}.set li{margin:10px 0}code{background:var(--soft);border-radius:5px;padding:1px 6px;font-size:14px;white-space:nowrap}
