@@ -34,6 +34,8 @@ export const facts = async job => (await call('social_facts', { job })).fixes;
 
 /** One turn of the conversation. */
 export const chat = async (job, images) => (await call('social_chat', { job: { ...job, photos: [] }, images })).turn;
+/** Looks for more on the web: { say, finds }. */
+export const search = (job, ask) => call('social_search', { job: { ...job, photos: [] }, ask });
 /** Angles on the story. `not` holds the ones already seen. */
 export const ideas = async (job, ask, not) => (await call('social_ideas', { job, ask, not })).ideas;
 /** Stories on the shelf that are still fresh enough to use, without the long texts. Unknown dates are included and marked. */
