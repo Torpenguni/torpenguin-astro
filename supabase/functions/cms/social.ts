@@ -35,7 +35,7 @@ export function clean(b: any): Job {
     brief: str(d.brief, 15000), cat: CATS.includes(d.cat) ? d.cat : 'news', ch: { ig: !!ch.ig, fb: !!ch.fb },
     ig: { k: IG.includes(ig.k) ? ig.k : 'bar', album: !!ig.album }, fbk: FB.includes(d.fbk) ? d.fbk : 'fbcover', fba: !!d.fba,
     talk: !!d.talk, catBy: !!d.catBy, chat: list(d.chat, 60).map((m) => ({ me: !!m?.me, t: str(m?.t, 12000), ...(m?.me ? {} : { ideas: list(m?.ideas, 4).map((x) => ({ head: str(x?.head, 120), why: str(x?.why, 400), k: IG.includes(x?.k) ? x.k : '', gap: str(x?.gap, 200), form: FORM(x?.form) })), chips: list(m?.chips, 3).map((x) => str(x, 40)), ...(m?.finds ? { finds: finds(m.finds), done: m.done === true } : {}), dig: str(m?.dig, 80) }) })),
-    photos, heads: list(d.heads, 3).map((x) => str(x, 200)), pages: list(d.pages, 8).map(part).filter(Boolean), fb: d.fb ? part(d.fb) : null,
+    photos, brands: list(d.brands, 6).map((b) => ({ n: str(b?.n, 60), id: /^(b:[a-z-]+|\d{4}-\d{2}\/[\w-]+\.(jpg|png))$/.test(b?.id) ? b.id : '', off: b?.off === true, own: b?.own === true || undefined })).filter((b) => b.n), heads: list(d.heads, 3).map((x) => str(x, 200)), pages: list(d.pages, 8).map(part).filter(Boolean), fb: d.fb ? part(d.fb) : null,
     cap: str(d.cap, 5000), fcap: str(d.fcap, 10000), ask: list(d.ask, 3).map((x) => str(x, 400)),
     fx: list(d.fx, 8).map((v) => ({ x: str(v?.x, 600), y: str(v?.y, 400), z: str(v?.z, 600) })), fxs: ['ok', 'err'].includes(d.fxs) ? d.fxs : '',
     when: /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(d.when) ? d.when : '', rights: !!d.rights, webOk: !!d.webOk, np: !!d.np,

@@ -61,6 +61,8 @@ export async function upload(big, small, png) {
   const r = await Promise.all([box.upload(id, big, { ...o, contentType: big.type }), box.upload(thumb(id), small, { ...o, contentType: 'image/jpeg' })]);
   if (r.some(x => x.error)) throw new Error('upload'); return id;
 }
+/** A brand logo that is already on the site. */
+export const mark = k => `/partner/logos/${k}.webp`;
 const thumb = id => id.replace(/\.(jpg|png)$/, '-s.jpg');
 export async function photo(id, small) { const { data, error } = await box.download(small ? thumb(id) : id); if (error) throw error; return URL.createObjectURL(data); }
 export { ApiError };
