@@ -68,3 +68,5 @@ input[type=range]{width:100%;accent-color:var(--yel);height:44px}.ck{display:fle
 .thread>*{scroll-margin-bottom:110px}.ready .two-in{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media(max-width:560px){.pick.two .im,.pick.two .tx b+span{display:none}.pick.two .card{min-height:56px}.pick.two+*,.seg button{padding:7px 4px}.seg b{font-size:15px}.ready{padding:16px 14px}}
 .seg.where{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) minmax(0,1fr);margin-top:8px}@media(min-width:760px){.seg.where{width:694px;max-width:100%}}@media(max-width:560px){.seg.where b{font-size:14px}}.pick .still{cursor:default}.ready .f .seg{margin-top:0}
+.think>span:first-child{animation:think 1.6s ease-in-out infinite}.dots i{font-style:normal;font-weight:700;margin-left:2px;animation:dot 1.2s infinite both}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}@keyframes think{50%{opacity:.35}}@keyframes dot{0%,70%,100%{opacity:.15}35%{opacity:1}}
+.look{padding-left:20px;margin:0;display:grid;gap:8px}

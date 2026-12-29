@@ -42,7 +42,7 @@ export function talker({ h, btn, say, go, render, keep, api, job, send, pickFile
     const grow = () => { box.style.height = 'auto'; box.style.height = Math.min(220, box.scrollHeight + 2) + 'px'; }; queueMicrotask(grow);
     const pane = h('.chat', { ondragover: e => e.preventDefault(), ondrop: e => { e.preventDefault(); addFiles(e.dataTransfer.files); } },
       !L.length && h('.hello', null, h('p.mute', null, 'เล่ามาแบบไหนก็ได้ AI จะถามส่วนที่ขาดและเสนอมุมให้เลือก โพสต์จะใช้เฉพาะข้อมูลที่คุณพิมพ์'), h('.row.chips', null, START.map(t => btn(t, () => { text = t + ' '; render(); document.querySelector('#say-box').focus(); }, { cls: 'sm' })), h('button.link', { type: 'button', onclick: () => post(sample) }, 'ลองด้วยเรื่องตัวอย่าง'))),
-      h('.thread', { 'aria-live': 'polite' }, L.map(bubble), on && h('.msg', null, h('p.mute', null, 'กำลังคิด')), err && h('.note.row.between', null, err, btn('ลองใหม่', ask)), S.idea && !on && Ready()));
+      h('.thread', { 'aria-live': 'polite' }, L.map(bubble), on && h('.msg', null, h('p.mute.think', { role: 'status' }, h('span', null, 'กำลังคิด'), h('span.dots', { 'aria-hidden': 'true' }, h('i', null, '.'), h('i', null, '.'), h('i', null, '.')))), err && h('.note.row.between', null, err, btn('ลองใหม่', ask)), S.idea && !on && Ready()));
     return [...head, pane, h('.bar.composer', null, S.photos.length > 0 && h('.thumbs', null, S.photos.map((p, i) => h('.mini', null, photo(p.id, 'รูปที่ ' + (i + 1)), h('button', { type: 'button', 'aria-label': 'ลบรูปที่ ' + (i + 1), onclick: () => dropPhoto(i) }, '×')))), h('.row.q', null, btn('ใส่รูป', pickFiles), box, btn('ส่ง', () => post(text), { pri: 1, off: on })))];
   };
 }
