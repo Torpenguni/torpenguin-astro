@@ -38,7 +38,7 @@ export function clean(b: any): Job {
     brief: str(d.brief, 15000), cat: CATS.includes(d.cat) ? d.cat : 'news', ch: { ig: !!ch.ig, fb: !!ch.fb },
     ig: { k: IG.includes(ig.k) ? ig.k : 'bar', album: !!ig.album }, fbk: FB.includes(d.fbk) ? d.fbk : 'fbcover', fba: !!d.fba,
     talk: !!d.talk, catBy: !!d.catBy, chat: list(d.chat, 60).map((m) => ({ me: !!m?.me, t: str(m?.t, 12000), ...(m?.me ? {} : { ideas: list(m?.ideas, 4).map((x) => ({ head: str(x?.head, 120), why: str(x?.why, 400), k: IG.includes(x?.k) ? x.k : '', gap: str(x?.gap, 200), form: FORM(x?.form) })), chips: list(m?.chips, 3).map((x) => str(x, 40)), ...(m?.finds ? { finds: finds(m.finds), done: m.done === true } : {}), dig: str(m?.dig, 80) }) })),
-    photos, brands: list(d.brands, 6).map((b) => ({ n: str(b?.n, 60), id: /^(b:[a-z-]+|\d{4}-\d{2}\/[\w-]+\.(jpg|png))$/.test(b?.id) ? b.id : '', off: b?.off === true, own: b?.own === true || undefined })).filter((b) => b.n), heads: list(d.heads, 3).map((x) => str(x, 200)), pages: list(d.pages, 8).map(part).filter(Boolean), fb: d.fb ? part(d.fb) : null,
+    photos, brands: list(d.brands, 6).map((b) => ({ n: str(b?.n, 60), id: /^(b:[a-z-]+|\d{4}-\d{2}\/[\w-]+\.(jpg|png))$/.test(b?.id) ? b.id : '', off: b?.off === true, own: b?.own === true || undefined, cut: ['edge', 'all'].includes(b?.cut) ? b.cut : undefined, look: ['auto', 'none', 'white'].includes(b?.look) ? b.look : undefined })).filter((b) => b.n), heads: list(d.heads, 3).map((x) => str(x, 200)), pages: list(d.pages, 8).map(part).filter(Boolean), fb: d.fb ? part(d.fb) : null,
     cap: str(d.cap, 5000), fcap: str(d.fcap, 10000), ask: list(d.ask, 3).map((x) => str(x, 400)),
     fx: list(d.fx, 8).map((v) => ({ x: str(v?.x, 600), y: str(v?.y, 400), z: str(v?.z, 600) })), fxs: ['ok', 'err'].includes(d.fxs) ? d.fxs : '',
     when: /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(d.when) ? d.when : '', rights: !!d.rights, webOk: !!d.webOk, np: !!d.np,
@@ -65,12 +65,14 @@ const put = async (r: Row, version: unknown, patch: Row) => {
 const note = async (m: Member, id: string, action: string, text = '') => ok(await db.from('social_log').insert({ job_id: id, who: m.name, action, note: text }));
 /** A team lead checks other people's posts, never their own. */
 const checks = (m: Member, r: Row) => m.role === 'admin' || (m.role === 'lead' && r.created_by !== m.user_id);
+/** Whose work it is while it is being made. Everyone may look. */
+const owns = (m: Member, r: Row) => r.created_by === m.user_id || m.role !== 'editor';
 /** Once sent, only the one checking changes a post; once approved, only an admin. */
-const mayEdit = (m: Member, r: Row) => ['draft', 'back'].includes(r.status) || m.role === 'admin' || (r.status === 'lead' && checks(m, r));
+const mayEdit = (m: Member, r: Row) => (['draft', 'back'].includes(r.status) && owns(m, r)) || m.role === 'admin' || (r.status === 'lead' && checks(m, r));
 
 /** Who may do what at each step. */
 const MOVES: Record<string, { from: string[]; to: string; may: (m: Member, r: Row) => boolean }> = {
-  submit: { from: ['draft', 'back'], to: 'lead', may: () => true },
+  submit: { from: ['draft', 'back'], to: 'lead', may: owns },
   recall: { from: ['lead'], to: 'draft', may: (m, r) => r.created_by === m.user_id },
   approve: { from: ['lead'], to: 'ready', may: checks },
   back: { from: ['lead', 'ready'], to: 'back', may: checks },
@@ -154,7 +156,7 @@ export const social: Record<string, Action> = {
       return { job: r };
     }
     const r = await get(b.id);
-    if (!mayEdit(m, r)) throw new Stop('locked_job', 403);
+    if (!mayEdit(m, r)) throw new Stop(['draft', 'back'].includes(r.status) ? 'not_owner' : 'locked_job', 403);
     return { job: await put(r, b.version, { data, post_at, updated_by_name: m.name }) };
   },
 
@@ -162,7 +164,7 @@ export const social: Record<string, Action> = {
     const m = await member(req), r = await get(b.id), step = Object.hasOwn(MOVES, b.move) ? MOVES[b.move as string] : null, text = str(b.note, 1000);
     if (!step) throw new Stop('unknown_action');
     if (!step.from.includes(r.status)) throw new Stop('changed_job', 409);
-    if (!step.may(m, r)) throw new Stop('not_yours', 403);
+    if (!step.may(m, r)) throw new Stop(b.move === 'submit' ? 'not_owner' : 'not_yours', 403);
     if (b.move === 'back' && !text) throw new Stop('incomplete');
     if (b.move === 'submit' && (!(r.data.pages.length || r.data.fb) || (r.data.photos.some((p: Row) => !STOCK.test(p.id) && !MADE.test(p.id)) && !r.data.rights))) throw new Stop('incomplete');
     if (b.move === 'submit' && r.data.news && !r.data.news.ok && (await needsCheck(r.data.news.id))) throw new Stop('news_check');

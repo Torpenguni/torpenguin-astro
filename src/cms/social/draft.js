@@ -8,7 +8,7 @@ const each = (S, fn) => { [...S.pages, ...(S.fb ? [S.fb] : [])].forEach(q => TX.
 export const has = (S, x) => { let y = false; each(S, v => (y ||= v.includes(x), v)); return y; };
 export const swapText = (S, x, z) => each(S, v => v.split(x).join(z));
 export const readFix = (S, d) => (Array.isArray(d) ? d : []).map(v => ({ x: str(v?.x), y: str(v?.y), z: str(v?.z) })).filter(v => v.x && v.y && v.x !== v.z && has(S, v.x)).slice(0, 8);
-const pack = S => ({ heads: S.heads, pages: S.pages.map(({ f, ...p }) => ({ ...p, rows: p.rows ? lines(p.rows) : undefined })), cap: S.cap, fb: S.fb && { ...S.fb, f: undefined }, fcap: S.fcap });
+const pack = S => ({ heads: S.heads, pages: S.pages.map(({ f, o, ...p }) => ({ ...p, rows: p.rows ? lines(p.rows) : undefined })), cap: S.cap, fb: S.fb && { ...S.fb, f: undefined, o: undefined }, fcap: S.fcap });
 const str = v => v == null ? '' : typeof v === 'string' ? v.replace(/\\n/g, '\n').trim() : typeof v === 'number' ? String(v) : '';
 const F = ['t', 's', 'src', 'q', 'n', 'r', 'hd', 'tot', 'b', 'st', 'num', 'tag', 'p0', 'p1', 'p2'];
 export function page(d, k, S, KINDS, foc) {
@@ -27,12 +27,14 @@ export function take(S, d, KINDS) {
   if (!d || typeof d !== 'object') throw { code: 'invalid_json' };
   const foc = d.focus, old = S.pages;
   if (Array.isArray(d.heads)) S.heads = d.heads.map(str).filter(Boolean).slice(0, 3);
+  /** A page that keeps its layout keeps what staff moved on it, and its photo's framing if the photo is the same. */
+  const stay = (p, q) => { if (q && q.k === p.k) { if (q.o) p.o = q.o; if (q.ph?.join() === p.ph.join() && q.f) p.f = q.f; } return p; }, fb = S.fb;
   if (S.ch.ig) {
     let a = (Array.isArray(d.pages) ? d.pages : []).filter(x => x && typeof x === 'object'); if (!a.length) throw { code: 'invalid_json' };
     a = S.ig.album ? a.slice(0, 8) : a.slice(0, 1);
-    S.pages = a.map((x, i) => page(x, i === 0 ? S.ig.k : KINDS[x.k] && !KINDS[x.k].fb ? x.k : 'point', S, KINDS, foc)); S.cap = str(d.cap) || S.cap;
+    S.pages = a.map((x, i) => page(x, i === 0 ? S.ig.k : KINDS[x.k] && !KINDS[x.k].fb ? x.k : 'point', S, KINDS, foc)).map((p, i) => stay(p, old[i])); S.cap = str(d.cap) || S.cap;
   } else S.pages = [];
-  if (S.ch.fb) { S.fb = page(d.fb, S.fbk, S, KINDS, foc);
+  if (S.ch.fb) { S.fb = stay(page(d.fb, S.fbk, S, KINDS, foc), fb);
     if (S.fba && S.fbk !== 'fbphotos') { const N = S.photos.length, ok = i => Number.isInteger(i) && i >= 0 && i < N && !S.fb.ph.includes(i); let xs = [...new Set((Array.isArray(d.fb?.xs) ? d.fb.xs : []).map(Number).filter(ok))]; if (!xs.length) for (let i = 0; i < N; i++) if (ok(i)) xs.push(i); S.fb.xs = xs; }
     S.fcap = str(d.fcap) || S.fcap; } else S.fb = null;
   S.ask = (Array.isArray(d.ask) ? d.ask : []).map(str).filter(Boolean).slice(0, 3); S.pi = Math.min(S.pi || 0, Math.max(0, S.pages.length - 1));

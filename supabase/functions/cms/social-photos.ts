@@ -9,7 +9,7 @@ export const SOURCE = /^https:\/\/(www\.pexels|pixabay)\.com\//;
 export const ready = () => !!(Deno.env.get('PIXABAY_API_KEY') || Deno.env.get('PEXELS_API_KEY'));
 
 type Found = { pid: number; w: number; h: number; alt: string; by: string; url: string; thumb: string };
-type Copy = { w: number; h: number; by: string; url: string; big: string; small: string };
+type Copy = { w: number; h: number; by: string; url: string; big: string; next?: string; small: string };
 interface Library { name: string; site: string; tag: string; search(q: string, page: number): Promise<{ more: boolean; photos: Found[] }>; one(pid: number): Promise<Copy> }
 
 async function ask(url: string, headers: Record<string, string> = {}): Promise<any> {
@@ -49,7 +49,7 @@ const pixabay = (key: string): Library => {
     async one(pid) {
       const x = (await get({ id: String(pid) })).hits?.[0]; if (!jpg(x)) throw new Stop('stock_gone', 404);
       const [w, h] = fit(x.imageWidth, x.imageHeight, 1280, 1280); // the largest size an ordinary key may use
-      return { w, h, by: x.user, url: x.pageURL, big: x.largeImageURL, small: x.webformatURL };
+      return { w, h, by: x.user, url: x.pageURL, big: x.largeImageURL, next: String(x.webformatURL).replace(/_640(\.\w+)$/, '_960$1'), small: x.webformatURL };
     },
   };
 };
@@ -76,9 +76,13 @@ export async function keep(pid: unknown) {
   const get = async (u: string) => {
     const a = new URL(u), test = Deno.env.get('PEXELS_BASE_URL') || Deno.env.get('PIXABAY_BASE_URL');
     if (!test && (a.protocol !== 'https:' || !/^(images\.pexels|pixabay|cdn\.pixabay)\.com$/.test(a.hostname))) throw new Stop('bad_photo');
-    const r = await fetch(a, { signal: AbortSignal.timeout(30_000) }); if (!r.ok) throw new Stop('stock_down', 502); return await r.arrayBuffer();
+    const r = await fetch(a, { signal: AbortSignal.timeout(30_000) }).catch((e) => { console.error('stock file', (e as Error)?.name); return null; });
+    if (!r?.ok) { if (r) console.error('stock file', L.tag, pid, r.status); throw new Stop('stock_broken', 502); }
+    return await r.arrayBuffer();
   };
-  const [big, small] = await Promise.all([get(x.big), get(x.small)]);
+  // Now and then the library cannot hand over the large file of one photo; the next size down still does.
+  const large = async () => { try { return await get(x.big); } catch (e) { if (!x.next) throw e; const b = await get(x.next); [x.w, x.h] = fit(x.w, x.h, 960, 720); return b; } };
+  const [big, small] = await Promise.all([large(), get(x.small)]);
   const id = `${new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7)}/${L.tag}-${pid}.jpg`, box = db.storage.from('social-media'), o = { contentType: 'image/jpeg', cacheControl: '31536000', upsert: true };
   const r = await Promise.all([box.upload(id, big, o), box.upload(id.replace('.jpg', '-s.jpg'), small, o)]);
   const bad = r.find((v) => v.error); if (bad) throw bad.error;
