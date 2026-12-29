@@ -2,6 +2,7 @@
 // draft -> lead (waiting for a team lead) -> ready -> done, or back to the writer with a note. Admins watch, and may do any step.
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
 import { build, verify, SPEC, type Job, type Rules } from './social-prompt.ts';
+import { idle } from './social-queue.ts';
 
 const CATS = ['news', 'interview', 'knowledge', 'case study', 'event'];
 const IG = ['bar', 'white', 'split', 'text', 'visual', 'clip', 'quote', 'list'], FB = ['fbcover', 'fbbrand', 'fbphotos'];
@@ -113,6 +114,7 @@ export const social: Record<string, Action> = {
     }
     const r = await get(b.id);
     if (!mayEdit(m, r)) throw new Stop('locked_job', 403);
+    await idle(r.id);
     return { job: await put(r, b.version, { data, post_at, updated_by_name: m.name }) };
   },
 
@@ -121,6 +123,7 @@ export const social: Record<string, Action> = {
     if (!step) throw new Stop('unknown_action');
     if (!step.from.includes(r.status)) throw new Stop('changed_job', 409);
     if (!step.may(m, r)) throw new Stop('not_yours', 403);
+    await idle(r.id);
     if (b.move === 'back' && !text) throw new Stop('incomplete');
     if (b.move === 'submit' && (!(r.data.pages.length || r.data.fb) || (r.data.photos.length && !r.data.rights))) throw new Stop('incomplete');
     const n = await put(r, b.version, { status: step.to, note: b.move === 'back' ? text : '', updated_by_name: m.name, ...(b.move === 'done' ? {} : { approved_by_name: b.move === 'approve' ? m.name : null, approved_at: b.move === 'approve' ? new Date().toISOString() : null }) });
@@ -131,6 +134,7 @@ export const social: Record<string, Action> = {
   async social_delete(req, b) {
     const m = await member(req), r = await get(b.id);
     if (m.role !== 'admin' && !(r.created_by === m.user_id && ['draft', 'back'].includes(r.status))) throw new Stop('not_yours', 403);
+    await idle(r.id);
     ok(await db.from('social_jobs').delete().eq('id', r.id));
     await log(m.name, 'social delete', `${r.id} ${str(r.data.brief, 80)}`);
     return {};

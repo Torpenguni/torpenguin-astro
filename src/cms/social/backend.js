@@ -41,4 +41,23 @@ export async function upload(big, small, png) {
 }
 const thumb = id => id.replace(/\.(jpg|png)$/, '-s.jpg');
 export async function photo(id, small) { const { data, error } = await box.download(small ? thumb(id) : id); if (error) throw error; return URL.createObjectURL(data); }
+
+// ---------- Buffer: accounts and queue
+const send = r => ({ id: r.id, job: r.job_id, slot: r.slot, status: r.status, due: r.due_at, error: r.error, link: r.link, by: r.by_name });
+/** Newest first. Empty while the tables are not there yet, so the rest of the screen keeps working. */
+export async function sends() {
+  const { data, error } = await db.from('social_sends').select('id,job_id,slot,status,due_at,error,link,by_name').order('created_at', { ascending: false }).limit(1000);
+  if (error) console.warn('social_sends', error.message); return (data ?? []).map(send);
+}
+export const channels = look => call('social_channels', { look });
+export const link = (slot, buffer_id) => call('social_link', { slot, buffer_id });
+/** Hands over the finished pictures, then asks for the post to be queued. The server removes the pictures again. */
+export async function enqueue(id, version, slot, at, files) {
+  const dir = `out/${id}/${crypto.randomUUID()}`, images = files.map((_, i) => `${dir}/${i + 1}.jpg`);
+  const r = await Promise.all(files.map((f, i) => box.upload(images[i], f, { contentType: 'image/jpeg' })));
+  if (r.some(x => x.error)) throw new Error('เก็บรูปขึ้นระบบไม่ได้ ลองใหม่อีกครั้ง');
+  const a = await call('social_send', { id, version, slot, at, images }); return { job: row(a.job), send: send(a.send) };
+}
+export const unsend = async id => send((await call('social_unsend', { id })).send);
+export const checkSend = async id => send((await call('social_check', { id })).send);
 export { ApiError };
