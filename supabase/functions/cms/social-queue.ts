@@ -9,6 +9,8 @@ const MAX = { ig: 2200, fb: 5000 };
 const OPEN = ['sending', 'unsure', 'queued'];
 const MIN = 60e3, SOON = 5 * MIN, YEAR = 365 * 24 * 60 * MIN;
 const now = (ms = 0) => new Date(Date.now() + ms).toISOString();
+// One brand today. With one back office for every brand, member() also looks at the brand named in the request.
+const who: (req: Request, b: Row) => Promise<Member> = member;
 const brand = (m: Member): string => (m as Row).brand ?? 'torpenguin';
 const slotOf = (v: unknown): Slot => { if (v !== 'ig' && v !== 'fb') throw new Stop('incomplete'); return v; };
 
@@ -79,7 +81,7 @@ async function pictures(paths: string[]): Promise<Uint8Array[]> {
 export const socialQueue: Record<string, Action> = {
   /** Is Buffer switched on, and which accounts are chosen. `look` (admins): also what there is to choose from. */
   async social_channels(req, b) {
-    const m = await member(req), on = buffer.bufferOn();
+    const m = await who(req, b), on = buffer.bufferOn();
     const linked = ok(await db.from('social_channels').select('slot,buffer_id,name').eq('brand', brand(m))) as Row[];
     if (!b.look || !on) return { on, linked };
     adminOnly(m);
@@ -87,7 +89,7 @@ export const socialQueue: Record<string, Action> = {
   },
 
   async social_link(req, b) {
-    const m = await member(req); adminOnly(m);
+    const m = await who(req, b); adminOnly(m);
     const slot = slotOf(b.slot), id = str(b.buffer_id, 100);
     if (!id) ok(await db.from('social_channels').delete().eq('brand', brand(m)).eq('slot', slot));
     else {
@@ -103,7 +105,7 @@ export const socialQueue: Record<string, Action> = {
 
   /** Puts an approved post in the queue of one channel. The words come from the approved post, never from the request. */
   async social_send(req, b) {
-    const m = await member(req), slot = slotOf(b.slot);
+    const m = await who(req, b), slot = slotOf(b.slot);
     if (!/^[0-9a-f-]{36}$/.test(String(b.id))) throw new Stop('gone', 404);
     const r = ok(await db.from('social_jobs').select('*').eq('id', b.id).maybeSingle()) as Row | null;
     if (!r || ((r.brand ?? brand(m)) !== brand(m))) throw new Stop('gone', 404);
@@ -154,7 +156,7 @@ export const socialQueue: Record<string, Action> = {
 
   /** Out of the queue again. Too late once it is posted: then the answer says so. */
   async social_unsend(req, b) {
-    const m = await member(req), s = await line(m, b.id);
+    const m = await who(req, b), s = await line(m, b.id);
     if (s.status !== 'queued') throw new Stop(s.status === 'sent' ? 'already_sent' : 'changed_job', 409);
     const p = await check(s);
     if (p.status !== 'queued') return { send: p };
@@ -167,7 +169,7 @@ export const socialQueue: Record<string, Action> = {
 
   /** Asks Buffer now, for someone who does not want to wait for the timer. */
   async social_check(req, b) {
-    const m = await member(req), s = await line(m, b.id);
+    const m = await who(req, b), s = await line(m, b.id);
     if (!OPEN.includes(s.status) || (s.status === 'sending' && Date.now() - +new Date(s.created_at) < SOON)) return { send: s };
     return { send: await check(s) };
   },
