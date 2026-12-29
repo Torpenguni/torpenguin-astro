@@ -22,7 +22,7 @@ export async function make(usage: number, prompt: string, from: string[]) {
     const images = await Promise.all(from.map(source));
     r = await fetch(`${Deno.env.get('OPENAI_BASE_URL') ?? 'https://api.openai.com'}/v1/images/${images.length ? 'edits' : 'generations'}`, {
       method: 'POST', signal: AbortSignal.timeout(140_000), headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ model: COVER_MODEL, prompt, size: SIZE.join('x'), quality: Deno.env.get('COVER_QUALITY') ?? 'high', output_format: 'jpeg', output_compression: 90, ...(images.length ? { images } : {}) }),
+      body: JSON.stringify({ model: COVER_MODEL, prompt, size: SIZE.join('x'), quality: Deno.env.get('COVER_QUALITY') ?? 'medium', output_format: 'jpeg', output_compression: 90, ...(images.length ? { images } : {}) }),
     });
     j = await r.json().catch(() => ({}));
   } catch (e) { await back(); if (e instanceof Stop) throw e; console.error('cover', (e as Error)?.name); throw new Stop('cover_slow', 504); }
