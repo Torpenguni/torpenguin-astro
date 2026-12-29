@@ -1,7 +1,7 @@
 // Social posts (/admin/social): save, move along the approval steps, and the AI that drafts and fact-checks.
 // draft -> lead (waiting for a team lead) -> ready -> done, or back to the writer with a note. Admins watch, and may do any step.
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
-import { build, verify, shots, angles, talk, dig, covers, coverPrompt, coverEdit, SPEC, type Job, type Rules } from './social-prompt.ts';
+import { build, verify, shots, angles, talk, dig, covers, coverPrompt, coverEdit, coverFine, SPEC, type Job, type Rules } from './social-prompt.ts';
 import { search, keep, ready, STOCK, SOURCE } from './social-photos.ts';
 import { make, coverReady, COVER_MODEL, COVER_PRICE } from './social-cover.ts';
 import { release, needsCheck } from './social-news.ts';
@@ -42,7 +42,7 @@ export function clean(b: any): Job {
     fx: list(d.fx, 8).map((v) => ({ x: str(v?.x, 600), y: str(v?.y, 400), z: str(v?.z, 600) })), fxs: ['ok', 'err'].includes(d.fxs) ? d.fxs : '',
     when: /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(d.when) ? d.when : '', rights: !!d.rights, webOk: !!d.webOk, np: !!d.np,
     news: /^\d{8}-\d{2,3}$/.test(obj(d.news).id) ? { id: d.news.id, head: str(d.news.head, 400), url: /^https?:\/\//.test(d.news.url) ? str(d.news.url, 1000) : '', source: str(d.news.source, 200), date: /^\d{4}-\d{2}-\d{2}$/.test(d.news.date) ? d.news.date : '', until: /^\d{4}-\d{2}-\d{2}$/.test(d.news.until) ? d.news.until : '', verdict: str(d.news.verdict, 60), checks: str(d.news.checks, 1500), form: FORM(d.news.form), sub: str(d.news.sub, 30), ok: d.news.ok === true } : null, // the story taken from the shelf
-    cover: list(obj(d.cover).list, 3).length ? { pick: Math.min(2, Math.max(0, Number(d.cover.pick) || 0)), own: d.cover.own === true, not: list(d.cover.not, 9).map((x) => str(x, 60)), list: list(d.cover.list, 3).map((c) => ({ n: str(c?.n, 60), see: str(c?.see, 200), mean: str(c?.mean, 160), p: str(c?.p, 5000), v: list(c?.v, 6).filter((x) => MADE.test(x)), i: Math.min(5, Math.max(0, Number(c?.i) || 0)) })) } : null, // the three covers AI made
+    cover: list(obj(d.cover).list, 3).length ? { pick: Math.min(2, Math.max(0, Number(d.cover.pick) || 0)), own: d.cover.own === true, not: list(d.cover.not, 9).map((x) => str(x, 60)), list: list(d.cover.list, 3).map((c) => ({ n: str(c?.n, 60), see: str(c?.see, 200), mean: str(c?.mean, 160), p: str(c?.p, 5000), v: list(c?.v, 6).filter((x) => MADE.test(x)), f: list(c?.f, 6).filter((x) => MADE.test(x)), i: Math.min(5, Math.max(0, Number(c?.i) || 0)) })) } : null, // the three covers AI made
     idea: str(obj(d.idea).head, 120) ? { head: str(d.idea.head, 120), why: str(d.idea.why, 400), k: IG.includes(d.idea.k) ? d.idea.k : '', form: FORM(d.idea.form) } : null,
   };
   if (JSON.stringify(job).length > 120_000) throw new Stop('too_long');
@@ -247,12 +247,12 @@ export const social: Record<string, Action> = {
   },
   /** Makes one cover, or changes one made earlier. */
   async social_cover(req, b) {
-    const m = await member(req), ask = str(b.ask, 600), p = str(b.p, 5000), from = list(b.from, 2);
+    const m = await member(req), ask = str(b.ask, 600), p = str(b.p, 5000), from = list(b.from, 2), fine = b.fine === true;
     if (!coverReady()) throw new Stop('cover_off', 503);
     if (p.length < 100 || (ask && !MADE.test(from[0]))) throw new Stop('incomplete');
     if (from.some((x) => typeof x !== 'string' || !OWN.test(x))) throw new Stop('bad_photo');
     const R = await rules(), u = await count(m, 'cover', R.limit ?? DAILY, COVER_MODEL);
-    return { photo: await make(u.id, ask ? coverEdit(ask) : p, from) };
+    return { photo: await make(u.id, ask ? coverEdit(ask) : fine && MADE.test(from[0]) ? coverFine() : p, from, fine) };
   },
   /** Stock photos for a search. */
   async social_photos(req, b) { await member(req); return await search(str(b.q, 100), Number(b.page)); },

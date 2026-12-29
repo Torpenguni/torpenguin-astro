@@ -14,15 +14,15 @@ async function source(id: string) {
   const a = new Uint8Array(await data.arrayBuffer()); let s = ''; for (let i = 0; i < a.length; i += 8192) s += String.fromCharCode(...a.subarray(i, i + 8192));
   return { image_url: `data:${id.endsWith('.png') ? 'image/png' : 'image/jpeg'};base64,${btoa(s)}` };
 }
-/** Makes one picture and keeps it. `from` holds the pictures to start from. The turn is given back if nothing was made. */
-export async function make(usage: number, prompt: string, from: string[]) {
+/** Makes one picture and keeps it. `from` holds the pictures to start from. `fine` = the detailed version, which costs about four times as much. The turn is given back if nothing was made. */
+export async function make(usage: number, prompt: string, from: string[], fine = false) {
   const back = () => db.from('social_usage').delete().eq('id', usage), key = Deno.env.get('OPENAI_API_KEY');
   let r: Response, j: any;
   try {
     const images = await Promise.all(from.map(source));
     r = await fetch(`${Deno.env.get('OPENAI_BASE_URL') ?? 'https://api.openai.com'}/v1/images/${images.length ? 'edits' : 'generations'}`, {
       method: 'POST', signal: AbortSignal.timeout(140_000), headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ model: COVER_MODEL, prompt, size: SIZE.join('x'), quality: Deno.env.get('COVER_QUALITY') ?? 'medium', output_format: 'jpeg', output_compression: 90, ...(images.length ? { images } : {}) }),
+      body: JSON.stringify({ model: COVER_MODEL, prompt, size: SIZE.join('x'), quality: fine ? 'high' : Deno.env.get('COVER_QUALITY') ?? 'medium', output_format: 'jpeg', output_compression: 90, ...(images.length ? { images } : {}) }),
     });
     j = await r.json().catch(() => ({}));
   } catch (e) { await back(); if (e instanceof Stop) throw e; console.error('cover', (e as Error)?.name); throw new Stop('cover_slow', 504); }

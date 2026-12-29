@@ -218,6 +218,14 @@ export const coverEdit = (ask: string): string => `CHANGE, as asked by the edito
 PRESERVE: everything the editor did not mention, including the hero object, its position, the lighting, the colours, the 4:5 framing and the near-black empty area in the bottom 38%.
 
 CONSTRAINTS: it stays a photo composite for a news cover. Do not add any text, letters, numbers, logos, brand marks, watermarks, real people or faces.`;
+/** The detailed version of a finished cover: the same picture, drawn again with more detail. */
+export const coverFine = (): string => `Render this same image again in finer detail for close viewing.
+
+IMPROVE: true food and material texture, natural shapes of small ingredients, clean cut-out edges, crisp highlights. Repair anything that looks melted, repeated or physically wrong.
+
+PRESERVE exactly: the composition, every object and its position and size, the camera angle, the lighting, the colours, the 4:5 framing and the near-black empty area in the bottom 38%.
+
+CONSTRAINTS: add no new objects, text, letters, numbers, logos, brand marks, watermarks, people or faces.`;
 const today = () => new Date().toLocaleDateString('th-TH', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Bangkok' });
 // รอบสอง: ให้ AI อีกคำสั่งตรวจร่างเทียบกับเรื่องต้นทาง
 export const verify = (S: Job): string => `ตรวจร่างโพสต์เทียบกับเรื่องต้นทาง คุณเป็นคนตรวจข้อเท็จจริง ไม่ใช่คนเขียน

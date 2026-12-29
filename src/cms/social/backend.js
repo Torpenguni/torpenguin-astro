@@ -51,7 +51,7 @@ export const dropNews = id => call('social_news_release', { id });
 
 /** Three photo-composite covers as ideas, each with its image prompt. `own` = how many of our photos will be used. */
 export const covers = async (job, not, own) => (await call('social_covers', { job: { ...job, photos: [] }, not, own })).covers;
-/** Makes one cover from a prompt, or changes one: { p, ask, from }. */
+/** Makes one cover from a prompt, or changes one: { p, ask, from, fine }. fine = the detailed version. */
 export const makeCover = async b => (await call('social_cover', b)).photo;
 /** What to look for, read from the story. */
 export const plan = async job => (await call('social_find', { job })).plan;
