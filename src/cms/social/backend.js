@@ -1,5 +1,5 @@
 // Everything the social screen asks of the server. A preview build swaps this file for an in-memory one.
-import { call, db, myself, ApiError } from '../api';
+import { call, db, myself, sitePhotos, ApiError } from '../api';
 
 const row = r => ({ ...r.data, id: r.id, version: r.version, status: r.status, note: r.note, by: r.created_by, who: r.created_by_name, ok: r.approved_by_name, at: +new Date(r.updated_at) });
 
@@ -31,6 +31,14 @@ export const usage = () => call('social_usage');
 const until = (signal, p) => signal ? Promise.race([p, new Promise((_, no) => signal.addEventListener('abort', () => no({ code: 'cancelled' }), { once: true }))]) : p;
 export const draft = (job, ask, images, signal) => until(signal, call('social_draft', { job, ask, images }));
 export const facts = async job => (await call('social_facts', { job })).fixes;
+
+/** Angles on the story. `not` holds the ones already seen. */
+export const ideas = async (job, ask, not) => (await call('social_ideas', { job, ask, not })).ideas;
+/** What to look for, read from the story. */
+export const plan = async job => (await call('social_find', { job })).plan;
+export const stock = (q, page) => call('social_photos', { q, page });
+export const takeStock = async pid => (await call('social_take', { pid })).photo;
+let lib; export const library = () => lib ??= sitePhotos().catch(e => { lib = null; throw e; });
 
 const box = db.storage.from('social-media');
 /** Two sizes: the photo itself, and a small one for the board. */

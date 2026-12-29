@@ -1,13 +1,14 @@
 // Social posts (/admin/social): save, move along the approval steps, and the AI that drafts and fact-checks.
 // draft -> lead (waiting for a team lead) -> ready -> done, or back to the writer with a note. Admins watch, and may do any step.
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
-import { build, verify, SPEC, type Job, type Rules } from './social-prompt.ts';
+import { build, verify, shots, angles, SPEC, type Job, type Rules } from './social-prompt.ts';
+import { search, keep, STOCK } from './social-photos.ts';
 
-const CATS = ['news', 'interview', 'knowledge', 'case study', 'event'];
+const CATS = ['news', 'interview', 'knowledge', 'case study', 'event', 'good tables'];
 const IG = ['bar', 'white', 'split', 'text', 'visual', 'clip', 'quote', 'list'], FB = ['fbcover', 'fbbrand', 'fbphotos'];
 const MODEL = Deno.env.get('SOCIAL_MODEL') ?? 'claude-sonnet-5-6';
 const PRICE: Record<string, [number, number]> = { 'claude-sonnet-5-6': [2, 10], 'claude-opus-5-6': [4, 20] }; // USD per million tokens, Dec 2026
-const DAILY = 30;
+const DAILY = 30, TONES = ['warm', 'cool', 'bw'];
 
 const obj = (v: any): Row => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 const list = (v: any, n: number): any[] => (Array.isArray(v) ? v.slice(0, n) : []);
@@ -15,7 +16,11 @@ const list = (v: any, n: number): any[] => (Array.isArray(v) ? v.slice(0, n) : [
 /** Keeps only the fields a post has, within sane sizes. */
 export function clean(b: any): Job {
   const d = obj(b), ch = obj(d.ch), ig = obj(d.ig);
-  const photos = list(d.photos, 10).map((p) => ({ id: str(obj(p).id, 120), w: Number(p?.w) || undefined, h: Number(p?.h) || undefined }));
+  const photos = list(d.photos, 10).map((p) => ({
+    id: str(obj(p).id, 120), w: Number(p?.w) || undefined, h: Number(p?.h) || undefined,
+    k: str(p?.k, 200) || undefined, by: str(p?.by, 80) || undefined, url: /^https:\/\/www\.pexels\.com\//.test(p?.url) ? str(p.url, 300) : undefined, // where it came from
+    auto: p?.auto === true || undefined, flip: p?.flip === true || undefined, tone: TONES.includes(p?.tone) ? p.tone : undefined, // how it is edited
+  }));
   if (photos.some((p) => !/^(s:[\w.-]+|\d{4}-\d{2}\/[\w-]+\.(jpg|png))$/.test(p.id))) throw new Stop('bad_photo');
   const part = (v: any) => { const k = obj(v).k; return typeof k === 'string' && Object.hasOwn(SPEC, k) ? v : null; };
   const job: Job = {
@@ -24,7 +29,8 @@ export function clean(b: any): Job {
     photos, heads: list(d.heads, 3).map((x) => str(x, 200)), pages: list(d.pages, 8).map(part).filter(Boolean), fb: d.fb ? part(d.fb) : null,
     cap: str(d.cap, 5000), fcap: str(d.fcap, 10000), ask: list(d.ask, 3).map((x) => str(x, 400)),
     fx: list(d.fx, 8).map((v) => ({ x: str(v?.x, 600), y: str(v?.y, 400), z: str(v?.z, 600) })), fxs: ['ok', 'err'].includes(d.fxs) ? d.fxs : '',
-    when: /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(d.when) ? d.when : '', rights: !!d.rights,
+    when: /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(d.when) ? d.when : '', rights: !!d.rights, np: !!d.np,
+    idea: str(obj(d.idea).head, 120) ? { head: str(d.idea.head, 120), why: str(d.idea.why, 400), k: IG.includes(d.idea.k) ? d.idea.k : '' } : null,
   };
   if (JSON.stringify(job).length > 120_000) throw new Stop('too_long');
   return job;
@@ -63,7 +69,7 @@ async function rules(): Promise<Rules> {
 }
 
 /** Counts a request against today's limit (Bangkok days) before it is made. */
-async function count(m: Member, kind: 'draft' | 'facts', limit: number): Promise<{ id: number; left: number }> {
+async function count(m: Member, kind: 'draft' | 'facts' | 'find' | 'idea', limit: number): Promise<{ id: number; left: number }> {
   const day = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
   const { count: n, error } = await db.from('social_usage').select('id', { count: 'exact', head: true }).eq('user_id', m.user_id).eq('kind', kind).gte('at', `${day}T00:00:00+07:00`);
   if (error) throw error;
@@ -122,7 +128,7 @@ export const social: Record<string, Action> = {
     if (!step.from.includes(r.status)) throw new Stop('changed_job', 409);
     if (!step.may(m, r)) throw new Stop('not_yours', 403);
     if (b.move === 'back' && !text) throw new Stop('incomplete');
-    if (b.move === 'submit' && (!(r.data.pages.length || r.data.fb) || (r.data.photos.length && !r.data.rights))) throw new Stop('incomplete');
+    if (b.move === 'submit' && (!(r.data.pages.length || r.data.fb) || (r.data.photos.some((p: Row) => !STOCK.test(p.id)) && !r.data.rights))) throw new Stop('incomplete');
     const n = await put(r, b.version, { status: step.to, note: b.move === 'back' ? text : '', updated_by_name: m.name, ...(b.move === 'done' ? {} : { approved_by_name: b.move === 'approve' ? m.name : null, approved_at: b.move === 'approve' ? new Date().toISOString() : null }) });
     await note(m, r.id, b.move as string, text);
     return { job: n };
@@ -160,10 +166,31 @@ export const social: Record<string, Action> = {
     return { fixes: await claude(u.id, verify(job), [], 'low') };
   },
 
+  /** A few angles to choose from before anything is drafted. */
+  async social_ideas(req, b) {
+    const m = await member(req); needKey();
+    const job = clean(b.job);
+    if (job.brief.length < 20) throw new Stop('incomplete');
+    const R = await rules(), u = await count(m, 'idea', (R.limit ?? DAILY) * 2);
+    return { ideas: await claude(u.id, angles(job, R, str(b.ask, 500), list(b.not, 12).map((x) => str(x, 120))), [], 'low') };
+  },
+  /** Reads the story and says which photos it needs. */
+  async social_find(req, b) {
+    const m = await member(req); needKey();
+    const job = clean(b.job);
+    if (job.brief.length < 20) throw new Stop('incomplete');
+    const R = await rules(), u = await count(m, 'find', (R.limit ?? DAILY) * 2);
+    return { plan: await claude(u.id, shots(job), [], 'low') };
+  },
+  /** Stock photos for a search. */
+  async social_photos(req, b) { await member(req); return await search(str(b.q, 100), Number(b.page)); },
+  /** Copies one stock photo into our own storage, so the post still works if the photo is taken down there. */
+  async social_take(req, b) { await member(req); return { photo: await keep(b.pid) }; },
+
   /** This month's use, by person. Everyone may know whether the AI is switched on. */
   async social_usage(req) {
-    const m = await member(req), on = !!Deno.env.get('ANTHROPIC_API_KEY');
-    if (m.role !== 'admin') return { on };
+    const m = await member(req), on = !!Deno.env.get('ANTHROPIC_API_KEY'), stock = !!Deno.env.get('PEXELS_API_KEY');
+    if (m.role !== 'admin') return { on, stock };
     const month = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7), by = new Map<string, { who: string; drafts: number; usd: number }>();
     for (let from = 0; ; from += 1000) {
       const rows = ok(await db.from('social_usage').select('who,kind,model,input_tokens,output_tokens').gte('at', `${month}-01T00:00:00+07:00`).order('id').range(from, from + 999)) as Row[];
@@ -175,6 +202,6 @@ export const social: Record<string, Action> = {
       }
       if (rows.length < 1000) break;
     }
-    return { on, month, people: [...by.values()].sort((a, b) => b.usd - a.usd) };
+    return { on, stock, month, people: [...by.values()].sort((a, b) => b.usd - a.usd) };
   },
 };

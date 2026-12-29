@@ -51,8 +51,18 @@ export function check(S) {
   // A quote or a clip line is someone's own words.
   const own = P.flatMap(p => ['t', 's', ...(p.k === 'quote' ? [] : ['q']), 'rows', 'tot', 'b', 'st', 'hd'].map(k => p[k]));
   out.push(...style([...own, ...S.heads, S.ch.ig ? S.cap : '', S.ch.fb ? S.fcap : '']));
+  out.push(...photosOk(S));
   out.push(...[S.ch.ig && length('Instagram', S.cap, 60, 120), S.ch.fb && length('Facebook', S.fcap, 150, 300)].filter(Boolean));
   return [...new Set(out)];
+}
+/** Stock photos are known by their file name. */
+export const isStock = p => /\/px-\d+\.jpg$/.test(p?.id || '');
+function photosOk(S) {
+  const st = i => isStock(S.photos[i]), P = [...S.pages, ...(S.fb ? [S.fb] : [])], out = [];
+  if (P.some(p => p.k === 'quote' && p.ph?.some(st))) out.push('หน้าคำพูดใช้รูปสต็อก คนอ่านจะเข้าใจว่าเป็นคนพูด เปลี่ยนเป็นรูปจริงหรือเปลี่ยนรูปแบบ');
+  if (P.some(p => p.k === 'clip' && p.ph?.some(st))) out.push('คลิป 3 ช่องใช้รูปสต็อก ควรเป็นภาพจากคลิปจริง');
+  if (S.fb && S.fba && (S.fbk === 'fbphotos' ? S.fb.ph : S.fb.xs || []).some(st)) out.push('อัลบั้ม Facebook มีรูปสต็อก ซึ่งไม่มีป้าย "ภาพประกอบ" บนรูป เอาออก หรือบอกไว้ในแคปชัน');
+  return out;
 }
 export const SAMPLE = {
   brief: `SEOUL FOOD in Bangkok 2026 จัดเมื่อ 2–4 ธ.ค. 2569 ที่ศูนย์ประชุมแห่งชาติสิริกิติ์
@@ -61,4 +71,13 @@ export const SAMPLE = {
 คิม จงฮยอน ผู้อำนวยการ KOTRA ประจำกรุงเทพฯ บอกว่า “เราเชื่อว่าการตัดสินใจทางธุรกิจที่ดีเริ่มจากการได้เห็นและชิมสินค้าจริง”
 ที่มา: KOTRA`,
   cat: 'news', photos: ['s:s1.jpg', 's:s2.jpg', 's:s3.jpg', 's:s4.jpg']
+};
+/** The same, for someone trying "no photo yet". */
+export const SAMPLE_NP = {
+  brief: `ร้านก๋วยเตี๋ยวขายชามละ 60 บาท วันละ 100 ชาม
+ค่าวัตถุดิบเพิ่มชามละ 3 บาท เจ้าของร้านไม่กล้าขึ้นราคาเพราะกลัวลูกค้าหาย
+ถ้าไม่ขึ้นราคา กำไรหายวันละ 300 บาท เปิดเดือนละ 26 วัน หายไป 7,800 บาท
+ถ้าขึ้นราคา 5 บาท ได้เพิ่มวันละ 500 บาท ก่อนหักลูกค้าที่หายไป
+ตัวเลขทั้งหมดเป็นตัวเลขสมมติ`,
+  cat: 'knowledge', photos: []
 };

@@ -66,5 +66,8 @@ Secret `GH_DISPATCH_TOKEN` ใน Supabase → Edge Functions → Secrets เป
 
 - **ขั้นตอน** กำลังทำ → หัวหน้าทีมตรวจ → พร้อมโพสต์ → โพสต์แล้ว กติกาอยู่ใน `MOVES` หัวหน้าทีมอนุมัติงานตัวเองไม่ได้ แอดมินดูได้ทุกงาน และเข้าไปแก้ อนุมัติแทน หรือส่งกลับแก้ได้
 - **รหัส AI** secret `ANTHROPIC_API_KEY` ใน Supabase → Edge Functions → Secrets เปลี่ยนรุ่นได้ด้วย `SOCIAL_MODEL` (ค่าเริ่มต้น `claude-sonnet-5-6`)
+- **เลือกมุม** (`src/cms/social/ideas.js`) AI เสนอ 4 มุมก่อนร่าง มุมที่เลือกส่งต่อให้ขั้นหารูปและขั้นร่าง
+- **ยังไม่มีรูป** (`src/cms/social/find.js`, `supabase/functions/cms/social-photos.ts`) AI วางแผนภาพจากเรื่อง แล้วค้นรูปสต็อกจาก Pexels (secret `PEXELS_API_KEY` ขอฟรีที่ pexels.com/api) และคลังรูปในบทความ (`/admin/photos.json` สร้างตอน build) รูปสต็อกที่เลือกถูกคัดลอกเข้า bucket `social-media` ชื่อ `px-<เลขรูป>.jpg` ระบบรู้ว่าเป็นรูปสต็อกจากชื่อไฟล์นี้
+- **แต่งรูป** (`src/cms/social/edit.js`) เก็บเป็นค่าของรูปในงาน ไฟล์ต้นฉบับไม่เปลี่ยน
 - **คำสั่งการเขียน** อยู่ในตาราง `social_settings` แก้จากหน้า "คำสั่ง AI" ไม่เก็บในโค้ด เพราะ repo นี้เป็นสาธารณะ แถว `ai` คือชุดที่ใช้ `ai_default` คือชุดเริ่มต้น
 - **จำกัดการใช้** นับต่อคนต่อวันตามเวลาไทยจาก `social_usage` ค่าเริ่มต้น 30 ครั้ง

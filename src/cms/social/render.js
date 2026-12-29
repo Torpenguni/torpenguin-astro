@@ -1,6 +1,6 @@
 // วาดภาพโพสต์ลง canvas 1080 × 1350 ตามเทมเพลต Torpenguin IG 4:5 และปก Facebook
 const W = 1080, H = 1350, K = '#0a0a0a', OFF = '#f2f2f2', YEL = '#e9a714', PAPER = '#f7f3ea', RED = '#d93a1e';
-export const SEC = { news: '#9bcbe8', interview: '#ffb3c7', knowledge: '#e9a714', 'case study': '#c9b6f2', event: '#a8d98a' };
+export const SEC = { news: '#9bcbe8', interview: '#ffb3c7', knowledge: '#e9a714', 'case study': '#c9b6f2', event: '#a8d98a', 'good tables': '#ff9f80' };
 // ค่าความทึบทุก 5% ของความสูง จากไฟล์เฟดในเทมเพลต
 const FADE = {
   full: [150,96,42,0,0,0,0,0,0,3,35,67,98,130,157,175,193,211,220,227,234],
@@ -90,8 +90,9 @@ function label(c, cat, mode) {
   if (mode === 'plain') return T(c, a, 30, 71, 40, { ...o, col: K });
   const w = width(c, a + b, 30, 600);
   if (mode === 'tag') { const n = width(c, cat, 30, 600); c.fillStyle = SEC[cat]; c.fillRect(71 + w - 7, 35, n + 14, 43); }
+  if (mode === 'dark') { c.save(); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 12; } // readable on a bright photo
   T(c, a + b, 30, 71, 40, { ...o, col: mode === 'dark' ? '#fff' : K });
-  T(c, cat, 30, 71 + w, 40, { ...o, col: mode === 'dark' ? SEC[cat] : K });
+  T(c, cat, 30, 71 + w, 40, { ...o, col: mode === 'dark' ? SEC[cat] : K }); if (mode === 'dark') c.restore();
 }
 // แถบสีทีละบรรทัด คืนความสูงรวม
 function bars(c, ls, fs, col, y, al, x) {
@@ -223,6 +224,9 @@ function left(c, p, cat, w, one) {
 export function draw(cv, p, o) {
   const s = (o.w || W) / W, c = cv.getContext('2d'), warn = []; cv.width = W * s; cv.height = H * s; c.setTransform(s, 0, 0, s, 0, 0); c.imageSmoothingQuality = 'high';
   (D[p.k] || D.point)(c, p, i => o.get(p.ph?.[i]), o.cat, warn, o);
+  if (o.stock && (p.ph || []).slice(0, KINDS[p.k]?.ph || 0).some(o.stock)) { // a stock photo must not pass for the real place
+    c.save(); c.shadowColor = 'rgba(0,0,0,.65)'; c.shadowBlur = 10; const fb = KINDS[p.k]?.fb; T(c, 'ภาพประกอบ', 28, fb ? 56 : 1009, fb ? 48 : 41, { wt: 500, al: fb ? 'left' : 'right' }); c.restore();
+  }
   if (o.arrow) arrow(c, ['text', 'list', 'visual', 'slip'].includes(p.k) ? K : SEC[o.cat]);
   return [...new Set(warn)];
 }
