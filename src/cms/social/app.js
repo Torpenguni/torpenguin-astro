@@ -77,12 +77,14 @@ const setA = (k, v) => { if (k === 'ig') S.ig.album = v; else { S.fba = v; if (!
 const kindOf = (k, t) => h('.seg', { role: 'group', 'aria-label': 'ชนิดโพสต์ ' + t }, [[false, 'Single post', '1 ภาพ'], [true, 'Photo album', k === 'ig' ? '5–7 หน้า' : 'หลายภาพ']].map(([v, a, b]) => h('button', { type: 'button', 'aria-pressed': String(isA(k) === v), onclick: () => setA(k, v) }, h('b', null, a), h('span', null, b))));
 const way = () => h('.seg.way', { role: 'group', 'aria-label': 'วิธีเริ่ม' }, [[true, 'คุยกับ AI'], [false, 'กรอกเอง']].map(([v, t]) => h('button', { type: 'button', 'aria-pressed': String(S.talk === v), onclick: () => { S.talk = v; keep(); render(true); } }, h('b', null, t))));
 const Talk = () => TalkPane([h('.row.between', null, steps(), S.chat.length || S.brief || S.photos.length ? h('button.link', { type: 'button', onclick: reset }, 'เริ่มใหม่') : null), h('.row.between', null, h('h1', null, 'วันนี้จะเล่าเรื่องอะไร'), way())]);
+/** One choice for both channels, so at least one is always on. */
+const where = () => { const v = S.ch.ig && S.ch.fb ? 'both' : S.ch.fb ? 'fb' : 'ig'; return h('.seg.where', { role: 'group', 'aria-label': 'ลงช่องทางไหน' }, [['both', 'ทั้งสองช่องทาง'], ['ig', 'Instagram'], ['fb', 'Facebook']].map(([k, t]) => h('button', { type: 'button', 'aria-pressed': String(v === k), onclick: () => { S.ch = { ig: k !== 'fb', fb: k !== 'ig' }; if (!S.ch[S.tab]) S.tab = S.ch.ig ? 'ig' : 'fb'; keep(); render(); } }, h('b', null, t)))); };
 function Step1() {
   let msg; const fi = h('input', { type: 'file', id: 'files', accept: 'image/jpeg,image/png,image/webp', multiple: true, hidden: true, onchange: e => { addFiles(e.target.files); e.target.value = ''; } });
   const dz = h('.drop' + (S.photos.length ? '' : '.none'), { ondragover: e => { e.preventDefault(); dz.classList.add('over'); }, ondragleave: () => dz.classList.remove('over'), ondrop: e => { e.preventDefault(); dz.classList.remove('over'); addFiles(e.dataTransfer.files); } },
     S.photos.map((p, i) => h('.ph', null, photo(p.id, 'รูปที่ ' + (i + 1)), h('button', { type: 'button', 'aria-label': 'ลบรูปที่ ' + (i + 1), onclick: () => dropPhoto(i) }, '×'))),
     S.photos.length < 10 && h('button.add', { type: 'button', onclick: () => fi.click() }, S.photos.length ? 'เพิ่มรูป' : 'เพิ่มรูป หรือลากมาวาง'), fi);
-  const ch = (k, t, d, im) => h('div', null, h('button.card', { type: 'button', 'aria-pressed': String(S.ch[k]), onclick: () => { S.ch[k] = !S.ch[k]; keep(); render(); } }, h('.im', null, h('img', { src: im_(im), alt: '' })), h('.tx', null, h('b', null, t, h('span.tick', null, S.ch[k] ? '✓' : '')), h('span', null, d))), S.ch[k] && kindOf(k, t));
+  const ch = (k, t, d, im) => S.ch[k] && h('div', null, h('.card.still', null, h('.im', null, h('img', { src: im_(im), alt: '' })), h('.tx', null, h('b', null, t), h('span', null, d))), kindOf(k, t));
   const next = () => { msg.textContent = S.brief.trim().length < 20 ? 'เล่าเรื่องอีกนิด อย่างน้อยหนึ่งประโยค' : !S.ch.ig && !S.ch.fb ? 'เลือกช่องทางอย่างน้อย 1 ช่อง' : ''; if (!msg.textContent) go(1.2); };
   const has = v => { S.np = v; keep(); render(); };
   const photos = h('div', null, h('.seg.has', { role: 'group', 'aria-label': 'มีรูปหรือยัง' }, h('button', { type: 'button', 'aria-pressed': String(!S.np), onclick: () => has(false) }, h('b', null, 'มีรูปแล้ว')), h('button', { type: 'button', 'aria-pressed': String(!!S.np), onclick: () => has(true) }, h('b', null, 'ยังไม่มีรูป'))),
@@ -90,7 +92,7 @@ function Step1() {
   return [steps(), h('.row.between', null, h('h1', null, 'วันนี้จะเล่าเรื่องอะไร'), h('.row', { style: 'gap:18px' }, way(), S.brief || S.photos.length ? h('button.link', { type: 'button', onclick: reset }, 'เริ่มใหม่') : h('button.link', { type: 'button', onclick: () => { const x = S.np ? SAMPLE_NP : SAMPLE; S = { ...blank(), talk: false, np: S.np, brief: x.brief, cat: x.cat, photos: x.photos.map(id => ({ id })) }; keep(); render(); } }, 'ลองด้วยเรื่องตัวอย่าง'))),
     h('.brief', null, h('textarea', { id: 'brief', 'aria-label': 'เรื่องที่จะเล่า', placeholder: 'วางข่าว ข้อมูล บทสัมภาษณ์ หรือพิมพ์สรุปสั้น ๆ\nใส่ตัวเลข ชื่อคน และที่มาให้ครบ AI จะใช้เฉพาะข้อมูลตรงนี้', value: S.brief, oninput: e => { S.brief = e.target.value; keep(); } }), photos),
     h('section', null, h('h2', null, 'หมวด'), h('.row', null, Object.keys(SEC).map(c => btn(c, () => { S.cat = c; keep(); render(); }, { on: S.cat === c, cls: 'cat', style: '--c:' + SEC[c] }))), HINT[S.cat] && h('p.mute', { style: 'margin-top:10px' }, HINT[S.cat])),
-    h('section', null, h('h2', null, 'ลงช่องทางไหน แบบไหน'), h('.pick.two', null, ch('ig', 'Instagram', 'สีตามหมวด แคปชันสั้น', 'ig1.jpg'), ch('fb', 'Facebook', 'หัวข้อเหลือง แคปชันยาว', 'fb1.jpg'))),
+    h('section', null, h('h2', null, 'ลงช่องทางไหน'), where(), h('.pick.two', { style: 'margin-top:14px' }, ch('ig', 'Instagram', 'สีตามหมวด แคปชันสั้น', 'ig1.jpg'), ch('fb', 'Facebook', 'หัวข้อเหลือง แคปชันยาว', 'fb1.jpg'))),
     h('.bar', null, msg = h('span.err', { role: 'alert' }), btn('ให้ AI คิดมุม', next, { pri: 1 }))];
 }
 function reset() { S = { ...blank(), talk: S.talk }; LS.set(DRAFT(), null); location.hash = '#new'; render(true); }
@@ -184,7 +186,7 @@ function Tools(p, i) {
     isStock(p) && h('small.mute', null, 'รูปสต็อกโดย ', h('a', { href: p.url || 'https://www.pexels.com', target: '_blank', rel: 'noopener' }, (p.by || 'ช่างภาพ') + ' จาก Pexels'), S.cat === 'knowledge' ? '' : ' ระบบใส่ป้าย ภาพประกอบ ให้'));
 }
 const pickFiles = () => h('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', multiple: true, onchange: e => addFiles(e.target.files) }).click();
-const TalkPane = talker({ h, btn, say, go, render, keep, api, job: () => S, send, pickFiles, addFiles, dropPhoto, photo, kindOf, sample: SAMPLE_NP.brief,
+const TalkPane = talker({ h, btn, say, go, render, keep, api, job: () => S, send, pickFiles, addFiles, dropPhoto, photo, kindOf, where, sample: SAMPLE_NP.brief,
   images: () => Promise.all(S.photos.slice(0, 6).map(async p => { pic(p.id); const o = pics.get(p.id), im = o && (o.ok ? o.im : await o.p); if (!im) throw new Error('เปิดรูปบางรูปไม่ได้ ลบแล้วใส่ใหม่'); return b64(await small(im, 600)); })) });
 const StepI = thinker({ h, btn, steps, go, render, keep, api, job: () => S, send });
 const StepF = finder({ h, btn, say, steps, go, render, keep, api, addFile, dropPhoto, blobOf: u => fetch(u).then(r => { if (!r.ok) throw 0; return r.blob(); }), pickFiles, job: () => S, send });

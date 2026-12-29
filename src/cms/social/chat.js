@@ -12,7 +12,7 @@ export function readTurn(d, chat) {
 }
 const START = ['มีข่าวมาให้ อยากได้มุมเล่า', 'มีแค่หัวข้อ ช่วยคิดต่อ', 'อยากเล่าร้านที่ดีต่อคนอื่น'];
 
-export function talker({ h, btn, say, go, render, keep, api, job, send, pickFiles, addFiles, dropPhoto, photo, kindOf, images, sample }) {
+export function talker({ h, btn, say, go, render, keep, api, job, send, pickFiles, addFiles, dropPhoto, photo, kindOf, where, images, sample }) {
   let wait = false, err = '', text = '', G = null;
   const show = () => { if (job().step === 1) { render(); toEnd(); } };
   const toEnd = () => requestAnimationFrame(() => { const e = document.querySelector('.thread')?.lastElementChild; e?.scrollIntoView({ block: 'end', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); });
@@ -29,11 +29,11 @@ export function talker({ h, btn, say, go, render, keep, api, job, send, pickFile
     i === a.length - 1 && !wait && m.chips?.length > 0 && h('.row.chips', null, m.chips.map(c => btn(c, () => post(c), { cls: 'sm' }))));
   function Ready() { // what will be made, once an angle is chosen
     const S = job(), n = S.photos.length; let msg;
-    const next = () => { msg.textContent = S.brief.trim().length < 20 ? 'ข้อมูลยังน้อย เล่าเพิ่มในแชทอีกนิด แล้ว AI จะร่างจากข้อมูลนั้น' : !S.ch.ig && !S.ch.fb ? 'เลือกช่องทางอย่างน้อย 1 ช่อง' : ''; if (msg.textContent) return; if (!n) S.np = true; go(n ? 2 : 1.5); };
-    const ch = (k, t) => h('.f', null, h('label.ck', null, h('input', { type: 'checkbox', id: 'ch-' + k, checked: S.ch[k], onchange: e => { S.ch[k] = e.target.checked; keep(); render(); } }), h('b', null, t)), S.ch[k] && kindOf(k, t));
+    const next = () => { msg.textContent = S.brief.trim().length < 20 ? 'ข้อมูลยังน้อย เล่าเพิ่มในแชทอีกนิด แล้ว AI จะร่างจากข้อมูลนั้น' : ''; if (msg.textContent) return; if (!n) S.np = true; go(n ? 2 : 1.5); };
+    const ch = (k, t) => S.ch[k] && h('.f', null, h('b', null, t), kindOf(k, t));
     return h('.ready', null, h('small.mute', null, 'มุมที่เลือก'), h('h2', null, S.idea.head),
       h('.row', { style: 'margin:4px 0 6px' }, Object.keys(SEC).map(c => btn(c, () => { S.cat = c; S.catBy = true; keep(); render(); }, { on: S.cat === c, cls: 'cat.sm', style: '--c:' + SEC[c] }))),
-      h('.two-in', { style: 'margin-top:4px' }, ch('ig', 'Instagram'), ch('fb', 'Facebook')),
+      where(), h('.two-in', { style: 'margin-top:14px' }, ch('ig', 'Instagram'), ch('fb', 'Facebook')),
       h('.row.between', { style: 'margin-top:16px' }, h('div', null, h('span.mute', null, n ? `ใช้รูปที่ส่งมา ${n} รูป` : 'ยังไม่มีรูป ขั้นต่อไปช่วยหาให้'), msg = h('div.err', { role: 'alert' })), btn(n ? 'เลือกรูปแบบ' : 'หารูปให้มุมนี้', next, { pri: 1 })));
   }
   return function Chat(head) {
