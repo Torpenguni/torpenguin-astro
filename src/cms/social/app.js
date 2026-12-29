@@ -5,6 +5,7 @@ import { edit, TONES } from './edit.js';
 import { finder } from './find.js';
 import { thinker } from './ideas.js';
 import { talker } from './chat.js';
+import { CHECKED, label, when } from './news.js';
 import * as api from './backend.js';
 
 const IMG = import.meta.glob('./img/*', { eager: true, query: '?url', import: 'default' }), im_ = n => IMG['./img/' + n];
@@ -19,7 +20,7 @@ let sayT; const say = (m, ms = 3600) => { $('#say').textContent = m; clearTimeou
 const LS = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 
 // ---------- ข้อมูล
-const blank = () => ({ id: null, step: 1, brief: '', cat: 'news', ch: { ig: true, fb: true }, ig: { k: 'bar', album: false }, fbk: 'fbcover', fba: false, np: false, idea: null, talk: true, chat: [], catBy: false, photos: [], heads: [], pages: [], cap: '', fb: null, fcap: '', ask: [], dirty: false, fx: [], fxs: '', when: '', rights: false, status: 'draft', version: 0, tab: 'ig', pi: 0, note: '', by: null, who: '', ok: '' });
+const blank = () => ({ id: null, step: 1, brief: '', cat: 'news', ch: { ig: true, fb: true }, ig: { k: 'bar', album: false }, fbk: 'fbcover', fba: false, np: false, news: null, idea: null, talk: true, chat: [], catBy: false, photos: [], heads: [], pages: [], cap: '', fb: null, fcap: '', ask: [], dirty: false, fx: [], fxs: '', when: '', rights: false, status: 'draft', version: 0, tab: 'ig', pi: 0, note: '', by: null, who: '', ok: '' });
 let S = blank(), rules = null, first = null, jobs = null, jobErr = '', busy = null, me = null, on = true, art = {};
 const isAdmin = () => me.role === 'admin', isLead = () => me.role !== 'editor', mine = j => j.by === me.id;
 // ส่งตรวจแล้วแก้ได้เฉพาะคนที่กำลังตรวจ
@@ -95,7 +96,7 @@ function Step1() {
     h('section', null, h('h2', null, 'ลงช่องทางไหน'), where(), h('.pick.two', { style: 'margin-top:14px' }, ch('ig', 'Instagram', 'สีตามหมวด แคปชันสั้น', 'ig1.jpg'), ch('fb', 'Facebook', 'หัวข้อเหลือง แคปชันยาว', 'fb1.jpg'))),
     h('.bar', null, msg = h('span.err', { role: 'alert' }), btn('ให้ AI คิดมุม', next, { pri: 1 }))];
 }
-function reset() { S = { ...blank(), talk: S.talk }; LS.set(DRAFT(), null); location.hash = '#new'; render(true); }
+function reset() { if (S.news && !S.id) api.dropNews(S.news.id).catch(() => {}); S = { ...blank(), talk: S.talk }; LS.set(DRAFT(), null); location.hash = '#new'; render(true); }
 
 const TIP = { news: ['bar', 'list', 'quote'], interview: ['bar', 'white', 'quote'], knowledge: ['text', 'visual', 'list'], 'case study': ['split', 'bar', 'list'], event: ['white', 'bar', 'list'], 'good tables': ['white', 'quote', 'split'] };
 const HINT = { 'good tables': 'ร้านที่ดีต่อคนอื่น เล่าให้ครบว่าดีกับใคร ทำอะไรจริง และเห็นผลอย่างไร เช่น พนักงาน เกษตรกร ชุมชน หรือสิ่งแวดล้อม' };
@@ -166,7 +167,7 @@ function Step3() {
   const askB = h('textarea', { id: 'ask', rows: 2, placeholder: 'เช่น หัวข้อสั้นกว่านี้ หรือเปลี่ยนหน้า 3 เป็นตัวเลข' });
   const cap = fb ? 'fcap' : 'cap', cb = h('textarea', { id: cap, rows: fb ? 14 : 9, value: S[cap], oninput: e => { S[cap] = e.target.value; touch(); } });
   const lock = !canEdit(); queueMicrotask(() => { if (lock) document.querySelectorAll('.ed :is(textarea,input,select,.heads button,.thumbs button,.edit)').forEach(e => { e.disabled = true; }); });
-  return [S.id && S.status !== 'draft' ? h('.steps', null, h('button', { onclick: () => location.hash = '#jobs' }, 'กลับไปงานทั้งหมด')) : steps(), rev,
+  return [S.id && S.status !== 'draft' ? h('.steps', null, h('button', { onclick: () => location.hash = '#jobs' }, 'กลับไปงานทั้งหมด')) : steps(), rev, News(),
     S.ch.ig && S.ch.fb && S.pages.length && S.fb && h('.row', null, btn('Instagram', () => { S.tab = 'ig'; render(); }, { on: !fb }), btn('Facebook', () => { S.tab = 'fb'; render(); }, { on: fb })),
     h('.ed' + (lock ? '.locked' : ''), null, h('div', null, prev, h('.row', { style: 'margin-top:14px' }, btn(al ? `ดาวน์โหลด ${al.length + (raw ? 0 : 1)} ภาพ` : !fb && S.pages.length > 1 ? `ดาวน์โหลด ${S.pages.length} หน้า` : 'ดาวน์โหลดรูป', save), btn('คัดลอกแคปชัน', () => navigator.clipboard.writeText(S[cap]).then(() => say('คัดลอกแคปชันแล้ว'), () => { cb.focus(); cb.select(); say('กด Ctrl+C หรือ Cmd+C เพื่อคัดลอก'); })))),
       h('div', null, h('div', { id: 'checks' }),
@@ -186,7 +187,7 @@ function Tools(p, i) {
     isStock(p) && h('small.mute', null, 'รูปสต็อกโดย ', h('a', { href: p.url || (/pb-/.test(p.id) ? 'https://pixabay.com' : 'https://www.pexels.com'), target: '_blank', rel: 'noopener' }, (p.by || 'ช่างภาพ') + (/pb-/.test(p.id) ? ' จาก Pixabay' : ' จาก Pexels')), S.cat === 'knowledge' ? '' : ' ระบบใส่ป้าย ภาพประกอบ ให้'));
 }
 const pickFiles = () => h('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', multiple: true, onchange: e => addFiles(e.target.files) }).click();
-const TalkPane = talker({ h, btn, say, go, render, keep, api, job: () => S, send, pickFiles, addFiles, dropPhoto, photo, kindOf, where, sample: SAMPLE_NP.brief,
+const TalkPane = talker({ h, btn, say, go, render, keep, api, job: () => S, send, pickFiles, addFiles, dropPhoto, photo, kindOf, where, me: () => me, sample: SAMPLE_NP.brief,
   images: () => Promise.all(S.photos.slice(0, 6).map(async p => { pic(p.id); const o = pics.get(p.id), im = o && (o.ok ? o.im : await o.p); if (!im) throw new Error('เปิดรูปบางรูปไม่ได้ ลบแล้วใส่ใหม่'); return b64(await small(im, 600)); })) });
 const StepI = thinker({ h, btn, steps, go, render, keep, api, job: () => S, send });
 const StepF = finder({ h, btn, say, steps, go, render, keep, api, addFile, dropPhoto, blobOf: u => fetch(u).then(r => { if (!r.ok) throw 0; return r.blob(); }), pickFiles, job: () => S, send });
@@ -241,11 +242,17 @@ async function move(step, note, msg) {
 const D2 = n => String(n).padStart(2, '0'), ymd = d => `${d.getFullYear()}-${D2(d.getMonth() + 1)}-${D2(d.getDate())}`;
 const dt = w => { const [d, t] = w.split('T'), [y, m, x] = d.split('-').map(Number); return new Date(y, m - 1, x).toLocaleDateString('th-TH', { weekday: 'short', day: 'numeric', month: 'short' }) + ' ' + t + ' น.'; };
 const When = () => h('label.f', null, h('b', null, 'วันเวลาที่จะโพสต์'), h('input', { type: 'datetime-local', id: 'when', value: S.when || '', onchange: e => { S.when = e.target.value; keep(); const c = jobs?.filter(j => j.id !== S.id && j.when && j.when.slice(0, 10) === S.when.slice(0, 10)).length; if (c) say(`วันนี้มีงานอื่นลงอยู่แล้ว ${c} งาน`); } }), h('small', null, 'ใช้จัดคิวในปฏิทิน ยังไม่โพสต์ให้เอง'));
+/** Where a story from the shelf came from and how old it is, for the writer and for the one checking. */
+function News() {
+  const n = S.news; if (!n) return null; const sure = n.verdict === CHECKED, old = n.until && n.until < ymd(new Date());
+  return h('.note.row.between.from', { style: 'margin-bottom:16px' }, h('div', null, h('b', null, 'ข่าวจากคลัง'), h('p', null, `${when(n.date)} จาก ${n.source}`), h('p', null, sure ? label(n.verdict) : n.ok ? 'คนทำยืนยันว่าเทียบตัวเลขกับต้นทางแล้ว' : 'ยังไม่ได้เทียบตัวเลขกับต้นทาง'), n.checks && h('small', null, 'ต้องเช็ก: ' + n.checks), old && h('p.err', null, 'ข่าวนี้เก่าเกินช่วงที่แนะนำให้ใช้แล้ว')), n.url && h('a.btn', { href: n.url, target: '_blank', rel: 'noopener noreferrer' }, 'เปิดข่าวต้นทาง'));
+}
 function Send() {
   if (!canEdit()) return null;
   if (!['draft', 'back'].includes(S.status)) return h('.bar', null, h('span.mute', null, 'แก้แล้วกดบันทึก งานยังอยู่ขั้นเดิม'), btn('บันทึกที่แก้', async () => { if (await store()) { say('บันทึกแล้ว'); render(); } }));
   let msg; const own = S.photos.some(p => !isStock(p)), c = own && h('label.ck', null, h('input', { type: 'checkbox', id: 'rights', checked: S.rights, onchange: e => { S.rights = e.target.checked; msg.textContent = ''; keep(); } }), S.photos.some(isStock) ? 'มีสิทธิ์ใช้รูปที่ไม่ใช่รูปสต็อกแล้ว' : 'มีสิทธิ์ใช้รูปทุกรูปแล้ว');
-  return h('.bar', null, h('div', null, c, msg = h('span.err', { role: 'alert' })), h('.row', null, btn('เก็บไว้ทำต่อ', () => move('', '', 'เก็บงานแล้ว')), btn('ส่งให้หัวหน้าทีม', () => { if (own && !S.rights) { msg.textContent = 'ติ๊กเรื่องสิทธิ์ใช้รูปก่อนส่ง'; return; } move('submit', '', 'ส่งให้หัวหน้าทีมแล้ว'); }, { pri: 1 })));
+  const must = S.news && S.news.verdict !== CHECKED, c2 = must && h('label.ck', null, h('input', { type: 'checkbox', id: 'compared', checked: S.news.ok, onchange: e => { S.news.ok = e.target.checked; msg.textContent = ''; keep(); } }), 'เปิดข่าวต้นทางและเทียบตัวเลขแล้ว');
+  return h('.bar', null, h('div', null, c, c2, msg = h('span.err', { role: 'alert' })), h('.row', null, btn('เก็บไว้ทำต่อ', () => move('', '', 'เก็บงานแล้ว')), btn('ส่งให้หัวหน้าทีม', () => { if (own && !S.rights) { msg.textContent = 'ติ๊กเรื่องสิทธิ์ใช้รูปก่อนส่ง'; return; } if (must && !S.news.ok) { msg.textContent = 'เปิดข่าวต้นทาง เทียบตัวเลข แล้วติ๊กก่อนส่ง'; return; } move('submit', '', 'ส่งให้หัวหน้าทีมแล้ว'); }, { pri: 1 })));
 }
 function Review() {
   if (!S.id) return null; if (S.status === 'back' && S.note) return h('.note', { style: 'margin-bottom:16px' }, h('b', null, 'ให้แก้: '), S.note);

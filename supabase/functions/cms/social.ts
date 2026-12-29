@@ -3,6 +3,7 @@
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
 import { build, verify, shots, angles, talk, SPEC, type Job, type Rules } from './social-prompt.ts';
 import { search, keep, ready, STOCK, SOURCE } from './social-photos.ts';
+import { release, needsCheck } from './social-news.ts';
 
 const CATS = ['news', 'interview', 'knowledge', 'case study', 'event', 'good tables'];
 const IG = ['bar', 'white', 'split', 'text', 'visual', 'clip', 'quote', 'list'], FB = ['fbcover', 'fbbrand', 'fbphotos'];
@@ -31,6 +32,7 @@ export function clean(b: any): Job {
     cap: str(d.cap, 5000), fcap: str(d.fcap, 10000), ask: list(d.ask, 3).map((x) => str(x, 400)),
     fx: list(d.fx, 8).map((v) => ({ x: str(v?.x, 600), y: str(v?.y, 400), z: str(v?.z, 600) })), fxs: ['ok', 'err'].includes(d.fxs) ? d.fxs : '',
     when: /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(d.when) ? d.when : '', rights: !!d.rights, np: !!d.np,
+    news: /^\d{8}-\d{2,3}$/.test(obj(d.news).id) ? { id: d.news.id, head: str(d.news.head, 400), url: /^https?:\/\//.test(d.news.url) ? str(d.news.url, 1000) : '', source: str(d.news.source, 200), date: /^\d{4}-\d{2}-\d{2}$/.test(d.news.date) ? d.news.date : '', until: /^\d{4}-\d{2}-\d{2}$/.test(d.news.until) ? d.news.until : '', verdict: str(d.news.verdict, 60), checks: str(d.news.checks, 1500), ok: d.news.ok === true } : null, // the story taken from the shelf
     idea: str(obj(d.idea).head, 120) ? { head: str(d.idea.head, 120), why: str(d.idea.why, 400), k: IG.includes(d.idea.k) ? d.idea.k : '' } : null,
   };
   if (JSON.stringify(job).length > 120_000) throw new Stop('too_long');
@@ -130,6 +132,7 @@ export const social: Record<string, Action> = {
     if (!step.may(m, r)) throw new Stop('not_yours', 403);
     if (b.move === 'back' && !text) throw new Stop('incomplete');
     if (b.move === 'submit' && (!(r.data.pages.length || r.data.fb) || (r.data.photos.some((p: Row) => !STOCK.test(p.id)) && !r.data.rights))) throw new Stop('incomplete');
+    if (b.move === 'submit' && r.data.news && !r.data.news.ok && (await needsCheck(r.data.news.id))) throw new Stop('news_check');
     const n = await put(r, b.version, { status: step.to, note: b.move === 'back' ? text : '', updated_by_name: m.name, ...(b.move === 'done' ? {} : { approved_by_name: b.move === 'approve' ? m.name : null, approved_at: b.move === 'approve' ? new Date().toISOString() : null }) });
     await note(m, r.id, b.move as string, text);
     return { job: n };
@@ -139,6 +142,7 @@ export const social: Record<string, Action> = {
     const m = await member(req), r = await get(b.id);
     if (m.role !== 'admin' && !(r.created_by === m.user_id && ['draft', 'back'].includes(r.status))) throw new Stop('not_yours', 403);
     ok(await db.from('social_jobs').delete().eq('id', r.id));
+    if (r.data.news && r.status !== 'done') await release(m, r.data.news.id);
     await log(m.name, 'social delete', `${r.id} ${str(r.data.brief, 80)}`);
     return {};
   },

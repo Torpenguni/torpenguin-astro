@@ -2,6 +2,7 @@
 // The story kept for drafting is always the staff's own messages, word for word, never what the AI said back.
 import { SEC } from './render.js';
 import { readIdeas } from './ideas.js';
+import { shelf, story, card } from './news.js';
 const str = (v, n) => typeof v === 'string' ? v.replace(/\\n/g, '\n').trim().slice(0, n) : '';
 export function readTurn(d, chat) {
   const say = str(d?.say, 1500); let ideas = []; try { if (d?.ideas?.length) ideas = readIdeas(d); } catch { /* an answer without angles is fine */ }
@@ -12,8 +13,8 @@ export function readTurn(d, chat) {
 }
 const START = ['มีข่าวมาให้ อยากได้มุมเล่า', 'มีแค่หัวข้อ ช่วยคิดต่อ', 'อยากเล่าร้านที่ดีต่อคนอื่น'];
 
-export function talker({ h, btn, say, go, render, keep, api, job, send, pickFiles, addFiles, dropPhoto, photo, kindOf, where, images, sample }) {
-  let wait = false, err = '', text = '', G = null;
+export function talker({ h, btn, say, go, render, keep, api, job, send, pickFiles, addFiles, dropPhoto, photo, kindOf, where, images, sample, me }) {
+  let shop = false, wait = false, err = '', text = '', G = null;
   const show = () => { if (job().step === 1) { render(); toEnd(); } };
   const toEnd = () => requestAnimationFrame(() => { const e = document.querySelector('.thread')?.lastElementChild; e?.scrollIntoView({ block: 'end', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); });
   async function ask() {
@@ -23,6 +24,8 @@ export function talker({ h, btn, say, go, render, keep, api, job, send, pickFile
     finally { if (G === S) { wait = false; show(); } }
   }
   const post = t => { t = t.trim(); if (!t || wait) return; job().chat.push({ me: true, t: t.slice(0, 12000) }); text = ''; keep(); ask(); };
+  // A story taken from the shelf goes in as the staff's own message. Changing to another one puts the first back.
+  const Shelf = shelf({ h, btn, say, api, me, close: () => { shop = false; render(true); }, take: async (x, angle) => { const S = job(), had = S.news; S.news = card(x); S.idea = null; shop = false; if (had && had.id !== x.id) api.dropNews(had.id).catch(() => {}); S.chat.push({ me: true, t: story(x, angle) }); keep(); ask(); } });
   const pick = x => { const S = job(); if (S.idea?.head === x.head) S.idea = null; else { S.idea = { head: x.head, why: x.why, k: x.k }; if (x.k) S.ig.k = x.k; } keep(); render(); if (S.idea) toEnd(); };
 
   const bubble = (m, i, a) => h('.msg' + (m.me ? '.me-say' : ''), null, m.t && h('p', null, m.t), m.ideas?.length > 0 && h('.ideas', null, m.ideas.map(x => h('button.idea', { type: 'button', 'aria-pressed': String(job().idea?.head === x.head), onclick: () => pick(x) }, h('b', null, x.head), h('span', null, x.why), x.gap && h('small', null, 'ข้อมูลที่ควรหาเพิ่ม: ' + x.gap)))),
@@ -37,12 +40,13 @@ export function talker({ h, btn, say, go, render, keep, api, job, send, pickFile
       h('.row.between', { style: 'margin-top:16px' }, h('div', null, h('span.mute', null, n ? `ใช้รูปที่ส่งมา ${n} รูป` : 'ยังไม่มีรูป ขั้นต่อไปช่วยหาให้'), msg = h('div.err', { role: 'alert' })), btn(n ? 'เลือกรูปแบบ' : 'หารูปให้มุมนี้', next, { pri: 1 })));
   }
   return function Chat(head) {
+    if (shop) return [Shelf()];
     const S = job(), L = S.chat, on = wait && G === S;
     const box = h('textarea', { id: 'say-box', rows: 1, 'aria-label': 'พิมพ์คุยกับ AI', placeholder: L.length ? 'ตอบ ถาม หรือขอมุมอื่น' : 'วางข่าว บทสัมภาษณ์ หรือพิมพ์หัวข้อสั้น ๆ', value: text, oninput: e => { text = e.target.value; grow(); }, onkeydown: e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && matchMedia('(pointer:fine)').matches) { e.preventDefault(); post(text); } } });
     const grow = () => { box.style.height = 'auto'; box.style.height = Math.min(220, box.scrollHeight + 2) + 'px'; }; queueMicrotask(grow);
     const pane = h('.chat', { ondragover: e => e.preventDefault(), ondrop: e => { e.preventDefault(); addFiles(e.dataTransfer.files); } },
-      !L.length && h('.hello', null, h('p.mute', null, 'เล่ามาแบบไหนก็ได้ AI จะถามส่วนที่ขาดและเสนอมุมให้เลือก โพสต์จะใช้เฉพาะข้อมูลที่คุณพิมพ์'), h('.row.chips', null, START.map(t => btn(t, () => { text = t + ' '; render(); document.querySelector('#say-box').focus(); }, { cls: 'sm' })), h('button.link', { type: 'button', onclick: () => post(sample) }, 'ลองด้วยเรื่องตัวอย่าง'))),
+      !L.length && h('.hello', null, h('p.mute', null, 'เล่ามาแบบไหนก็ได้ AI จะถามส่วนที่ขาดและเสนอมุมให้เลือก โพสต์จะใช้เฉพาะข้อมูลที่คุณพิมพ์'), h('.row.chips', null, btn('ยังไม่มีข่าว ขอเลือกจากคลัง', () => { shop = true; render(true); }, { cls: 'sm.shop' }), START.map(t => btn(t, () => { text = t + ' '; render(); document.querySelector('#say-box').focus(); }, { cls: 'sm' })), h('button.link', { type: 'button', onclick: () => post(sample) }, 'ลองด้วยเรื่องตัวอย่าง'))),
       h('.thread', { 'aria-live': 'polite' }, L.map(bubble), on && h('.msg', null, h('p.mute', null, 'กำลังคิด')), err && h('.note.row.between', null, err, btn('ลองใหม่', ask)), S.idea && !on && Ready()));
-    return [...head, pane, h('.bar.composer', null, S.photos.length > 0 && h('.thumbs', null, S.photos.map((p, i) => h('.mini', null, photo(p.id, 'รูปที่ ' + (i + 1)), h('button', { type: 'button', 'aria-label': 'ลบรูปที่ ' + (i + 1), onclick: () => dropPhoto(i) }, '×')))), h('.row.q', null, btn('ใส่รูป', pickFiles), box, btn('ส่ง', () => post(text), { pri: 1, off: on })))];
+    return [...head, pane, h('.bar.composer', null, S.photos.length > 0 && h('.thumbs', null, S.photos.map((p, i) => h('.mini', null, photo(p.id, 'รูปที่ ' + (i + 1)), h('button', { type: 'button', 'aria-label': 'ลบรูปที่ ' + (i + 1), onclick: () => dropPhoto(i) }, '×')))), h('.row.q', null, btn('ใส่รูป', pickFiles), L.length > 0 && !S.news && btn('คลังข่าว', () => { shop = true; render(true); }), box, btn('ส่ง', () => post(text), { pri: 1, off: on })))];
   };
 }

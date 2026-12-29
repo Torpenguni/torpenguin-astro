@@ -36,6 +36,17 @@ export const facts = async job => (await call('social_facts', { job })).fixes;
 export const chat = async (job, images) => (await call('social_chat', { job: { ...job, photos: [] }, images })).turn;
 /** Angles on the story. `not` holds the ones already seen. */
 export const ideas = async (job, ask, not) => (await call('social_ideas', { job, ask, not })).ideas;
+/** Stories on the shelf that are still fresh enough to use, without the long texts. Unknown dates are included and marked. */
+export async function news() {
+  const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Bangkok' });
+  const { data, error } = await db.from('social_news').select('id,kind,head,country,news_date,until,source,score,verdict,checks,used_by,used_name').eq('open', true).neq('verdict', 'ไม่แนะนำ').or(`until.gte.${today},until.is.null`).order('id', { ascending: false }).limit(1000);
+  if (error) throw new Error('โหลดคลังข่าวไม่ได้ ลองใหม่อีกครั้ง'); return data;
+}
+export async function newsOne(id) { const { data, error } = await db.from('social_news').select('*').eq('id', id).maybeSingle(); if (error || !data) throw new Error('เปิดข่าวนี้ไม่ได้ ลองใหม่อีกครั้ง'); return data; }
+/** Takes a story, so nobody else writes it too. */
+export const takeNews = async id => (await call('social_news_use', { id })).news;
+export const dropNews = id => call('social_news_release', { id });
+
 /** What to look for, read from the story. */
 export const plan = async job => (await call('social_find', { job })).plan;
 export const stock = (q, page) => call('social_photos', { q, page });
