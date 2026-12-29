@@ -7,7 +7,7 @@ export function readCovers(d) {
 }
 /** Puts photo n on the cover pages. The picture keeps its subject in the upper half, so Facebook's shorter frame shows the top. */
 export const seat = (S, n) => [S.pages[0], S.fb].forEach((q, i) => { if (q?.ph?.length && q.k !== 'fbphotos') { q.ph[0] = n; (q.f ||= [])[0] = [.5, i ? .28 : .4, 1]; } });
-/** What the detailed version costs, as shown to staff. An estimate rounded up: check it against the OpenAI bill now and then. */
+/** What the detailed version costs, as shown to staff. Measured at about 2 baht (Dec 2026, 33.9 baht to the dollar), shown as 3 to leave room. */
 const FINE = '3 บาทต่อรูป';
 const QUICK = ['ตัวเอกใหญ่ขึ้น', 'พื้นหลังเรียบลง', 'ภาพสว่างขึ้น', 'เปลี่ยนสีพื้นหลัง'];
 
@@ -58,7 +58,7 @@ export function coverer({ h, btn, say, steps, go, render, keep, api, job, send, 
     return h('section.cvedit', null, h('h2', null, 'แก้แบบที่เลือก: ' + c.n),
       c.v.length > 1 && h('.thumbs', { role: 'group', 'aria-label': 'ภาพที่แก้มาแล้ว' }, c.v.map((id, i) => h('button', { type: 'button', 'aria-label': 'ภาพครั้งที่ ' + (i + 1) + (c.f?.includes(id) ? ' แบบละเอียด' : ''), 'aria-pressed': String(i === c.i), onclick: () => { c.i = i; keep(); render(); } }, photo(id, '')))),
       off ? h('p.mute', null, 'สั่งแก้ต่อในแชทเดิมของ ChatGPT แล้ววางภาพใหม่ที่นี่ ภาพเก่ายังย้อนกลับได้') : w ? dots(w) : [h('label', { for: 'cv-ask', style: 'display:block;margin:8px 0' }, 'บอกว่าอยากแก้อะไร ส่วนที่ไม่ได้พูดถึงจะคงไว้'), box, h('.row', { style: 'margin-top:10px' }, btn('แก้ภาพ', () => run(box.value)), QUICK.map(t => btn(t, () => run(t), { cls: 'sm' }))),
-        h('.fine', null, isFine(c) ? h('p', null, h('b', null, 'ภาพนี้เป็นแบบละเอียดแล้ว'), ` สั่งแก้ต่อจะคิด ${FINE}`) : [btn(`ทำแบบละเอียด (${FINE})`, () => paint(c, '', true)), h('p.mute', null, 'วาดภาพนี้ซ้ำให้รายละเอียดชัดขึ้น ขนาดไฟล์เท่าเดิม เหมาะกับงานลูกค้าหรือภาพอาหารใกล้ ๆ โพสต์ทั่วไปใช้แบบปกติก็พอ')])]); };
+        h('.fine', null, isFine(c) ? h('p', null, h('b', null, 'ภาพนี้เป็นแบบละเอียดแล้ว'), ` สั่งแก้ต่อจะคิด ${FINE}`) : [btn(`ทำแบบละเอียด (${FINE})`, () => paint(c, '', true)), h('p.mute', null, 'วาดภาพเดิมซ้ำให้พื้นผิวคมขึ้น ขนาดไฟล์เท่าเดิม เหมาะกับงานลูกค้าหรือภาพอาหารใกล้ ๆ ถ้ารูปทรงผิด ให้ใช้ แก้ภาพ แทน')])]); };
 
   return function StepC() {
     const S = job(), C = S.cover, c = C?.list[C.pick], own = mine(S).length, busy = C?.list.some(x => wait.get(x));
