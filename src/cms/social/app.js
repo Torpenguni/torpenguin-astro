@@ -6,6 +6,7 @@ import { finder } from './find.js';
 import { thinker } from './ideas.js';
 import { talker } from './chat.js';
 import { CHECKED, label, when } from './news.js';
+import { formName } from './forms.js';
 import * as api from './backend.js';
 
 const IMG = import.meta.glob('./img/*', { eager: true, query: '?url', import: 'default' }), im_ = n => IMG['./img/' + n];
@@ -245,7 +246,7 @@ const When = () => h('label.f', null, h('b', null, 'วันเวลาที�
 /** Where a story from the shelf came from and how old it is, for the writer and for the one checking. */
 function News() {
   const n = S.news; if (!n) return null; const sure = n.verdict === CHECKED, old = n.until && n.until < ymd(new Date());
-  return h('.note.row.between.from', { style: 'margin-bottom:16px' }, h('div', null, h('b', null, 'ข่าวจากคลัง'), h('p', null, `${when(n.date)} จาก ${n.source}`), h('p', null, sure ? label(n.verdict) : n.ok ? 'คนทำยืนยันว่าเทียบตัวเลขกับต้นทางแล้ว' : 'ยังไม่ได้เทียบตัวเลขกับต้นทาง'), n.checks && h('small', null, 'ต้องเช็ก: ' + n.checks), old && h('p.err', null, 'ข่าวนี้เก่าเกินช่วงที่แนะนำให้ใช้แล้ว')), n.url && h('a.btn', { href: n.url, target: '_blank', rel: 'noopener noreferrer' }, 'เปิดข่าวต้นทาง'));
+  return h('.note.row.between.from', { style: 'margin-bottom:16px' }, h('div', null, h('b', null, 'ข่าวจากคลัง'), (S.idea?.form || n.form) && h('p', null, 'เล่าแบบ ' + (S.idea?.form ? formName(S.idea.form, S.idea.form === n.form ? n.sub : '') : formName(n.form, n.sub))), h('p', null, `${when(n.date)} จาก ${n.source}`), h('p', null, sure ? label(n.verdict) : n.ok ? 'คนทำยืนยันว่าเทียบตัวเลขกับต้นทางแล้ว' : 'ยังไม่ได้เทียบตัวเลขกับต้นทาง'), n.checks && h('small', null, 'ต้องเช็ก: ' + n.checks), old && h('p.err', null, 'ข่าวนี้เก่าเกินช่วงที่แนะนำให้ใช้แล้ว')), n.url && h('a.btn', { href: n.url, target: '_blank', rel: 'noopener noreferrer' }, 'เปิดข่าวต้นทาง'));
 }
 function Send() {
   if (!canEdit()) return null;
