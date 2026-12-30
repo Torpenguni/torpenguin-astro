@@ -1,7 +1,8 @@
 // Social posts (/admin/social): save, move along the approval steps, and the AI that drafts and fact-checks.
 // draft -> lead (waiting for a team lead) -> ready -> done, or back to the writer with a note. Admins watch, and may do any step.
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
-import { build, verify, shots, angles, talk, dig, covers, coverPrompt, coverEdit, coverFine, SPEC, type Job, type Rules } from './social-prompt.ts';
+import { build, verify, shots, angles, talk, dig, covers, coverPrompt, coverEdit, coverFine, SPEC, type Job } from './social-prompt.ts';
+import type { Art } from './article-prompt.ts';
 import { search, keep, ready, STOCK, SOURCE } from './social-photos.ts';
 import { make, coverReady, COVER_MODEL, COVER_PRICE } from './social-cover.ts';
 import { release, needsCheck } from './social-news.ts';
@@ -79,7 +80,7 @@ const MOVES: Record<string, { from: string[]; to: string; may: (m: Member, r: Ro
   done: { from: ['ready'], to: 'done', may: () => true },
 };
 
-async function rules(): Promise<Rules> {
+async function rules(): Promise<Art> {
   const r = ok(await db.from('social_settings').select('data').eq('key', 'ai').maybeSingle()) as Row | null;
   return obj(r?.data);
 }
@@ -121,8 +122,9 @@ async function request(usage: number, messages: Block[], effort: 'low' | 'medium
   if (j.stop_reason === 'refusal') throw new Stop('ai_refused', 422);
   return j;
 }
-function answer(content: Block[]) {
-  const out = content.filter((c) => c.type === 'text').map((c) => c.text).join('');
+const said = (content: Block[]) => content.filter((c) => c.type === 'text').map((c) => c.text).join('');
+const answer = (content: Block[]) => read(said(content));
+function read(out: string) {
   const at = out.search(/[[{]/), end = Math.max(out.lastIndexOf('}'), out.lastIndexOf(']'));
   try { return JSON.parse(out.slice(at, end + 1)); } catch { throw new Stop('ai_answer', 502); }
 }
@@ -144,6 +146,16 @@ async function lookUp(usage: number, text: string) {
   }
 }
 const needKey = () => { if (!Deno.env.get('ANTHROPIC_API_KEY')) throw new Stop('ai_off', 503); };
+
+/** The same key, limits and price list serve the articles (article-ai.ts). */
+export const ai = {
+  DAILY, needKey, rules, count, read,
+  async say(usage: number, text: string, effort: 'low' | 'medium') {
+    const j = await request(usage, [{ role: 'user', content: text }], effort);
+    if (j.stop_reason === 'max_tokens') throw new Stop('ai_answer', 502);
+    return said(j.content ?? []);
+  },
+};
 
 export const social: Record<string, Action> = {
   async social_save(req, b) {
@@ -188,8 +200,8 @@ export const social: Record<string, Action> = {
 
   async social_rules(req, b) {
     const m = await member(req); adminOnly(m);
-    const d = obj(b.rules), limit = Math.round(Number(d.limit));
-    const data = { all: str(d.all, 6000), ig: str(d.ig, 4000), fb: str(d.fb, 4000), ex: str(d.ex, 20000), limit: limit >= 1 && limit <= 500 ? limit : DAILY };
+    const d = obj(b.rules), was = await rules(), limit = Math.round(Number(d.limit));
+    const data = { all: str(d.all, 6000), ig: str(d.ig, 4000), fb: str(d.fb, 4000), ex: str(d.ex, 20000), art: str(d.art ?? was.art, 6000), limit: limit >= 1 && limit <= 500 ? limit : DAILY };
     ok(await db.from('social_settings').upsert({ key: 'ai', data, updated_by_name: m.name, updated_at: new Date().toISOString() }));
     await log(m.name, 'social rules');
     return { rules: data };

@@ -7,6 +7,7 @@ import { createEditor, getHtml, losesContent, toHtml } from './body';
 import { ask, h, job, toast } from './ui';
 import type { Draft } from './preview';
 import { rulesBox } from './rules';
+import { aiPanel } from './ai';
 
 export interface Ctx { me: Member; posts: SitePost[]; rows: Row[]; reload: () => Promise<void>; go: (hash: string) => void; at: (hash: string) => void }
 /** A screen that can hold unsaved work. `flush` saves it when that needs no decision from the writer; false = ask them. */
@@ -115,8 +116,11 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   ];
   const buttons = tools.map(([label, title, run, on]) => ({ on, el: h<HTMLButtonElement>('button', { type: 'button', title, 'aria-label': title, onmousedown: (e: Event) => e.preventDefault(), onclick: run }, label) }));
   const tableRow = h('span.table-tools', { hidden: true }, tableTools.map(([l, run]) => h('button', { type: 'button', onmousedown: (e: Event) => e.preventDefault(), onclick: run }, l)));
-  const refresh = () => { if (!editor) return; buttons.forEach((b) => b.on && b.el.setAttribute('aria-pressed', String(b.on()))); tableRow.hidden = !editor.isActive('table'); };
+  const refresh = () => { ai?.moved(); invite.hidden = !editor?.isEmpty; if (!editor) return; buttons.forEach((b) => b.on && b.el.setAttribute('aria-pressed', String(b.on()))); tableRow.hidden = !editor.isActive('table'); };
 
+  // The AI's drawer. It works on the screen's own data and text, so saving, checks and preview need to know nothing about it.
+  let ai: ReturnType<typeof aiPanel> | null = null;
+  const invite = h('div.note.ai-invite', { hidden: true }, h('span', {}, 'มีโน้ต ข่าว หรือถอดคลิปไว้แล้ว?'), h('button.plain.small', { type: 'button', onclick: () => ai!.toggle(true, 'draft') }, 'ให้ AI ร่างให้'));
   const html = toHtml(body);
   editor = createEditor(holder, html, {
     change: () => { textChanged = true; touch(); }, select: refresh, files: addFiles,
@@ -211,7 +215,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   /** `n`: the number of changes that were sent. More typing since then stays marked as unsaved. */
   const keep = (post: Row, n: number) => {
     const first = !saved || saved.status !== post.status;
-    saved = post; baseHash = undefined; textChanged = textChanged || !!code; body = post.body;
+    saved = post; ai?.named(post.slug); baseHash = undefined; textChanged = textChanged || !!code; body = post.body;
     if (n === edits) { dirty = false; clearTimeout(backupTimer); clearTimeout(autoTimer); store.clear(); }
     if (closed) return;
     // The address in the browser follows the article, so reloading the page finds it again.
@@ -316,6 +320,7 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
   const paint = () => {
     const live = site && !site.draft;
     actions.replaceChildren(...[
+      h('button.plain', { type: 'button', onclick: () => ai!.toggle() }, 'ให้ AI ช่วย'),
       h('button.plain', { type: 'button', onclick: job(() => preview(draft())) }, 'ดูตัวอย่าง'),
       h('button.plain', { type: 'button', onclick: job(save) }, 'บันทึกร่าง'),
       h('button.primary', { type: 'button', onclick: job(publish) }, data.draft && wasLive ? 'เอากลับขึ้นเว็บ' : wasLive ? 'อัปเดตขึ้นเว็บ' : 'เผยแพร่'),
@@ -348,13 +353,24 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     input.dispatchEvent(new Event('input')); show(input);
   };
   const side = h('aside.side');
+  const readable = () => (code ? new DOMParser().parseFromString(code.value, 'text/html').body.textContent ?? '' : editor!.getText({ blockSeparator: '\n\n' }));
+  ai = aiPanel({
+    editor: () => editor, posts: ctx.posts, slug: () => slug ?? saved?.slug ?? '', data: () => data, text: readable, html: () => (editor ? editor.getHTML() : ''),
+    put: (next, body_) => {
+      data = next; title.value = data.title ?? ''; grow();
+      if (body_ !== undefined && editor) { textChanged = true; editor.commands.setContent(body_, { emitUpdate: false }); }
+      drawSide(); noteMove(); touch(); refresh(); rules.look();
+    },
+  });
   const el = h('div.article-view', {},
     h('div.top', {}, h('a.back', { href: '#/' }, '← บทความทั้งหมด'), state, actions),
     warn, waiting,
     h('div.cols', {},
-      h('div.main', {}, title, bar, holder),
-      side));
-  side.append(...[
+      h('div.main', {}, title, bar, invite, holder),
+      side), ai.el);
+  /** Drawn again when the AI fills boxes; a group that was open, or that now holds something new, is open. */
+  const drawSide = () => { const was = [...side.querySelectorAll<HTMLDetailsElement>('details')].filter((d) => d.open).map((d) => d.querySelector('summary')!.textContent);
+  side.replaceChildren(...[
         checkBox, rules.el, more,
           choose('category', 'หมวด', [['', 'เลือกหมวด'], ...categories.map((c) => [c.slug, `${c.label} (${c.menuLabel})`] as [string, string])], noteMove), moveNote,
           text('excerpt', 'เกริ่น', { rows: 4, count: [60, 155], help: 'แสดงใต้หัวข้อ บนการ์ด และใน Google' }),
@@ -377,6 +393,8 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
           choose('format', 'รูปแบบ', [['', 'บทความทั่วไป'], ['interview', 'บทสัมภาษณ์'], ['trend', 'เทรนด์']]), choose('author', 'ผู้เขียน', [['torpenguin', 'ทีม Torpenguin'], ['desk', 'กองบรรณาธิการ']])),
         (data.guide || data.resource) && h('p.note', {}, 'บทความนี้มีตารางเลือกซัพพลายเออร์หรือกล่องแจกไฟล์ ซึ่งแก้จากหน้านี้ไม่ได้ ข้อมูลเดิมยังอยู่ครบเมื่อบันทึก')),
   ].filter(Boolean) as Node[]);
+  side.querySelectorAll('details').forEach((d) => { if (was.includes(d.querySelector('summary')!.textContent)) d.open = true; }); };
+  drawSide(); refresh();
   paint(); checks(); rules.look();
   if (dirty && !old_) touch(); // text recovered from this computer: save it like any other change
   requestAnimationFrame(grow);
@@ -390,5 +408,5 @@ export async function articleView(ctx: Ctx, slug: string | null): Promise<View> 
     if (!canAuto()) return false;
     clearTimeout(autoTimer); await auto(); return !dirty;
   };
-  return { el, leave: () => !dirty, flush, destroy: () => { closed = true; rules.stop(); editor?.destroy(); clearTimeout(backupTimer); clearTimeout(autoTimer); removeEventListener('beforeunload', onUnload); removeEventListener('keydown', onKey); } };
+  return { el, leave: () => !dirty, flush, destroy: () => { closed = true; ai!.stop(); rules.stop(); editor?.destroy(); clearTimeout(backupTimer); clearTimeout(autoTimer); removeEventListener('beforeunload', onUnload); removeEventListener('keydown', onKey); } };
 }

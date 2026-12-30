@@ -69,6 +69,8 @@ const MESSAGES: Record<string, string> = {
   ai_slow: 'AI ใช้เวลานานเกินไป กดอีกครั้ง',
   ai_refused: 'AI ไม่รับเรื่องนี้ ลองปรับเนื้อหา',
   ai_answer: 'AI ตอบไม่ครบ กดอีกครั้ง ถ้ายังไม่ได้ให้ย่อเรื่องลง',
+  ai_long: 'ข้อความยาวเกินที่ AI อ่านได้ในครั้งเดียว แบ่งหรือตัดส่วนที่ไม่ใช้ออก',
+  ai_short: 'ข้อมูลสั้นเกินไป ใส่เรื่อง ตัวเลข ชื่อ และที่มาเพิ่ม',
   ai_bad: 'AI ไม่รับคำขอนี้ ลองเอารูปออกบางรูป ถ้ายังไม่ได้ให้แอดมินเช็กวงเงิน API',
 };
 export class ApiError extends Error { constructor(public code: string) { super(MESSAGES[code] ?? 'ระบบขัดข้อง ลองใหม่อีกครั้ง'); } }
