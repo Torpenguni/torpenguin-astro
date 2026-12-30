@@ -11,7 +11,10 @@ function around(d, w, h) {
   const at = []; for (let x = 0; x < w; x++) at.push(x, (h - 1) * w + x); for (let y = 0; y < h; y++) at.push(y * w, y * w + w - 1);
   if (at.filter(p => d[p * 4 + 3] < 30).length > at.length * .3) return 'clear';
   const mid = k => { const v = at.map(p => d[p * 4 + k]).sort((a, b) => a - b); return v[v.length >> 1]; }, b = [mid(0), mid(1), mid(2)];
-  return at.filter(p => dist(d, p * 4, b) < FAR).length > at.length * .8 ? b : null;
+  const edge = at.filter(p => dist(d, p * 4, b) < FAR).length / at.length; if (edge > .8) return b; if (edge < .4) return null;
+  // The margin is trimmed off, so a logo with bars or a frame touches the edge itself. Flat colours tell it from a photo.
+  const n = w * h, bins = new Map(); let same = 0; for (let i = 0; i < n; i++) { if (dist(d, i * 4, b) < FAR) same++; const k = (d[i * 4] >> 5) << 6 | (d[i * 4 + 1] >> 5) << 3 | d[i * 4 + 2] >> 5; bins.set(k, (bins.get(k) || 0) + 1); }
+  return same > n * .3 && [...bins.values()].sort((x, y) => y - x).slice(0, 5).reduce((x, y) => x + y, 0) > n * .8 ? b : null;
 }
 const read = im => { const [w0, h0] = size(im), k = Math.min(1, 700 / Math.max(w0, h0)), c = canvas(Math.max(1, Math.round(w0 * k)), Math.max(1, Math.round(h0 * k))), x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, c.width, c.height); return { c, x, w: c.width, h: c.height, px: x.getImageData(0, 0, c.width, c.height) }; };
 

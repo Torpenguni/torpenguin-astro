@@ -37,8 +37,9 @@ export function trim(im, max = 700) {
   let l = W, t = H, r = -1, b = -1;
   for (let i = 0; i < d.length; i += 4) if (clear ? d[i + 3] > 20 : Math.abs(d[i] - bg[0]) + Math.abs(d[i + 1] - bg[1]) + Math.abs(d[i + 2] - bg[2]) > 40) { const px = i / 4, X = px % W, Y = (px - X) / W; if (X < l) l = X; if (X > r) r = X; if (Y < t) t = Y; if (Y > b) b = Y; }
   if (r < l || (!clear && Math.min(...bg) < 240)) { l = t = 0; r = W - 1; b = H - 1; } // a coloured background is part of the logo
-  const s = Math.min(1, max / Math.max(r - l + 1, b - t + 1)), o = document.createElement('canvas'); o.width = Math.max(1, Math.round((r - l + 1) * s)); o.height = Math.max(1, Math.round((b - t + 1) * s));
-  o.getContext('2d').drawImage(c, l, t, r - l + 1, b - t + 1, 0, 0, o.width, o.height); return o;
+  // A thin rim of the background stays, so logo.js can tell what the background is even when the logo has bars that reach its own edge.
+  const white = !clear && Math.min(...bg) >= 240, s = Math.min(1, max / Math.max(r - l + 1, b - t + 1)), w1 = Math.max(1, Math.round((r - l + 1) * s)), h1 = Math.max(1, Math.round((b - t + 1) * s)), rim = white ? 4 : 0, o = document.createElement('canvas'); o.width = w1 + rim * 2; o.height = h1 + rim * 2;
+  const y = o.getContext('2d'); if (white) { y.fillStyle = `rgb(${bg})`; y.fillRect(0, 0, o.width, o.height); } y.drawImage(c, l, t, r - l + 1, b - t + 1, rim, rim, w1, h1); return o;
 }
 /** Draws the logos in a row, each where staff moved it. `ms` = [{ k, n, im, look }]. x is the left edge, or the right edge when al is 'right'. */
 export function marks(c, ms, x, y, h, al, max, seat) {
