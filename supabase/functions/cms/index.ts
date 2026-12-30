@@ -4,6 +4,7 @@
 //   - anyone holding a one-time link: set a password
 //   - anyone: ask for a new-password link; it is emailed, and only to an address already in the team
 //   - members: social posts and the AI that drafts them (social.ts)
+//   - members: AI help with an article; it answers the screen and saves nothing (article-ai.ts)
 //   - members: take a story from the news shelf; the Content Board sheet: fill that shelf (social-news.ts)
 //   - members: link their LINE for work alerts; LINE itself: calls in when someone writes to the account (line.ts)
 //   - the "cms-publish" GitHub workflow: collect queued articles, report the result
@@ -14,10 +15,11 @@ import { team } from './team.ts';
 import { people } from './people.ts';
 import { publishing } from './publishing.ts';
 import { social } from './social.ts';
+import { articleAi } from './article-ai.ts';
 import { news } from './social-news.ts';
 import { lineActions, webhook } from './line.ts';
 
-const actions: Record<string, Action> = { ...articles, ...team, ...people, ...publishing, ...social, ...news, ...lineActions };
+const actions: Record<string, Action> = { ...articles, ...team, ...people, ...publishing, ...social, ...articleAi, ...news, ...lineActions };
 const ORIGINS = ['https://torpenguin.com', 'https://www.torpenguin.com', 'https://torpenguin-astro-production.up.railway.app'];
 
 Deno.serve(async (req) => {
