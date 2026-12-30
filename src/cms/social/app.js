@@ -32,7 +32,16 @@ const isAdmin = () => me.role === 'admin', isLead = () => me.role !== 'editor', 
 // งานที่กำลังทำ ทุกคนดูได้ แต่แก้ได้เฉพาะคนทำ หัวหน้าทีม และแอดมิน ส่งตรวจแล้วแก้ได้เฉพาะคนที่กำลังตรวจ
 const canEdit = (j = S) => (['draft', 'back'].includes(j.status) && (!j.id || mine(j) || isLead())) || isAdmin() || (j.status === 'lead' && me.role === 'lead' && !mine(j));
 const DRAFT = () => 'tp-draft-' + me.id;
-const keep = () => { S.dirty = true; clearTimeout(keep.t); keep.t = setTimeout(() => { if (!S.id) LS.set(DRAFT(), { ...S, photos: S.photos.filter(p => !p.id.startsWith('l:')), brands: S.brands.map(b => b.id.startsWith('l:') ? { ...b, id: '' } : b) }); }, 400); };
+const hold = () => { clearTimeout(keep.t); if (!S.id) LS.set(DRAFT(), !some(S) ? null : { ...S, photos: S.photos.filter(p => !p.id.startsWith('l:')), brands: S.brands.map(b => b.id.startsWith('l:') ? { ...b, id: '' } : b) }); };
+const keep = () => { S.dirty = true; clearTimeout(keep.t); keep.t = setTimeout(hold, 400); };
+/** The new post not yet stored on the server. It lives in this browser only and the board shows it, so it is never out of sight. */
+const some = d => !!(d?.photos && d.ch && (d.brief?.trim() || d.photos.length || d.pages?.length || d.chat?.length));
+const back = d => ({ ...blank(), talk: false, ...d, brands: d.brands || [], fba: d.fba ?? d.fbk === 'fbphotos' });
+const loose = () => { if (!S.id && some(S)) return S; const d = LS.get(DRAFT()); return some(d) ? back(d) : null; };
+/** Clear the editor. A new post left unsaved comes back into it, so typing never writes over it. */
+const empty = () => { S = blank(); S = loose() || S; };
+/** A post as the board should show it: with the edits still open in the editor. */
+const jobOf = id => id === 'new' ? loose() : S.id === id && S.dirty ? S : jobs?.find(x => x.id === id);
 
 const pics = new Map();
 function pic(id, small) { // รูปที่โหลดแล้ว หรือ null แล้ววาดใหม่เมื่อโหลดเสร็จ
@@ -110,7 +119,9 @@ function Step1() {
     h('section', null, h('h2', null, 'ลงช่องทางไหน'), where(), h('.pick.two', { style: 'margin-top:14px' }, ch('ig', 'Instagram', 'สีตามหมวด แคปชันสั้น', 'ig1.jpg'), ch('fb', 'Facebook', 'หัวข้อเหลือง แคปชันยาว', 'fb1.jpg'))),
     h('.bar', null, msg = h('span.err', { role: 'alert' }), btn('ให้ AI คิดมุม', next, { pri: 1 }))];
 }
-function reset() { if (S.news && !S.id) api.dropNews(S.news.id).catch(() => {}); S = { ...blank(), talk: S.talk }; LS.set(DRAFT(), null); location.hash = '#new'; render(true); }
+/** From the board: a post still unsaved is opened, not thrown away. "เริ่มใหม่" in the editor is where it is cleared. */
+async function fresh() { const d = loose(); if (d) { await open(d); say('มีโพสต์ทำค้างไว้ ทำต่อได้เลย ถ้าไม่ใช้แล้วกด "เริ่มใหม่" ในขั้นแรก', 7000); } else if (await leave()) reset(); }
+function reset() { if (S.news && !S.id) api.dropNews(S.news.id).catch(() => {}); const talk = S.talk; if (!S.id) LS.set(DRAFT(), null); empty(); if (!some(S)) S.talk = talk; location.hash = '#new'; render(true); }
 
 const TIP = { news: ['bar', 'list', 'quote'], interview: ['bar', 'white', 'quote'], knowledge: ['text', 'visual', 'list'], 'case study': ['split', 'bar', 'list'], event: ['white', 'bar', 'list'], 'good tables': ['white', 'quote', 'split'] };
 const HINT = { 'good tables': 'ร้านที่ดีต่อคนอื่น เล่าให้ครบว่าดีกับใคร ทำอะไรจริง และเห็นผลอย่างไร เช่น พนักงาน เกษตรกร ชุมชน หรือสิ่งแวดล้อม' };
@@ -243,7 +254,7 @@ function paintAll() {
   document.querySelectorAll('img[data-pic]:not([src])').forEach(e => { const im = pic(e.dataset.pic); if (im) e.src = im.src; });
   if (!art.ok) return; const w = big();
   document.querySelectorAll('.strip canvas').forEach(c => { const i = +c.dataset.p; if (S.pages[i]) draw(c, S.pages[i], opts(S, S.pages[i], i, 200)).forEach(x => w.push(`หน้า ${i + 1}: ${x}`)); });
-  document.querySelectorAll('canvas[data-job]').forEach(c => { const j = jobs?.find(x => x.id === c.dataset.job), p = j && (j.pages[0] || j.fb); if (p) p.k === 'fbphotos' ? raw(c, pic(j.photos[p.ph[0]]?.id, true)) : draw(c, p, opts(j, p, 0, 200)); });
+  document.querySelectorAll('canvas[data-job]').forEach(c => { const j = jobOf(c.dataset.job), p = j && (c.dataset.ch === 'fb' ? j.fb : j.pages[0] || j.fb); if (p) p.k === 'fbphotos' ? raw(c, pic(j.photos[p.ph[0]]?.id, true)) : draw(c, p, opts(j, p, 0, 200)); });
   document.querySelectorAll('#cap,#fcap').forEach(e => { e.style.height = 'auto'; e.style.height = e.scrollHeight + 6 + 'px'; });
   const b = $('#checks'); if (b) { const L = !canEdit() ? [] : check(S).concat(S.pages.length > 1 ? w.filter(x => x.startsWith('หน้า ')) : w), q = canEdit() ? S.ask : []; b.replaceChildren(...[canEdit() && Facts(), L.length && h('.note', { style: 'margin-bottom:14px' }, h('b', null, 'เช็กก่อนส่ง'), h('ul', null, [...new Set(L)].map(x => h('li', null, x)))), q.length && h('.note', { style: 'margin-bottom:14px' }, h('b', null, 'AI ถามกลับ'), h('ul', null, q.map(x => h('li', null, x))), h('button.link', { type: 'button', onclick: () => { S.ask = []; keep(); paintAll(); } }, 'รับทราบ'))].filter(Boolean)); }
 }
@@ -270,8 +281,8 @@ const ST = { draft: 'กำลังทำ', back: 'กำลังทำ', lead
 async function store() { // เก็บส่วนที่แก้ แล้วคืน true
   if (ups.size) { say('กำลังเก็บรูป รอสักครู่'); await Promise.all(ups); } if ([...S.photos, ...S.brands].some(p => p.id.startsWith('l:'))) return say('มีรูปที่เก็บขึ้นระบบไม่ได้ ใส่รูปหรือโลโก้นั้นใหม่'), false;
   if (S.id && !S.dirty) return true;
-  const J = S; J.dirty = false; // พิมพ์ต่อระหว่างเก็บ ของที่พิมพ์ต้องไม่ถูกทับ
-  try { const j = await api.save(J.id, J.version, send()); if (J.dirty) { const { id, version, status, by, who, at } = j; Object.assign(J, { id, version, status, by, who, at }); } else Object.assign(J, JSON.parse(JSON.stringify(j)), { dirty: false }); LS.set(DRAFT(), null); swapJob(j); return true; } catch (e) { J.dirty = true; say(e.message, 8000); return false; }
+  const J = S, fresh = !J.id; J.dirty = false; // พิมพ์ต่อระหว่างเก็บ ของที่พิมพ์ต้องไม่ถูกทับ
+  try { const j = await api.save(J.id, J.version, send()); if (J.dirty) { const { id, version, status, by, who, at } = j; Object.assign(J, { id, version, status, by, who, at }); } else Object.assign(J, JSON.parse(JSON.stringify(j)), { dirty: false }); if (fresh) LS.set(DRAFT(), null); swapJob(j); return true; } catch (e) { J.dirty = true; say(e.message, 8000); return false; }
 }
 const swapJob = j => { if (jobs) jobs = [j, ...jobs.filter(x => x.id !== j.id)]; };
 let moving = false;
@@ -281,7 +292,7 @@ async function stay() { // เก็บแล้วอยู่หน้าเ�
 }
 async function move(step, note, msg) {
   if (moving) return; moving = true;
-  try { if (!await store()) return; if (step) swapJob(await api.move(S.id, S.version, step, note)); clearTimeout(keep.t); S = blank(); location.hash = '#jobs'; render(true); say(msg); } catch (e) { say(e.message, 8000); } finally { moving = false; }
+  try { if (!await store()) return; if (step) swapJob(await api.move(S.id, S.version, step, note)); clearTimeout(keep.t); empty(); location.hash = '#jobs'; render(true); say(msg); } catch (e) { say(e.message, 8000); } finally { moving = false; }
 }
 const D2 = n => String(n).padStart(2, '0'), ymd = d => `${d.getFullYear()}-${D2(d.getMonth() + 1)}-${D2(d.getDate())}`;
 const dt = w => { const [d, t] = w.split('T'), [y, m, x] = d.split('-').map(Number); return new Date(y, m - 1, x).toLocaleDateString('th-TH', { weekday: 'short', day: 'numeric', month: 'short' }) + ' ' + t + ' น.'; };
@@ -310,16 +321,24 @@ function Review() {
   return h('.note', { style: 'margin-bottom:18px' }, h('.row.between', null, h('div', null, h('b', null, ready ? 'อนุมัติแล้ว ดาวน์โหลดรูปและคัดลอกแคปชันไปโพสต์ได้' : ST.lead), ready && by), ready && btn('โพสต์แล้ว', () => move('done', '', 'ย้ายไปโพสต์แล้ว'), { pri: 1 })),
     check && h('.row', { style: 'margin-top:8px' }, h('div', { style: 'flex:1 1 240px' }, n), btn('ส่งกลับแก้', () => n.value.trim() ? move('back', n.value.trim(), 'ส่งกลับแก้แล้ว') : (n.focus(), say('พิมพ์ว่าให้แก้ตรงไหนก่อน'))), !ready && btn('อนุมัติ', () => S.fx.length ? say(`ยังมี ${S.fx.length} จุดที่ไม่ตรงกับต้นทาง กดแก้หรือคงไว้ให้ครบก่อนอนุมัติ`, 7000) : move('approve', '', 'อนุมัติแล้ว งานพร้อมโพสต์'), { pri: 1 })));
 }
-function Del() { const b = h('div', { style: 'margin-top:24px' }), a = () => b.replaceChildren(h('button.link', { type: 'button', onclick: () => b.replaceChildren(h('.row', null, 'ลบงานนี้ถาวร', btn('ลบ', async () => { try { await api.remove(S.id); jobs = jobs?.filter(x => x.id !== S.id); clearTimeout(keep.t); S = blank(); location.hash = '#jobs'; render(true); say('ลบงานแล้ว'); } catch (e) { say(e.message); } }), btn('ไม่ลบ', a))) }, 'ลบงานนี้')); a(); return b; }
-function open(j) { clearTimeout(keep.t); S = { ...blank(), talk: false, ...JSON.parse(JSON.stringify(j)), step: 3, tab: j.pages.length ? 'ig' : 'fb', pi: 0, fba: j.fba ?? j.fbk === 'fbphotos' }; if (here() === 'new') render(true); else location.hash = '#new'; }
+function Del() { const b = h('div', { style: 'margin-top:24px' }), a = () => b.replaceChildren(h('button.link', { type: 'button', onclick: () => b.replaceChildren(h('.row', null, 'ลบงานนี้ถาวร', btn('ลบ', async () => { try { await api.remove(S.id); jobs = jobs?.filter(x => x.id !== S.id); clearTimeout(keep.t); empty(); location.hash = '#jobs'; render(true); say('ลบงานแล้ว'); } catch (e) { say(e.message); } }), btn('ไม่ลบ', a))) }, 'ลบงานนี้')); a(); return b; }
+async function open(j, tab) {
+  if (j === S || (j.id && j.id === S.id && S.dirty)) { if (tab) S.tab = tab; return enter(); } // แก้ค้างอยู่ กลับไปที่เดิม
+  if (!await leave()) return; if (!j.id) { S = j; if (tab) S.tab = tab; return enter(); }
+  S = { ...blank(), talk: false, ...JSON.parse(JSON.stringify(j)), step: 3, tab: tab || (j.pages.length ? 'ig' : 'fb'), pi: 0, fba: j.fba ?? j.fbk === 'fbphotos' }; enter();
+}
+const enter = () => { if (here() === 'new') render(true); else location.hash = '#new'; };
+/** Before another post takes the screen: store what was edited in this one. False means it could not be stored, so stay. */
+async function leave() { if (!S.id) { if (some(S)) hold(); return true; } if (!S.dirty || !canEdit()) return true; if (await store()) return true; enter(); return false; }
 const Line = liner({ h, btn, say, api, show: () => { if (here() === 'jobs') render(); } });
 function Jobs() {
-  const top = h('div', null, h('.row.between', null, h('.row', { style: 'gap:18px' }, h('h1', null, 'งานทั้งหมด'), h('.row', null, btn('กระดาน', () => { board = 'b'; render(); }, { on: board === 'b' }), btn('ปฏิทิน', () => { board = 'c'; render(); }, { on: board === 'c' }))), btn('สร้างโพสต์ใหม่', reset, { pri: 1 })), Line.pane()); if (jobErr) return [top, h('.empty', null, jobErr)]; if (!jobs) return [top, h('.empty', null, 'กำลังโหลดงาน')];
-  if (!jobs.length) return [top, h('.empty', null, h('h2', null, 'ยังไม่มีงาน'), h('p.mute', null, 'งานที่ส่งตรวจหรือเก็บไว้ทำต่อจะมาอยู่ที่นี่'))];
+  const top = h('div', null, h('.row.between', null, h('.row', { style: 'gap:18px' }, h('h1', null, 'งานทั้งหมด'), h('.row', null, btn('กระดาน', () => { board = 'b'; render(); }, { on: board === 'b' }), btn('ปฏิทิน', () => { board = 'c'; render(); }, { on: board === 'c' }))), btn('สร้างโพสต์ใหม่', fresh, { pri: 1 })), Line.pane()); if (jobErr) return [top, h('.empty', null, jobErr)]; if (!jobs) return [top, h('.empty', null, 'กำลังโหลดงาน')];
+  if (!jobs.length && !loose()) return [top, h('.empty', null, h('h2', null, 'ยังไม่มีงาน'), h('p.mute', null, 'งานที่ส่งตรวจหรือเก็บไว้ทำต่อจะมาอยู่ที่นี่'))];
   if (board === 'c') return [top, Cal()];
-  const card = j => h('button.job', { type: 'button', onclick: () => open(j) }, h('canvas', { 'data-job': j.id, width: 200, height: 250 }), h('span', null, h('span.tag', { style: '--c:' + SEC[j.cat] }, j.cat), h('b', null, lines((j.pages[0]?.t || j.fb?.t || j.pages[0]?.q || j.brief).replace(/\*\*/g, '')).slice(0, 3).join(' ').slice(0, 80)), h('small', null, [j.ch.ig && (j.pages.length > 1 ? 'Instagram album ' + j.pages.length + ' หน้า' : 'Instagram'), j.ch.fb && (j.fba ? 'Facebook album' : 'Facebook')].filter(Boolean).join(', ')), j.status === 'back' && h('small.err', null, 'ให้แก้: ' + j.note), j.when && h('small', null, dt(j.when)), h('small', null, 'โดย ' + j.who + (j.ok ? ' อนุมัติโดย ' + j.ok : ''))));
-  const col = (t, f) => { const L = jobs.filter(f); return h('.col', null, h('h2', null, t, h('span.mute', null, String(L.length))), L.map(card)); }, done = jobs.filter(j => j.status === 'done');
-  return [top, h('.cols', null, col('กำลังทำ', j => ['draft', 'back'].includes(j.status)), col('หัวหน้าทีมตรวจ', j => j.status === 'lead'), col('พร้อมโพสต์', j => j.status === 'ready'), h('.col', null, h('h2', null, 'โพสต์แล้ว', h('span.mute', null, String(done.length))), done.slice(0, 6).map(card))), done.length > 6 && h('details', { style: 'margin-top:20px' }, h('summary', { style: 'cursor:pointer;font-weight:600;padding:10px 0' }, 'โพสต์แล้วก่อนหน้านี้ ' + (done.length - 6)), h('.cols', { style: 'margin-top:0' }, done.slice(6).map(card)))].filter(Boolean);
+  const pic2 = j => { const L = [j.pages[0] && 'ig', j.fb && 'fb'].filter(Boolean); return h('span.th' + (L.length > 1 ? '.two' : ''), null, (L.length ? L : ['']).map(t => h('span', { 'data-tab': t }, h('canvas', { 'data-job': j.id || 'new', 'data-ch': t, width: 200, height: 250 }), t && h('small', null, t === 'ig' ? 'Instagram' : 'Facebook')))); };
+  const card = j0 => { const j = jobOf(j0.id || 'new') || j0, un = !j.id; return h('button.job' + (j.pages[0] && j.fb ? '.both' : ''), { type: 'button', onclick: e => open(j0, e.target.closest('[data-tab]')?.dataset.tab) }, pic2(j), h('span', null, h('span.tag', { style: '--c:' + SEC[j.cat] }, j.cat), h('b', null, name(j) || 'ยังไม่มีหัวข้อ'), h('small', null, [j.ch.ig && (j.pages.length > 1 ? 'Instagram album ' + j.pages.length + ' หน้า' : 'Instagram'), j.ch.fb && (j.fba ? 'Facebook album' : 'Facebook')].filter(Boolean).join(', ')), un && h('small.err', null, 'ยังไม่ได้เก็บ เห็นเฉพาะเครื่องนี้'), !un && j.dirty && h('small.err', null, 'มีที่แก้ยังไม่ได้เก็บ'), j.status === 'back' && h('small.err', null, 'ให้แก้: ' + j.note), j.when && h('small', null, dt(j.when)), h('small', null, 'โดย ' + (j.who || me.name) + (j.ok ? ' อนุมัติโดย ' + j.ok : '')))); };
+  const col = (t, f, more) => { const L = [more, ...jobs.filter(f)].filter(Boolean); return h('.col', null, h('h2', null, t, h('span.mute', null, String(L.length))), L.map(card)); }, done = jobs.filter(j => j.status === 'done');
+  return [top, h('.cols', null, col('กำลังทำ', j => ['draft', 'back'].includes(j.status), loose()), col('หัวหน้าทีมตรวจ', j => j.status === 'lead'), col('พร้อมโพสต์', j => j.status === 'ready'), h('.col', null, h('h2', null, 'โพสต์แล้ว', h('span.mute', null, String(done.length))), done.slice(0, 6).map(card))), done.length > 6 && h('details', { style: 'margin-top:20px' }, h('summary', { style: 'cursor:pointer;font-weight:600;padding:10px 0' }, 'โพสต์แล้วก่อนหน้านี้ ' + (done.length - 6)), h('.cols', { style: 'margin-top:0' }, done.slice(6).map(card)))].filter(Boolean);
 }
 let board = 'b', calAt = new Date();
 const name = j => lines((j.pages[0]?.t || j.fb?.t || j.pages[0]?.q || j.brief).replace(/\*\*/g, '')).join(' ').slice(0, 60);
@@ -361,7 +380,7 @@ async function boot() {
   try { me = await api.me(); } catch (e) { view.replaceChildren(h('.empty', null, h('p', { style: 'margin-bottom:14px' }, e.message), btn('ลองใหม่', () => location.reload(), { pri: 1 }))); return; }
   if (!me) return api.login();
   $('.me').textContent = me.name; $('#out').addEventListener('click', () => api.logout()); document.querySelectorAll('[data-admin]').forEach(e => { e.hidden = !isAdmin(); });
-  const d = LS.get(DRAFT()); if (d?.photos && d.ch) S = { ...blank(), talk: false, ...d, brands: d.brands || [], fba: d.fba ?? d.fbk === 'fbphotos' };
+  const d = LS.get(DRAFT()); if (d?.photos && d.ch) S = back(d);
   if (isAdmin() && !location.hash && !S.brief) history.replaceState(null, '', '#jobs'); // ต่อเพนกวินเข้ามาเพื่อดูงาน
   render();
   Promise.all([ready().catch(() => 0), img(im_('tor.png')), img(im_('penguin.png'))]).then(([, tor, logo]) => { art = { tor, logo, ok: true }; paintAll(); });
