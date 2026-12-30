@@ -26,9 +26,9 @@ const OWN = {
   },
   restech: {
     first: 'rs-photo', cover: 'rs-photo', blank: 'rs-photo', note: 'กรมท่าและส้ม ฟอนต์ Prompt บางคู่หนา ทุกตัวเลขมีที่มาและวันที่', cap: { ig: [60, 120], fb: [120, 260] },
-    tip: { 'World Tech': ['rs-photo', 'rs-ask'], 'Know-how': ['rs-spec', 'rs-parts', 'rs-big'], 'Thai Supply': ['rs-price', 'rs-big'], 'Supplier Talk': ['rs-mid', 'rs-photo'], Interview: ['rs-photo', 'rs-quote', 'rs-qa'], Review: ['rs-parts', 'rs-spec', 'rs-check'] },
-    hint: { 'World Tech': 'ของใหม่ในร้านอาหารทั่วโลก ต้องจบด้วยเรื่องที่ร้านไทยเอาไปใช้หรือระวังได้', 'Know-how': 'วิธีเลือก วิธีใช้ และคิดความคุ้มของอุปกรณ์กับวัตถุดิบ', 'Thai Supply': 'ราคา ข่าว และกฎที่กระทบต้นทุนร้านในไทย ใส่วันที่เสมอ', 'Supplier Talk': 'ซัพพลายเออร์เล่าเบื้องหลังสินค้า ถ้าได้เงินต้องเขียนว่าสปอนเซอร์ในภาพ', Interview: 'เจ้าของบริษัท food service เท่านั้น เจ้าของร้านอาหารให้ไปลง Torpenguin', Review: 'ต้องได้ลองจริง ถ้ายังไม่ได้ลองให้เขียนว่า แกะสเปก' },
-    start: [...START, 'มีบทสัมภาษณ์เจ้าของบริษัท'], shelf: false,
+    tip: { 'World Tech': ['rs-photo', 'rs-ask'], 'Know-how': ['rs-spec', 'rs-parts', 'rs-big'], 'Ingredient Tips': ['rs-steps', 'rs-fix', 'rs-photo'], 'Machine Tips': ['rs-fix', 'rs-steps', 'rs-parts'], 'Thai Supply': ['rs-price', 'rs-big'], 'Supplier Talk': ['rs-mid', 'rs-photo'], Interview: ['rs-photo', 'rs-quote', 'rs-qa'], Review: ['rs-parts', 'rs-spec', 'rs-check'] },
+    hint: { 'World Tech': 'ของใหม่ในร้านอาหารทั่วโลก ต้องจบด้วยเรื่องที่ร้านไทยเอาไปใช้หรือระวังได้', 'Know-how': 'วิธีเลือกซื้อ และคิดความคุ้มของอุปกรณ์กับวัตถุดิบ', 'Ingredient Tips': 'รับของ เก็บ ละลาย ตัดแต่ง ยืดอายุ และลดของเสีย เรื่องอุณหภูมิและเวลาต้องมีที่มา', 'Machine Tips': 'ใช้เครื่องให้คุ้ม ตั้งค่า ดูแล ล้าง และวิธีใช้ผิดที่ทำให้เครื่องพัง อ้างคู่มือรุ่นนั้นเสมอ', 'Thai Supply': 'ราคา ข่าว และกฎที่กระทบต้นทุนร้านในไทย ใส่วันที่เสมอ', 'Supplier Talk': 'ซัพพลายเออร์เล่าเบื้องหลังสินค้า ถ้าได้เงินต้องเขียนว่าสปอนเซอร์ในภาพ', Interview: 'เจ้าของบริษัท food service เท่านั้น เจ้าของร้านอาหารให้ไปลง Torpenguin', Review: 'ต้องได้ลองจริง ถ้ายังไม่ได้ลองให้เขียนว่า แกะสเปก' },
+    start: [...START, 'มีบทสัมภาษณ์เจ้าของบริษัท', 'มีเทคนิคจัดการวัตถุดิบ', 'มีวิธีใช้เครื่องให้คุ้ม'], shelf: false,
     sample: { cat: 'Know-how', photos: [], brief: `ตัวอย่างสมมติไว้ลองระบบ ไม่ใช่ข้อมูลจริง
 ร้านหนึ่งเทียบเตาแก๊สกับเตาไฟฟ้า ค่าความร้อนที่เข้าอาหารจริง เตาแก๊ส 6.2 บาทต่อหน่วย เตาไฟฟ้า 4.9 บาทต่อหน่วย ยังไม่รวมค่าเตาและค่าเดินไฟ
 ที่มา: ตัวเลขสมมติ` },

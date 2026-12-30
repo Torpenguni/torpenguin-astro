@@ -20,7 +20,7 @@ const TOPICS: Record<string, string[]> = {
 };
 const TAKEN = [...TOPICS.analysis, 'manufacturing', 'founder-stories', 'deals', 'torpenguin', 'daily', 'weekly', 'index', 'admin'];
 const CAFCON = ['open-a-cafe', 'cost-profit', 'marketing-ai', 'events'];
-const RESTECH = ['world-tech', 'know-how', 'thai-supply', 'supplier', 'interview', 'review'];
+const RESTECH = ['world-tech', 'know-how', 'ingredient-tips', 'machine-tips', 'thai-supply', 'supplier', 'interview', 'review'];
 
 type Kind = { fields(d: Row): Row; lacks(d: Row): string | null; send?(m: Member, r: Row): Promise<string> };
 const image = (v: unknown) => { const s = str(v, 400); return !s || LINK.test(s) ? s : ''; };

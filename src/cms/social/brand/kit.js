@@ -24,7 +24,7 @@ function wrap(c, s, fs, wt, max, sp) {
   return out;
 }
 /** Two lines of about the same length, broken at a space when there is one. */
-function pair(c, s, fs, wt, max) {
+export function pair(c, s, fs, wt, max) {
   const L = lines(s); if (L.length > 1 || width(c, s, fs, wt) <= max) return L; const w = s.trim().split(/\s+/); let best = null;
   for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(' '), b = w.slice(i).join(' '), m = Math.max(width(c, a, fs, wt), width(c, b, fs, wt)); if (m <= max && (!best || m < best[0])) best = [m, [a, b]]; }
   return best ? best[1] : wrap(c, s, fs, wt, max);

@@ -21,7 +21,7 @@ const FIELDS: Record<string, { top: Field[]; more: Field[] }> = {
     more: [{ k: 'cover', n: 'ภาพปก', t: 'select', o: () => COVERS, d: 'เลือกจากรูปที่มีบนเว็บ Cafcon แล้ว' }, { k: 'coverAlt', n: 'อธิบายภาพ', t: 'text' }, { k: 'faq', n: 'คำถามที่พบบ่อย', t: 'faq', d: 'บรรทัดละข้อ: คำถาม | คำตอบ' }, { k: 'sources', n: 'ที่มา', t: 'links', key: 'title', d: 'บรรทัดละแหล่ง: ชื่อ | https://…' }, { k: 'date', n: 'วันที่เผยแพร่', t: 'date' }, { k: 'author', n: 'ผู้เขียน', t: 'text' }, { k: 'seoTitle', n: 'หัวข้อใน Google', t: 'text' }],
   },
   restech: {
-    top: [{ k: 'category', n: 'หมวด', t: 'select', o: () => [['world-tech', 'World Tech'], ['know-how', 'Know-how'], ['thai-supply', 'Thai Supply'], ['supplier', 'Supplier Talk'], ['interview', 'Interview'], ['review', 'Review']] }, { k: 'description', n: 'คำโปรย', t: 'area', max: 155 }],
+    top: [{ k: 'category', n: 'หมวด', t: 'select', o: () => [['world-tech', 'World Tech'], ['know-how', 'Know-how'], ['ingredient-tips', 'Ingredient Tips'], ['machine-tips', 'Machine Tips'], ['thai-supply', 'Thai Supply'], ['supplier', 'Supplier Talk'], ['interview', 'Interview'], ['review', 'Review']] }, { k: 'description', n: 'คำโปรย', t: 'area', max: 155 }],
     more: [{ k: 'sponsor', n: 'สปอนเซอร์', t: 'text', d: 'ใส่ชื่อเมื่อได้เงินหรือได้ของฟรี ขึ้นบอกคนอ่านในบทความ' }, { k: 'image', n: 'ภาพปก', t: 'image' }, { k: 'imageAlt', n: 'อธิบายภาพ', t: 'text' }, { k: 'sources', n: 'ที่มา', t: 'links', key: 'title', d: 'บรรทัดละแหล่ง: ชื่อและวันที่ | https://… ต้องมีอย่างน้อย 1' }, { k: 'date', n: 'วันที่', t: 'date' }, { k: 'author', n: 'ผู้เขียน', t: 'text' }],
   },
 };

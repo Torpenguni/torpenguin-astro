@@ -1,7 +1,7 @@
 // Restech: know before you buy. Navy, orange, warm paper, Prompt light and bold (Canva: IG Posts pages 67–86).
-import { W, H, face, lines, cells, T, one, head, rich, photo, shade, box, rule, num, stack, width, warnings } from './kit.js';
+import { W, H, face, lines, cells, T, one, head, rich, photo, shade, box, rule, num, stack, pair, width, warnings } from './kit.js';
 const N = '#0b0f24', O = '#e95a18', A = '#f2a93b', P = '#faf6ef', G = '#5d6072', SOFT = '#efece6';
-export const CATS = { 'World Tech': '#7fa8d9', 'Know-how': '#f2a93b', 'Thai Supply': '#9cc7a0', 'Supplier Talk': '#e8b9a2', Interview: '#e95a18', Review: '#c3b7dd' };
+export const CATS = { 'World Tech': '#7fa8d9', 'Know-how': '#f2a93b', 'Ingredient Tips': '#a9c97e', 'Machine Tips': '#8fc3cf', 'Thai Supply': '#9cc7a0', 'Supplier Talk': '#e8b9a2', Interview: '#e95a18', Review: '#c3b7dd' };
 const EDGE = { n: 'แถบสีข้างภาพ', o: [['', 'ไม่มี'], ['l', 'ส้ม ซ้าย'], ['r', 'เหลือง ขวา'], ['b', 'เหลือง ล่าง']] }, TONE = { n: 'สีหัวข้อบรรทัดหนา', o: [['', 'ขาว'], ['y', 'เหลือง']] }, SIDE = { n: 'ตำแหน่งข้อความ', o: [['', 'ชิดซ้าย'], ['c', 'กลางภาพ']] };
 export const KINDS = {
   'rs-photo': { n: 'รูปเต็ม หัวข้อล่าง', d: 'ข่าว ของใหม่ ปกสัมภาษณ์', ph: 1, f: ['t', 's', 'src'], opts: { v: TONE, e: EDGE, a: SIDE } },
@@ -13,9 +13,11 @@ export const KINDS = {
   'rs-mid': { n: 'รูปกลาง เล่าเรื่อง', d: 'Supplier Talk เบื้องหลัง', ph: 1, f: ['t', 's', 'src'], opts: { a: { n: 'รูปอยู่ตรงไหน', o: [['', 'ใต้หัวข้อ'], ['t', 'เหนือหัวข้อ']] } } },
   'rs-quote': { n: 'คำพูดบนแถบส้ม', d: 'คำพูดจริงของเจ้าของบริษัท', ph: 1, f: ['q', 'n', 'r', 'src'], say: 1 },
   'rs-qa': { n: 'ถามตอบ 3 ข้อ', d: 'หน้าปิดอัลบั้มสัมภาษณ์', ph: 1, f: ['t', 'r', 'rows', 'src'], rows: 'คำถาม | คำตอบ ไม่เกิน 3 ข้อ' },
+  'rs-steps': { n: 'ทำตามทีละขั้น', d: 'เทคนิควัตถุดิบ วิธีใช้เครื่อง', ph: 1, f: ['t', 'rows', 's', 'src'], rows: 'ทำอะไร | ทำอย่างไร ไม่เกิน 4 ขั้น' },
+  'rs-fix': { n: 'ที่มักทำ กับ ที่ควรทำ', d: 'แก้วิธีใช้ผิด บอกเหตุผล', ph: 0, f: ['t', 'rows', 's', 'src'], rows: 'ที่มักทำ | ทำแบบนี้แทน | เพราะอะไร ไม่เกิน 3 ข้อ' },
   'rs-check': { n: 'เช็กลิสต์บนรูป', d: 'ก่อนซื้อต้องตอบอะไรบ้าง', ph: 1, f: ['t', 'rows', 'src'], rows: 'หัวข้อ | คำอธิบาย ไม่เกิน 3 ข้อ' },
 };
-export const boxes = p => p.k === 'rs-mid' ? [p.a === 't' ? [72, 150, 936, 600, .5, .5] : [72, 498, 936, 514, .5, .5]] : p.k === 'rs-qa' ? [[748, 150, 260, 300, .5, .4]] : p.k === 'rs-parts' ? [[0, 0, W, H, .5, .5]] : KINDS[p.k]?.ph ? [[0, 0, W, H, .5, p.k === 'rs-check' ? .3 : .34]] : [];
+export const boxes = p => p.k === 'rs-mid' ? [p.a === 't' ? [72, 150, 936, 600, .5, .5] : [72, 498, 936, 514, .5, .5]]  : p.k === 'rs-steps' ? [[0, 0, W, 500, .5, .5]] : p.k === 'rs-qa' ? [[748, 150, 260, 300, .5, .4]] : p.k === 'rs-parts' ? [[0, 0, W, H, .5, .5]] : KINDS[p.k]?.ph ? [[0, 0, W, H, .5, p.k === 'rs-check' ? .3 : .34]] : [];
 const top = (c, x, cat, dark, dx = 0, dy = 0) => { const im = dark ? x.logos?.light : x.logos?.dark; if (im) c.drawImage(im, 72 + dx, 74 + dy, 172, 34); T(c, cat, 1008 - dx, 73 + dy, { fs: 27, wt: 500, al: 'right', col: dark ? '#fff' : O }); };
 const src = (c, p, y, col, x = 72, al) => p.src && T(c, lines(p.src).slice(0, 2), x, y, { fs: 21, lh: 1.45, col, al });
 const edge = (c, e) => { if (e === 'l') box(c, O, 0, 0, 30, H); if (e === 'r') box(c, A, 1050, 0, 30, H); if (e === 'b') box(c, A, 0, 1334, W, 16); };
@@ -24,6 +26,7 @@ const BODY = { bar: O, on: '#fff' }, S = 'ข้อความเล็กย�
 function cover(c, p, g, w, x, cat, y0 = 560) {
   photo(c, g(0), ...boxes(p)[0].slice(0, 4), p.f?.[0], .5, boxes(p)[0][5]); shade(c, '11,15,36', 0, 210, [[0, .62], [1, 0]]); shade(c, '11,15,36', y0, H, [[0, 0], [.22, .5], [.4, .86], [.56, .96], [1, 1]]); edge(c, p.e); top(c, x, cat, true);
 }
+const pairOf = (c, s, fs, max) => pair(c, s, fs, 500, max);
 export const D = {
   'rs-photo'(c, p, g, cat, w, x) {
     cover(c, p, g, w, x, cat); const C = p.a === 'c', X = C ? W / 2 : 72, al = C ? 'center' : 'left', b = rich(c, p.s, 936), y = 1201 + 28 - b.h - (b.n > 3 ? 8 : 0), t = head(c, p.t, 936, { fs: 78, lh: 1.28 }); warnings(w, [[b.cut, S], [t.cut, TT]]);
@@ -69,6 +72,21 @@ export const D = {
   'rs-qa'(c, p, g, cat, w, x) {
     c.fillStyle = P; c.fillRect(0, 0, W, H); top(c, x, cat); const im = g(0); if (im) photo(c, im, 748, 150, 260, 300, p.f?.[0], .5, .4); const t = head(c, p.t, im ? 640 : 936, { fs: 78, lh: 1.25, n: 2 }); t.draw(72, 160, { col: N }); T(c, lines(p.r).slice(0, 2), 72, 372, { fs: 28, lh: 1.4, col: G }); const R = cells(p.rows); if (R.length > 3) w.push('ถามตอบใส่ได้ 3 ข้อ');
     R.slice(0, 3).forEach((r, i) => { const y = 500 + i * 236; rule(c, N, y, 72, 1008); T(c, String(i + 1), 72, y + 24, { fs: 42, wt: 700, col: O }); const q = one(c, r[0], 868, 40, 26, 600); T(c, q.l, 140, y + 26, { fs: q.fs, wt: 600, col: N }); const a = rich(c, r[1], 868, { n: 3 }); a.draw(140, y + 92, { ...BODY, col: N }); if (a.cut) w.push('คำตอบข้อ ' + (i + 1) + ' ยาวเกินไป'); }); rule(c, N, 500 + Math.min(3, R.length) * 236, 72, 1008); src(c, p, 1242, G); x.mk = [726, 382, 66, 'right', 230]; warnings(w, [[t.cut, TT]]);
+  },
+  'rs-steps'(c, p, g, cat, w, x) {
+    c.fillStyle = P; c.fillRect(0, 0, W, H); photo(c, g(0), 0, 0, W, 500, p.f?.[0], .5, .5); shade(c, '11,15,36', 0, 200, [[0, .66], [1, 0]]); top(c, x, cat, true);
+    const R = cells(p.rows); if (R.length > 4) w.push('ขั้นตอนใส่ได้ 4 ขั้น'); const rs = R.slice(0, 4), t = head(c, p.t, 892, { fs: 70, lh: 1.24, n: 2 }), b = rich(c, p.s, 936, { n: 2, fs: 29 }); warnings(w, [[b.cut, S], [t.cut, TT]]);
+    // The headline sits on a sheet that overlaps the photo.
+    const y0 = 500 - 96; box(c, P, 0, y0, 980, 140); t.draw(72, y0 + 26, { col: N }); let y = y0 + 26 + t.h + 30; const foot = 1228 - (p.s ? b.h + 26 : 0), pit = Math.min(158, (foot - y) / Math.max(1, rs.length)), k = Math.min(1, pit / 128);
+    rs.forEach((r, i) => { const yy = y + i * pit; rule(c, N, yy, 72, 1008); T(c, String(i + 1), 72, yy + 12 * k, { fs: 74 * k, wt: 700, col: O }); const h = one(c, r[0], 844, 39 * k, 24, 600), a = rich(c, r[1], 844, { n: 2, fs: 28 * k, least: 22, lh: 1.38 }); if (a.cut) w.push('ขั้นที่ ' + (i + 1) + ' ยาวเกินไป'); const all = h.fs * 1.3 + a.h, at = yy + (pit - all) / 2; T(c, h.l, 164, at, { fs: h.fs, wt: 600, col: N }); a.draw(164, at + h.fs * 1.34, { ...BODY, col: G, key: N }); });
+    rule(c, N, y + rs.length * pit, 72, 1008); if (p.s) b.draw(72, y + rs.length * pit + 24, { ...BODY, col: N }); src(c, p, 1256, G); x.mk = [1008, y0 - 104, 84, 'right'];
+  },
+  'rs-fix'(c, p, g, cat, w, x) {
+    c.fillStyle = '#fff'; c.fillRect(0, 0, W, H); top(c, x, cat); const t = head(c, p.t, x.marks?.length ? 700 : 936, { fs: 74, lh: 1.26, n: 2 }); t.draw(72, 158, { col: N }); const R = cells(p.rows); if (R.length > 3) w.push('ใส่ได้ 3 ข้อ'); const rs = R.slice(0, 3), b = rich(c, p.s, 936, { n: 2 }); warnings(w, [[b.cut, S], [t.cut, TT]]);
+    let y = 158 + t.h + 34; T(c, 'ที่มักทำ', 72, y, { fs: 27, wt: 500, col: G }); T(c, 'ทำแบบนี้แทน', 1008, y, { fs: 27, wt: 500, al: 'right', col: O }); y += 52; const pit = Math.min(278, (1222 - (p.s ? b.h + 44 : 0) - y) / Math.max(1, rs.length)), h = Math.min(112, pit * .4);
+    const put = (s, X, yy, W2, bg, ink, al) => { box(c, bg, X, yy, W2, h); let fs = 34, L = pairOf(c, s, fs, W2 - 60); while (L.length > 2 && fs > 26) { fs--; L = pairOf(c, s, fs, W2 - 60); } if (L.length > 2) w.push('ข้อความในกล่องยาวเกินไป'); L = L.slice(0, 2); T(c, L, al ? X + W2 - 30 : X + 30, yy + (h - L.length * fs * 1.34) / 2, { fs, wt: 500, lh: 1.34, al, col: ink }); };
+    rs.forEach((r, i) => { const yy = y + i * pit; put(r[0], 72, yy, 520, SOFT, G); put(r[1] || '', 440, yy + h - 14, 568, O, '#fff', 'right'); if (r[2]) { const a = rich(c, r[2], 936, { n: 1, fs: 27, least: 21 }); if (a.cut) w.push('เหตุผลข้อ ' + (i + 1) + ' ยาวเกินไป'); a.draw(1008, yy + h * 2 - 2, { ...BODY, col: N, al: 'right' }); } });
+    if (p.s) b.draw(72, y + rs.length * pit + 18, { ...BODY, col: N }); src(c, p, 1250, G); x.mk = [1008, 160, 90, 'right'];
   },
   'rs-check'(c, p, g, cat, w, x) {
     cover(c, p, g, w, x, cat, 440); const R = cells(p.rows); if (R.length > 3) w.push('เช็กลิสต์ใส่ได้ 3 ข้อ'); const rs = R.slice(0, 3), y0 = 1250 - rs.length * 112, t = head(c, p.t, x.marks?.length ? 670 : 936, { fs: 78, lh: 1.28, n: 2 }); warnings(w, [[t.cut, TT]]); t.draw(72, y0 - 30 - t.h, { last: A });
