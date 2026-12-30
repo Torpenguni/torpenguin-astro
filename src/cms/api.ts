@@ -11,7 +11,7 @@ export interface Row {
   base_hash: string | null; live_hash: string | null; prev_hash: string | null; publish_at: string | null; error: string | null;
   updated_by_name: string | null; updated_at: string; live_at: string | null;
 }
-export interface Member { user_id: string; email: string; name: string; role: 'admin' | 'lead' | 'editor'; active: boolean }
+export interface Member { user_id: string; email: string; name: string; role: 'admin' | 'lead' | 'editor'; active: boolean; sites?: string[] | null }
 
 const MESSAGES: Record<string, string> = {
   login: 'หมดเวลาใช้งาน เข้าสู่ระบบอีกครั้ง',
@@ -26,6 +26,18 @@ const MESSAGES: Record<string, string> = {
   unsafe_html: 'เนื้อหามีโค้ดที่ไม่อนุญาต เช่น script หรือ form',
   changed: 'มีคนบันทึกบทความนี้ไปก่อนแล้ว คัดลอกส่วนที่แก้เก็บไว้ แล้วเปิดบทความใหม่',
   gone: 'ไม่พบรายการนี้แล้ว',
+  not_site: 'บัญชีนี้ยังไม่ได้ดูแลแบรนด์นี้ ขอสิทธิ์จากแอดมิน',
+  no_topic: 'ยังไม่ได้เลือกหัวเรื่อง (Topic)',
+  no_dek: 'ยังไม่ได้ใส่คำโปรย',
+  no_answer: 'ยังไม่ได้ใส่คำตอบสั้น',
+  no_cover: 'ยังไม่ได้เลือกภาพปก หรือยังไม่ได้อธิบายภาพ',
+  no_credit: 'ภาพต้องมีเครดิต',
+  no_source: 'ใส่ที่มาอย่างน้อย 1 แหล่ง',
+  no_body: 'เนื้อหายังสั้นเกินกว่าจะส่งตรวจ',
+  changed_there: 'บทความนี้ถูกแก้ในหลังบ้านเดิมของ SpoonAsia หลังส่งไป แก้ต่อที่นั่นเพื่อไม่ให้ทับกัน',
+  site_off: 'ยังไม่ได้ใส่รหัส GitHub ของเว็บ Cafcon อนุมัติแล้วเก็บไว้ก่อน แอดมินใส่รหัสแล้วกดส่งอีกครั้ง',
+  site_key: 'รหัส GitHub ของเว็บ Cafcon ใช้ไม่ได้ แจ้งแอดมินให้เปลี่ยน',
+  site_down: 'ส่งไปที่เว็บไม่สำเร็จ บทความยังอนุมัติอยู่ กดส่งอีกครั้ง',
   already_member: 'อีเมลนี้อยู่ในทีมแล้ว',
   incomplete: 'กรอกข้อมูลไม่ครบ',
   bad_link: 'ลิงก์นี้หมดอายุหรือใช้ไปแล้ว ขอลิงก์ใหม่จากแอดมิน',
@@ -145,7 +157,8 @@ export async function members(): Promise<Member[]> {
 }
 
 /** Shrinks a picture to at most 1600px wide, then uploads it. Returns its temporary address and size. */
-export async function upload(file: File): Promise<{ src: string; width: number; height: number }> {
+/** SpoonAsia's site collects its pictures from a bucket of its own. */
+export async function upload(file: File, bucket: 'cms-media' | 'spoon-cms-media' = 'cms-media'): Promise<{ src: string; width: number; height: number }> {
   if (!/^image\/(jpeg|png|webp|avif|heic|heif)$/.test(file.type)) throw new Error('ใช้ได้เฉพาะไฟล์รูป JPG, PNG หรือ WebP');
   const bmp = await createImageBitmap(file).catch(() => { throw new Error('เปิดไฟล์รูปนี้ไม่ได้ ลองบันทึกเป็น JPG ก่อน'); });
   const k = Math.min(1, 1600 / bmp.width);
@@ -163,10 +176,18 @@ export async function upload(file: File): Promise<{ src: string; width: number; 
   const name = file.name.replace(/\.\w+$/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
   const id = crypto.randomUUID().replace(/-/g, '').slice(0, 10);
   const path = `${bangkokNow().slice(0, 7)}/${name ? `${name}-` : ''}${id}.${blob.type === 'image/webp' ? 'webp' : 'jpg'}`;
-  const { error } = await db.storage.from('cms-media').upload(path, blob, { contentType: blob.type, cacheControl: '31536000' });
+  const { error } = await db.storage.from(bucket).upload(path, blob, { contentType: blob.type, cacheControl: '31536000' });
   if (error) throw new Error('อัปโหลดรูปไม่สำเร็จ ลองใหม่อีกครั้ง');
-  return { src: MEDIA + path, width: c.width, height: c.height };
+  return { src: MEDIA.replace('/cms-media/', `/${bucket}/`) + path, width: c.width, height: c.height };
 }
 
 /** The site writes every date as Bangkok time without a zone: 2026-12-24T09:30:00 */
 export const bangkokNow = () => new Date().toLocaleString('sv-SE', { timeZone: 'Asia/Bangkok' }).replace(' ', 'T');
+
+/** Articles of the brands other than Torpenguin. */
+export interface SiteRow { id: string; site: string; slug: string; data: Record<string, any>; body: string; status: 'draft' | 'back' | 'lead' | 'ready' | 'sent'; version: number; note: string; link: string | null; sent_id: string | null; approved_by_name: string | null; created_by: string | null; created_by_name: string; updated_by_name: string; updated_at: string }
+export async function siteRows(site: string): Promise<SiteRow[]> {
+  const { data, error } = await again(() => db.from('site_posts').select('*').eq('site', site).order('updated_at', { ascending: false }).limit(500), lost);
+  if (error) throw new Error('โหลดรายการไม่ได้ ลองใหม่อีกครั้ง');
+  return data as SiteRow[];
+}

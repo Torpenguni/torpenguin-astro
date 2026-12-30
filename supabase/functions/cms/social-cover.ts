@@ -17,7 +17,7 @@ async function source(id: string) {
   return { image_url: `data:${id.endsWith('.png') ? 'image/png' : 'image/jpeg'};base64,${btoa(s)}` };
 }
 /** Makes one picture and keeps it. `from` holds the pictures to start from. `fine` = the detailed version, which costs about four times as much. The turn is given back if nothing was made. */
-export async function make(usage: number, prompt: string, from: string[], fine = false) {
+export async function make(usage: number, prompt: string, from: string[], fine = false, at = '') {
   const back = () => db.from('social_usage').delete().eq('id', usage), key = openai()?.trim();
   let r: Response, j: any;
   try {
@@ -36,7 +36,7 @@ export async function make(usage: number, prompt: string, from: string[], fine =
     throw new Stop(r.status === 429 || r.status >= 500 ? 'cover_busy' : 'cover_bad', 502);
   }
   await db.from('social_usage').update({ input_tokens: j.usage?.input_tokens ?? 0, output_tokens: j.usage?.output_tokens ?? 0 } as Row).eq('id', usage);
-  const big = Uint8Array.from(atob(j.data[0].b64_json), (c) => c.charCodeAt(0)), id = `${new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7)}/ai-${crypto.randomUUID()}.jpg`, o = { contentType: 'image/jpeg', cacheControl: '31536000' };
+  const big = Uint8Array.from(atob(j.data[0].b64_json), (c) => c.charCodeAt(0)), id = `${at}${new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7)}/ai-${crypto.randomUUID()}.jpg`, o = { contentType: 'image/jpeg', cacheControl: '31536000' };
   const put = await Promise.all([box().upload(id, big, o), box().upload(id.replace('.jpg', '-s.jpg'), big, o)]), bad = put.find((v) => v.error); if (bad) throw bad.error;
   return { id, w: SIZE[0], h: SIZE[1] };
 }

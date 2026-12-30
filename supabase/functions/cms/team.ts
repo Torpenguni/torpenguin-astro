@@ -1,32 +1,36 @@
 // People: invite, new-password links, roles, forgot password, and using a one-time link.
 import { db, member, adminOnly, Stop, str, ok, hash, log, EMAIL, type Action, type Member, type Row } from './core.ts';
+import { SITES } from './sites.ts';
 import { MAIL_KEY, sendLink } from './mail.ts';
 
 const MIN_PASSWORD = 10;
 const ROLES = ['admin', 'lead', 'editor'];
 const FORGOT_PER_EMAIL = 3, FORGOT_ALL = 20; // per hour
 
-async function makeLink(by: Member | null, email: string, name: string, role: string, hours = 24 * 7) {
+/** The brands someone may work on. Admins work on all of them, so theirs are not stored as a choice. */
+const brands = (v: unknown, role: string) => (role === 'admin' ? [...SITES] : SITES.filter((s) => Array.isArray(v) && v.includes(s)));
+
+async function makeLink(by: Member | null, email: string, name: string, role: string, sites: string[], hours = 24 * 7) {
   const token = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(32)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   ok(await db.from('cms_invites').update({ used_at: new Date().toISOString() }).eq('email', email).is('used_at', null)); // only the newest link works
-  ok(await db.from('cms_invites').insert({ token_hash: await hash(token), email, name, role, created_by: by?.user_id ?? null, expires_at: new Date(Date.now() + hours * 3600e3).toISOString() }));
+  ok(await db.from('cms_invites').insert({ token_hash: await hash(token), email, name, role, sites, created_by: by?.user_id ?? null, expires_at: new Date(Date.now() + hours * 3600e3).toISOString() }));
   return token;
 }
 
 export const team: Record<string, Action> = {
   async invite(req, b) {
     const m = await member(req); adminOnly(m);
-    const email = str(b.email, 254).toLowerCase(), name = str(b.name, 80);
-    if (!EMAIL.test(email) || !name || !ROLES.includes(b.role)) throw new Stop('incomplete');
+    const email = str(b.email, 254).toLowerCase(), name = str(b.name, 80), sites = brands(b.sites, b.role);
+    if (!EMAIL.test(email) || !name || !ROLES.includes(b.role) || !sites.length) throw new Stop('incomplete');
     if (ok(await db.from('cms_members').select('user_id').eq('email', email).maybeSingle())) throw new Stop('already_member', 409);
     // Opening the emailed link is what proves the address, so an invitation is only ever sent by email.
     if (!MAIL_KEY) throw new Stop('mail_needed');
-    const token = await makeLink(m, email, name, b.role);
+    const token = await makeLink(m, email, name, b.role, sites);
     if (!await sendLink(email, name, token, 'invite')) {
       ok(await db.from('cms_invites').update({ used_at: new Date().toISOString() }).eq('token_hash', await hash(token)));
       throw new Stop('mail_failed', 502);
     }
-    await log(m.name, 'invite', `${email} (${b.role})`);
+    await log(m.name, 'invite', `${email} (${b.role}: ${sites.join(' ')})`);
     return {};
   },
 
@@ -34,7 +38,7 @@ export const team: Record<string, Action> = {
     const m = await member(req); adminOnly(m);
     const t = ok(await db.from('cms_members').select('*').eq('user_id', b.user_id).maybeSingle()) as Member | null;
     if (!t?.active) throw new Stop('gone', 404);
-    const token = await makeLink(m, t.email, t.name, t.role);
+    const token = await makeLink(m, t.email, t.name, t.role, t.sites ?? ['torpenguin']);
     await log(m.name, 'reset link', t.email);
     return { token };
   },
@@ -44,6 +48,7 @@ export const team: Record<string, Action> = {
     if (b.user_id === m.user_id) throw new Stop('not_self');
     const patch: Row = {};
     if (ROLES.includes(b.role)) patch.role = b.role;
+    if (Array.isArray(b.sites)) { patch.sites = brands(b.sites, b.role); if (!patch.sites.length) throw new Stop('incomplete'); }
     if (typeof b.active === 'boolean') patch.active = b.active;
     if (!Object.keys(patch).length) throw new Stop('incomplete');
     const t = ok(await db.from('cms_members').update(patch).eq('user_id', b.user_id).select().maybeSingle()) as Member | null;
@@ -68,7 +73,7 @@ export const team: Record<string, Action> = {
     await log('login page', 'forgot', email);
     const work = (async () => {
       const t = ok(await db.from('cms_members').select('*').eq('email', email).maybeSingle()) as Member | null;
-      if (t?.active) await sendLink(t.email, t.name, await makeLink(null, t.email, t.name, t.role, 1), 'reset');
+      if (t?.active) await sendLink(t.email, t.name, await makeLink(null, t.email, t.name, t.role, t.sites ?? ['torpenguin'], 1), 'reset');
     })().catch((e) => console.error('forgot', e));
     // Answer first, send after: the time taken does not tell whether the address exists.
     (globalThis as Row).EdgeRuntime?.waitUntil(work);
@@ -106,7 +111,7 @@ export const team: Record<string, Action> = {
           const { error: e3 } = await db.auth.admin.updateUserById(id, { password, email_confirm: true });
           if (e3) throw e3;
         }
-        ok(await db.from('cms_members').insert({ user_id: id, email: i.email, name: i.name, role: i.role }));
+        ok(await db.from('cms_members').insert({ user_id: id, email: i.email, name: i.name, role: i.role, sites: i.sites ?? ['torpenguin'] }));
       }
     } catch (e) {
       await db.from('cms_invites').update({ used_at: null }).eq('id', i.id); // let them try again

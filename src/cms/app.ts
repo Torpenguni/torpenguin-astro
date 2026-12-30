@@ -5,6 +5,8 @@ import { articleView, isOpen, onTheWay, type Ctx, type View } from './article';
 import { promoView } from './promo';
 import { peopleView } from './people';
 import { helpView } from './help';
+import { siteEdit, siteList } from './site-articles';
+import { SITES, badge, choose, current as brandOf, sitesOf, strip } from './sites';
 import { ask, h, job, toast } from './ui';
 
 const root = document.getElementById('app')!;
@@ -79,11 +81,18 @@ const reload = async () => { [posts, list] = await Promise.all([sitePosts(), row
 const go = (hash: string) => { if (location.hash === hash) route(); else location.hash = hash; };
 const ctx = (): Ctx => ({ me: me!, posts, rows: list, reload, go, at: (hash) => { current = hash; } });
 
+/** Another brand takes the screen. Unsaved work is stored first, or they are asked. */
+const switchTo = async (id: string) => {
+  if (view && !view.leave() && !(await view.flush?.()) && !(await sure())) return;
+  view?.destroy(); view = null; choose(id); go('#/');
+};
 function shell(tab: string, body: Node) {
+  const s = brandOf(me!), tp = s.id === 'torpenguin'; document.title = `หลังบ้าน ${s.n}`;
   root.replaceChildren(
+    strip(me!, switchTo),
     h('header.head', {}, h('div.head-in', {},
-      h('a.brand', { href: '#/' }, h('img', { src: '/penguin.png', alt: '', width: 32, height: 32 }), h('b', {}, 'torpenguin'), h('span', {}, 'หลังบ้าน')),
-      h('nav', {}, h('a', { href: '#/', 'aria-current': tab === 'posts' ? 'page' : null }, 'บทความ'), h('a', { href: '/admin/social' }, 'โพสต์โซเชียล'), h('a', { href: '#/promo', 'aria-current': tab === 'promo' ? 'page' : null }, 'โปสเตอร์'), me!.role === 'admin' && h('a', { href: '#/people', 'aria-current': tab === 'people' ? 'page' : null }, 'รายชื่อ'), me!.role === 'admin' && h('a', { href: '#/team', 'aria-current': tab === 'team' ? 'page' : null }, 'ทีม'), h('a', { href: '#/help', 'aria-current': tab === 'help' ? 'page' : null }, 'วิธีใช้')),
+      h('a.brand', { href: '#/' }, badge(s)),
+      h('nav', {}, h('a', { href: '#/', 'aria-current': tab === 'posts' ? 'page' : null }, 'บทความ'), h('a', { href: `/admin/social?site=${s.id}` }, 'โพสต์โซเชียล'), tp && h('a', { href: '#/promo', 'aria-current': tab === 'promo' ? 'page' : null }, 'โปสเตอร์'), tp && me!.role === 'admin' && h('a', { href: '#/people', 'aria-current': tab === 'people' ? 'page' : null }, 'รายชื่อ'), me!.role === 'admin' && h('a', { href: '#/team', 'aria-current': tab === 'team' ? 'page' : null }, 'ทีม'), h('a', { href: '#/help', 'aria-current': tab === 'help' ? 'page' : null }, 'วิธีใช้')),
       h('span.me', {}, me!.name), h('button.link', { type: 'button', onclick: job(async () => { if (view && !view.leave() && !(await view.flush?.()) && !(await sure())) return; view?.destroy(); view = null; me = null; await db.auth.signOut({ scope: 'local' }); loginScreen(); }) }, 'ออกจากระบบ'))),
     h('main.page', {}, body));
 }
@@ -167,19 +176,21 @@ async function teamView() {
   const ROLES: [string, string][] = [['editor', 'Editor: ทำบทความและโพสต์'], ['lead', 'หัวหน้าทีม: อนุมัติโพสต์ของคนอื่น'], ['admin', 'แอดมิน: ดูทุกงาน จัดการทีม']];
   const NAME: Record<string, string> = { editor: 'Editor', lead: 'หัวหน้าทีม', admin: 'แอดมิน' };
   const again = async () => { await teamView(); };
+  const BRANDS = SITES.map((s): [string, string] => [s.id, s.n]), brands = (value: string) => ({ name: 'sites', label: 'ดูแลแบรนด์ไหน (แอดมินเห็นทุกแบรนด์)', checks: BRANDS, value });
+  const picked = (v: Record<string, string>) => { const sites = v.role === 'admin' ? SITES.map((s) => s.id) : v.sites.split(' ').filter(Boolean); if (!sites.length) throw new Error('เลือกอย่างน้อย 1 แบรนด์'); return sites; };
   shell('team', h('div', {},
     h('div.list-head', {}, h('h1', {}, 'ทีม'), h('button.primary', { type: 'button', onclick: job(async () => {
-      const v = await ask('เพิ่มคนในทีม', { fields: [{ name: 'name', label: 'ชื่อ' }, { name: 'email', label: 'อีเมล', type: 'email' }, { name: 'role', label: 'สิทธิ์', options: ROLES, value: 'editor' }], ok: 'เชิญเข้าทีม' });
+      const v = await ask('เพิ่มคนในทีม', { fields: [{ name: 'name', label: 'ชื่อ' }, { name: 'email', label: 'อีเมล', type: 'email' }, { name: 'role', label: 'สิทธิ์', options: ROLES, value: 'editor' }, brands(brandOf(me!).id)], ok: 'เชิญเข้าทีม' });
       if (!v) return;
-      await call('invite', v);
+      await call('invite', { ...v, sites: picked(v) });
       toast(`ส่งอีเมลยืนยันไปที่ ${v.email} แล้ว เข้าได้เมื่อกดลิงก์ในอีเมล`);
     }) }, 'เพิ่มคน')),
     h('div.items', {}, team.map((m) => h(`div.item.person${m.active ? '' : '.off'}`, {},
-      h('span.item-main', {}, h('b', {}, m.name), h('small', {}, m.email)),
+      h('span.item-main', {}, h('b', {}, m.name), h('small', {}, m.email), h('small.brands', {}, sitesOf(m).map((s) => h('span', {}, h('i.dotc', { style: `background:${s.color}` }), s.n)))),
       h(`span.chip.${m.active ? (m.role === 'admin' ? 'live' : m.role === 'lead' ? 'draft' : 'grey') : 'bad'}`, {}, m.active ? NAME[m.role] : 'ปิดอยู่'),
       m.user_id === me!.user_id ? h('small.self', {}, 'คุณ') : h('span.row', {},
         m.active && h('button.link', { type: 'button', onclick: job(async () => { showLink((await call('reset', { user_id: m.user_id })).token, m.name); }) }, 'ลิงก์ตั้งรหัสใหม่'),
-        m.active && h('button.link', { type: 'button', onclick: job(async () => { const v = await ask(`เปลี่ยนสิทธิ์ของ ${m.name}`, { fields: [{ name: 'role', label: 'สิทธิ์', options: ROLES, value: m.role }], ok: 'เปลี่ยน' }); if (v && v.role !== m.role) { await call('member', { user_id: m.user_id, role: v.role }); await again(); } }) }, 'เปลี่ยนสิทธิ์'),
+        m.active && h('button.link', { type: 'button', onclick: job(async () => { const v = await ask(`เปลี่ยนสิทธิ์ของ ${m.name}`, { fields: [{ name: 'role', label: 'สิทธิ์', options: ROLES, value: m.role }, brands(sitesOf(m).map((s) => s.id).join(' '))], ok: 'เปลี่ยน' }); if (v) { await call('member', { user_id: m.user_id, role: v.role, sites: picked(v) }); await again(); } }) }, 'เปลี่ยนสิทธิ์'),
         h(`button.link${m.active ? '.red' : ''}`, { type: 'button', onclick: job(async () => { if (!m.active || await ask(`ปิดบัญชี ${m.name}`, { text: 'จะเข้าหลังบ้านไม่ได้ทันที บทความที่เขียนไว้ยังอยู่ เปิดกลับได้ทีหลัง', ok: 'ปิดบัญชี', danger: true })) { await call('member', { user_id: m.user_id, active: !m.active }); await again(); } }) }, m.active ? 'ปิดบัญชี' : 'เปิดบัญชีอีกครั้ง')))))));
 }
 
@@ -200,6 +211,15 @@ async function route() {
   const mine = ++turn;
   view?.destroy(); view = null; current = hash;
   try {
+    // Posters, the contributor list and #/post/ are Torpenguin's: a link to one brings Torpenguin up, for those who work on it.
+    if (/^#\/(post\/|promo|people)/.test(hash) && brandOf(me).id !== 'torpenguin' && sitesOf(me).some((s) => s.id === 'torpenguin')) choose('torpenguin');
+    const site = brandOf(me);
+    if (site.id !== 'torpenguin' && !['#/help', '#/team'].includes(hash)) {
+      const id = hash.match(/^#\/site\/([\w-]+)$/)?.[1]; shell('posts', h('p.none', {}, 'กำลังโหลด'));
+      if (id || hash === '#/new') { const v = await siteEdit(site, me, id ?? null, go); if (mine !== turn) return; view = v; shell('posts', v.el); }
+      else { const el = await siteList(site); if (mine === turn) shell('posts', el); }
+      scrollTo(0, 0); return;
+    }
     const slug = hash.match(/^#\/post\/(.+)$/)?.[1];
     if (slug || hash === '#/new') {
       shell('posts', h('p.none', {}, 'กำลังเปิดบทความ'));
@@ -241,7 +261,7 @@ async function start() {
 addEventListener('hashchange', route);
 // Statuses move on by themselves while articles are being sent.
 setInterval(async () => {
-  if (!me || document.hidden || view || !['', '#/'].includes(location.hash) || !items().some((i) => i.state[1] === 'wait')) return;
+  if (!me || document.hidden || view || brandOf(me).id !== 'torpenguin' || !['', '#/'].includes(location.hash) || !items().some((i) => i.state[1] === 'wait')) return;
   const mine = turn;
   try { await reload(); if (mine === turn && !document.querySelector('dialog') && !(document.activeElement instanceof HTMLInputElement)) listView(); } catch { /* try again next time */ }
 }, 30000);

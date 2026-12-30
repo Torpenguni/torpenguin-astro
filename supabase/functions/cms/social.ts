@@ -1,15 +1,14 @@
 // Social posts (/admin/social): save, move along the approval steps, and the AI that drafts and fact-checks.
 // draft -> lead (waiting for a team lead) -> ready -> done, or back to the writer with a note. Admins watch, and may do any step.
 import { db, member, adminOnly, Stop, str, ok, log, type Action, type Member, type Row } from './core.ts';
-import { build, verify, shots, angles, talk, dig, covers, coverPrompt, coverEdit, coverFine, SPEC, type Job } from './social-prompt.ts';
+import { build, verify, shots, angles, talk, dig, covers, coverPrompt, coverEdit, coverFine, type Job } from './social-prompt.ts';
+import { LOOKS, folder, inFolder, isSite, siteFor, sees, type Site } from './sites.ts';
 import type { Art } from './article-prompt.ts';
 import { search, keep, ready, STOCK, SOURCE } from './social-photos.ts';
 import { make, coverReady, COVER_MODEL, COVER_PRICE } from './social-cover.ts';
 import { release, needsCheck } from './social-news.ts';
 import { announce } from './line.ts';
 
-const CATS = ['news', 'interview', 'knowledge', 'case study', 'event', 'good tables'];
-const IG = ['bar', 'white', 'split', 'text', 'visual', 'clip', 'quote', 'list'], FB = ['fbcover', 'fbbrand', 'fbphotos'];
 const MODEL = Deno.env.get('SOCIAL_MODEL') ?? 'claude-sonnet-5-6';
 const PRICE: Record<string, [number, number]> = { 'claude-sonnet-5-6': [2, 10], 'claude-opus-5-6': [4, 20], [COVER_MODEL]: COVER_PRICE }; // USD per million tokens, Dec 2026
 const FORM = (v: unknown) => (['news', 'story', 'view'].includes(v as string) ? (v as string) : ''); // how a story is told: src/cms/social/forms.js
@@ -24,37 +23,39 @@ const finds = (v: any): Row[] => list(v, 8).map((x) => ({ t: str(x?.t, 600), sou
 /** Links whose content went into the story: the writer must have opened them before the post is sent. */
 const fromWeb = (d: Row) => list(d.chat, 60).some((m) => m.done && m.finds?.some((x: Row) => x.on));
 
-const OWN = /^\d{4}-\d{2}\/[\w-]+\.(jpg|png)$/, MADE = /^\d{4}-\d{2}\/ai-[\w-]+\.jpg$/; // a file in our storage; one made by AI
+const MADE = /\/ai-[\w-]+\.jpg$/; // a picture made by AI
 /** Keeps only the fields a post has, within sane sizes. */
 export function clean(b: any): Job {
-  const d = obj(b), ch = obj(d.ch), ig = obj(d.ig);
+  const d = obj(b), ch = obj(d.ch), ig = obj(d.ig), site: Site = isSite(d.site) ? d.site : 'torpenguin', { cats: CATS, ig: IG, fb: FB, spec: SPEC, first } = LOOKS[site];
+  const file = (v: unknown) => inFolder(site, v), made = (v: unknown) => inFolder(site, v, true);
   const photos = list(d.photos, 10).map((p) => ({
     id: str(obj(p).id, 120), w: Number(p?.w) || undefined, h: Number(p?.h) || undefined,
     k: str(p?.k, 200) || undefined, by: str(p?.by, 80) || undefined, url: SOURCE.test(p?.url) ? str(p.url, 300) : undefined, // where it came from
     auto: p?.auto === true || undefined, flip: p?.flip === true || undefined, tone: TONES.includes(p?.tone) ? p.tone : undefined, // how it is edited
   }));
-  if (photos.some((p) => !/^(s:[\w.-]+|\d{4}-\d{2}\/[\w-]+\.(jpg|png))$/.test(p.id))) throw new Stop('bad_photo');
+  if (photos.some((p) => !/^s:[\w.-]+$/.test(p.id) && !file(p.id))) throw new Stop('bad_photo');
   const part = (v: any) => { const k = obj(v).k; return typeof k === 'string' && Object.hasOwn(SPEC, k) ? v : null; };
   const job: Job = {
-    brief: str(d.brief, 15000), cat: CATS.includes(d.cat) ? d.cat : 'news', ch: { ig: !!ch.ig, fb: !!ch.fb },
-    ig: { k: IG.includes(ig.k) ? ig.k : 'bar', album: !!ig.album }, fbk: FB.includes(d.fbk) ? d.fbk : 'fbcover', fba: !!d.fba,
+    site, brief: str(d.brief, 15000), cat: CATS.includes(d.cat) ? d.cat : CATS[0], ch: { ig: !!ch.ig, fb: !!ch.fb },
+    ig: { k: IG.includes(ig.k) ? ig.k : first, album: !!ig.album }, fbk: FB.includes(d.fbk) ? d.fbk : FB[0], fba: !!d.fba,
     talk: !!d.talk, catBy: !!d.catBy, chat: list(d.chat, 60).map((m) => ({ me: !!m?.me, t: str(m?.t, 12000), ...(m?.me ? {} : { ideas: list(m?.ideas, 4).map((x) => ({ head: str(x?.head, 120), why: str(x?.why, 400), k: IG.includes(x?.k) ? x.k : '', gap: str(x?.gap, 200), form: FORM(x?.form) })), chips: list(m?.chips, 3).map((x) => str(x, 40)), ...(m?.finds ? { finds: finds(m.finds), done: m.done === true } : {}), dig: str(m?.dig, 80) }) })),
-    photos, brands: list(d.brands, 6).map((b) => ({ n: str(b?.n, 60), id: /^(b:[a-z-]+|\d{4}-\d{2}\/[\w-]+\.(jpg|png))$/.test(b?.id) ? b.id : '', off: b?.off === true, own: b?.own === true || undefined, cut: ['edge', 'all'].includes(b?.cut) ? b.cut : undefined, look: ['auto', 'none', 'white'].includes(b?.look) ? b.look : undefined })).filter((b) => b.n), heads: list(d.heads, 3).map((x) => str(x, 200)), pages: list(d.pages, 8).map(part).filter(Boolean), fb: d.fb ? part(d.fb) : null,
+    photos, brands: list(d.brands, 6).map((b) => ({ n: str(b?.n, 60), id: /^b:[a-z-]+$/.test(b?.id) || file(b?.id) ? b.id : '', off: b?.off === true, own: b?.own === true || undefined, cut: ['edge', 'all'].includes(b?.cut) ? b.cut : undefined, look: ['auto', 'none', 'white'].includes(b?.look) ? b.look : undefined })).filter((b) => b.n), heads: list(d.heads, 3).map((x) => str(x, 200)), pages: list(d.pages, 8).map(part).filter(Boolean), fb: d.fb ? part(d.fb) : null,
     cap: str(d.cap, 5000), fcap: str(d.fcap, 10000), ask: list(d.ask, 3).map((x) => str(x, 400)),
     fx: list(d.fx, 8).map((v) => ({ x: str(v?.x, 600), y: str(v?.y, 400), z: str(v?.z, 600) })), fxs: ['ok', 'err'].includes(d.fxs) ? d.fxs : '',
     when: /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(d.when) ? d.when : '', rights: !!d.rights, webOk: !!d.webOk, np: !!d.np,
     news: /^\d{8}-\d{2,3}$/.test(obj(d.news).id) ? { id: d.news.id, head: str(d.news.head, 400), url: /^https?:\/\//.test(d.news.url) ? str(d.news.url, 1000) : '', source: str(d.news.source, 200), date: /^\d{4}-\d{2}-\d{2}$/.test(d.news.date) ? d.news.date : '', until: /^\d{4}-\d{2}-\d{2}$/.test(d.news.until) ? d.news.until : '', verdict: str(d.news.verdict, 60), checks: str(d.news.checks, 1500), form: FORM(d.news.form), sub: str(d.news.sub, 30), ok: d.news.ok === true } : null, // the story taken from the shelf
-    cover: list(obj(d.cover).list, 3).length ? { pick: Math.min(2, Math.max(0, Number(d.cover.pick) || 0)), own: d.cover.own === true, not: list(d.cover.not, 9).map((x) => str(x, 60)), list: list(d.cover.list, 3).map((c) => ({ n: str(c?.n, 60), see: str(c?.see, 200), mean: str(c?.mean, 160), p: str(c?.p, 5000), v: list(c?.v, 6).filter((x) => MADE.test(x)), f: list(c?.f, 6).filter((x) => MADE.test(x)), i: Math.min(5, Math.max(0, Number(c?.i) || 0)) })) } : null, // the three covers AI made
+    cover: list(obj(d.cover).list, 3).length ? { pick: Math.min(2, Math.max(0, Number(d.cover.pick) || 0)), own: d.cover.own === true, not: list(d.cover.not, 9).map((x) => str(x, 60)), list: list(d.cover.list, 3).map((c) => ({ n: str(c?.n, 60), see: str(c?.see, 200), mean: str(c?.mean, 160), p: str(c?.p, 5000), v: list(c?.v, 6).filter(made), f: list(c?.f, 6).filter(made), i: Math.min(5, Math.max(0, Number(c?.i) || 0)) })) } : null, // the three covers AI made
     idea: str(obj(d.idea).head, 120) ? { head: str(d.idea.head, 120), why: str(d.idea.why, 400), k: IG.includes(d.idea.k) ? d.idea.k : '', form: FORM(d.idea.form) } : null,
   };
   if (JSON.stringify(job).length > 120_000) throw new Stop('too_long');
   return job;
 }
 
-const get = async (id: unknown) => {
+/** A post, for someone who works on its brand. To anyone else it does not exist. */
+const get = async (m: Member, id: unknown) => {
   if (!/^[0-9a-f-]{36}$/.test(String(id))) throw new Stop('gone', 404);
   const r = ok(await db.from('social_jobs').select('*').eq('id', id).maybeSingle()) as Row | null;
-  if (!r) throw new Stop('gone', 404);
+  if (!r || !sees(m, r.site)) throw new Stop('gone', 404);
   return r;
 };
 /** Writes only if nobody saved in between. */
@@ -80,8 +81,10 @@ const MOVES: Record<string, { from: string[]; to: string; may: (m: Member, r: Ro
   done: { from: ['ready'], to: 'done', may: () => true },
 };
 
-async function rules(): Promise<Art> {
-  const r = ok(await db.from('social_settings').select('data').eq('key', 'ai').maybeSingle()) as Row | null;
+/** Each brand's own writing instructions. Torpenguin's key has no brand in it: it was here first. */
+const keyOf = (site: string) => (site === 'torpenguin' ? 'ai' : `ai:${site}`);
+async function rules(site = 'torpenguin'): Promise<Art> {
+  const r = ok(await db.from('social_settings').select('data').eq('key', keyOf(site)).maybeSingle()) as Row | null;
   return obj(r?.data);
 }
 
@@ -160,20 +163,22 @@ export const ai = {
 export const social: Record<string, Action> = {
   async social_save(req, b) {
     const m = await member(req), data = clean(b.job);
+    siteFor(m, data.site);
     const post_at = data.when ? `${data.when}:00+07:00` : null;
     if (!b.id) {
       if (!data.brief) throw new Stop('incomplete');
-      const r = ok(await db.from('social_jobs').insert({ data, post_at, created_by: m.user_id, created_by_name: m.name, updated_by_name: m.name }).select().single()) as Row;
+      const r = ok(await db.from('social_jobs').insert({ site: data.site, data, post_at, created_by: m.user_id, created_by_name: m.name, updated_by_name: m.name }).select().single()) as Row;
       await note(m, r.id, 'new');
       return { job: r };
     }
-    const r = await get(b.id);
+    const r = await get(m, b.id);
+    if (r.site !== data.site) throw new Stop('changed_job', 409); // a post never moves to another brand
     if (!mayEdit(m, r)) throw new Stop(['draft', 'back'].includes(r.status) ? 'not_owner' : 'locked_job', 403);
     return { job: await put(r, b.version, { data, post_at, updated_by_name: m.name }) };
   },
 
   async social_move(req, b) {
-    const m = await member(req), r = await get(b.id), step = Object.hasOwn(MOVES, b.move) ? MOVES[b.move as string] : null, text = str(b.note, 1000);
+    const m = await member(req), r = await get(m, b.id), step = Object.hasOwn(MOVES, b.move) ? MOVES[b.move as string] : null, text = str(b.note, 1000);
     if (!step) throw new Stop('unknown_action');
     if (!step.from.includes(r.status)) throw new Stop('changed_job', 409);
     if (!step.may(m, r)) throw new Stop(b.move === 'submit' ? 'not_owner' : 'not_yours', 403);
@@ -190,7 +195,7 @@ export const social: Record<string, Action> = {
   },
 
   async social_delete(req, b) {
-    const m = await member(req), r = await get(b.id);
+    const m = await member(req), r = await get(m, b.id);
     if (m.role !== 'admin' && !(r.created_by === m.user_id && ['draft', 'back'].includes(r.status))) throw new Stop('not_yours', 403);
     ok(await db.from('social_jobs').delete().eq('id', r.id));
     if (r.data.news && r.status !== 'done') await release(m, r.data.news.id);
@@ -200,25 +205,26 @@ export const social: Record<string, Action> = {
 
   async social_rules(req, b) {
     const m = await member(req); adminOnly(m);
-    const d = obj(b.rules), was = await rules(), limit = Math.round(Number(d.limit));
+    const site = siteFor(m, b.site), d = obj(b.rules), was = await rules(site), limit = Math.round(Number(d.limit));
     const data = { all: str(d.all, 6000), ig: str(d.ig, 4000), fb: str(d.fb, 4000), ex: str(d.ex, 20000), art: str(d.art ?? was.art, 6000), limit: limit >= 1 && limit <= 500 ? limit : DAILY };
-    ok(await db.from('social_settings').upsert({ key: 'ai', data, updated_by_name: m.name, updated_at: new Date().toISOString() }));
-    await log(m.name, 'social rules');
+    ok(await db.from('social_settings').upsert({ key: keyOf(site), data, updated_by_name: m.name, updated_at: new Date().toISOString() }));
+    await log(m.name, 'social rules', site);
     return { rules: data };
   },
 
   async social_draft(req, b) {
     const m = await member(req); needKey();
     const job = clean(b.job), images = list(b.images, 10);
+    siteFor(m, job.site);
     if (job.brief.length < 20 || (!job.ch.ig && !job.ch.fb)) throw new Stop('incomplete');
     if (images.length !== job.photos.length || images.some((x) => typeof x !== 'string' || x.length > 900_000 || !/^[A-Za-z0-9+/]+=*$/.test(x))) throw new Stop('bad_photo');
-    const R = await rules(), u = await count(m, 'draft', R.limit ?? DAILY);
+    const R = await rules(job.site), u = await count(m, 'draft', R.limit ?? DAILY);
     return { draft: await claude(u.id, build(job, R, str(b.ask, 2000)), images, 'medium'), left: u.left };
   },
 
   async social_facts(req, b) {
     const m = await member(req); needKey();
-    const job = clean(b.job), R = await rules(), u = await count(m, 'facts', (R.limit ?? DAILY) * 3);
+    const job = clean(b.job), R = await rules(siteFor(m, job.site)), u = await count(m, 'facts', (R.limit ?? DAILY) * 3);
     return { fixes: await claude(u.id, verify(job), [], 'low') };
   },
 
@@ -226,9 +232,10 @@ export const social: Record<string, Action> = {
   async social_chat(req, b) {
     const m = await member(req); needKey();
     const job = clean(b.job), images = list(b.images, 6);
+    siteFor(m, job.site);
     if (!job.chat.length || !job.chat.at(-1).me) throw new Stop('incomplete');
     if (images.some((x) => typeof x !== 'string' || x.length > 500_000 || !/^[A-Za-z0-9+/]+=*$/.test(x))) throw new Stop('bad_photo');
-    const R = await rules(), u = await count(m, 'chat', (R.limit ?? DAILY) * 5);
+    const R = await rules(job.site), u = await count(m, 'chat', (R.limit ?? DAILY) * 5);
     return { turn: await claude(u.id, talk(job, R, images.length), images, 'low') };
   },
   /** Looks for more on the web. What it finds is only offered: nothing enters the story until staff choose it. */
@@ -236,7 +243,7 @@ export const social: Record<string, Action> = {
     const m = await member(req); needKey();
     const job = clean(b.job);
     if (job.brief.length < 20) throw new Stop('incomplete');
-    const R = await rules(), u = await count(m, 'search', R.limit ?? DAILY);
+    const R = await rules(siteFor(m, job.site)), u = await count(m, 'search', R.limit ?? DAILY);
     return await lookUp(u.id, dig(job, str(b.ask, 300)));
   },
   /** A few angles to choose from before anything is drafted. */
@@ -244,7 +251,7 @@ export const social: Record<string, Action> = {
     const m = await member(req); needKey();
     const job = clean(b.job);
     if (job.brief.length < 20) throw new Stop('incomplete');
-    const R = await rules(), u = await count(m, 'idea', (R.limit ?? DAILY) * 2);
+    const R = await rules(siteFor(m, job.site)), u = await count(m, 'idea', (R.limit ?? DAILY) * 2);
     return { ideas: await claude(u.id, angles(job, R, str(b.ask, 500), list(b.not, 12).map((x) => str(x, 120))), [], 'low') };
   },
   /** Reads the story and says which photos it needs. */
@@ -252,7 +259,7 @@ export const social: Record<string, Action> = {
     const m = await member(req); needKey();
     const job = clean(b.job);
     if (job.brief.length < 20) throw new Stop('incomplete');
-    const R = await rules(), u = await count(m, 'find', (R.limit ?? DAILY) * 2);
+    const R = await rules(siteFor(m, job.site)), u = await count(m, 'find', (R.limit ?? DAILY) * 2);
     return { plan: await claude(u.id, shots(job), [], 'low') };
   },
   /** Three ideas for a photo-composite cover, each with its image prompt. */
@@ -260,22 +267,22 @@ export const social: Record<string, Action> = {
     const m = await member(req); needKey();
     const job = clean(b.job), own = Math.min(2, Math.max(0, Number(b.own) || 0));
     if (job.brief.length < 20) throw new Stop('incomplete');
-    const R = await rules(), u = await count(m, 'find', (R.limit ?? DAILY) * 2), d = obj(await claude(u.id, covers(job, list(b.not, 9).map((x) => str(x, 60)), own), [], 'low'));
-    return { covers: list(d.covers, 3).map((c) => ({ n: str(c?.n, 60), see: str(c?.see, 200), mean: str(c?.mean, 160), p: coverPrompt({ line: str(c?.line, 300), back: str(c?.back, 700), hero: str(c?.hero, 900), twist: str(c?.twist, 900), color: str(c?.color, 300) }, own) })).filter((c) => c.n) };
+    const R = await rules(siteFor(m, job.site)), u = await count(m, 'find', (R.limit ?? DAILY) * 2), d = obj(await claude(u.id, covers(job, list(b.not, 9).map((x) => str(x, 60)), own), [], 'low'));
+    return { covers: list(d.covers, 3).map((c) => ({ n: str(c?.n, 60), see: str(c?.see, 200), mean: str(c?.mean, 160), p: coverPrompt({ line: str(c?.line, 300), back: str(c?.back, 700), hero: str(c?.hero, 900), twist: str(c?.twist, 900), color: str(c?.color, 300) }, own, job.site) })).filter((c) => c.n) };
   },
   /** Makes one cover, or changes one made earlier. */
   async social_cover(req, b) {
-    const m = await member(req), ask = str(b.ask, 600), p = str(b.p, 5000), from = list(b.from, 2), fine = b.fine === true;
+    const m = await member(req), site = siteFor(m, b.site), ask = str(b.ask, 600), p = str(b.p, 5000), from = list(b.from, 2), fine = b.fine === true;
     if (!coverReady()) throw new Stop('cover_off', 503);
-    if (p.length < 100 || (ask && !MADE.test(from[0]))) throw new Stop('incomplete');
-    if (from.some((x) => typeof x !== 'string' || !OWN.test(x))) throw new Stop('bad_photo');
-    const R = await rules(), u = await count(m, 'cover', R.limit ?? DAILY, COVER_MODEL);
-    return { photo: await make(u.id, ask ? coverEdit(ask) : fine && MADE.test(from[0]) ? coverFine() : p, from, fine) };
+    if (p.length < 100 || (ask && !inFolder(site, from[0], true))) throw new Stop('incomplete');
+    if (from.some((x) => !inFolder(site, x))) throw new Stop('bad_photo');
+    const R = await rules(site), u = await count(m, 'cover', R.limit ?? DAILY, COVER_MODEL);
+    return { photo: await make(u.id, ask ? coverEdit(ask) : fine && inFolder(site, from[0], true) ? coverFine() : p, from, fine, folder(site)) };
   },
   /** Stock photos for a search. */
   async social_photos(req, b) { await member(req); return await search(str(b.q, 100), Number(b.page)); },
   /** Copies one stock photo into our own storage, so the post still works if the photo is taken down there. */
-  async social_take(req, b) { await member(req); return { photo: await keep(b.pid) }; },
+  async social_take(req, b) { const m = await member(req); return { photo: await keep(b.pid, folder(siteFor(m, b.site))) }; },
 
   /** This month's use, by person. Everyone may know whether the AI is switched on. */
   async social_usage(req) {

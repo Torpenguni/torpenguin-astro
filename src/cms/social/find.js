@@ -34,7 +34,7 @@ export function finder({ h, btn, say, steps, go, render, keep, api, dropPhoto, p
     const i = idx(p.k); if (i >= 0) return dropPhoto(i); if (taking.has(p.k)) return;
     const J = job(); if (J.photos.length + taking.size >= 10) return say('ใส่ได้ไม่เกิน 10 รูป เอารูปที่ไม่ใช้ออกก่อน');
     const run = (async () => {
-      const x = await api.takeStock(p.pid); if (job() === J) { J.photos.push({ ...x, k: p.k, auto: true }); keep(); }
+      const x = await api.takeStock(p.pid, J.site); if (job() === J) { J.photos.push({ ...x, k: p.k, auto: true }); keep(); }
     })().catch(e => say(e?.message || 'เอารูปนี้มาใช้ไม่ได้ เลือกรูปอื่น', 6000)).finally(() => { taking.delete(p.k); show(); });
     taking.set(p.k, run); show(); return run;
   }

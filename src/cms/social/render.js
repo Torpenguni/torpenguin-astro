@@ -1,7 +1,13 @@
 // วาดภาพโพสต์ลง canvas 1080 × 1350 ตามเทมเพลต Torpenguin IG 4:5 และปก Facebook
 import { marks, disc } from './brands.js';
+import * as spoonasia from './brand/spoonasia.js';
+import * as restech from './brand/restech.js';
+import * as cafcon from './brand/cafcon.js';
+/** The other brands draw with their own code. A layout's name says whose it is: sa- SpoonAsia, rs- Restech, cf- Cafcon, none Torpenguin. */
+const PACKS = { sa: spoonasia, rs: restech, cf: cafcon };
+export const packOf = k => PACKS[/^(sa|rs|cf)-/.exec(k || '')?.[1]] || null;
 const W = 1080, H = 1350, K = '#0a0a0a', OFF = '#f2f2f2', YEL = '#e9a714', PAPER = '#f7f3ea', RED = '#d93a1e';
-export const SEC = { news: '#9bcbe8', interview: '#ffb3c7', knowledge: '#e9a714', 'case study': '#c9b6f2', event: '#a8d98a', 'good tables': '#ff9f80' };
+export const SEC = { news: '#9bcbe8', interview: '#ffb3c7', knowledge: '#e9a714', 'case study': '#c9b6f2', event: '#a8d98a', 'good tables': '#ff9f80', ...spoonasia.CATS, ...restech.CATS, ...cafcon.CATS };
 // ค่าความทึบทุก 5% ของความสูง จากไฟล์เฟดในเทมเพลต
 const FADE = {
   full: [150,96,42,0,0,0,0,0,0,3,35,67,98,130,157,175,193,211,220,227,234],
@@ -22,8 +28,10 @@ export const KINDS = {
   slip:   { n: 'สลิปคำนวณ', d: 'หน้าในอัลบั้ม', ph: 0, f: ['t', 'st', 'rows', 'tot', 'tag', 's'] },
   fbcover:  { n: 'ปกบทความ', d: 'รูปเดียว หัวข้อเหลือง', ph: 1, f: ['t', 's'], img: 'fb1.jpg', fb: 1 },
   fbbrand:  { n: 'เจาะแบรนด์', d: 'รูปร้าน กับโลโก้ในวงกลม', ph: 2, f: ['t', 's'], img: 'fb2.jpg', fb: 1 },
-  fbphotos: { n: 'อัลบั้มภาพจริง', d: 'รูปล้วน มีแค่คำว่า torpenguin', ph: 1, f: [], img: 'fb3.jpg', fb: 1 }
+  fbphotos: { n: 'อัลบั้มภาพจริง', d: 'รูปล้วน มีแค่คำว่า torpenguin', ph: 1, f: [], img: 'fb3.jpg', fb: 1 },
+  ...spoonasia.KINDS, ...restech.KINDS, ...cafcon.KINDS
 };
+for (const p of Object.values(PACKS)) for (const k in p.KINDS) KINDS[k].img = k + '.jpg';
 const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter('th', { granularity: 'word' }) : null;
 const words = s => seg ? [...seg.segment(s)].map(x => x.segment) : s.split(/(?<=\s)/);
 const font = (c, fs, wt) => { c.font = `${wt} ${fs}px Prompt, sans-serif`; };
@@ -73,6 +81,7 @@ function photo(c, im, x, y, w, h, f, tx = .5, ty = .4) {
 }
 // กรอบรูปและจุดที่อยากให้ตัวแบบอยู่ ใช้ร่วมกับการลากเลื่อนรูป
 export function boxes(p) {
+  const own = packOf(p.k); if (own) return own.boxes(p);
   if (p.k === 'bar' || p.k === 'white') return [[0, 0, W, H, .5, .3]];
   if (p.k === 'split') return [[0, 0, W, 1015, .3, .3], [0, 0, W, 1015, .7, .6]];
   if (p.k === 'clip') return [[0, 0, W, 372, .68, .45], [0, 372, W, 372, .32, .45], [0, 744, W, 370, .5, .35]];
@@ -230,11 +239,21 @@ function left(c, p, cat, w, one) {
 }
 /** The nearest place for a piece's middle that keeps it in the picture. */
 export const within = (v, size, all, k) => { const e = k === 'tor' ? 0 : Math.min(size, all) / 2; return Math.min(all - e, Math.max(e, v)); };
+const seen = new WeakMap();
+/** A cut-out: a picture with nothing in its top corners. */
+function clear(im) {
+  if (!im) return false; if (seen.has(im)) return seen.get(im); const c = document.createElement('canvas'); c.width = c.height = 24; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, 24, 24); const a = (i, j) => x.getImageData(i, j, 1, 1).data[3] < 40, v = a(1, 1) || a(22, 1); seen.set(im, v); return v;
+}
 /** draw(canvas, page, {cat, get, tor, logo, marks, arrow, w}) คืนคำเตือนเรื่องข้อความยาว */
 export function draw(cv, p, o) {
   const s = (o.w || W) / W, c = cv.getContext('2d'), warn = [], hits = [];
   // Where a piece sits: its usual place, plus how far staff moved it and how much bigger they made it (p.o[key] = [dx, dy, scale]). It stays inside the picture; only Tor's cut-out may run over the edge.
   o = { ...o, seat(k, n, x, y, w, h) { const [dx = 0, dy = 0, z = 1] = p.o?.[k] || [], q = Math.min(4, Math.max(.3, z)), X = within(x + w / 2 + dx, w * q, W, k), Y = within(y + h / 2 + dy, h * q, H, k), r = { k, n, x: X - w * q / 2, y: Y - h * q / 2, w: w * q, h: h * q }; hits.push(r); return r; } }; cv.width = W * s; cv.height = H * s; c.setTransform(s, 0, 0, s, 0, 0); c.imageSmoothingQuality = 'high';
+  const own = packOf(p.k);
+  if (own) {
+    own.setup(); const x = { ...o, disc, clear, mk: null, used: 0 }; own.D[p.k](c, p, i => o.get(p.ph?.[i]), o.cat, warn, x); c.letterSpacing = '0px';
+    const L = (o.marks || []).slice(x.used), [mx, my, mh, al, max = 420] = x.mk || [1012, 34, 90, 'right']; marks(c, L, mx, my, mh, al, max, o.seat); if (o.arrow) own.more(c, p); if (o.hits) o.hits.push(...hits); return [...new Set(warn)];
+  }
   (D[p.k] || D.point)(c, p, i => o.get(p.ph?.[i]), o.cat, warn, o);
   const fb = KINDS[p.k]?.fb, M = (o.marks || []).slice(p.k === 'fbbrand' ? 1 : 0);
   if (fb) marks(c, M, 66, 104, 104, 'left', 560, o.seat); else if (['text', 'list', 'visual', 'slip'].includes(p.k)) marks(c, M, 1012, 22, 68, 'right', 480, o.seat); else marks(c, M, 1012, 34, 104, 'right', 560, o.seat);
@@ -243,7 +262,10 @@ export function draw(cv, p, o) {
   return [...new Set(warn)];
 }
 /** The word torpenguin on a photo that goes out as it is, the same share of its width as on the 1080 layouts. */
-export function stamp(c, w) {
-  const k = w / W; c.save(); c.scale(k, k); const g = c.createLinearGradient(0, 0, 0, 170); g.addColorStop(0, 'rgba(0,0,0,.5)'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(0, 0, W, 170); label(c, '', 'word'); c.restore();
+export function stamp(c, w, site, logos) {
+  const k = w / W; c.save(); c.scale(k, k); const g = c.createLinearGradient(0, 0, 0, 170); g.addColorStop(0, 'rgba(0,0,0,.5)'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(0, 0, W, 170); const own = { spoonasia, restech, cafcon }[site]; if (own) { own.setup(); own.stamp(c, { logos }); } else label(c, '', 'word'); c.restore();
 }
 export const ready = () => Promise.all([500, 600, 700, 800].map(w => document.fonts.load(`${w} 40px Prompt`, 'กTorpenguin123')));
+const TYPE = { spoonasia: [[400, 500, 600, 700, 800], 'Inter', 'Spoon฿1'], cafcon: [[300, 400, 500, 600, 700], '"IBM Plex Sans Thai"', 'กCaf1'], restech: [[300, 400, 500, 600, 700], 'Prompt', 'กRes1'] };
+/** The typefaces of one of the other brands, fetched when that brand is first opened. */
+export const readyFor = b => { const [ws, f, t] = TYPE[b] || [[]]; return Promise.all(ws.map(w => document.fonts.load(`${w} 40px ${f}`, t))); };
