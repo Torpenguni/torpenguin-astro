@@ -65,7 +65,7 @@ function photosOk(S) {
   const st = i => isStock(S.photos[i]) || isMade(S.photos[i]), P = [...S.pages, ...(S.fb ? [S.fb] : [])], out = [];
   if (P.some(p => p.k === 'quote' && p.ph?.some(st))) out.push('หน้าคำพูดใช้ภาพประกอบ คนอ่านจะเข้าใจว่าเป็นคนพูด เปลี่ยนเป็นรูปจริงหรือเปลี่ยนรูปแบบ');
   if (P.some(p => p.k === 'clip' && p.ph?.some(st))) out.push('คลิป 3 ช่องใช้ภาพประกอบ ควรเป็นภาพจากคลิปจริง');
-  if (S.fb && S.fba && (S.fbk === 'fbphotos' ? S.fb.ph : S.fb.xs || []).some(st)) out.push('อัลบั้ม Facebook มีภาพประกอบ ซึ่งไม่มีป้าย "ภาพประกอบ" บนรูป เอาออก หรือบอกไว้ในแคปชัน');
+  if (S.fb && S.fba && (S.fbk === 'fbphotos' ? S.fb.ph : S.fb.xs || []).some(st)) out.push('อัลบั้ม Facebook มีภาพประกอบปนกับภาพจริง เอาออก หรือบอกไว้ในแคปชัน');
   return out;
 }
 export const SAMPLE = {

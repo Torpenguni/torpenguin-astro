@@ -22,7 +22,7 @@ export const KINDS = {
   slip:   { n: 'สลิปคำนวณ', d: 'หน้าในอัลบั้ม', ph: 0, f: ['t', 'st', 'rows', 'tot', 'tag', 's'] },
   fbcover:  { n: 'ปกบทความ', d: 'รูปเดียว หัวข้อเหลือง', ph: 1, f: ['t', 's'], img: 'fb1.jpg', fb: 1 },
   fbbrand:  { n: 'เจาะแบรนด์', d: 'รูปร้าน กับโลโก้ในวงกลม', ph: 2, f: ['t', 's'], img: 'fb2.jpg', fb: 1 },
-  fbphotos: { n: 'อัลบั้มภาพจริง', d: 'รูปล้วน ไม่มีตัวหนังสือ', ph: 1, f: [], img: 'fb3.jpg', fb: 1 }
+  fbphotos: { n: 'อัลบั้มภาพจริง', d: 'รูปล้วน มีแค่คำว่า torpenguin', ph: 1, f: [], img: 'fb3.jpg', fb: 1 }
 };
 const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter('th', { granularity: 'word' }) : null;
 const words = s => seg ? [...seg.segment(s)].map(x => x.segment) : s.split(/(?<=\s)/);
@@ -89,6 +89,7 @@ const arrow = (c, col, y = 1250) => { c.save(); c.translate(930, y); c.fillStyle
 function label(c, cat, mode) {
   const a = 'torpenguin', b = ' / ', o = { wt: 600 };
   if (mode === 'plain') return T(c, a, 30, 71, 40, { ...o, col: K });
+  if (mode === 'word') { c.save(); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 12; T(c, a, 30, 71, 40, o); c.restore(); return; }
   const w = width(c, a + b, 30, 600);
   if (mode === 'tag') { const n = width(c, cat, 30, 600); c.fillStyle = SEC[cat]; c.fillRect(71 + w - 7, 35, n + 14, 43); }
   if (mode === 'dark') { c.save(); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 12; } // readable on a bright photo
@@ -209,7 +210,7 @@ const D = {
   },
   fbcover(c, p, g, cat, w, x) {
     c.fillStyle = '#000'; c.fillRect(0, 0, W, H); const [A] = boxes(p); photo(c, g(0), ...A.slice(0, 4), p.f?.[0], A[4], A[5]);
-    const gr = c.createLinearGradient(0, 470, 0, 862); [[0, 0], [.3, .22], [.6, .62], [.85, .93], [1, 1]].forEach(([a, v]) => gr.addColorStop(a, `rgba(0,0,0,${v})`)); c.fillStyle = gr; c.fillRect(0, 470, W, 394);
+    const gr = c.createLinearGradient(0, 470, 0, 862); [[0, 0], [.3, .22], [.6, .62], [.85, .93], [1, 1]].forEach(([a, v]) => gr.addColorStop(a, `rgba(0,0,0,${v})`)); c.fillStyle = gr; c.fillRect(0, 470, W, 394); shade(c, FADE.top, '0,0,0', 0, 1440); label(c, cat, 'word');
     if (p.k === 'fbbrand') {
       const q = x.seat('disc', 'วงกลมรูปแบรนด์', 70, 252, 356, 356), r = q.w / 2, X = q.x + r, Y = q.y + r, e = r * .933;
       if (x.marks?.length) disc(c, x.marks[0].im, X, Y, r);
@@ -235,13 +236,14 @@ export function draw(cv, p, o) {
   // Where a piece sits: its usual place, plus how far staff moved it and how much bigger they made it (p.o[key] = [dx, dy, scale]). It stays inside the picture; only Tor's cut-out may run over the edge.
   o = { ...o, seat(k, n, x, y, w, h) { const [dx = 0, dy = 0, z = 1] = p.o?.[k] || [], q = Math.min(4, Math.max(.3, z)), X = within(x + w / 2 + dx, w * q, W, k), Y = within(y + h / 2 + dy, h * q, H, k), r = { k, n, x: X - w * q / 2, y: Y - h * q / 2, w: w * q, h: h * q }; hits.push(r); return r; } }; cv.width = W * s; cv.height = H * s; c.setTransform(s, 0, 0, s, 0, 0); c.imageSmoothingQuality = 'high';
   (D[p.k] || D.point)(c, p, i => o.get(p.ph?.[i]), o.cat, warn, o);
-  const fb = KINDS[p.k]?.fb, st = o.stock && (p.ph || []).slice(0, KINDS[p.k]?.ph || 0).some(o.stock), M = (o.marks || []).slice(p.k === 'fbbrand' ? 1 : 0);
-  if (fb) marks(c, M, 56, st ? 108 : 44, 104, 'left', 560, o.seat); else if (['text', 'list', 'visual', 'slip'].includes(p.k)) marks(c, M, 1012, 22, 68, 'right', 480, o.seat); else marks(c, M, 1012, st ? 104 : 34, 104, 'right', 560, o.seat);
-  if (st) { // a stock photo must not pass for the real place
-    const w = width(c, 'ภาพประกอบ', 28, 500), x = fb ? 56 : 1012 - w - 32; c.fillStyle = 'rgba(0,0,0,.62)'; c.beginPath(); c.roundRect(x, 38, w + 32, 52, 12); c.fill(); T(c, 'ภาพประกอบ', 28, x + 16, 47, { wt: 500 });
-  }
+  const fb = KINDS[p.k]?.fb, M = (o.marks || []).slice(p.k === 'fbbrand' ? 1 : 0);
+  if (fb) marks(c, M, 66, 104, 104, 'left', 560, o.seat); else if (['text', 'list', 'visual', 'slip'].includes(p.k)) marks(c, M, 1012, 22, 68, 'right', 480, o.seat); else marks(c, M, 1012, 34, 104, 'right', 560, o.seat);
   if (o.arrow) arrow(c, ['text', 'list', 'visual', 'slip'].includes(p.k) ? K : SEC[o.cat]);
   if (o.hits) o.hits.push(...hits);
   return [...new Set(warn)];
+}
+/** The word torpenguin on a photo that goes out as it is, the same share of its width as on the 1080 layouts. */
+export function stamp(c, w) {
+  const k = w / W; c.save(); c.scale(k, k); const g = c.createLinearGradient(0, 0, 0, 170); g.addColorStop(0, 'rgba(0,0,0,.5)'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(0, 0, W, 170); label(c, '', 'word'); c.restore();
 }
 export const ready = () => Promise.all([500, 600, 700, 800].map(w => document.fonts.load(`${w} 40px Prompt`, 'กTorpenguin123')));

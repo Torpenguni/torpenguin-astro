@@ -208,7 +208,7 @@ HERO LAYER: ${c.hero} Real studio photography with true food and material textur
 
 THE TWIST: ${c.twist} It happens inside that same band. This is the brightest and sharpest part of the image.
 
-TEXT ZONE: the bottom 38% of the frame fades smoothly to near-black and holds nothing at all, reserved for a headline added later. Keep the top-left corner and a circle in the top-right corner calm and uncluttered for a label and a brand logo added later.
+TEXT ZONE: the bottom 38% of the frame fades smoothly to near-black and holds nothing at all, reserved for a headline added later. TOP-LEFT: the left half of the top 9% of the frame stays dark, even and empty, with no lights, highlights or objects, because the white word "torpenguin" and brand logos are set there later. Do not write that word yourself. Keep a circle in the top-right corner calm as well.
 
 COLOUR: ${c.color} Nothing else competes.
 
