@@ -3,7 +3,7 @@
 import { db, Stop } from './core.ts';
 
 /** A stock photo is known by its file name, so nobody has to say where it came from. px = Pexels, pb = Pixabay. */
-export const STOCK = /^\d{4}-\d{2}\/p[xb]-\d+\.jpg$/;
+export const STOCK = /^(?:[a-z]+\/)?\d{4}-\d{2}\/p[xb]-\d+\.jpg$/;
 /** Addresses a photo may be credited to. */
 export const SOURCE = /^https:\/\/(www\.pexels|pixabay)\.com\//;
 export const ready = () => !!(Deno.env.get('PIXABAY_API_KEY') || Deno.env.get('PEXELS_API_KEY'));
@@ -70,7 +70,8 @@ export async function search(q: string, n = 1) {
   return { ...found, from };
 }
 
-export async function keep(pid: unknown) {
+/** `at` = the folder of the brand it is for. */
+export async function keep(pid: unknown, at = '') {
   if (!Number.isSafeInteger(pid) || (pid as number) < 1) throw new Stop('bad_photo');
   const L = library(), x = await L.one(pid as number);
   const get = async (u: string) => {
@@ -83,7 +84,7 @@ export async function keep(pid: unknown) {
   // Now and then the library cannot hand over the large file of one photo; the next size down still does.
   const large = async () => { try { return await get(x.big); } catch (e) { if (!x.next) throw e; const b = await get(x.next); [x.w, x.h] = fit(x.w, x.h, 960, 720); return b; } };
   const [big, small] = await Promise.all([large(), get(x.small)]);
-  const id = `${new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7)}/${L.tag}-${pid}.jpg`, box = db.storage.from('social-media'), o = { contentType: 'image/jpeg', cacheControl: '31536000', upsert: true };
+  const id = `${at}${new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7)}/${L.tag}-${pid}.jpg`, box = db.storage.from('social-media'), o = { contentType: 'image/jpeg', cacheControl: '31536000', upsert: true };
   const r = await Promise.all([box.upload(id, big, o), box.upload(id.replace('.jpg', '-s.jpg'), small, o)]);
   const bad = r.find((v) => v.error); if (bad) throw bad.error;
   return { id, w: x.w, h: x.h, by: x.by, url: x.url };

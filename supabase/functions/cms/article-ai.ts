@@ -31,13 +31,13 @@ const part = (out: string, name: string) => out.match(new RegExp(`<${name}>\\s*(
 
 export const articleAi: Record<string, Action> = {
   async article_ideas(req, b) {
-    const m = await member(req); ai.needKey();
+    const m = await member(req, 'torpenguin'); ai.needKey();
     const s = source(b), R = await ai.rules(), u = await ai.count(m, 'idea', (R.limit ?? ai.DAILY) * 2);
     const d = obj(ai.read(await ai.say(u.id, angles(s, R, words(b.not, 12, 160)), 'low')));
     return { ideas: list(d.ideas, 4).map((x) => ({ head: str(x?.head, 160), why: str(x?.why, 400), gap: str(x?.gap, 200) })).filter((x) => x.head) };
   },
   async article_draft(req, b) {
-    const m = await member(req); ai.needKey();
+    const m = await member(req, 'torpenguin'); ai.needKey();
     const s = source(b), R = await ai.rules(), u = await ai.count(m, 'draft', R.limit ?? ai.DAILY), idea = obj(b.idea);
     const out = await ai.say(u.id, write(s, R, { head: str(idea.head, 160), why: str(idea.why, 400) }), 'medium');
     const body = part(out, 'บทความ'), d = obj(ai.read(part(out, 'ช่อง')));
@@ -45,7 +45,7 @@ export const articleAi: Record<string, Action> = {
     return { body, fields: fields(d, s.text), ask: words(d.ask, 5, 400), left: u.left };
   },
   async article_polish(req, b) {
-    const m = await member(req); ai.needKey();
+    const m = await member(req, 'torpenguin'); ai.needKey();
     const blocks: Block[] = list(b.blocks, 400).map((x) => ({ i: Number(x?.i), k: KINDS.includes(x?.k) ? x.k : 'p', t: String(x?.t ?? '') })).filter((x) => Number.isInteger(x.i) && x.t.trim());
     const how = Object.hasOwn(HOW, b.how) ? b.how as string : '', ask = str(b.ask, 1000);
     if (!blocks.length || (!how && !ask)) throw new Stop('incomplete');
@@ -55,13 +55,13 @@ export const articleAi: Record<string, Action> = {
     return { edits: list(d, 400).map((x) => ({ i: Number(x?.i), z: String(x?.z ?? '').replace(/\s*\n\s*/g, ' ').trim(), y: str(x?.y, 160) })).filter((x) => x.z && known.has(x.i) && known.get(x.i)!.k !== 'quote' && known.get(x.i)!.t.trim() !== x.z) };
   },
   async article_fill(req, b) {
-    const m = await member(req); ai.needKey();
+    const m = await member(req, 'torpenguin'); ai.needKey();
     const text = whole(b.text, TEXT); if (text.length < 200) throw new Stop('ai_short');
     const R = await ai.rules(), u = await ai.count(m, 'chat', (R.limit ?? ai.DAILY) * 5), d = obj(ai.read(await ai.say(u.id, fill(str(b.title, 200), text, R), 'low')));
     return { fields: fields(d, text), titles: words(d.titles, 3, 160) };
   },
   async article_facts(req, b) {
-    const m = await member(req); ai.needKey();
+    const m = await member(req, 'torpenguin'); ai.needKey();
     const text = whole(b.text, TEXT), from = whole(b.source, SOURCE); if (text.length < 80 || from.length < 80) throw new Stop('ai_short');
     const R = await ai.rules(), u = await ai.count(m, 'facts', (R.limit ?? ai.DAILY) * 3);
     return { fixes: list(ai.read(await ai.say(u.id, verify(text, from), 'low')), 12).map((v) => ({ x: str(v?.x, 800), y: str(v?.y, 400), z: str(v?.z, 800) })).filter((v) => v.x && v.y && v.x !== v.z && text.includes(v.x)) };

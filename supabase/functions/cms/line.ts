@@ -1,7 +1,8 @@
 // Work alerts: LINE for members who linked their account, email for everyone else and whenever LINE fails.
 // Needs the secrets LINE_CHANNEL_ID and LINE_CHANNEL_SECRET (LINE Official Account Manager > Settings > Messaging API).
-import { db, member, Stop, str, ok, hash, SITE, type Action, type Member, type Row } from './core.ts';
+import { db, member, Stop, str, ok, hash, SITE, sees, type Action, type Member, type Row } from './core.ts';
 import { sendNote } from './mail.ts';
+import { LOOKS, isSite } from './sites.ts';
 
 const API = Deno.env.get('LINE_BASE_URL') ?? 'https://api.line.me';
 const ID = (Deno.env.get('LINE_CHANNEL_ID') ?? '').trim(), SECRET = (Deno.env.get('LINE_CHANNEL_SECRET') ?? '').trim();
@@ -50,13 +51,14 @@ const title = (d: Row) => {
 /** Who hears about a step: leads when a post is sent to them (admins if there is no lead), its writer when it comes back or is approved. Never the person who did it. */
 export async function announce(by: Member, r: Row, step: string) {
   if (!['submit', 'back', 'approve'].includes(step)) return;
-  const all = ok(await db.from('cms_members').select('*').eq('active', true)) as Member[], others = all.filter((m) => m.user_id !== by.user_id);
+  const all = ok(await db.from('cms_members').select('*').eq('active', true)) as Member[], others = all.filter((m) => m.user_id !== by.user_id && sees(m, r.site));
+  const brand = isSite(r.site) ? LOOKS[r.site].n : 'Torpenguin';
   const leads = others.filter((m) => m.role === 'lead' && m.user_id !== r.created_by);
   const to = step === 'submit' ? (leads.length ? leads : others.filter((m) => m.role === 'admin')) : others.filter((m) => m.user_id === r.created_by);
   const about = title(r.data), link = `${SITE}/admin/social?job=${r.id}&openExternalBrowser=1`; // LINE's own browser has no login
-  const n: Note = step === 'submit' ? { subject: `รอตรวจ: ${about}`, lead: `${by.name} ส่งโพสต์มาให้ตรวจ`, about, link, button: 'เปิดตรวจ' }
-    : step === 'back' ? { subject: `ให้แก้: ${about}`, lead: `${by.name} ส่งโพสต์กลับมาให้แก้`, about, more: `ให้แก้: ${r.note}`, link, button: 'เปิดแก้' }
-    : { subject: `อนุมัติแล้ว: ${about}`, lead: `${by.name} อนุมัติโพสต์แล้ว ดาวน์โหลดไปโพสต์ได้`, about, link, button: 'เปิดโพสต์' };
+  const n: Note = step === 'submit' ? { subject: `${brand} รอตรวจ: ${about}`, lead: `${by.name} ส่งโพสต์ ${brand} มาให้ตรวจ`, about, link, button: 'เปิดตรวจ' }
+    : step === 'back' ? { subject: `${brand} ให้แก้: ${about}`, lead: `${by.name} ส่งโพสต์ ${brand} กลับมาให้แก้`, about, more: `ให้แก้: ${r.note}`, link, button: 'เปิดแก้' }
+    : { subject: `${brand} อนุมัติแล้ว: ${about}`, lead: `${by.name} อนุมัติโพสต์ ${brand} แล้ว ดาวน์โหลดไปโพสต์ได้`, about, link, button: 'เปิดโพสต์' };
   await Promise.all(to.map((m) => tell(m, n).catch((e) => console.error('alert', String(e)))));
 }
 

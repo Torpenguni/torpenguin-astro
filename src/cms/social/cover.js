@@ -1,4 +1,6 @@
 // The photo-composite cover: AI makes three, staff tick one, and may ask for changes until it is right.
+import { KINDS } from './render.js';
+import { rules } from './site.js';
 const str = (v, n) => typeof v === 'string' ? v.trim().slice(0, n) : '';
 export const isMade = p => /\/ai-[\w-]+\.jpg$/.test(p?.id || '');
 export function readCovers(d) {
@@ -21,7 +23,7 @@ export function coverer({ h, btn, say, steps, go, render, keep, api, job, send, 
   /** A new picture, a change (`ask`), or the detailed version (`up`) of the one on screen. Changing a detailed picture keeps it detailed. */
   async function paint(c, ask, up) {
     const S = job(), from = ask || up ? [c.v[c.i]] : S.cover.own ? mine(S) : [], fine = !!up || (!!ask && isFine(c)); if (wait.get(c)) return; wait.set(c, ask ? 'กำลังแก้ภาพ' : up ? 'กำลังทำแบบละเอียด' : 'กำลังทำภาพ'); err.delete(c); show();
-    try { const x = await api.makeCover({ p: c.p, ask, from, fine }); c.v = [...c.v, x.id].slice(-6); if (fine) c.f = [...(c.f || []), x.id].slice(-6); c.i = c.v.length - 1; if (ask) text.delete(c); if (job() === S) keep(); }
+    try { const x = await api.makeCover({ site: S.site, p: c.p, ask, from, fine }); c.v = [...c.v, x.id].slice(-6); if (fine) c.f = [...(c.f || []), x.id].slice(-6); c.i = c.v.length - 1; if (ask) text.delete(c); if (job() === S) keep(); }
     catch (e) { if (e?.code === 'cover_off') off = true; else err.set(c, e?.message || 'ทำภาพไม่สำเร็จ ลองอีกครั้ง'); }
     wait.delete(c); show();
   }
@@ -38,7 +40,7 @@ export function coverer({ h, btn, say, steps, go, render, keep, api, job, send, 
     else if (S.photos.length >= 10) return say('ใส่ได้ไม่เกิน 10 รูป เอารูปที่ไม่ใช้ออกก่อน');
     else if (!S.pages.length && !S.fb) S.photos.unshift(ph);
     else { S.photos.push(ph); const n = S.photos.length - 1; seat(S, n); }
-    if (!S.pages.length && ['text', 'visual', 'list'].includes(S.ig.k)) S.ig.k = 'bar';
+    if (!S.pages.length && !KINDS[S.ig.k].ph) S.ig.k = rules(S.site).cover;
     keep(); go(S.pages.length || S.fb ? 3 : 2);
   }
   const copy = c => navigator.clipboard.writeText(c.p).then(() => say('คัดลอก prompt แล้ว วางใน ChatGPT ได้เลย'), () => say('คัดลอกไม่ได้ ลองอีกครั้ง'));

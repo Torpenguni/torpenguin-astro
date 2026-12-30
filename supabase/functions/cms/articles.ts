@@ -77,7 +77,7 @@ async function publishHealth() {
 }
 
 export const articles: Record<string, Action> = {
-  async health(req) { adminOnly(await member(req)); return { publish: await publishHealth(), mail: !!Deno.env.get('RESEND_API_KEY') }; },
+  async health(req) { adminOnly(await member(req, 'torpenguin')); return { publish: await publishHealth(), mail: !!Deno.env.get('RESEND_API_KEY') }; },
 
   // Called every 5 minutes by the database (supabase/migrations/20261224_cms_timer.sql). Anyone may call it:
   // it only starts the workflow, only when something is due, and at most once every 4 minutes.
@@ -89,10 +89,10 @@ export const articles: Record<string, Action> = {
     return { started: recent.length ? false : await startWorkflow() };
   },
 
-  async save(req, b) { const m = await member(req); return { post: await save(m, b) }; },
+  async save(req, b) { const m = await member(req, 'torpenguin'); return { post: await save(m, b) }; },
 
   async publish(req, b) {
-    const m = await member(req);
+    const m = await member(req, 'torpenguin');
     const at = b.publish_at ? new Date(b.publish_at) : new Date();
     if (isNaN(+at)) throw new Stop('bad_date');
     // Taking a live article off the site breaks its links, so that needs an admin.
@@ -104,7 +104,7 @@ export const articles: Record<string, Action> = {
   },
 
   async discard(req, b) {
-    const m = await member(req);
+    const m = await member(req, 'torpenguin');
     const r = ok(await db.from('cms_posts').delete().eq('id', b.id).eq('version', b.version).in('status', ['draft', 'failed']).select('slug')) as Row[];
     if (!r.length) throw new Stop('changed', 409);
     await log(m.name, 'discard', r[0].slug);

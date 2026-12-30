@@ -42,7 +42,7 @@ export const news: Record<string, Action> = {
     return { saved: once.length, skipped: (b.rows?.length ?? 0) - once.length, used: used.map((r) => r.id) };
   },
   async social_news_use(req, b) {
-    const m = await member(req);
+    const m = await member(req, 'torpenguin');
     if (!ID.test(String(b.id))) throw new Stop('gone', 404);
     const mark = { used_by: m.user_id, used_name: m.name, used_at: new Date().toISOString() };
     const won = ok(await db.from('social_news').update(mark).eq('id', b.id).eq('open', true).is('used_name', null).select().maybeSingle()) as Row | null;
@@ -51,5 +51,5 @@ export const news: Record<string, Action> = {
     if (r?.open && r.used_by === m.user_id) return { news: r };
     throw new Stop(r ? 'news_taken' : 'gone', 409);
   },
-  async social_news_release(req, b) { await release(await member(req), b.id); return {}; },
+  async social_news_release(req, b) { await release(await member(req, 'torpenguin'), b.id); return {}; },
 };
