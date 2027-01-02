@@ -70,7 +70,7 @@ const title = (d: Row) => {
   const s = t.replace(/\*\*/g, '').replace(/\s+/g, ' ').trim();
   return s.length > 80 ? s.slice(0, 79) + '…' : s;
 };
-const day = (w?: string) => (w ? `โพสต์ ${new Date(`${w}:00Z`).toLocaleDateString('th-TH', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })} ${w.slice(11)} น.` : 'ยังไม่กำหนดวันโพสต์');
+const day = (w?: string) => (w ? `ลง ${new Date(`${w}:00Z`).toLocaleDateString('th-TH', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })} ${w.slice(11)} น.` : 'ยังไม่กำหนดวันโพสต์');
 const start = (s: unknown, max = 90) => { const t = String(s ?? '').trim().split('\n')[0].trim(); return t.length > max ? t.slice(0, max).trimEnd() + '…' : t; };
 const box = () => db.storage.from('social-media'), DAYS = 90; // how long a cover in an alert can be seen
 /** Keeps the covers the screen drew for this step and gives each an address LINE and mail can open. */
@@ -94,9 +94,9 @@ export async function announce(by: Member, r: Row, step: string, covers: Row = {
   const leads = others.filter((m) => m.role === 'lead' && m.user_id !== r.created_by);
   const to = step === 'submit' ? (leads.length ? leads : others.filter((m) => m.role === 'admin')) : others.filter((m) => m.user_id === r.created_by);
   const about = title(r.data), link = `${SITE}/admin/social?job=${r.id}&openExternalBrowser=1`; // LINE's own browser has no login
-  const n: Note = step === 'submit' ? { subject: `รอตรวจ: ${about}`, lead: `${by.name} ส่งโพสต์มาให้ตรวจ`, about, link, button: 'เปิดตรวจ' }
-    : step === 'back' ? { subject: `ให้แก้: ${about}`, lead: `${by.name} ส่งโพสต์กลับมาให้แก้`, about, more: `ให้แก้: ${r.note}`, link, button: 'เปิดแก้' }
-    : { subject: `อนุมัติแล้ว: ${about}`, lead: `${by.name} อนุมัติโพสต์แล้ว ดาวน์โหลดไปโพสต์ได้`, about, link, button: 'เปิดโพสต์' };
+  const n: Note = step === 'submit' ? { subject: `รอตรวจ: ${about}`, lead: `${by.name} ส่งมาให้ตรวจ`, about, link, button: 'เปิดตรวจ' }
+    : step === 'back' ? { subject: `ให้แก้: ${about}`, lead: `${by.name} ส่งกลับมาให้แก้`, about, more: `ให้แก้: ${r.note}`, link, button: 'เปิดแก้' }
+    : { subject: `อนุมัติแล้ว: ${about}`, lead: `${by.name} อนุมัติแล้ว โพสต์ได้`, about, link, button: 'เปิดโพสต์' };
   if (!to.length) return;
   n.cards = await cards(r, covers); n.day = day(r.data.when);
   await Promise.all(to.map((m) => tell(m, n).catch((e) => console.error('alert', String(e)))));
