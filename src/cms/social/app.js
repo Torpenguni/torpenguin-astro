@@ -1,5 +1,5 @@
 // torpenguin.com/admin/social: staff tell a story, AI drafts the posts, a team lead approves, Tor watches.
-import { draw, ready, stamp, KINDS, SEC, boxes, inB, lines } from './render.js';
+import { draw, ready, stamp, ground, KINDS, SEC, boxes, inB, lines } from './render.js';
 import { SAMPLE, SAMPLE_NP, take, check, has, swapText, readFix, isStock } from './draft.js';
 import { edit, TONES } from './edit.js';
 import { finder } from './find.js';
@@ -199,9 +199,24 @@ function Step3() {
         showHeads && h('div', { style: 'margin-top:4px' }, h('h2', null, 'เลือกหัวข้อที่ใช่'), h('.heads', null, S.heads.map(t => h('button', { type: 'button', 'aria-pressed': String(lines(t).join() === lines(P.t).join()), onclick: () => { P.t = t; keep(); render(); } }, lines(t).join(' '))))),
         alt && h('label.f', null, h('b', null, 'รูปแบบของหน้านี้'), h('select', { id: 'kind', onchange: e => { P.k = e.target.value; const n = KINDS[P.k].ph; P.ph = (P.ph || []).slice(0, n); while (P.ph.length < n) P.ph.push(0); P.f = P.ph.map((_, i) => P.f?.[i] || [.5, .4, 1]); keep(); render(); } }, alt.map(k => h('option', { value: k, selected: k === P.k }, KINDS[k].n)))),
         K.f.map(f => f === 'tor' ? art.tor && h('label.ck', { style: 'margin-top:10px' }, h('input', { type: 'checkbox', id: 'tor', checked: P.tor, onchange: e => { P.tor = e.target.checked; touch(); } }), 'ใส่รูปต่อเพนกวิน') : h('label.f', null, h('b', null, LAB[f][0]), input('f-' + f, P[f], v => { P[f] = v; touch(); }, LAB[f][1]), LAB[f][2] && h('small', null, LAB[f][2]))),
-        !raw && (fb || S.pi === 0) && Brands(), photos, !lock && K.ph > 0 && h('div', { style: 'margin-top:10px' }, h('button.link', { type: 'button', onclick: () => { S.np = true; go(1.5); } }, 'หารูปเพิ่ม'), (fb || S.pi === 0) && h('button.link', { type: 'button', style: 'margin-left:18px', onclick: () => go(1.6) }, S.cover ? 'แก้ภาพปกที่ AI ทำ' : 'ให้ AI ทำภาพปก 3 แบบ')), album, When(), h('label.f', null, h('b', null, 'แคปชัน ' + (fb ? 'Facebook' : 'Instagram')), cb),
+        !raw && !lock && Looks(P, fb), !raw && (fb || S.pi === 0) && Brands(), photos, !lock && K.ph > 0 && h('div', { style: 'margin-top:10px' }, h('button.link', { type: 'button', onclick: () => { S.np = true; go(1.5); } }, 'หารูปเพิ่ม'), (fb || S.pi === 0) && h('button.link', { type: 'button', style: 'margin-left:18px', onclick: () => go(1.6) }, S.cover ? 'แก้ภาพปกที่ AI ทำ' : 'ให้ AI ทำภาพปก 3 แบบ')), album, When(), h('label.f', null, h('b', null, 'แคปชัน ' + (fb ? 'Facebook' : 'Instagram')), cb),
         !lock && h('.f', { style: 'margin-top:22px' }, h('label', { for: 'ask' }, h('b', { style: 'font-weight:600' }, 'บอก AI ให้แก้')), h('div', { style: 'margin:6px 0 8px' }, askB), btn('ให้ AI แก้', () => askB.value.trim() ? ai(askB.value.trim()) : askB.focus())),
         S.id && (isAdmin() || (mine(S) && ['draft', 'back'].includes(S.status))) && Del())), Send()];
+}
+/** The colour behind the words and the size of every text on this page. Kept on the page itself: bg, and z = { all, <field>: times the usual size }. */
+const COLOURS = [['#0a0a0a', 'ดำ'], ['#ffffff', 'ขาว'], ['#f7f3ea', 'ครีม'], [SEC.news, 'ฟ้า'], [SEC.interview, 'ชมพู'], [SEC.knowledge, 'เหลือง'], [SEC['case study'], 'ม่วง'], [SEC.event, 'เขียว'], [SEC['good tables'], 'ส้ม']];
+function Looks(P, fb) {
+  const usual = ground(P.k, S.cat), paint = () => { keep(); requestAnimationFrame(big); clearTimeout(touch.t); touch.t = setTimeout(paintAll, 120); };
+  const own = h('input', { type: 'color', id: 'bg-own', value: P.bg || usual, 'aria-label': 'เลือกสีพื้นหลังเอง', oninput: e => colour(e.target.value) }), sw = [[null, 'สีเดิม'], ...COLOURS.filter(([v]) => v !== usual && !(usual === '#000000' && v === '#0a0a0a'))].map(([v, n]) => h('button', { type: 'button', style: '--c:' + (v || usual), 'data-v': v || '', title: n, 'aria-label': 'พื้นหลังสี' + (v ? n : 'เดิม'), onclick: () => colour(v) }));
+  const mark = () => { sw.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === (P.bg || '')))); own.parentElement?.classList.toggle('on', !!P.bg && !sw.some(b => b.dataset.v === P.bg)); own.value = P.bg || usual; };
+  const colour = v => { if (v) P.bg = v; else delete P.bg; mark(); paint(); };
+  const names = [['all', 'ทุกข้อความ'], ...KINDS[P.k].f.filter(f => f !== 'tor').map(f => [f, LAB[f][0]]), ['lb', fb || ['visual', 'slip'].includes(P.k) ? 'คำว่า torpenguin' : 'torpenguin และหมวด']];
+  const size = (k, v) => { if (v === 100) { if (P.z) { delete P.z[k]; if (!Object.keys(P.z).length) delete P.z; } } else (P.z ||= {})[k] = v / 100; paint(); };
+  const rows = names.map(([k, n]) => h('label.sz' + (k === 'all' ? '.all' : ''), null, h('span', null, n), h('input', { type: 'range', id: 'sz-' + k, min: 50, max: 200, step: 5, value: Math.round((P.z?.[k] || 1) * 100), oninput: e => { size(k, +e.target.value); e.target.nextSibling.textContent = e.target.value + '%'; } }), h('output', null, Math.round((P.z?.[k] || 1) * 100) + '%'), h('small', { 'data-full': k, hidden: true }, 'เต็มพื้นที่แล้ว')));
+  const box = h('.f.looks', { style: 'margin-top:22px' }, h('b', null, 'สีพื้นหลัง'), h('.sws', { role: 'group', 'aria-label': 'สีพื้นหลัง' }, sw, h('label.own', { title: 'เลือกสีเอง' }, own, h('span', null, 'เลือกเอง'))),
+    KINDS[P.k].ph > 0 && h('small.mute', null, 'สีจะอยู่ส่วนที่มีตัวหนังสือ รูปยังเหมือนเดิม'), h('.row.between', { style: 'margin-top:18px' }, h('b', null, 'ขนาดตัวหนังสือ'), h('button.link', { type: 'button', onclick: () => { delete P.z; keep(); render(); } }, 'คืนขนาดเดิม')), rows,
+    !fb && S.pages.length > 1 && h('button.link', { type: 'button', onclick: () => { S.pages.forEach(q => { if (q === P) return; for (const k of ['bg', 'z']) if (P[k]) q[k] = JSON.parse(JSON.stringify(P[k])); else delete q[k]; }); keep(); paintAll(); say('ใช้สีและขนาดนี้กับทุกหน้าแล้ว'); } }, 'ใช้สีและขนาดนี้กับทุกหน้า'));
+  mark(); return box;
 }
 /** The brands in the story, each with its logo on the cover. */
 function Brands() {
@@ -249,7 +264,7 @@ function logoTools(k) {
     b.look === 'white' && h('p.mute', { style: 'margin-top:6px' }, 'เปลี่ยนสีโลโก้แล้ว เช็กกับแบรนด์ก่อนว่าอนุญาต')];
 }
 const Place = placer({ h, btn, keep, redraw: () => requestAnimationFrame(big), extra: logoTools });
-const big = () => { const c = $('#big'), p = cur(), hits = []; if (!c || !p) return []; const w = draw(c, p, { ...opts(S, p, S.pi, 1080), hits }); Place.sync(hits); return w; };
+const big = () => { const c = $('#big'), p = cur(), hits = [], full = new Set(); if (!c || !p) return []; const w = draw(c, p, { ...opts(S, p, S.pi, 1080), hits, full }); Place.sync(hits); document.querySelectorAll('[data-full]').forEach(e => { const k = e.dataset.full; e.hidden = k === 'all' || !full.has(k); }); return w; };
 function paintAll() {
   document.querySelectorAll('img[data-pic]:not([src])').forEach(e => { const im = pic(e.dataset.pic); if (im) e.src = im.src; });
   if (!art.ok) return; const w = big();
