@@ -115,7 +115,7 @@ async function request(usage: number, messages: Block[], effort: 'low' | 'medium
     if (r.status === 402 || j.error?.details?.error_code === 'enforced_spend_limit_reached') throw new Stop('ai_money', 502);
     if (r.status === 429 || r.status >= 500) throw new Stop('ai_busy', 503);
     if (tools && /web search/i.test(j.error?.message ?? '')) throw new Stop('search_off', 502);
-    throw new Stop('ai_bad', 502);
+    throw new Stop(tools ? 'search_bad' : 'ai_bad', 502);
   }
   spent.i += j.usage?.input_tokens ?? 0; spent.o += j.usage?.output_tokens ?? 0; spent.s += j.usage?.server_tool_use?.web_search_requests ?? 0;
   await db.from('social_usage').update({ input_tokens: spent.i, output_tokens: spent.o, ...(tools ? { searches: spent.s } : {}) }).eq('id', usage);
@@ -135,7 +135,7 @@ async function claude(usage: number, text: string, images: string[], effort: 'lo
 /** Looks things up on the web. A find is kept only when its address was really among the search results. */
 async function lookUp(usage: number, text: string) {
   const messages: Block[] = [{ role: 'user', content: text }], seen = new Set<string>(), spent = { i: 0, o: 0, s: 0 };
-  const tools = [{ type: 'web_search_20250305', name: 'web_search', max_uses: SEARCHES, user_location: { type: 'approximate', country: 'TH', timezone: 'Asia/Bangkok' } }];
+  const tools = [{ type: 'web_search_20250305', name: 'web_search', max_uses: SEARCHES }]; // no user_location: Anthropic answers 400 "Country code TH is not supported"
   for (let n = 0; ; n++) {
     const j = await request(usage, messages, 'low', tools, spent), content: Block[] = j.content ?? [];
     for (const c of content) if (c.type === 'web_search_tool_result' && Array.isArray(c.content)) for (const x of c.content) seen.add(plainUrl(x.url));
