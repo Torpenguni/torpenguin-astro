@@ -27,8 +27,8 @@ export function take(S, d, KINDS) {
   if (!d || typeof d !== 'object') throw { code: 'invalid_json' };
   const foc = d.focus, old = S.pages;
   if (Array.isArray(d.heads)) S.heads = d.heads.map(str).filter(Boolean).slice(0, 3);
-  /** A page that keeps its layout keeps what staff moved on it, and its photo's framing if the photo is the same. */
-  const stay = (p, q) => { if (q && q.k === p.k) { if (q.o) p.o = q.o; if (q.ph?.join() === p.ph.join() && q.f) p.f = q.f; } return p; }, fb = S.fb;
+  /** A page that keeps its layout keeps what staff moved, coloured or resized on it, and its photo's framing if the photo is the same. */
+  const stay = (p, q) => { if (q && q.k === p.k) { for (const k of ['o', 'bg', 'z']) if (q[k]) p[k] = q[k]; if (q.ph?.join() === p.ph.join() && q.f) p.f = q.f; } return p; }, fb = S.fb;
   if (S.ch.ig) {
     let a = (Array.isArray(d.pages) ? d.pages : []).filter(x => x && typeof x === 'object'); if (!a.length) throw { code: 'invalid_json' };
     a = S.ig.album ? a.slice(0, 8) : a.slice(0, 1);
