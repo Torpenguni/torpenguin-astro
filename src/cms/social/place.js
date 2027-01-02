@@ -52,6 +52,8 @@ export function placer({ h, btn, keep, redraw, extra }) {
       hits.forEach(r => { const e = els.get(r.k), s = e.style; s.left = r.x / 10.8 + '%'; s.top = r.y / 13.5 + '%'; s.width = r.w / 10.8 + '%'; s.height = r.h / 13.5 + '%'; e.setAttribute('aria-label', r.n + ' ลากเพื่อเลื่อน หรือใช้ปุ่มลูกศร กด + หรือ - เพื่อปรับขนาด'); }); size();
     },
     pick(k) { if (hit(k)) { pick(k); stage.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); els.get(k)?.focus({ preventScroll: true }); } },
+    /** Lets go of the chosen piece. */
+    clear() { if (sel) { sel = ''; mark(); fill(); } },
     refill: fill, has: k => !!hit(k),
   };
 }

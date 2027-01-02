@@ -10,6 +10,7 @@ import { CHECKED, label, when } from './news.js';
 import { formName } from './forms.js';
 import { liner } from './line.js';
 import { placer } from './place.js';
+import { typist } from './type.js';
 import { LOOKS, CUTS, suggest, canWhite, cut } from './logo.js';
 import * as brands from './brands.js';
 import * as api from './backend.js';
@@ -179,10 +180,10 @@ function Step3() {
   const rev = Review(), raw = P.k === 'fbphotos';
   const swap = (i, dx) => { const a = S.pages, j = i + dx; if (j < 0 || j >= a.length) return;[a[i], a[j]] = [a[j], a[i]]; S.pi = j; keep(); render(); };
   const cvs = h('canvas.big' + (K.ph ? '.drag' : ''), { id: 'big', role: 'img', 'aria-label': 'ภาพโพสต์ ' + lines(P.t || P.q || P.p0).join(' '), tabindex: K.ph ? 0 : null }); if (K.ph && !raw && canEdit()) dragger(cvs, P); const cv = raw ? null : Place.stage(cvs, P, canEdit());
-  const prev = h('.prev', null, raw ? h('.drop', { style: 'border:0;padding:0' }, P.ph.map(i => h('.ph.wm', null, photo(S.photos[i]?.id, 'รูปที่ ' + (i + 1))))) : cv[0],
+  const prev = h('.prev', null, raw ? h('.drop', { style: 'border:0;padding:0' }, P.ph.map(i => h('.ph.wm', null, photo(S.photos[i]?.id, 'รูปที่ ' + (i + 1))))) : [cv[0], Type.stage(cv[0], cvs, P, canEdit(), cv[1])],
     !fb && S.pages.length > 1 && h('.strip', { role: 'group', 'aria-label': 'หน้าในอัลบั้ม' }, S.pages.map((p, i) => h('button', { type: 'button', 'aria-label': 'หน้า ' + (i + 1), 'aria-pressed': String(i === S.pi), onclick: () => { S.pi = i; render(); } }, h('canvas', { 'data-p': i })))),
     !fb && S.pages.length > 1 && h('.row.between', null, h('span', null, `หน้า ${S.pi + 1} จาก ${S.pages.length}`), canEdit() && h('.row', null, S.pi > 1 && h('button.link', { type: 'button', onclick: () => swap(S.pi, -1) }, 'เลื่อนขึ้นก่อน'), S.pi > 0 && S.pi < S.pages.length - 1 && h('button.link', { type: 'button', onclick: () => swap(S.pi, 1) }, 'เลื่อนไปหลัง'), S.pi > 0 && S.pages.length > 2 && h('button.link', { type: 'button', onclick: () => { S.pages.splice(S.pi, 1); S.pi--; keep(); render(); } }, 'ลบหน้านี้'))),
-    K.ph > 0 && !raw && canEdit() && h('p.mute', { style: 'font-size:14px;margin-top:8px' }, 'ลากบนภาพเพื่อเลื่อนรูป'), cv?.[1],
+    !raw && canEdit() && h('p.mute', { style: 'font-size:14px;margin-top:8px' }, K.ph ? 'กดตัวหนังสือเพื่อพิมพ์แก้ กดรูปเพื่อเปลี่ยน ลากรูปเพื่อเลื่อน' : 'กดตัวหนังสือเพื่อพิมพ์แก้ กดพื้นหลังเพื่อเปลี่ยนสี'), cv?.[1],
     fb && S.fba && !raw && h('.after', null, (P.xs || []).map(i => S.photos[i] && h('.wm', null, photo(S.photos[i].id, 'ภาพต่อจากปก')))));
   const al = fb && S.fba ? (raw ? P.ph : P.xs ||= []) : null, slots = ['รูป'], names = P.k === 'split' ? ['รูปซ้ายบน', 'รูปขวาล่าง'] : P.k === 'clip' ? ['รูปช่อง 1', 'รูปช่อง 2', 'รูปช่อง 3'] : P.k === 'fbbrand' ? ['รูปร้าน', 'โลโก้'] : slots, slotN = P.k === 'fbbrand' && brands.shown(S)[0]?.id ? 1 : K.ph;
   const photos = K.ph > 0 && !raw && S.photos.length > 0 && Array.from({ length: slotN }, (_, j) => h('.f', { style: 'margin-top:16px' }, h('b', null, names[j]), h('.thumbs', null, S.photos.map((p, i) => h('button', { type: 'button', 'aria-label': names[j] + ' ใช้รูปที่ ' + (i + 1), 'aria-pressed': String(P.ph[j] === i), onclick: () => { P.ph[j] = i; (P.f ||= [])[j] = [.5, .4, 1]; keep(); render(); } }, photo(p.id, ''))), j === 0 && (fb || S.pi === 0) && brands.shown(S).filter(b => b.id).map(b => h('button.lgt', { type: 'button', 'aria-label': 'ปรับโลโก้ ' + b.n, onclick: () => tune(b) }, photo(b.id, '')))), h('label', { style: 'display:block' }, h('span.mute', { style: 'font-size:14px' }, 'ขยายรูป'), h('input', { type: 'range', id: 'z' + j, min: 1, max: 2.5, step: .05, value: P.f?.[j]?.[2] || 1, oninput: e => { ((P.f ||= [])[j] ||= [.5, .4, 1])[2] = +e.target.value; touch(); } })), P.k === 'fbbrand' && j === 1 && [['ซ้ายขวา', 0], ['ขึ้นลง', 1]].map(([t, n]) => h('label', { style: 'display:block' }, h('span.mute', { style: 'font-size:14px' }, 'เลื่อนรูปในวงกลม ' + t), h('input', { type: 'range', id: 'c' + n, min: 0, max: 1, step: .02, value: P.f?.[j]?.[n] ?? .5, oninput: e => { ((P.f ||= [])[j] ||= [.5, .4, 1])[n] = +e.target.value; touch(); } }))), Tools(S.photos[P.ph[j]], P.ph[j])));
@@ -205,19 +206,40 @@ function Step3() {
 }
 /** The colour behind the words and the size of every text on this page. Kept on the page itself: bg, and z = { all, <field>: times the usual size }. */
 const COLOURS = [['#0a0a0a', 'ดำ'], ['#ffffff', 'ขาว'], ['#f7f3ea', 'ครีม'], [SEC.news, 'ฟ้า'], [SEC.interview, 'ชมพู'], [SEC.knowledge, 'เหลือง'], [SEC['case study'], 'ม่วง'], [SEC.event, 'เขียว'], [SEC['good tables'], 'ส้ม']];
-function Looks(P, fb) {
-  const usual = ground(P.k, S.cat), paint = () => { keep(); requestAnimationFrame(big); clearTimeout(touch.t); touch.t = setTimeout(paintAll, 120); };
-  const own = h('input', { type: 'color', id: 'bg-own', value: P.bg || usual, 'aria-label': 'เลือกสีพื้นหลังเอง', oninput: e => colour(e.target.value) }), sw = [[null, 'สีเดิม'], ...COLOURS.filter(([v]) => v !== usual && !(usual === '#000000' && v === '#0a0a0a'))].map(([v, n]) => h('button', { type: 'button', style: '--c:' + (v || usual), 'data-v': v || '', title: n, 'aria-label': 'พื้นหลังสี' + (v ? n : 'เดิม'), onclick: () => colour(v) }));
-  const mark = () => { sw.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === (P.bg || '')))); own.parentElement?.classList.toggle('on', !!P.bg && !sw.some(b => b.dataset.v === P.bg)); own.value = P.bg || usual; };
-  const colour = v => { if (v) P.bg = v; else delete P.bg; mark(); paint(); };
-  const names = [['all', 'ทุกข้อความ'], ...KINDS[P.k].f.filter(f => f !== 'tor').map(f => [f, LAB[f][0]]), ['lb', fb || ['visual', 'slip'].includes(P.k) ? 'คำว่า torpenguin' : 'torpenguin และหมวด']];
-  const size = (k, v) => { if (v === 100) { if (P.z) { delete P.z[k]; if (!Object.keys(P.z).length) delete P.z; } } else (P.z ||= {})[k] = v / 100; paint(); };
-  const rows = names.map(([k, n]) => h('label.sz' + (k === 'all' ? '.all' : ''), null, h('span', null, n), h('input', { type: 'range', id: 'sz-' + k, min: 50, max: 200, step: 5, value: Math.round((P.z?.[k] || 1) * 100), oninput: e => { size(k, +e.target.value); e.target.nextSibling.textContent = e.target.value + '%'; } }), h('output', null, Math.round((P.z?.[k] || 1) * 100) + '%'), h('small', { 'data-full': k, hidden: true }, 'เต็มพื้นที่แล้ว')));
-  const box = h('.f.looks', { style: 'margin-top:22px' }, h('b', null, 'สีพื้นหลัง'), h('.sws', { role: 'group', 'aria-label': 'สีพื้นหลัง' }, sw, h('label.own', { title: 'เลือกสีเอง' }, own, h('span', null, 'เลือกเอง'))),
-    KINDS[P.k].ph > 0 && h('small.mute', null, 'สีจะอยู่ส่วนที่มีตัวหนังสือ รูปยังเหมือนเดิม'), h('.row.between', { style: 'margin-top:18px' }, h('b', null, 'ขนาดตัวหนังสือ'), h('button.link', { type: 'button', onclick: () => { delete P.z; keep(); render(); } }, 'คืนขนาดเดิม')), rows,
-    !fb && S.pages.length > 1 && h('button.link', { type: 'button', onclick: () => { S.pages.forEach(q => { if (q === P) return; for (const k of ['bg', 'z']) if (P[k]) q[k] = JSON.parse(JSON.stringify(P[k])); else delete q[k]; }); keep(); paintAll(); say('ใช้สีและขนาดนี้กับทุกหน้าแล้ว'); } }, 'ใช้สีและขนาดนี้กับทุกหน้า'));
-  mark(); return box;
+const paint = () => { keep(); requestAnimationFrame(big); clearTimeout(touch.t); touch.t = setTimeout(paintAll, 150); };
+const setColour = (P, v) => { if (v) P.bg = v; else delete P.bg; syncForm(P); paint(); };
+const setSize = (P, k, v) => { if (v === 100) { if (P.z) { delete P.z[k]; if (!Object.keys(P.z).length) delete P.z; } } else (P.z ||= {})[k] = v / 100; syncForm(P); paint(); };
+const sizeOf = (P, k) => Math.round((P.z?.[k] || 1) * 100);
+/** The same page can be changed on the picture and in the form: this brings every control in line with it. */
+function syncForm(P) {
+  const put = (e, v) => { if (e && e !== document.activeElement && e.value !== v) e.value = v; };
+  KINDS[P.k].f.forEach(f => put($('#f-' + f), P[f] == null ? '' : String(P[f])));
+  document.querySelectorAll('[data-sz]').forEach(e => { const v = sizeOf(P, e.dataset.sz); put(e, String(v)); e.nextSibling.textContent = v + '%'; });
+  document.querySelectorAll('.sws').forEach(w => { const b = [...w.querySelectorAll('button')], own = w.querySelector('.own'); b.forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v === (P.bg || '')))); own.classList.toggle('on', !!P.bg && !b.some(x => x.dataset.v === P.bg)); put(own.firstChild, P.bg || ground(P.k, S.cat)); });
 }
+function Swatches(P) {
+  const usual = ground(P.k, S.cat);
+  return h('.sws', { role: 'group', 'aria-label': 'สีพื้นหลัง' }, [[null, 'สีเดิม'], ...COLOURS.filter(([v]) => v !== usual && !(usual === '#000000' && v === '#0a0a0a'))].map(([v, n]) => h('button', { type: 'button', style: '--c:' + (v || usual), 'data-v': v || '', title: n, 'aria-pressed': String((v || '') === (P.bg || '')), 'aria-label': 'พื้นหลังสี' + (v ? n : 'เดิม'), onclick: () => setColour(P, v) })),
+    h('label.own' + (P.bg && !COLOURS.some(([v]) => v === P.bg) ? '.on' : ''), { title: 'เลือกสีเอง' }, h('input', { type: 'color', value: P.bg || usual, 'aria-label': 'เลือกสีพื้นหลังเอง', oninput: e => setColour(P, e.target.value) }), h('span', null, 'เลือกเอง')));
+}
+const SizeRow = (P, k, n) => h('label.sz' + (k === 'all' ? '.all' : ''), null, h('span', null, n), h('input', { type: 'range', 'data-sz': k, min: 50, max: 200, step: 5, value: sizeOf(P, k), oninput: e => { setSize(P, k, +e.target.value); e.target.nextSibling.textContent = e.target.value + '%'; } }), h('output', null, sizeOf(P, k) + '%'), h('small', { 'data-full': k, hidden: true }, 'เต็มพื้นที่แล้ว'));
+const labelName = (P, fb) => fb || ['visual', 'slip'].includes(P.k) ? 'คำว่า torpenguin' : 'torpenguin และหมวด';
+function Looks(P, fb) {
+  return h('.f.looks', { style: 'margin-top:22px' }, h('b', null, 'สีพื้นหลัง'), Swatches(P),
+    KINDS[P.k].ph > 0 && h('small.mute', null, 'สีจะอยู่ส่วนที่มีตัวหนังสือ รูปยังเหมือนเดิม'), h('.row.between', { style: 'margin-top:18px' }, h('b', null, 'ขนาดตัวหนังสือ'), h('button.link', { type: 'button', onclick: () => { delete P.z; syncForm(P); paint(); } }, 'คืนขนาดเดิม')),
+    [['all', 'ทุกข้อความ'], ...KINDS[P.k].f.filter(f => f !== 'tor').map(f => [f, LAB[f][0]]), ['lb', labelName(P, fb)]].map(([k, n]) => SizeRow(P, k, n)),
+    !fb && S.pages.length > 1 && h('button.link', { type: 'button', onclick: () => { S.pages.forEach(q => { if (q === P) return; for (const k of ['bg', 'z']) if (P[k]) q[k] = JSON.parse(JSON.stringify(P[k])); else delete q[k]; }); keep(); paintAll(); say('ใช้สีและขนาดนี้กับทุกหน้าแล้ว'); } }, 'ใช้สีและขนาดนี้กับทุกหน้า'));
+}
+/** Editing on the picture itself. What is shown under the picture for the thing that was clicked. */
+const Type = typist({ h, redraw: () => requestAnimationFrame(big), leave: () => Place.clear(), lines: k => LAB[k]?.[1] || 1, changed: () => { syncForm(cur()); keep(); clearTimeout(touch.t); touch.t = setTimeout(paintAll, 250); },
+  panel: {
+    text: (k, typing) => { const P = cur(); return [h('b', null, k === 'lb' ? labelName(P, S.tab === 'fb') : LAB[k][0]), typing && h('small.mute', null, k === 'q' ? 'พิมพ์บนภาพได้เลย ใส่ ** หน้าและหลังคำที่อยากให้หนา' : 'พิมพ์บนภาพได้เลย'), SizeRow(P, k, 'ขนาด')]; },
+    photo: j => { const P = cur(), pickIt = i => { P.ph[j] = i; (P.f ||= [])[j] = [.5, .4, 1]; keep(); render(); };
+      return [h('b', null, P.k === 'split' ? ['รูปซ้ายบน', 'รูปขวาล่าง'][j] : P.k === 'clip' ? 'รูปช่อง ' + (j + 1) : 'รูป'), h('.thumbs', { style: 'margin-top:8px' }, S.photos.map((p, i) => h('button', { type: 'button', 'aria-label': 'ใช้รูปที่ ' + (i + 1), 'aria-pressed': String(P.ph[j] === i), onclick: () => pickIt(i) }, photo(p.id, '')))),
+        h('label', { style: 'display:block' }, h('span.mute', { style: 'font-size:14px' }, 'ขยายรูป'), h('input', { type: 'range', min: 1, max: 2.5, step: .05, value: P.f?.[j]?.[2] || 1, oninput: e => { ((P.f ||= [])[j] ||= [.5, .4, 1])[2] = +e.target.value; const z = $('#z' + j); if (z) z.value = e.target.value; paint(); } })),
+        btn('ใส่รูปใหม่จากเครื่อง', () => h('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', onchange: async e => { const f = e.target.files[0]; if (!f) return; if (S.photos.length >= 10) return say('ใส่รูปได้ไม่เกิน 10 รูป ลบรูปที่ไม่ใช้ก่อน'); try { await addFile(f); pickIt(S.photos.length - 1); } catch { say('เปิดรูปนี้ไม่ได้ ลองบันทึกเป็น JPG แล้วใส่ใหม่'); } } }).click(), { cls: 'sm' })]; },
+    ground: () => [h('b', null, 'สีพื้นหลัง'), Swatches(cur())],
+  } });
 /** The brands in the story, each with its logo on the cover. */
 function Brands() {
   const lock = !canEdit(), n = brands.shown(S).length, box = h('input', { type: 'text', id: 'brand', placeholder: 'ชื่อแบรนด์', 'aria-label': 'ชื่อแบรนด์' });
@@ -264,7 +286,7 @@ function logoTools(k) {
     b.look === 'white' && h('p.mute', { style: 'margin-top:6px' }, 'เปลี่ยนสีโลโก้แล้ว เช็กกับแบรนด์ก่อนว่าอนุญาต')];
 }
 const Place = placer({ h, btn, keep, redraw: () => requestAnimationFrame(big), extra: logoTools });
-const big = () => { const c = $('#big'), p = cur(), hits = [], full = new Set(); if (!c || !p) return []; const w = draw(c, p, { ...opts(S, p, S.pi, 1080), hits, full }); Place.sync(hits); document.querySelectorAll('[data-full]').forEach(e => { const k = e.dataset.full; e.hidden = k === 'all' || !full.has(k); }); return w; };
+const big = () => { const c = $('#big'), p = cur(), hits = [], full = new Set(), spots = []; if (!c || !p) return []; const w = draw(c, p, { ...opts(S, p, S.pi, 1080), hits, full, spots }); Place.sync(hits); Type.sync(spots); document.querySelectorAll('[data-full]').forEach(e => { const k = e.dataset.full; e.hidden = k === 'all' || !full.has(k); }); return w; };
 function paintAll() {
   document.querySelectorAll('img[data-pic]:not([src])').forEach(e => { const im = pic(e.dataset.pic); if (im) e.src = im.src; });
   if (!art.ok) return; const w = big();
