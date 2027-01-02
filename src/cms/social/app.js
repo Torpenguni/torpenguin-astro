@@ -200,7 +200,7 @@ function Step3() {
         showHeads && h('div', { style: 'margin-top:4px' }, h('h2', null, 'เลือกหัวข้อที่ใช่'), h('.heads', null, S.heads.map(t => h('button', { type: 'button', 'aria-pressed': String(lines(t).join() === lines(P.t).join()), onclick: () => { P.t = t; keep(); render(); } }, lines(t).join(' '))))),
         alt && h('label.f', null, h('b', null, 'รูปแบบของหน้านี้'), h('select', { id: 'kind', onchange: e => { P.k = e.target.value; const n = KINDS[P.k].ph; P.ph = (P.ph || []).slice(0, n); while (P.ph.length < n) P.ph.push(0); P.f = P.ph.map((_, i) => P.f?.[i] || [.5, .4, 1]); keep(); render(); } }, alt.map(k => h('option', { value: k, selected: k === P.k }, KINDS[k].n)))),
         K.f.map(f => f === 'tor' ? art.tor && h('label.ck', { style: 'margin-top:10px' }, h('input', { type: 'checkbox', id: 'tor', checked: P.tor, onchange: e => { P.tor = e.target.checked; touch(); } }), 'ใส่รูปต่อเพนกวิน') : h('label.f', null, h('b', null, LAB[f][0]), input('f-' + f, P[f], v => { P[f] = v; touch(); }, LAB[f][1]), LAB[f][2] && h('small', null, LAB[f][2]))),
-        !raw && !lock && Looks(P, fb), !raw && (fb || S.pi === 0) && Brands(), photos, !lock && K.ph > 0 && h('div', { style: 'margin-top:10px' }, h('button.link', { type: 'button', onclick: () => { S.np = true; go(1.5); } }, 'หารูปเพิ่ม'), (fb || S.pi === 0) && h('button.link', { type: 'button', style: 'margin-left:18px', onclick: () => go(1.6) }, S.cover ? 'แก้ภาพปกที่ AI ทำ' : 'ให้ AI ทำภาพปก 3 แบบ')), album, When(), h('label.f', null, h('b', null, 'แคปชัน ' + (fb ? 'Facebook' : 'Instagram')), cb),
+        !raw && !lock && Looks(P, fb), !raw && (fb || S.pi === 0) && Brands(), photos, !lock && K.ph > 0 && h('div', { style: 'margin-top:10px' }, h('button.link', { type: 'button', onclick: () => { S.np = true; go(1.5); } }, 'หารูปเพิ่ม'), (fb || S.pi === 0) && h('button.link', { type: 'button', style: 'margin-left:18px', onclick: () => go(1.6) }, S.cover ? 'แก้ภาพปกที่ AI ทำ' : 'ให้ AI ทำภาพปก 3 แบบ')), album, !timed() && When(), h('label.f', null, h('b', null, 'แคปชัน ' + (fb ? 'Facebook' : 'Instagram')), cb),
         !lock && h('.f', { style: 'margin-top:22px' }, h('label', { for: 'ask' }, h('b', { style: 'font-weight:600' }, 'บอก AI ให้แก้')), h('div', { style: 'margin:6px 0 8px' }, askB), btn('ให้ AI แก้', () => askB.value.trim() ? ai(askB.value.trim()) : askB.focus())),
         S.id && (isAdmin() || (mine(S) && ['draft', 'back'].includes(S.status))) && Del())), Send()];
 }
@@ -305,6 +305,20 @@ async function save() {
     const n = 'torpenguin-' + (fb ? 'facebook' : 'instagram'); down(...(fs.length === 1 ? [n + '.jpg', fs[0]] : [n + '.zip', await zip(fs.map((b, i) => [`${n}-${i + 1}.jpg`, b]))])); say('บันทึกรูปแล้ว');
   } catch (e) { console.error(e); say('บันทึกรูปไม่ได้ ลองกดอีกครั้ง'); }
 }
+/** The covers as they look now, small enough for LINE (at most 1024 px a side). Without one the alert still goes. */
+async function covers() {
+  const out = {};
+  try {
+    await Promise.all([...S.photos, ...brands.shown(S).filter(b => b.id)].map(p => { pic(p.id); const o = pics.get(p.id); return o?.ok || o?.p; }));
+    for (const [k, p] of [['ig', S.ch.ig && S.pages[0]], ['fb', S.ch.fb && S.fb]]) {
+      if (!p) continue; const c = document.createElement('canvas');
+      if (p.k === 'fbphotos') { const im = pics.get(S.photos[p.ph[0]]?.id)?.im; if (!im) continue; const e = edit(im, S.photos[p.ph[0]]), w = e.naturalWidth || e.width, hh = e.naturalHeight || e.height, s = Math.max(800 / w, 1000 / hh), x = c.getContext('2d'); c.width = 800; c.height = 1000; x.drawImage(e, (800 - w * s) / 2, (1000 - hh * s) / 2, w * s, hh * s); stamp(x, 800); }
+      else draw(c, p, opts(S, p, 0, 800));
+      out[k] = await b64(await new Promise(r => c.toBlob(r, 'image/jpeg', .82)));
+    }
+  } catch (e) { console.error(e); }
+  return out;
+}
 function down(name, blob) { const a = h('a', { href: URL.createObjectURL(blob), download: name }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
 async function zip(files) { // ไฟล์ zip แบบไม่บีบอัด
   const T = new Uint32Array(256).map((_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xEDB88320 ^ n >>> 1 : n >>> 1; return n; }), out = [], dir = []; let off = 0;
@@ -329,11 +343,19 @@ async function stay() { // เก็บแล้วอยู่หน้าเ�
 }
 async function move(step, note, msg) {
   if (moving) return; moving = true;
-  try { if (!await store()) return; if (step) swapJob(await api.move(S.id, S.version, step, note)); clearTimeout(keep.t); empty(); location.hash = '#jobs'; render(true); say(msg); } catch (e) { say(e.message, 8000); } finally { moving = false; }
+  try { if (!await flush() || !await store()) return; if (step) swapJob(await api.move(S.id, S.version, step, note, ['submit', 'back', 'approve'].includes(step) ? await covers() : undefined)); clearTimeout(keep.t); empty(); location.hash = '#jobs'; render(true); say(msg); } catch (e) { say(e.message, 8000); } finally { moving = false; }
 }
 const D2 = n => String(n).padStart(2, '0'), ymd = d => `${d.getFullYear()}-${D2(d.getMonth() + 1)}-${D2(d.getDate())}`;
 const dt = w => { const [d, t] = w.split('T'), [y, m, x] = d.split('-').map(Number); return new Date(y, m - 1, x).toLocaleDateString('th-TH', { weekday: 'short', day: 'numeric', month: 'short' }) + ' ' + t + ' น.'; };
-const When = () => h('label.f', null, h('b', null, 'วันเวลาที่จะโพสต์'), h('input', { type: 'datetime-local', id: 'when', value: S.when || '', onchange: e => { S.when = e.target.value; keep(); const c = jobs?.filter(j => j.id !== S.id && j.when && j.when.slice(0, 10) === S.when.slice(0, 10)).length; if (c) say(`วันนี้มีงานอื่นลงอยู่แล้ว ${c} งาน`); } }), h('small', null, 'ใช้จัดคิวในปฏิทิน ยังไม่โพสต์ให้เอง'));
+/** Leads choose the day while checking and after approving. It is stored by itself at once, so it works while the rest of the post is locked. */
+const timed = () => !!S.id && isLead() && (S.status === 'ready' || (S.status === 'lead' && (isAdmin() || !mine(S))));
+let due = null, sent = Promise.resolve(true);
+const plan = () => { clearTimeout(due?.t); due = { J: S, t: setTimeout(flush, 900) }; };
+function flush() {
+  if (!due) return sent; const { J, t } = due; clearTimeout(t); due = null;
+  return sent = sent.then(async () => { try { const v = J.when, j = await api.when(J.id, J.version, v); J.version = j.version; J.at = j.at; swapJob(j); say(v ? 'ตั้งวันโพสต์แล้ว ' + dt(v) : 'เอาวันโพสต์ออกแล้ว'); return true; } catch (e) { say(e.message, 8000); return false; } });
+}
+const When = () => h('label.f', null, h('b', null, 'วันเวลาที่จะโพสต์'), h('input', { type: 'datetime-local', id: 'when', value: S.when || '', onchange: e => { const v = e.target.value; if (v && +v.slice(0, 4) < 2020) return; S.when = v; if (timed()) plan(); else keep(); const c = jobs?.filter(j => j.id !== S.id && j.when && j.when.slice(0, 10) === S.when.slice(0, 10)).length; if (c) say(`วันนี้มีงานอื่นลงอยู่แล้ว ${c} งาน`); } }), h('small', null, 'ใช้จัดคิวในปฏิทิน ยังไม่โพสต์ให้เอง'));
 /** Where a story from the shelf came from and how old it is, for the writer and for the one checking. */
 function News() {
   const web = S.chat.flatMap(m => m.done ? m.finds.filter(x => x.on) : []), links = web.length > 0 && h('.note', { style: 'margin-bottom:16px' }, h('b', null, `ข้อมูลเพิ่มจากเว็บ ${web.length} รายการ`), h('p', null, S.webOk ? 'คนทำยืนยันว่าเปิดลิงก์เทียบแล้ว' : 'ยังไม่ได้เปิดลิงก์เทียบ'), h('ul', null, web.map(x => h('li', null, h('a', { href: x.url, target: '_blank', rel: 'noopener noreferrer' }, x.source), ' ' + x.t))));
@@ -342,7 +364,7 @@ function News() {
 }
 function Send() {
   if (!canEdit()) return null;
-  if (!['draft', 'back'].includes(S.status)) return h('.bar', null, h('span.mute', null, 'แก้แล้วกดบันทึก งานยังอยู่ขั้นเดิม'), btn('บันทึกที่แก้', async () => { if (await store()) { say('บันทึกแล้ว'); render(); } }));
+  if (!['draft', 'back'].includes(S.status)) return h('.bar', null, h('span.mute', null, 'แก้แล้วกดบันทึก งานยังอยู่ขั้นเดิม'), btn('บันทึกที่แก้', async () => { if (await flush() && await store()) { say('บันทึกแล้ว'); render(); } }));
   let msg; const own = S.photos.some(p => !isStock(p) && !isMade(p)), c = own && h('label.ck', null, h('input', { type: 'checkbox', id: 'rights', checked: S.rights, onchange: e => { S.rights = e.target.checked; msg.textContent = ''; keep(); } }), S.photos.some(isStock) ? 'มีสิทธิ์ใช้รูปที่ไม่ใช่รูปสต็อกแล้ว' : 'มีสิทธิ์ใช้รูปทุกรูปแล้ว');
   const must = S.news && S.news.verdict !== CHECKED, c2 = must && h('label.ck', null, h('input', { type: 'checkbox', id: 'compared', checked: S.news.ok, onchange: e => { S.news.ok = e.target.checked; msg.textContent = ''; keep(); } }), 'เปิดข่าวต้นทางและเทียบตัวเลขแล้ว');
   const web = S.chat.some(m => m.done && m.finds?.some(x => x.on)), c3 = web && h('label.ck', null, h('input', { type: 'checkbox', id: 'opened', checked: S.webOk, onchange: e => { S.webOk = e.target.checked; msg.textContent = ''; keep(); } }), 'เปิดลิงก์ที่ค้นเพิ่มและเทียบตัวเลขแล้ว');
@@ -355,7 +377,7 @@ function Review() {
   if (S.status === 'done') return h('.note', { style: 'margin-bottom:16px' }, h('b', null, 'โพสต์แล้ว'), by);
   if (!check && !ready) return h('.note.row.between', { style: 'margin-bottom:16px' }, h('span', null, mine(S) && isLead() ? 'รอหัวหน้าทีมคนอื่นตรวจ คนทำอนุมัติงานตัวเองไม่ได้' : 'รอหัวหน้าทีมตรวจ'), mine(S) && btn('ดึงกลับมาแก้', () => move('recall', '', 'ดึงงานกลับมาแล้ว')));
   const n = h('input', { type: 'text', id: 'back', 'aria-label': 'ให้แก้ตรงไหน', placeholder: 'ให้แก้ตรงไหน' });
-  return h('.note', { style: 'margin-bottom:18px' }, h('.row.between', null, h('div', null, h('b', null, ready ? 'อนุมัติแล้ว ดาวน์โหลดรูปและคัดลอกแคปชันไปโพสต์ได้' : ST.lead), ready && by), ready && btn('โพสต์แล้ว', () => move('done', '', 'ย้ายไปโพสต์แล้ว'), { pri: 1 })),
+  return h('.note', { style: 'margin-bottom:18px' }, h('.row.between', null, h('div', null, h('b', null, ready ? 'อนุมัติแล้ว ดาวน์โหลดรูปและคัดลอกแคปชันไปโพสต์ได้' : ST.lead), ready && by), ready && btn('โพสต์แล้ว', () => move('done', '', 'ย้ายไปโพสต์แล้ว'), { pri: 1 })), timed() && When(),
     check && h('.row', { style: 'margin-top:8px' }, h('div', { style: 'flex:1 1 240px' }, n), btn('ส่งกลับแก้', () => n.value.trim() ? move('back', n.value.trim(), 'ส่งกลับแก้แล้ว') : (n.focus(), say('พิมพ์ว่าให้แก้ตรงไหนก่อน'))), !ready && btn('อนุมัติ', () => S.fx.length ? say(`ยังมี ${S.fx.length} จุดที่ไม่ตรงกับต้นทาง กดแก้หรือคงไว้ให้ครบก่อนอนุมัติ`, 7000) : move('approve', '', 'อนุมัติแล้ว งานพร้อมโพสต์'), { pri: 1 })));
 }
 function Del() { const b = h('div', { style: 'margin-top:24px' }), a = () => b.replaceChildren(h('button.link', { type: 'button', onclick: () => b.replaceChildren(h('.row', null, 'ลบงานนี้ถาวร', btn('ลบ', async () => { try { await api.remove(S.id); jobs = jobs?.filter(x => x.id !== S.id); clearTimeout(keep.t); empty(); location.hash = '#jobs'; render(true); say('ลบงานแล้ว'); } catch (e) { say(e.message); } }), btn('ไม่ลบ', a))) }, 'ลบงานนี้')); a(); return b; }
@@ -366,7 +388,7 @@ async function open(j, tab) {
 }
 const enter = () => { if (here() === 'new') render(true); else location.hash = '#new'; };
 /** Before another post takes the screen: store what was edited in this one. False means it could not be stored, so stay. */
-async function leave() { if (!S.id) { if (some(S)) hold(); return true; } if (!S.dirty || !canEdit()) return true; if (await store()) return true; enter(); return false; }
+async function leave() { await flush(); if (!S.id) { if (some(S)) hold(); return true; } if (!S.dirty || !canEdit()) return true; if (await store()) return true; enter(); return false; }
 const Line = liner({ h, btn, say, api, show: () => { if (here() === 'jobs') render(); } });
 function Jobs() {
   const top = h('div', null, h('.row.between', null, h('.row', { style: 'gap:18px' }, h('h1', null, 'งานทั้งหมด'), h('.row', null, btn('กระดาน', () => { board = 'b'; render(); }, { on: board === 'b' }), btn('ปฏิทิน', () => { board = 'c'; render(); }, { on: board === 'c' }))), btn('สร้างโพสต์ใหม่', fresh, { pri: 1 })), Line.pane()); if (jobErr) return [top, h('.empty', null, jobErr)]; if (!jobs) return [top, h('.empty', null, 'กำลังโหลดงาน')];

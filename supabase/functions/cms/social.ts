@@ -6,7 +6,7 @@ import type { Art } from './article-prompt.ts';
 import { search, keep, ready, STOCK, SOURCE } from './social-photos.ts';
 import { make, coverReady, COVER_MODEL, COVER_PRICE } from './social-cover.ts';
 import { release, needsCheck } from './social-news.ts';
-import { announce } from './line.ts';
+import { announce, forget } from './line.ts';
 
 const CATS = ['news', 'interview', 'knowledge', 'case study', 'event', 'good tables'];
 const IG = ['bar', 'white', 'split', 'text', 'visual', 'clip', 'quote', 'list'], FB = ['fbcover', 'fbbrand', 'fbphotos'];
@@ -184,15 +184,26 @@ export const social: Record<string, Action> = {
     const n = await put(r, b.version, { status: step.to, note: b.move === 'back' ? text : '', updated_by_name: m.name, ...(b.move === 'done' ? {} : { approved_by_name: b.move === 'approve' ? m.name : null, approved_at: b.move === 'approve' ? new Date().toISOString() : null }) });
     await note(m, r.id, b.move as string, text);
     // Answer first, alert after: a slow or broken LINE never holds up the work.
-    const told = announce(m, n, b.move as string).catch((e) => console.error('announce', e));
+    const pic = (v: unknown) => (typeof v === 'string' && v.length < 900_000 && /^\/9j\/[A-Za-z0-9+/]+=*$/.test(v) ? v : ''), cv = obj(b.covers); // JPEG files, drawn by the screen
+    const told = announce(m, n, b.move as string, { ig: pic(cv.ig), fb: pic(cv.fb) }).catch((e) => console.error('announce', e));
     (globalThis as Row).EdgeRuntime?.waitUntil(told);
+    return { job: n };
+  },
+
+  /** The day it goes out: also open to leads after the post is approved and everything else is locked. */
+  async social_when(req, b) {
+    const m = await member(req), r = await get(b.id), when = str(b.when, 16);
+    if (when && !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(when)) throw new Stop('incomplete');
+    if (!((r.status === 'ready' && m.role !== 'editor') || (r.status === 'lead' && checks(m, r)))) throw new Stop('locked_job', 403);
+    const n = await put(r, b.version, { data: { ...r.data, when }, post_at: when ? `${when}:00+07:00` : null, updated_by_name: m.name });
+    await note(m, r.id, 'when', when);
     return { job: n };
   },
 
   async social_delete(req, b) {
     const m = await member(req), r = await get(b.id);
     if (m.role !== 'admin' && !(r.created_by === m.user_id && ['draft', 'back'].includes(r.status))) throw new Stop('not_yours', 403);
-    ok(await db.from('social_jobs').delete().eq('id', r.id));
+    ok(await db.from('social_jobs').delete().eq('id', r.id)); await forget(r.id).catch((e) => console.error('alert covers', String(e)));
     if (r.data.news && r.status !== 'done') await release(m, r.data.news.id);
     await log(m.name, 'social delete', `${r.id} ${str(r.data.brief, 80)}`);
     return {};
