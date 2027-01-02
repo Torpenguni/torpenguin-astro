@@ -32,7 +32,7 @@ let oa = '';
 const account = async () => (oa ||= str((await line('/v2/bot/info')).basicId, 40));
 
 // ---------- alerts
-/** One channel's post: where it goes (the page, then the platform and format), its cover (an address that works without logging in) and how its caption starts. */
+/** One channel's post: where it goes (the page, then the platform and format), its cover (an address that works without logging in) and the first line of its caption. */
 export type Card = { page: string; name: string; color: string; image: string; caption: string };
 const PAGE = 'Torpenguin'; // the one page this back office posts to
 const where = (L?: Card[]) => (L?.length ? `${L[0].page}: ${L.map((c) => c.name).join(' + ')}` : '');
@@ -45,10 +45,9 @@ function flex(n: Note, cards: Card[]) {
     type: 'bubble', size: 'mega',
     header: { type: 'box', layout: 'vertical', backgroundColor: c.color, paddingAll: '12px', contents: [text(c.page, { color: '#ffffff', size: 'xs' }), text(c.name, { color: '#ffffff', weight: 'bold', size: 'md' })] },
     ...(c.image ? { hero: { type: 'image', url: c.image, size: 'full', aspectRatio: '4:5', aspectMode: 'cover', action: open } } : {}),
-    body: { type: 'box', layout: 'vertical', spacing: 'md', contents: [
-      text(n.lead, { size: 'xs', color: '#6b6b72' }), text(n.about, { weight: 'bold', size: 'lg' }),
-      ...(n.day ? [text(n.day, { size: 'sm', weight: 'bold' })] : []),
-      ...(n.more ? [text(n.more, { size: 'sm', color: '#b3261e', weight: 'bold' })] : []), ...(c.caption ? [text(c.caption, { size: 'sm', color: '#2e2e33' })] : []),
+    body: { type: 'box', layout: 'vertical', spacing: 'sm', paddingAll: '14px', contents: [
+      text(n.about, { weight: 'bold', size: 'md', maxLines: 2 }), ...(c.caption && c.caption !== n.about ? [text(c.caption, { size: 'sm', color: '#2e2e33', maxLines: 2 })] : []),
+      ...(n.more ? [text(n.more, { size: 'sm', color: '#b3261e', weight: 'bold' })] : []), text([n.lead, n.day].filter(Boolean).join(' · '), { size: 'xs', color: '#6b6b72' }),
     ] },
     footer: { type: 'box', layout: 'vertical', contents: [{ type: 'button', style: 'primary', color: '#111111', height: 'sm', action: open }] },
   });
@@ -71,8 +70,8 @@ const title = (d: Row) => {
   const s = t.replace(/\*\*/g, '').replace(/\s+/g, ' ').trim();
   return s.length > 80 ? s.slice(0, 79) + '…' : s;
 };
-const day = (w?: string) => (w ? `โพสต์ ${new Date(`${w}:00Z`).toLocaleDateString('th-TH', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })} ${w.slice(11)} น.` : 'ยังไม่กำหนดวันโพสต์');
-const start = (s: unknown, max = 260) => { const t = String(s ?? '').trim(); return t.length > max ? t.slice(0, max).trimEnd() + '…' : t; };
+const day = (w?: string) => (w ? `โพสต์ ${new Date(`${w}:00Z`).toLocaleDateString('th-TH', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })} ${w.slice(11)} น.` : 'ยังไม่กำหนดวันโพสต์');
+const start = (s: unknown, max = 90) => { const t = String(s ?? '').trim().split('\n')[0].trim(); return t.length > max ? t.slice(0, max).trimEnd() + '…' : t; };
 const box = () => db.storage.from('social-media'), DAYS = 90; // how long a cover in an alert can be seen
 /** Keeps the covers the screen drew for this step and gives each an address LINE and mail can open. */
 async function cards(r: Row, covers: Row): Promise<Card[]> {
