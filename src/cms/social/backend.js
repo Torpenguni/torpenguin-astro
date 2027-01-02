@@ -17,7 +17,10 @@ export async function jobs() {
   if (error) throw new Error('โหลดงานไม่ได้ ลองใหม่อีกครั้ง'); return data.map(row);
 }
 export const save = async (id, version, job) => row((await call('social_save', { id, version, job })).job);
-export const move = async (id, version, step, note) => row((await call('social_move', { id, version, move: step, note })).job);
+/** covers = { ig, fb }: the covers as JPEG in base64, shown in the alert this step sends. */
+export const move = async (id, version, step, note, covers) => row((await call('social_move', { id, version, move: step, note, covers })).job);
+/** Sets the day it goes out, and nothing else: leads can do this after approval too. */
+export const when = async (id, version, when) => row((await call('social_when', { id, version, when })).job);
 /** Alerts on LINE: { on, linked }. */
 export const line = () => call('line_status');
 export const lineCode = () => call('line_code');

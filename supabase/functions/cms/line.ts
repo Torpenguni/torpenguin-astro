@@ -32,12 +32,35 @@ let oa = '';
 const account = async () => (oa ||= str((await line('/v2/bot/info')).basicId, 40));
 
 // ---------- alerts
-type Note = { subject: string; lead: string; about: string; more?: string; link: string; button: string };
+/** One channel's post: where it goes (the page, then the platform and format), its cover (an address that works without logging in) and the first line of its caption. */
+export type Card = { page: string; name: string; color: string; image: string; caption: string };
+const PAGE = 'Torpenguin'; // the one page this back office posts to
+const where = (L?: Card[]) => (L?.length ? `${L[0].page}: ${L.map((c) => c.name).join(' + ')}` : '');
+export type Note = { subject: string; lead: string; about: string; day?: string; more?: string; link: string; button: string; cards?: Card[] };
+const text = (t: string, o: Row = {}) => ({ type: 'text', text: t, wrap: true, ...o });
+/** The alert as cards in LINE, one for each channel, so the post can be judged before it is opened. */
+function flex(n: Note, cards: Card[]) {
+  const open = { type: 'uri', label: n.button, uri: n.link };
+  const bubble = (c: Card) => ({
+    type: 'bubble', size: 'mega',
+    header: { type: 'box', layout: 'vertical', backgroundColor: c.color, paddingAll: '12px', contents: [text(c.page, { color: '#ffffff', size: 'xs' }), text(c.name, { color: '#ffffff', weight: 'bold', size: 'md' })] },
+    ...(c.image ? { hero: { type: 'image', url: c.image, size: 'full', aspectRatio: '4:5', aspectMode: 'cover', action: open } } : {}),
+    body: { type: 'box', layout: 'vertical', spacing: 'sm', paddingAll: '14px', contents: [
+      text(n.about, { weight: 'bold', size: 'md', maxLines: 2 }), ...(c.caption && c.caption !== n.about ? [text(c.caption, { size: 'sm', color: '#2e2e33', maxLines: 2 })] : []),
+      ...(n.more ? [text(n.more, { size: 'sm', color: '#b3261e', weight: 'bold' })] : []), text([n.lead, n.day].filter(Boolean).join(' · '), { size: 'xs', color: '#6b6b72' }),
+    ] },
+    footer: { type: 'box', layout: 'vertical', contents: [{ type: 'button', style: 'primary', color: '#111111', height: 'sm', action: open }] },
+  });
+  return { type: 'flex', altText: `${where(cards)}\n${n.lead}: ${n.about}`.slice(0, 390), contents: cards.length > 1 ? { type: 'carousel', contents: cards.map(bubble) } : bubble(cards[0]) };
+}
 async function tell(to: Member, n: Note) {
   const l = ON ? ok(await db.from('cms_line').select('line_id').eq('user_id', to.user_id).maybeSingle()) as Row | null : null;
   if (l) {
-    const text = [n.lead, `“${n.about}”`, n.more, `${n.button}\n${n.link}`].filter(Boolean).join('\n\n');
-    try { await line('/v2/bot/message/push', { to: l.line_id, messages: [{ type: 'text', text }] }, { 'x-line-retry-key': crypto.randomUUID() }); return; } catch (e) { console.error(String(e)); } // e.g. this month's free messages are used up
+    const push = (m: Row) => line('/v2/bot/message/push', { to: l.line_id, messages: [m] }, { 'x-line-retry-key': crypto.randomUUID() }), plain = { type: 'text', text: [n.lead, where(n.cards), `“${n.about}”`, n.day, n.more, `${n.button}\n${n.link}`].filter(Boolean).join('\n\n') };
+    try {
+      if (n.cards?.length) try { await push(flex(n, n.cards)); return; } catch (e) { if (!/ 400 /.test(String(e))) throw e; console.error(String(e)); } // LINE would not take the cards: the words still go
+      await push(plain); return;
+    } catch (e) { console.error(String(e)); } // e.g. this month's free messages are used up
   }
   if (!await sendNote(to.email, to.name, n)) console.error('alert not delivered', to.user_id);
 }
@@ -47,16 +70,35 @@ const title = (d: Row) => {
   const s = t.replace(/\*\*/g, '').replace(/\s+/g, ' ').trim();
   return s.length > 80 ? s.slice(0, 79) + '…' : s;
 };
+const day = (w?: string) => (w ? `ลง ${new Date(`${w}:00Z`).toLocaleDateString('th-TH', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })} ${w.slice(11)} น.` : 'ยังไม่กำหนดวันโพสต์');
+const start = (s: unknown, max = 90) => { const t = String(s ?? '').trim().split('\n')[0].trim(); return t.length > max ? t.slice(0, max).trimEnd() + '…' : t; };
+const box = () => db.storage.from('social-media'), DAYS = 90; // how long a cover in an alert can be seen
+/** Keeps the covers the screen drew for this step and gives each an address LINE and mail can open. */
+async function cards(r: Row, covers: Row): Promise<Card[]> {
+  const d = r.data, L = [d.ch?.ig && d.pages?.length && ['ig', d.pages.length > 1 ? `Instagram อัลบั้ม ${d.pages.length} หน้า` : 'Instagram', '#C13584', d.cap], d.ch?.fb && d.fb && ['fb', d.fba ? 'Facebook อัลบั้ม' : 'Facebook', '#1877F2', d.fcap]].filter(Boolean) as string[][];
+  return await Promise.all(L.map(async ([k, name, color, cap]) => {
+    let image = '';
+    if (covers[k]) try {
+      const id = `alerts/${r.id}/${r.version}-${k}.jpg`, up = await box().upload(id, Uint8Array.from(atob(covers[k]), (c) => c.charCodeAt(0)), { contentType: 'image/jpeg', upsert: true }); if (up.error) throw up.error;
+      const s = await box().createSignedUrl(id, DAYS * 86400); if (s.error) throw s.error; image = s.data.signedUrl;
+    } catch (e) { console.error('alert cover', String((e as Error)?.message ?? e)); } // the alert goes without it
+    return { page: PAGE, name, color, image, caption: start(cap) };
+  }));
+}
+/** The covers kept for a post's alerts go when the post does. */
+export async function forget(id: string) { const { data } = await box().list(`alerts/${id}`); if (data?.length) await box().remove(data.map((f) => `alerts/${id}/${f.name}`)); }
 /** Who hears about a step: leads when a post is sent to them (admins if there is no lead), its writer when it comes back or is approved. Never the person who did it. */
-export async function announce(by: Member, r: Row, step: string) {
+export async function announce(by: Member, r: Row, step: string, covers: Row = {}) {
   if (!['submit', 'back', 'approve'].includes(step)) return;
   const all = ok(await db.from('cms_members').select('*').eq('active', true)) as Member[], others = all.filter((m) => m.user_id !== by.user_id);
   const leads = others.filter((m) => m.role === 'lead' && m.user_id !== r.created_by);
   const to = step === 'submit' ? (leads.length ? leads : others.filter((m) => m.role === 'admin')) : others.filter((m) => m.user_id === r.created_by);
   const about = title(r.data), link = `${SITE}/admin/social?job=${r.id}&openExternalBrowser=1`; // LINE's own browser has no login
-  const n: Note = step === 'submit' ? { subject: `รอตรวจ: ${about}`, lead: `${by.name} ส่งโพสต์มาให้ตรวจ`, about, link, button: 'เปิดตรวจ' }
-    : step === 'back' ? { subject: `ให้แก้: ${about}`, lead: `${by.name} ส่งโพสต์กลับมาให้แก้`, about, more: `ให้แก้: ${r.note}`, link, button: 'เปิดแก้' }
-    : { subject: `อนุมัติแล้ว: ${about}`, lead: `${by.name} อนุมัติโพสต์แล้ว ดาวน์โหลดไปโพสต์ได้`, about, link, button: 'เปิดโพสต์' };
+  const n: Note = step === 'submit' ? { subject: `รอตรวจ: ${about}`, lead: `${by.name} ส่งมาให้ตรวจ`, about, link, button: 'เปิดตรวจ' }
+    : step === 'back' ? { subject: `ให้แก้: ${about}`, lead: `${by.name} ส่งกลับมาให้แก้`, about, more: `ให้แก้: ${r.note}`, link, button: 'เปิดแก้' }
+    : { subject: `อนุมัติแล้ว: ${about}`, lead: `${by.name} อนุมัติแล้ว โพสต์ได้`, about, link, button: 'เปิดโพสต์' };
+  if (!to.length) return;
+  n.cards = await cards(r, covers); n.day = day(r.data.when);
   await Promise.all(to.map((m) => tell(m, n).catch((e) => console.error('alert', String(e)))));
 }
 
